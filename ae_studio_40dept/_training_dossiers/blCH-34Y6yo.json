@@ -1,0 +1,229 @@
+{
+  "video_id": "blCH-34Y6yo",
+  "url": "https://www.youtube.com/watch?v=blCH-34Y6yo",
+  "channel": "Bart_VFX",
+  "title": "How to Actually Create Viral Instagram Edits | After Effects",
+  "duration_sec": 2235,
+  "view_count": 96434,
+  "chapters": [],
+  "description_excerpt": "[Autopromotion] Motion Essence:\n\nhttps://editingshift.com/products/motion-essence-pack\n\nAssets for the tutorial:\n\nhttps://drive.google.com/drive/folders/1oOGn4gkOAb82bAXFfWY80252AB76id7i?usp=sharing",
+  "effects_detected": [
+    {
+      "term": "Fast Box Blur",
+      "count": 4
+    },
+    {
+      "term": "Radial Fast Blur",
+      "count": 1
+    },
+    {
+      "term": "CC Radial Fast Blur",
+      "count": 1
+    },
+    {
+      "term": "CC Light Sweep",
+      "count": 4
+    },
+    {
+      "term": "CC Cylinder",
+      "count": 2
+    },
+    {
+      "term": "Drop Shadow",
+      "count": 8
+    },
+    {
+      "term": "Fill",
+      "count": 6
+    },
+    {
+      "term": "Tint",
+      "count": 2
+    },
+    {
+      "term": "Curves",
+      "count": 8
+    },
+    {
+      "term": "Noise",
+      "count": 2
+    },
+    {
+      "term": "Roughen Edges",
+      "count": 2
+    },
+    {
+      "term": "wiggle",
+      "count": 2
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 64.8,
+      "text": "have my pre-built animations for After Effects that save a ton of time. Just"
+    },
+    {
+      "t": 66.24,
+      "text": "Effects that save a ton of time. Just skip it. All right. Once you open a,"
+    },
+    {
+      "t": 83.84,
+      "text": "panel and grab voice over and drop it on the timeline. So I'm going to trim it to"
+    },
+    {
+      "t": 85.44,
+      "text": "the timeline. So I'm going to trim it to this position for now and later on we're"
+    },
+    {
+      "t": 120.24,
+      "text": "rename it to grid. Over here we're going to apply the exact same effect. And now"
+    },
+    {
+      "t": 122.48,
+      "text": "to apply the exact same effect. And now we can't really see anything. So first"
+    },
+    {
+      "t": 131.2,
+      "text": "two. Now the thing is that I want to mask out the grid and then feather it"
+    },
+    {
+      "t": 132.72,
+      "text": "mask out the grid and then feather it out. But if you select the layer and"
+    },
+    {
+      "t": 151.76,
+      "text": "shape like that. Then, you can double click the mask and adjust it however you"
+    },
+    {
+      "t": 153.44,
+      "text": "click the mask and adjust it however you want. I think something like that should"
+    },
+    {
+      "t": 156.48,
+      "text": "do. Then, we can head over to the properties for the mask. So, I'm"
+    },
+    {
+      "t": 158.08,
+      "text": "properties for the mask. So, I'm actually going to hit F on the keyboard,"
+    },
+    {
+      "t": 175.12,
+      "text": "But first, let's apply some of the effects. So, I'm going to head over to"
+    },
+    {
+      "t": 176.72,
+      "text": "effects. So, I'm going to head over to the grit and I'm going to apply the"
+    },
+    {
+      "t": 178.32,
+      "text": "the grit and I'm going to apply the effect called roughen edges over here."
+    },
+    {
+      "t": 180.96,
+      "text": "effect called roughen edges over here. As you can notice, we can't really see"
+    },
+    {
+      "t": 194.8,
+      "text": "we're gonna probably need to expand the mask a little bit more. So I'm going to"
+    },
+    {
+      "t": 196.48,
+      "text": "mask a little bit more. So I'm going to double click M again and let's just"
+    },
+    {
+      "t": 204.16,
+      "text": "you see. So I think I'm good with this. And then I'm going to apply the effect"
+    },
+    {
+      "t": 206.0,
+      "text": "And then I'm going to apply the effect called fast box blur. So this is going"
+    },
+    {
+      "t": 208.64,
+      "text": "called fast box blur. So this is going to locate suppress our effect over here."
+    },
+    {
+      "t": 211.04,
+      "text": "to locate suppress our effect over here. So I set it to one. It's going to look"
+    },
+    {
+      "t": 214.48,
+      "text": "more sharp once we add some of the effects on top."
+    },
+    {
+      "t": 215.52,
+      "text": "effects on top. &gt;&gt; Drake went from Toronto actor to"
+    },
+    {
+      "t": 217.76,
+      "text": "&gt;&gt; Drake went from Toronto actor to &gt;&gt; So here we have the audio. Drake went"
+    },
+    {
+      "t": 219.28,
+      "text": "&gt;&gt; So here we have the audio. Drake went from Toronto actor. So, what I'm going"
+    },
+    {
+      "t": 236.4,
+      "text": "going to place the text somewhere here. In terms of the font, I'm using"
+    },
+    {
+      "t": 237.68,
+      "text": "In terms of the font, I'm using article.tf. I found it on Adobe page."
+    },
+    {
+      "t": 248.88,
+      "text": "And our controller could be created with a new null object. So what I'm going to"
+    },
+    {
+      "t": 252.4,
+      "text": "a new null object. So what I'm going to do with this is rename it to all one."
+    },
+    {
+      "t": 293.84,
+      "text": "select these two key frames. And in order to have a nice smooth graph over"
+    },
+    {
+      "t": 295.76,
+      "text": "order to have a nice smooth graph over here, we're going to hit F9. Or you can"
+    },
+    {
+      "t": 299.28,
+      "text": "just right click go over to key frame assistant and hit easy ease. All right."
+    },
+    {
+      "t": 301.2,
+      "text": "assistant and hit easy ease. All right. So once you've done that, then make sure"
+    },
+    {
+      "t": 302.32,
+      "text": "So once you've done that, then make sure to head over to graph editor. And here"
+    }
+  ],
+  "technical_snippets": [
+    "ust right click go over to key frame assistant and hit easy ease. All right. assistant and hit easy ease. All right. So once you've done that, then make s",
+    "fect And then I'm going to apply the effect called fast box blur. So this is going called fast box blur. So this is going to locate suppress our effect ov",
+    "ply CC radial effects. And now, if you apply CC radial fast blur, fast blur, we're going to get that effect. So, you we're going to get that effect. So, y",
+    "ou are using this combination of effects is adding fast box blur. Just effects is adding fast box blur. Just drop it on top of everything and change drop",
+    "into that layer. And here we're going to turn on the motion blur. we're going to turn on the motion blur. Let's go back. And now once you have it Let's go",
+    "d for our animation. So now let's go ahead and apply motion blur to everything. And and apply motion blur to everything. And also we're going to head over",
+    "which is we're missing one thing, which is actually motion blur in the covers. So, actually motion blur in the covers. So, I'm going to turn it on. And b",
+    "frame and also is create a position key frame and also the rotation key frame. Then I'm going the rotation key frame. Then I'm going to go back to the beginn",
+    "ecrease the value And we're going to decrease the value for rotation. Okay, something like that should do. So that's what we're going to have. that's what we'",
+    "linder effect. CC cylinder. And now if you head over to the rotation And now if you head over to the rotation and you key frame all the values over and you ke",
+    "oing to go over to the example, I'm going to go over to the rotation in the first one and I'm going rotation in the first one and I'm going to bump it up. May",
+    "going to to offset them in a second. I'm going to go to the rotation in this one and we're go to the rotation in this one and we're going to change it to some",
+    "ould go even further with this. So now, whenever you change rotation, now, whenever you change rotation, it's just going to go around this anchor it's just go",
+    "create key frames for we're going to create key frames for rotation. So now if I move forward, I'm rotation. So now if I move forward, I'm going to need to c",
+    "'m going to hit R and we're going to create a key frame for rotation. Now I'm create a key frame for rotation. Now I'm going to push it to the right and we're",
+    "R, select them all the covers, hit R, create key frames for rotation, create key frames for rotation, and now after a while, we're going to and now after a wh",
+    "d distance, increase the softness, and probably bump up the opacity and probably bump up the opacity and something like that should do. That's something like",
+    "I'm to 5x. I'm going to hit T and then I'm going to attach opacity to the Grammy. going to attach opacity to the Grammy. So, now we can actually control the",
+    "So, now we can actually control the opacity with one property over here. So, opacity with one property over here. So, I'm going to cr",
+    "eate a key frame for I'm going to create a key frame for opacity. And then I'm going to change it opacity. And then I'm going to change it to 0%. Okay, th"
+  ],
+  "reference_frames": [
+    "references/blCH-34Y6yo_ref1_3s.png",
+    "references/blCH-34Y6yo_ref2_11s.png"
+  ],
+  "transcript_segment_count": 1097
+}

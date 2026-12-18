@@ -1,0 +1,193 @@
+{
+  "video_id": "ClZRzQj1kX8",
+  "url": "https://www.youtube.com/watch?v=ClZRzQj1kX8",
+  "channel": "STUDIOX",
+  "title": "Create Premium and Modern Logo Animations in After Effects 2026",
+  "duration_sec": 345,
+  "view_count": 242,
+  "chapters": [],
+  "description_excerpt": "Want to create a sleek, modern neon logo animation in Adobe After Effects? In this step-by-step tutorial, I'll show you exactly how to recreate this trendy glowing logo effect from scratch using simple techniques. Whether you're a beginner or an experienced motion designer, you'll learn how to achieve a premium-looking result without using complicated plugins.\n\nIn this tutorial, you'll learn:\n\n✨ How to create a modern glowing logo effect\n🎨 Add realistic neon lighting and bloom\n⚡ Create smooth, premium animations\n🔥 Make your logo stand out with trendy visual effects\n🎬 Tips to give your animations a professional look\n\nIf you found this tutorial helpful, don't forget to Like, Subscribe, and hit the Bell Icon so you never miss future After Effects tutorials!\n\n💬 Have a tutorial idea? Let me know in the comments below!\n\n#AfterEffects #LogoAnimation #MotionGraphics #AdobeAfterEffects #NeonLogo ",
+  "effects_detected": [
+    {
+      "term": "CC Light Sweep",
+      "count": 1
+    },
+    {
+      "term": "Glow",
+      "count": 33
+    },
+    {
+      "term": "Fill",
+      "count": 5
+    },
+    {
+      "term": "Glow",
+      "count": 33
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 5.84,
+      "text": "&gt;&gt; Guys, want to turn a simple logo into"
+    },
+    {
+      "t": 7.8,
+      "text": "&gt;&gt; Guys, want to turn a simple logo into something epic? Well, in this video I'll"
+    },
+    {
+      "t": 12.2,
+      "text": "show you how you can create this modern and professional logo animation in After"
+    },
+    {
+      "t": 14.4,
+      "text": "and professional logo animation in After Effects. It's very simple and easy to"
+    },
+    {
+      "t": 16.56,
+      "text": "Effects. It's very simple and easy to follow techniques that deliver a"
+    },
+    {
+      "t": 27.72,
+      "text": "This time frame is around 10 seconds, so it's fine. Let's import our logo in the"
+    },
+    {
+      "t": 29.68,
+      "text": "it's fine. Let's import our logo in the composition and then pre-compose it."
+    },
+    {
+      "t": 33.88,
+      "text": "composition and then pre-compose it. So guys, this is our logo and now I'm"
+    },
+    {
+      "t": 35.52,
+      "text": "So guys, this is our logo and now I'm going to add a fill to it to make it"
+    },
+    {
+      "t": 44.32,
+      "text": "we just want to see the borders, not the entire logo. Now guys, after adding the"
+    },
+    {
+      "t": 46.6,
+      "text": "entire logo. Now guys, after adding the fill we will add another effect to this,"
+    },
+    {
+      "t": 48.48,
+      "text": "fill we will add another effect to this, which is called CC Light Sweep."
+    },
+    {
+      "t": 55.44,
+      "text": "And now guys, in the effect controls"
+    },
+    {
+      "t": 61.32,
+      "text": "because we just want to see the borders. And I'm going to increase the edge"
+    },
+    {
+      "t": 62.96,
+      "text": "And I'm going to increase the edge intensity along with the width."
+    },
+    {
+      "t": 76.6,
+      "text": "And now guys, change the center of this light sweep to the center of the logo."
+    },
+    {
+      "t": 79.6,
+      "text": "light sweep to the center of the logo. Perfect. Now this entirely depends on"
+    },
+    {
+      "t": 115.88,
+      "text": "animation to these lines, we have to keyframe the direction property of all"
+    },
+    {
+      "t": 117.88,
+      "text": "keyframe the direction property of all these three light sweep layers effects."
+    },
+    {
+      "t": 125.24,
+      "text": "to see your keyframes. Select all the"
+    },
+    {
+      "t": 127.28,
+      "text": "to see your keyframes. Select all the keyframes and shift it to the start so"
+    },
+    {
+      "t": 129.24,
+      "text": "keyframes and shift it to the start so the animation starts with the video. So"
+    },
+    {
+      "t": 153.56,
+      "text": "look. Now you can increase or decrease the"
+    },
+    {
+      "t": 154.96,
+      "text": "Now you can increase or decrease the time of this animation by moving these"
+    },
+    {
+      "t": 157.2,
+      "text": "time of this animation by moving these keyframes. And also select all these"
+    },
+    {
+      "t": 159.2,
+      "text": "keyframes. And also select all these keyframes and press F9 to easy ease. All"
+    },
+    {
+      "t": 162.0,
+      "text": "keyframes and press F9 to easy ease. All right, guys. So the next effect which"
+    },
+    {
+      "t": 163.44,
+      "text": "right, guys. So the next effect which I'll add to this main layer is glow."
+    },
+    {
+      "t": 168.2,
+      "text": "And in the glow settings, change the"
+    },
+    {
+      "t": 169.6,
+      "text": "glow radius to around 50."
+    },
+    {
+      "t": 172.08,
+      "text": "glow radius to around 50. And glow intensity to around 1.2 or 1.3."
+    },
+    {
+      "t": 175.4,
+      "text": "And glow intensity to around 1.2 or 1.3. And decrease the threshold to around 50"
+    },
+    {
+      "t": 178.88,
+      "text": "And decrease the threshold to around 50 or 45."
+    },
+    {
+      "t": 184.48,
+      "text": "the light sweep, I'll make another copy of this glow because we'll be using"
+    },
+    {
+      "t": 186.28,
+      "text": "of this glow because we'll be using multiple glows."
+    }
+  ],
+  "technical_snippets": [
+    "hese lines, we have to animation to these lines, we have to keyframe the direction property of all keyframe the direction property of all these three light sw",
+    "go to this light sweep. will go to this light sweep. Add a keyframe wherever you want so I'll Add a keyframe wherever you want so I'll add a keyframe right h",
+    "ere. And then I add a keyframe right here. And then I will increase its width to around something like this. And guys, l",
+    "em all, and make a light sweep, extend them all, and make a keyframe on the width of all keyframe on the width of all and make them zero at the start. and mak",
+    "so, I need to increase this sweep intensity, so I'll make a keyframe at intensity, so I'll make a keyframe at this point, and then after a few frames, this po",
+    "direction, make circular glow, go to the direction, make a keyframe, and after a few frames, a keyframe, and after a few frames, change the direction of this",
+    "s. And also select all these keyframes and press F9 to easy ease. All keyframes and press F9 to easy ease. All right, guys. So the next effect which right",
+    "ys. So the next effect which I'll add to this main layer is glow. And in the glow settings, change the glow radius to around 50. glow radius to around 50.",
+    "And glow intensity to around 1.2 or 1.3. And glow intensity to around 1.2 or 1.3. And decrease the threshold to around 50 And decrease the",
+    "nother copy the light sweep, I'll make another copy of this glow because we'll be using of this glow because we'll be using multiple glows. multiple glows",
+    ". Now in this second glow, change the Now in this second glow, change the radius of this glow to around 150. radius of this glow to around 150. And the",
+    "another copy. And then make another copy. And in the third glow, increase its And in the third glow, increase its radius to around 500. radius to around",
+    "nother copy. And then make another copy. And in this fourth glow, make its glow And in this fourth glow, make its glow radius to the maximum which is 1,00",
+    "w let's close all these glows because we are done with this glow because we are done with this glow settings. settings. Now for example, guys, you want to",
+    "sorry, width to around zero. All right. So, now there is no glow in the right. So, now there is no glow in the background. All right, guys. So, we are bac",
+    "t done, but at this point, I want to give this logo a final glow. So, I'll to give this logo a final glow. So, I'll extend this very first light sweep. ex",
+    "his animation a And guys, to give this animation a circular glow, go to the direction, make circular glow, go to the direction, make a keyframe, and after",
+    "e, you can change And in this composite, you can change the opacity of this logo. So, I'll make the opacity of this logo. So, I'll make it zero at the start,",
+    "ground lights, you can go to your CC sweep and decrease its opacity, your CC sweep and decrease its opacity, uh sorry, width to around zero. All uh sorry, wi"
+  ],
+  "reference_frames": [],
+  "transcript_segment_count": 147
+}

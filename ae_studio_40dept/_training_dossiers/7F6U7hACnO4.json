@@ -1,0 +1,210 @@
+{
+  "video_id": "7F6U7hACnO4",
+  "url": "https://www.youtube.com/watch?v=7F6U7hACnO4",
+  "channel": "STUDIOX",
+  "title": "How to Make a Realistic 3D Glass Toggle Button in After Effects - Tutorial",
+  "duration_sec": 459,
+  "view_count": 459,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Setting up the button shape"
+    },
+    {
+      "t": 106,
+      "title": "Animating the button"
+    },
+    {
+      "t": 221,
+      "title": "Creating the glass effect"
+    },
+    {
+      "t": 295,
+      "title": "Applying glass effects"
+    },
+    {
+      "t": 380,
+      "title": "Adding final details"
+    }
+  ],
+  "description_excerpt": "Learn how to create a realistic **3D Glass Toggle Button in Adobe After Effects** completely from scratch!\n\nIn this tutorial, I'll show you how to create a premium-looking glass UI element with realistic reflections, depth, lighting, and smooth animation — without using any third-party plugins.\n\nWhether you're creating SaaS animations, modern UI designs, or motion graphics, this technique will help you take your After Effects animations to the next level.\n\n**What you'll learn:**\n- Create a 3D glass toggle button.\n- Build realistic glass reflections and highlights.\n- Add depth and dimensionality.\n- Create smooth toggle animations.\n- Achieve a premium SaaS-style UI look.\n- Everything from scratch, without plugins!\n\n**Software:** Adobe After Effects\n\nIf you find this tutorial helpful, don't forget to LIKE, COMMENT & SUBSCRIBE for more After Effects tutorials!\n\n#AfterEffects #GlassUI #3DAnim",
+  "effects_detected": [
+    {
+      "term": "CC Glass",
+      "count": 6
+    },
+    {
+      "term": "Drop Shadow",
+      "count": 3
+    },
+    {
+      "term": "Fill",
+      "count": 12
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 1.4,
+      "text": "glass UI elements in premium apps and"
+    },
+    {
+      "t": 3.6,
+      "text": "glass UI elements in premium apps and SAS animations. So guys, today we are"
+    },
+    {
+      "t": 6.0,
+      "text": "SAS animations. So guys, today we are going to create this amazing 3D glass"
+    },
+    {
+      "t": 8.0,
+      "text": "going to create this amazing 3D glass toggle button animation inside after"
+    },
+    {
+      "t": 9.8,
+      "text": "toggle button animation inside after effects and that too completely from the"
+    },
+    {
+      "t": 11.7,
+      "text": "effects and that too completely from the scratch. So first of all, we need a new"
+    },
+    {
+      "t": 36.6,
+      "text": "this rectangle and then I'll go to this rectangle path. Let's expand this a"
+    },
+    {
+      "t": 38.8,
+      "text": "rectangle path. Let's expand this a little and now we need to go to this"
+    },
+    {
+      "t": 48.3,
+      "text": "go to this size and I will uncheck this link button and now let's decrease its"
+    },
+    {
+      "t": 50.3,
+      "text": "link button and now let's decrease its size to something like this and then"
+    },
+    {
+      "t": 85.3,
+      "text": "white. And guys, after changing its color, I will go to its rectangle path"
+    },
+    {
+      "t": 87.1,
+      "text": "color, I will go to its rectangle path properties and I'll go to this size and"
+    },
+    {
+      "t": 128.69,
+      "text": "key frames and I'll press F9 for easy ease. And this is how it's looking right"
+    },
+    {
+      "t": 130.59,
+      "text": "ease. And this is how it's looking right now. All right. So now we need to scale"
+    },
+    {
+      "t": 170.29,
+      "text": "select all of these and I'll press F9 for easy ease. So this is how it's"
+    },
+    {
+      "t": 172.19,
+      "text": "for easy ease. So this is how it's looking and this looks perfect. And now"
+    },
+    {
+      "t": 175.29,
+      "text": "guys, we need to change the color of this gray box. So I will go to effects"
+    },
+    {
+      "t": 177.29,
+      "text": "this gray box. So I will go to effects and presets. I will search for fill and"
+    },
+    {
+      "t": 216.29,
+      "text": "particular layer. And I will go to this key frame at this point and I'll trim it"
+    },
+    {
+      "t": 218.29,
+      "text": "key frame at this point and I'll trim it to this point like this. So guys, this"
+    },
+    {
+      "t": 223.89,
+      "text": "portion in which there is no button, we'll be adding this glass shape. So I"
+    },
+    {
+      "t": 225.89,
+      "text": "we'll be adding this glass shape. So I will select this layer and I will press"
+    },
+    {
+      "t": 231.39,
+      "text": "will extend this to this key frame and I will trim it down at this point by"
+    },
+    {
+      "t": 232.99,
+      "text": "will trim it down at this point by pressing control shift D. So guys, this"
+    },
+    {
+      "t": 248.69,
+      "text": "I'll select this layer and I'll rename this to glass so we can differentiate"
+    },
+    {
+      "t": 250.49,
+      "text": "this to glass so we can differentiate between the layers. All right guys, so"
+    },
+    {
+      "t": 303.79,
+      "text": "need to track my this adjustment layer to this glass so I will link it to this"
+    },
+    {
+      "t": 305.79,
+      "text": "to this glass so I will link it to this glass. All right, so this is how it's"
+    },
+    {
+      "t": 307.49,
+      "text": "glass. All right, so this is how it's looking for now and now we need to add a"
+    },
+    {
+      "t": 309.49,
+      "text": "looking for now and now we need to add a effect called CC glass onto this"
+    },
+    {
+      "t": 311.59,
+      "text": "effect called CC glass onto this adjustment layer. I will drag and drop"
+    },
+    {
+      "t": 313.49,
+      "text": "adjustment layer. I will drag and drop this CC glass onto my adjustment layer"
+    },
+    {
+      "t": 315.79,
+      "text": "this CC glass onto my adjustment layer and now guys if I go to the settings of"
+    },
+    {
+      "t": 317.29,
+      "text": "and now guys if I go to the settings of this CC glass I will extend this surface"
+    },
+    {
+      "t": 319.79,
+      "text": "this CC glass I will extend this surface and I will change the adjustment map"
+    }
+  ],
+  "technical_snippets": [
+    "'ll press F9 for easy key frames and I'll press F9 for easy ease. And this is how it's looking right ease. And this is how it's looking right now. All rig",
+    "'ll press F9 select all of these and I'll press F9 for easy ease. So this is how it's for easy ease. So this is how it's looking and this looks perfect. A",
+    "remium-looking glass UI element with realistic reflections, depth, lighting, and smooth animation — without using any third-party plugins.",
+    "- Add depth and dimensionality.",
+    "d I'll press now I'll go to this layer and I'll press T for opacity and I'll add a key frame T for opacity and I'll add a key frame at this point and now I'l",
+    "way to this point and I'll make it zero. And now after this opacity it zero. And now after this opacity settings I'll go to this layer and I'll settings I'll",
+    "go to this layer and I'll press T for opacity again and I will add press T for opacity again and I will add a key frame at this point a",
+    "ow guys, after make it complete 100. Now guys, after adding opacity to this layer and this adding opacity to this layer and this layer let's close them down",
+    "layer let's close them down by pressing U and now I'll add opacity to this layer U and now I'll add opacity to this layer so I'll go to the start and I'll p",
+    "ress T so I'll go to the start and I'll press T for opacity. I will add a key frame on for opacity. I will add a key frame on this opacity and I'll m",
+    "ake it zero at this opacity and I'll make it zero at this point. Let's press U to check all this point. Let's press U",
+    "is how it's looking right now. All right. So now we need to scale now. All right. So now we need to scale up this button. So I will go to this up this butt",
+    "go to this part before this key frame and I'll press S for scale. key frame and I'll press S for scale. And now at this point I'll add a key And now at th",
+    "is point I'll add a key frame on the scale and I'll press U to frame on the scale and I'll press U to check all the key frames. And",
+    "I will increase to around minus 25 and I will increase its displacement to around 125. All its displacement to around 125. All right guys, so this is how it's lo",
+    "sparent I will decrease its transparent I will decrease its displacement to something like this. So displacement to something like this. So right now guys it's lo"
+  ],
+  "reference_frames": [
+    "references/7F6U7hACnO4_ref1_3s.png",
+    "references/7F6U7hACnO4_ref2_11s.png"
+  ],
+  "transcript_segment_count": 237
+}

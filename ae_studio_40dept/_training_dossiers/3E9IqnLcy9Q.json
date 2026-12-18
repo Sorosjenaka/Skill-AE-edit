@@ -1,0 +1,183 @@
+{
+  "video_id": "3E9IqnLcy9Q",
+  "url": "https://www.youtube.com/watch?v=3E9IqnLcy9Q",
+  "channel": "Bart_VFX",
+  "title": "This Editing Method Makes Any Reel Look Premium",
+  "duration_sec": 632,
+  "view_count": 8337,
+  "chapters": [],
+  "description_excerpt": "My Editing Shop:\n\nhttps://editingshift.com/\n\n[Autopromotion]",
+  "effects_detected": [
+    {
+      "term": "Fill",
+      "count": 2
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 2.72,
+      "text": "teaching you how you can create a very compelling visual hook. Essentially,"
+    },
+    {
+      "t": 4.56,
+      "text": "compelling visual hook. Essentially, we're going to be mixing up a lot of"
+    },
+    {
+      "t": 5.76,
+      "text": "we're going to be mixing up a lot of things together like camera movements,"
+    },
+    {
+      "t": 7.6,
+      "text": "things together like camera movements, text animations, light leaks. So, after"
+    },
+    {
+      "t": 14.08,
+      "text": "said, let's get straight into Adobe After Effects. All right, we're back in"
+    },
+    {
+      "t": 15.6,
+      "text": "After Effects. All right, we're back in software. Here we got the com settings."
+    },
+    {
+      "t": 58.32,
+      "text": "going to pick scale. And we need one more value which is basically blur."
+    },
+    {
+      "t": 61.44,
+      "text": "more value which is basically blur. Apart from that, we also need to head"
+    },
+    {
+      "t": 67.04,
+      "text": "going to open up advanced. Here you want to change the shape from square to ramp"
+    },
+    {
+      "t": 68.96,
+      "text": "to change the shape from square to ramp up. And also we're going to bump up is"
+    },
+    {
+      "t": 105.92,
+      "text": "smooth. We're also going to turn on the motion blur right off the bat. And I'm"
+    },
+    {
+      "t": 107.84,
+      "text": "motion blur right off the bat. And I'm going to probably just make it tiny bit"
+    },
+    {
+      "t": 156.72,
+      "text": "And if you hit invert it, we're going to get that nice shadow over here. So"
+    },
+    {
+      "t": 158.8,
+      "text": "get that nice shadow over here. So essentially this effect is going to give"
+    },
+    {
+      "t": 160.08,
+      "text": "essentially this effect is going to give us a little bit of depth. So it kind of"
+    },
+    {
+      "t": 161.68,
+      "text": "us a little bit of depth. So it kind of looks like it's 3D. So yeah, we're just"
+    },
+    {
+      "t": 164.24,
+      "text": "looks like it's 3D. So yeah, we're just going to leave it like that. So now we"
+    },
+    {
+      "t": 227.28,
+      "text": "to select both key frames and hit F9. Now, if I go to the graph editor, I just"
+    },
+    {
+      "t": 229.6,
+      "text": "Now, if I go to the graph editor, I just want to create a solo pick on the left."
+    },
+    {
+      "t": 261.28,
+      "text": "around with X position and we're going to make sure that the graph is nice."
+    },
+    {
+      "t": 279.28,
+      "text": "pulled to the right. We might also even speed it up just like that. And then"
+    },
+    {
+      "t": 281.6,
+      "text": "speed it up just like that. And then what you want to do is select these two"
+    },
+    {
+      "t": 340.32,
+      "text": "just going to select the whole text and I'm going to decrease the font size. All"
+    },
+    {
+      "t": 342.56,
+      "text": "I'm going to decrease the font size. All right, let's place it like that. And"
+    },
+    {
+      "t": 406.56,
+      "text": "now instead of only imitating 2D, we're going to introduce 3D. So in order to do"
+    },
+    {
+      "t": 408.56,
+      "text": "going to introduce 3D. So in order to do so, I'm going to right click, go to new"
+    },
+    {
+      "t": 410.4,
+      "text": "so, I'm going to right click, go to new camera, and you want to pick 35 mm"
+    },
+    {
+      "t": 412.64,
+      "text": "camera, and you want to pick 35 mm preset. Also, you can leave to note"
+    },
+    {
+      "t": 414.24,
+      "text": "preset. Also, you can leave to note camera and hit okay. I'm going to"
+    },
+    {
+      "t": 416.08,
+      "text": "camera and hit okay. I'm going to preferably drop it lower. And what you"
+    },
+    {
+      "t": 424.56,
+      "text": "another controller, but this time it's going to be camera controller. Then I'm"
+    },
+    {
+      "t": 426.16,
+      "text": "going to be camera controller. Then I'm going to select these two and I'll just"
+    },
+    {
+      "t": 430.24,
+      "text": "change the color for clarity and let's parent camera to cam control one. Now"
+    },
+    {
+      "t": 432.48,
+      "text": "parent camera to cam control one. Now make sure to turn on the 3D and we need"
+    },
+    {
+      "t": 434.32,
+      "text": "make sure to turn on the 3D and we need to create a separation between the text"
+    }
+  ],
+  "technical_snippets": [
+    "essentially this effect is going to give us a little bit of depth. So it kind of us a little bit of depth. So it kind of looks like it's 3D. So yeah, we're",
+    "p the feather to around 30. And that way, we got that extra depth even that way, we got that extra depth even though it's 2D. Then, I'm just going to thoug",
+    "notice it here, that 3D And you can notice it here, that 3D depth. So, this is a pretty cool effect. depth. So, this is a pretty cool effect. I'm going to",
+    "o pick scale. And we need one more value which is basically blur. more value which is basically blur. Apart from that, we also need to head Apart from tha",
+    "turn on the smooth. We're also going to turn on the motion blur right off the bat. And I'm motion blur right off the bat. And I'm going to probably just",
+    "th a going to take it on another level with a little bit of blur. So, essentially what little bit of blur. So, essentially what you want to do is select t",
+    "nt to do is select the video and add the effect called gion blur. So now add the effect called gion blur. So now create a key frame for blurriness and cre",
+    "to turn on the motion fire. Make sure to turn on the motion blur. And since we just added the blur blur. And since we just added the blur over here, I for",
+    "got about the blur in over here, I forgot about the blur in the text. So, we're going to go back and the text. So, we're going to go back and I ac",
+    "tually wanted to use that blur for I actually wanted to use that blur for create text. So, I'm going to open up create t",
+    "'s going to have that let's say 30, it's going to have that blur revealing effect. blur revealing effect. So, before and after. So, it's also a So, before",
+    "o add and we're going to pick something different, which is opacity. something different, which is opacity. Here, we're going to change it to 0%. Here, we're",
+    "ant to do is select these two layers and we're going to add opacity layers and we're going to add opacity key frames. Now let's move forward and key frames.",
+    "o, I'm just going go with Bulby 1 SC. So, I'm just going to scale it down a bit like that. And to scale it down a bit like that. And let's put it somewhere",
+    "e're also back to add property and we're also going to pick scale. And we need one going to pick scale. And we need one more value which is basically blur.",
+    "I would like to use for our first text, I would like to use scale. So I'm going to set the scale scale. So I'm going to set the scale over here to 0%. And",
+    "t. Then going to move it away. Not a lot. Then I'm going to scale it up to fill out the I'm going to scale it up to fill out the whole frame. So that's how",
+    "ry teaching you how you can create a very compelling visual hook. Essentially, compelling visual hook. Essentially, we're going to be mixing up a lot of w"
+  ],
+  "reference_frames": [
+    "references/3E9IqnLcy9Q_ref1_3s.png",
+    "references/3E9IqnLcy9Q_ref2_11s.png"
+  ],
+  "transcript_segment_count": 321
+}

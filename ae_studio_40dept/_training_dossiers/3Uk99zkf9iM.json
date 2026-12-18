@@ -1,0 +1,223 @@
+{
+  "video_id": "3Uk99zkf9iM",
+  "url": "https://www.youtube.com/watch?v=3Uk99zkf9iM",
+  "channel": "SonduckFilm",
+  "title": "5 Trendy Line Motion Graphics To Know In After Effects",
+  "duration_sec": 339,
+  "view_count": 54384,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Hello There!"
+    },
+    {
+      "t": 15,
+      "title": "Traveling Line"
+    },
+    {
+      "t": 75,
+      "title": "Hi-Tech Lines"
+    },
+    {
+      "t": 213,
+      "title": "Diverging Lines"
+    },
+    {
+      "t": 264,
+      "title": "Motion Path Lines"
+    },
+    {
+      "t": 303,
+      "title": "Accent Lines"
+    }
+  ],
+  "description_excerpt": "45,000+ Templates: https://www.sonduckfilm.com/ - Are you ready to harness the most powerful motion graphics just by using lines? As simple as it is, lines can command attention and help you build cinematic masterpieces right here in After Effects. \n\n► 1000+ Transitions for After Effects & Premiere Pro:\nhttps://www.sonduckfilm.com/product/dragdroptransitions/\n\n► Free 100 Template Pack for After Effects & Premiere Pro:\nhttps://bit.ly/Free100Templates\n\n► Get This Tutorial's Project:\nhttps://www.sonduckfilm.com/tutorials/trendylines/\n\n#SonduckFilm #AfterEffects #motiongraphics \n\nTimecode:\n0:00 Hello There!\n0:15 Traveling Line\n1:15 Hi-Tech Lines\n3:33 Diverging Lines\n4:24 Motion Path Lines\n5:03 Accent Lines\n\n5 Trendy Ways To Use Line Motion Graphics in After Effects\nCreate Trendy Line Motion Graphics in After Effects",
+  "effects_detected": [
+    {
+      "term": "Glow",
+      "count": 2
+    },
+    {
+      "term": "Drop Shadow",
+      "count": 1
+    },
+    {
+      "term": "Fill",
+      "count": 4
+    },
+    {
+      "term": "Trim Paths",
+      "count": 4
+    },
+    {
+      "term": "Glow",
+      "count": 2
+    },
+    {
+      "term": "Depth of Field",
+      "count": 1
+    },
+    {
+      "term": "Aperture",
+      "count": 2
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 3.68,
+      "text": "element in design could unlock the most powerful motion graphics? Well, today"
+    },
+    {
+      "t": 6.4,
+      "text": "powerful motion graphics? Well, today we're taking ordinary lines and turning"
+    },
+    {
+      "t": 11.04,
+      "text": "them into cinematic visuals that demand attention right here in After Effects."
+    },
+    {
+      "t": 13.1,
+      "text": "attention right here in After Effects. [music]"
+    },
+    {
+      "t": 17.44,
+      "text": "build this awesome scene first where a line travels and the camera follows"
+    },
+    {
+      "t": 19.84,
+      "text": "line travels and the camera follows because it's actually fairly simple and"
+    },
+    {
+      "t": 33.2,
+      "text": "composition like 1920 x 5,000. Straight away with the pen tool with only stroke"
+    },
+    {
+      "t": 35.2,
+      "text": "away with the pen tool with only stroke enabled, let's draw a long line while"
+    },
+    {
+      "t": 41.84,
+      "text": "what's neato torpedo with lines is under the stroke options, we can slap that"
+    },
+    {
+      "t": 44.24,
+      "text": "the stroke options, we can slap that plus icon twice to turn this into a"
+    },
+    {
+      "t": 49.52,
+      "text": "dashed line. Great. Now to animate a line, throw in the trim path property"
+    },
+    {
+      "t": 52.08,
+      "text": "line, throw in the trim path property and key frame the start or end from zero"
+    },
+    {
+      "t": 64.08,
+      "text": "the ellipse tool and then we can go to the path of the line and copy it and"
+    },
+    {
+      "t": 67.12,
+      "text": "the path of the line and copy it and then paste it to the position of your"
+    },
+    {
+      "t": 69.2,
+      "text": "then paste it to the position of your circle or graphic. Then adjust the"
+    },
+    {
+      "t": 71.44,
+      "text": "circle or graphic. Then adjust the timing of the last key frame and now we"
+    },
+    {
+      "t": 77.92,
+      "text": "the scene a touch more, let's continue to use a stroke only ellipse and draw"
+    },
+    {
+      "t": 80.24,
+      "text": "to use a stroke only ellipse and draw out a few circles here and there. Maybe"
+    },
+    {
+      "t": 88.64,
+      "text": "very large solid layer and throw in the grid effect. And now we got more lines."
+    },
+    {
+      "t": 91.2,
+      "text": "grid effect. And now we got more lines. But let's dial this in with the width"
+    },
+    {
+      "t": 98.64,
+      "text": "Great. And when you're happy with your design, make all your layers 3D and"
+    },
+    {
+      "t": 100.88,
+      "text": "design, make all your layers 3D and pre-ompose your work. Then make [music]"
+    },
+    {
+      "t": 102.96,
+      "text": "pre-ompose your work. Then make [music] that comp 3D again and then click this"
+    },
+    {
+      "t": 105.04,
+      "text": "that comp 3D again and then click this cog icon to continuously rasterize. Now"
+    },
+    {
+      "t": 115.12,
+      "text": "boat. Here we can go ahead and create a camera and a 3D null object [music] and"
+    },
+    {
+      "t": 117.6,
+      "text": "camera and a 3D null object [music] and then just parent that camera to the"
+    },
+    {
+      "t": 119.2,
+      "text": "then just parent that camera to the null. Now with the orbit camera tool"
+    },
+    {
+      "t": 121.36,
+      "text": "null. Now with the orbit camera tool here at the top, we can angle down on"
+    },
+    {
+      "t": 125.2,
+      "text": "our scene and use the Z rotation of the null to complete the view that we want."
+    },
+    {
+      "t": 128.08,
+      "text": "null to complete the view that we want. Finally, let's key frame the position of"
+    },
+    {
+      "t": 129.68,
+      "text": "Finally, let's key frame the position of the null object to follow the line as it"
+    },
+    {
+      "t": 132.08,
+      "text": "the null object to follow the line as it moves through your scene, giving you"
+    },
+    {
+      "t": 139.92,
+      "text": "scene, create an adjustment layer and throw in the glow effect. Just increase"
+    },
+    {
+      "t": 142.0,
+      "text": "throw in the glow effect. Just increase the radius by a bit. Now, with the"
+    },
+    {
+      "t": 144.0,
+      "text": "the radius by a bit. Now, with the camera, you can actually enable depth of"
+    }
+  ],
+  "technical_snippets": [
+    "ard to frames and hit F9 on your keyboard to make them easy ease. Then go to your make them easy ease. Then go to your graph editor. Drag out these handle",
+    "ius by a bit. Now, with the camera, you can actually enable depth of camera, you can actually enable depth of field and pump up the aperture and the field",
+    "the aperture and the field and pump up the aperture and the blur level to make your scene cinematic. blur level to make your scene cinematic. To create a",
+    "can apply the position to 100. Now you can apply the gajion blur to every duplicate and set gajion blur to every duplicate and set it to 10. And lastly, l",
+    "ayer and scene, create an adjustment layer and throw in the glow effect. Just increase throw in the glow effect. Just increase the radius by a bit. Now, w",
+    "re at the top, we can angle down on our scene and use the Z rotation of the our scene and use the Z rotation of the null to complete the view that we want. nu",
+    "D layers and adjusting the them 3D layers and adjusting the rotation and position values to help rotation and position values to help make this a cinematic hi",
+    "e a dashed line. Great. Now to animate a line, throw in the trim path property line, throw in the trim path property and key frame the start or end from zero a",
+    "n alt click the stopwatch for position and use the loop out expression to loop and use the loop out expression to loop this animation forever. Now you can this"
+  ],
+  "reference_frames": [
+    "references/3Uk99zkf9iM_ref1_3s.png",
+    "references/3Uk99zkf9iM_ref2_11s.png"
+  ],
+  "transcript_segment_count": 161
+}

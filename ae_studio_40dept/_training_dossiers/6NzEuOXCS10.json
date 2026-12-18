@@ -1,0 +1,189 @@
+{
+  "video_id": "6NzEuOXCS10",
+  "url": "https://www.youtube.com/watch?v=6NzEuOXCS10",
+  "channel": "Bart_VFX",
+  "title": "Your Edits Look CHEAP? Watch This | After Effects",
+  "duration_sec": 1635,
+  "view_count": 33204,
+  "chapters": [],
+  "description_excerpt": "[Autopromotion] Motion Essence:\n\nhttps://editingshift.com/products/motion-essence-pack\n\nAssets for tutorial:\n\nhttps://drive.google.com/drive/folders/1qyFhkvGsas0wolLCqGyPzB1oc-m57Po9?usp=sharing\n\nThis video is not affiliated with Spotify or Apple.",
+  "effects_detected": [
+    {
+      "term": "Drop Shadow",
+      "count": 8
+    },
+    {
+      "term": "Fill",
+      "count": 2
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 42.04,
+      "text": "straight into it. So, we are back in Adobe After Effects, and remember guys,"
+    },
+    {
+      "t": 43.68,
+      "text": "Adobe After Effects, and remember guys, you got all the necessary assets for"
+    },
+    {
+      "t": 64.08,
+      "text": "one of the things onto the timeline, which is going to be the Spotify logo."
+    },
+    {
+      "t": 65.92,
+      "text": "which is going to be the Spotify logo. And what you want to do with this is"
+    },
+    {
+      "t": 85.8,
+      "text": "All right, so now our goal is to create a bouncy movement for the logo. So, for"
+    },
+    {
+      "t": 87.8,
+      "text": "a bouncy movement for the logo. So, for this, what you want to do is head over"
+    },
+    {
+      "t": 90.56,
+      "text": "to the comment section below and grab the first expression I left for you."
+    },
+    {
+      "t": 92.36,
+      "text": "the first expression I left for you. Once you've copied the expression, you"
+    },
+    {
+      "t": 93.52,
+      "text": "Once you've copied the expression, you want to alt-click the stopwatch over"
+    },
+    {
+      "t": 96.72,
+      "text": "here, and then paste it in the expression window. Now, click away, and"
+    },
+    {
+      "t": 99.32,
+      "text": "expression window. Now, click away, and let's set up our first key frame. So,"
+    },
+    {
+      "t": 114.68,
+      "text": "select both key frames, hit F9 in order to easy ease, and we're going to move"
+    },
+    {
+      "t": 116.4,
+      "text": "to easy ease, and we're going to move over to the graph editor. Here what we"
+    },
+    {
+      "t": 118.32,
+      "text": "over to the graph editor. Here what we want to do to create a very smooth"
+    },
+    {
+      "t": 123.44,
+      "text": "left. So, I'm going to select that keyframe, and I'm going to push the"
+    },
+    {
+      "t": 125.24,
+      "text": "keyframe, and I'm going to push the yellow dot to the left. Once you've done"
+    },
+    {
+      "t": 138.0,
+      "text": "right, our next step would be pushing the logo towards the left to create a"
+    },
+    {
+      "t": 139.44,
+      "text": "the logo towards the left to create a little bit of space for the text. So,"
+    },
+    {
+      "t": 144.12,
+      "text": "click P on the keyboard. Then I'm going to create a keyframe for position, I'm"
+    },
+    {
+      "t": 145.8,
+      "text": "to create a keyframe for position, I'm going to move forward, and I'm going to"
+    },
+    {
+      "t": 151.12,
+      "text": "Now, what we want to do is copy the expression we left over here, and then"
+    },
+    {
+      "t": 153.24,
+      "text": "expression we left over here, and then I'm going to alt click the stopwatch for"
+    },
+    {
+      "t": 160.64,
+      "text": "we're going to fix it. First, I'm going to offset the keyframes a little bit."
+    },
+    {
+      "t": 166.68,
+      "text": "ease ease, go over to the graph editor,"
+    },
+    {
+      "t": 169.08,
+      "text": "ease ease, go over to the graph editor, and here we need to do the same"
+    },
+    {
+      "t": 172.08,
+      "text": "procedure, but this time we're going to use the mid graph. So, I'm going to do"
+    },
+    {
+      "t": 173.8,
+      "text": "use the mid graph. So, I'm going to do it like that, and then I'm going to lift"
+    },
+    {
+      "t": 182.12,
+      "text": "especially once we add motion blur it's"
+    },
+    {
+      "t": 183.48,
+      "text": "especially once we add motion blur it's going to be way better. But, we want to"
+    },
+    {
+      "t": 184.96,
+      "text": "going to be way better. But, we want to implement motion blur later, so it's"
+    },
+    {
+      "t": 186.64,
+      "text": "implement motion blur later, so it's easier on our PC. All right, so we've"
+    },
+    {
+      "t": 198.64,
+      "text": "I'm going to select the whole text, and I'm going to decrease the font size."
+    },
+    {
+      "t": 201.08,
+      "text": "I'm going to decrease the font size. Let's re-center the layer. We can use"
+    },
+    {
+      "t": 202.8,
+      "text": "Let's re-center the layer. We can use the middle paragraph. You can use any"
+    },
+    {
+      "t": 204.76,
+      "text": "the middle paragraph. You can use any font you want, but I'm going to go with"
+    }
+  ],
+  "technical_snippets": [
+    "I'm going to select that left. So, I'm going to select that keyframe, and I'm going to push the keyframe, and I'm going to push the yellow dot to the left. On",
+    "m going click P on the keyboard. Then I'm going to create a keyframe for position, I'm to create a keyframe for position, I'm going to move forward, and I'm g",
+    "actually start the text first. So, we're going to take that keyframe and push it going to take that keyframe and push it towards the left and we can offset th",
+    "ayers like that. So, one trim the layers like that. So, one keyframe is beyond our layer in each of keyframe is beyond our layer in each of them. So that way",
+    "we don't need to worry about setting up the wrong position keyframe. setting up the wrong position keyframe. All right, once we have this, we also All right,",
+    "n. So, I'm going to hit P, So, I'm going to hit P, create a keyframe, go back, create a keyframe, go back, and I'm going to drag it upwards. and I'm going to",
+    "e sure to apply opacity going to make sure to apply opacity keyframe over here, go back, and change keyframe over here, go back, and change it to 0%. it to 0%",
+    "need to away and then we're going to need to create opacity keyframe, go to the create opacity keyframe, go to the beginning, change it to 0% and again beginn",
+    "nd keyframes. So I'm going to go ahead and create one scale keyframe and before we create one scale keyframe and before we add anything else, I'm going to mak",
+    "now and attach it to the selection. So now let's place that keyframe for scale over let's place that keyframe for scale over here, then go over to the middle",
+    "oing to the value to around 95. I'm going to copy the first keyframe, copy the first keyframe, paste it over here paste it over here and we're going to have s",
+    "indow and click away. And now I'm going to set up the first keyframe for scale. to set up the first keyframe for scale. I'm going to go back to the beginning",
+    "m going to that effect a bit more. So I'm going to create a keyframe for opacity, maybe create a keyframe for opacity, maybe also for softness. We're going to",
+    "F9 in order select both key frames, hit F9 in order to easy ease, and we're going to move to easy ease, and we're going to move over to the graph editor.",
+    "ames a little bit. And now, I'm going to hit F9 in order to ease ease, go over to the graph editor, ease ease, go over to the graph editor, and here we ne",
+    "t F9 in order to first I'm going to hit F9 in order to easy ease, go over to the graph editor easy ease, go over to the graph editor and now I'm just goin",
+    "hen I'm going to select the whole thing, hit F9 in order to ease whole thing, hit F9 in order to ease ease, go over to the graph editor, and ease, go over",
+    "and again I'm going to select them all, hit F9 in order to ease ease, them all, hit F9 in order to ease ease, go over to the graph editor and here we go",
+    "can also So, now it nicely reveals. We can also apply easy ease. apply easy ease. And here we can actually take care of And here we can actually take car",
+    "do is just apply easy all we need to do is just apply easy ease, go over to the graph editor, and ease, go over to the graph editor, and here we're going"
+  ],
+  "reference_frames": [
+    "references/6NzEuOXCS10_ref1_3s.png",
+    "references/6NzEuOXCS10_ref2_11s.png"
+  ],
+  "transcript_segment_count": 850
+}

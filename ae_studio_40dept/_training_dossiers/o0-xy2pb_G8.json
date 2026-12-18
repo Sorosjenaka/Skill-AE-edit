@@ -1,0 +1,221 @@
+{
+  "video_id": "o0-xy2pb_G8",
+  "url": "https://www.youtube.com/watch?v=o0-xy2pb_G8",
+  "channel": "SonduckFilm",
+  "title": "Make Any Motion Graphic Hyper-3D in After Effects",
+  "duration_sec": 377,
+  "view_count": 22757,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Hello There!"
+    },
+    {
+      "t": 13,
+      "title": "Studio Style"
+    },
+    {
+      "t": 109,
+      "title": "Practical Motion Graphics Example 1"
+    },
+    {
+      "t": 214,
+      "title": "Logo Animations"
+    },
+    {
+      "t": 293,
+      "title": "Studio Master Scene"
+    }
+  ],
+  "description_excerpt": "50,000+ Templates: https://www.sonduckfilm.com/ - This is how to create those high-end studio style visual graphics that will make you an absolute legend here in After Effects.\n► 7,500+ Animation & Typography Presets for After Effects:\nhttps://bit.ly/AnimationPresetPack\n\n► 1000+ Transitions for After Effects & Premiere Pro:\nhttps://www.sonduckfilm.com/product/dragdroptransitions/\n\n► Free 100 Template Pack for After Effects & Premiere Pro:\nhttps://bit.ly/Free100Templates\n\n► Get This Tutorial's Project:\nhttps://www.sonduckfilm.com/tutorials/hyper-visual-motion/\n\n#SonduckFilm #AfterEffects #motiongraphics \n\nTimecode:\n0:00 Hello There!\n0:13 Studio Style\n1:49 Practical Motion Graphics Example 1\n3:34 Logo Animations\n4:53 Studio Master Scene",
+  "effects_detected": [
+    {
+      "term": "CC Sphere",
+      "count": 1
+    },
+    {
+      "term": "Curves",
+      "count": 2
+    },
+    {
+      "term": "Transform",
+      "count": 2
+    },
+    {
+      "term": "Camera Lens Blur",
+      "count": 2
+    },
+    {
+      "term": "Depth of Field",
+      "count": 3
+    },
+    {
+      "term": "wiggle",
+      "count": 2
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 0.08,
+      "text": "Do you want to create motion graphics"
+    },
+    {
+      "t": 13.04,
+      "text": "an absolute legend here in After Effects. All right, the secret sauce I'm"
+    },
+    {
+      "t": 15.6,
+      "text": "Effects. All right, the secret sauce I'm referring to exactly is this modern ass"
+    },
+    {
+      "t": 19.6,
+      "text": "studio light reflection that can be used on many different motion graphics. So,"
+    },
+    {
+      "t": 21.92,
+      "text": "on many different motion graphics. So, first I'll show you the best way to set"
+    },
+    {
+      "t": 29.44,
+      "text": "with this style. The best way to visualize your high-end graphics before"
+    },
+    {
+      "t": 31.28,
+      "text": "visualize your high-end graphics before creating what you actually want is to"
+    },
+    {
+      "t": 33.12,
+      "text": "creating what you actually want is to start with a sphere by using the mesh"
+    },
+    {
+      "t": 35.12,
+      "text": "start with a sphere by using the mesh tools which are currently available in"
+    },
+    {
+      "t": 36.64,
+      "text": "tools which are currently available in the After Effects beta and then create"
+    },
+    {
+      "t": 38.24,
+      "text": "the After Effects beta and then create yourself a light gray solid background"
+    },
+    {
+      "t": 42.24,
+      "text": "and then straight away go into the material of your sphere and set the"
+    },
+    {
+      "t": 44.0,
+      "text": "material of your sphere and set the roughness and the metallic to both 0%."
+    },
+    {
+      "t": 59.04,
+      "text": "and then throw in an image to change our source light map within the light. By"
+    },
+    {
+      "t": 61.84,
+      "text": "source light map within the light. By trying different images, you'll be able"
+    },
+    {
+      "t": 77.12,
+      "text": "them so you'll be able to see those reflections on your 3D objects. You can"
+    },
+    {
+      "t": 79.6,
+      "text": "reflections on your 3D objects. You can get the maps that I'm using below."
+    },
+    {
+      "t": 81.36,
+      "text": "get the maps that I'm using below. Additionally, I suggest creating a"
+    },
+    {
+      "t": 90.4,
+      "text": "degrees and then lowering it under your object to get some shadows. And"
+    },
+    {
+      "t": 92.56,
+      "text": "object to get some shadows. And personally, I would set accept shadows"
+    },
+    {
+      "t": 95.04,
+      "text": "personally, I would set accept shadows to only so that the background color"
+    },
+    {
+      "t": 105.04,
+      "text": "before busting out, you know, the big graphics and which we'll do now to"
+    },
+    {
+      "t": 107.2,
+      "text": "graphics and which we'll do now to create practical work with no practical"
+    },
+    {
+      "t": 122.08,
+      "text": "keep the depth at half at 200. And then if we come here to bevel and increase"
+    },
+    {
+      "t": 123.76,
+      "text": "if we come here to bevel and increase the radius, we'll get this nice curved"
+    },
+    {
+      "t": 126.24,
+      "text": "the radius, we'll get this nice curved style 3D object, which curves are"
+    },
+    {
+      "t": 128.72,
+      "text": "style 3D object, which curves are important to getting that sleek"
+    },
+    {
+      "t": 136.88,
+      "text": "the best when you build out your object. Feel free to change your light map and"
+    },
+    {
+      "t": 139.04,
+      "text": "Feel free to change your light map and mess with the rotation until you get"
+    },
+    {
+      "t": 147.36,
+      "text": "that happens to you. To fix this, increase the emission intensity under"
+    },
+    {
+      "t": 149.2,
+      "text": "increase the emission intensity under the material options of your object. And"
+    },
+    {
+      "t": 158.88,
+      "text": "Now, to use this in a practical sense, create some graphics or use a logo in"
+    },
+    {
+      "t": 161.44,
+      "text": "create some graphics or use a logo in another composition and then import that"
+    },
+    {
+      "t": 163.6,
+      "text": "another composition and then import that comp into your scene. make it 3D and"
+    },
+    {
+      "t": 166.24,
+      "text": "comp into your scene. make it 3D and adjust the Z position until it sits"
+    }
+  ],
+  "technical_snippets": [
+    "both 400 and the width and height to both 400 and keep the depth at half at 200. And then keep the depth at half at 200. And then if we come here to bevel",
+    "alueue to Offset its position and ZV valueue to create some depth. Great. Thank you for create some depth. Great. Thank you for time-lapses. I would then t",
+    "on against the empire. H finally to make the cinematic with depth of to make the cinematic with depth of field pre-ompose everything and call it field pre-",
+    "easier. Then this to make it a little easier. Then use the depth of field effect and then use the depth of field effect and then slightly increase the max",
+    "keep the depth at half at 200. And then if we come here to bevel and increase if we come here to bevel and increase the radius, we'll get this nice curved",
+    "e maximum radius to slightly increase the maximum radius to blur this by a touch. Now on your top blur this by a touch. Now on your top layer, use the cam",
+    "era lens blur effect layer, use the camera lens blur effect and set the blur map layer to your and set the blur map layer to your bottom compo",
+    "omposition with effects and mask selected. Then adjust your blur radius selected. Then adjust your blur radius and you're off to the 3D World Cup. But and",
+    "eally large floor with the plane mesh tool and setting it X rotation to 90 tool and setting it X rotation to 90 degrees and then lowering it under your degree",
+    "ap and Feel free to change your light map and mess with the rotation until you get mess with the rotation until you get those visible light reflections like s",
+    "about Additionally, don't forget about changing the lights rotation to best changing the lights rotation to best angle your light reflections. Now, with angl",
+    "any if done correctly, you can mess with any of the effects rotation values to spin of the effects rotation values to spin this around the sphere without issu",
+    "s and use position on one of the spheres and use the wiggle expression like this. Then the wiggle expression like this. Then just copy and paste the expression",
+    "to just copy and paste the expression to all the other spheres to have this all the other spheres to have this randomly move as",
+    "spheres and use position on one of the spheres and use the wiggle expression like this. Then the wiggle expression like this. Then just copy and paste the"
+  ],
+  "reference_frames": [
+    "references/o0-xy2pb_G8_ref1_3s.png",
+    "references/o0-xy2pb_G8_ref2_11s.png"
+  ],
+  "transcript_segment_count": 180
+}

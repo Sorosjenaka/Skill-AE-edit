@@ -1,0 +1,217 @@
+{
+  "video_id": "gr-znnBnhpk",
+  "url": "https://www.youtube.com/watch?v=gr-znnBnhpk",
+  "channel": "Bart_VFX",
+  "title": "How to make iMessage Text Bubble Animation in After Effects",
+  "duration_sec": 1269,
+  "view_count": 41005,
+  "chapters": [],
+  "description_excerpt": "[Autopromotion] 3 in 1 Bundle is back for a limited time:\n\nhttps://editingshift.com/products/3-in-1-bundle\n\nImages for the tutorial:\n\nhttps://drive.google.com/drive/folders/1E0DNCoZCJPvkC2jkTOjyzJBbtXzYe_XD?usp=sharing",
+  "effects_detected": [
+    {
+      "term": "Fast Box Blur",
+      "count": 2
+    },
+    {
+      "term": "CC Light Sweep",
+      "count": 2
+    },
+    {
+      "term": "Displacement Map",
+      "count": 3
+    },
+    {
+      "term": "Deep Glow",
+      "count": 2
+    },
+    {
+      "term": "Glow",
+      "count": 16
+    },
+    {
+      "term": "Fill",
+      "count": 8
+    },
+    {
+      "term": "Tint",
+      "count": 2
+    },
+    {
+      "term": "Transform",
+      "count": 2
+    },
+    {
+      "term": "Glow",
+      "count": 16
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 11.36,
+      "text": "how it's built on iOS 26 to recreate it inside After Effects. So, once you"
+    },
+    {
+      "t": 13.2,
+      "text": "inside After Effects. So, once you understand the mechanics behind that"
+    },
+    {
+      "t": 19.52,
+      "text": "let's get straight into Adobe After Effects. So, we're back in software and"
+    },
+    {
+      "t": 21.28,
+      "text": "Effects. So, we're back in software and remember guys, you got all the necessary"
+    },
+    {
+      "t": 46.24,
+      "text": "to fix some settings. So first of all I'm going to turn off the stroke. Then"
+    },
+    {
+      "t": 47.6,
+      "text": "I'm going to turn off the stroke. Then I'm going to head over to the fill. I'm"
+    },
+    {
+      "t": 67.76,
+      "text": "much set with the shape. But the thing is that we need to turn it into a glass."
+    },
+    {
+      "t": 69.84,
+      "text": "is that we need to turn it into a glass. So what I'm going to do is duplicate"
+    },
+    {
+      "t": 80.88,
+      "text": "first one on top is going to be called bar stroke. So now we're going to fix"
+    },
+    {
+      "t": 83.28,
+      "text": "bar stroke. So now we're going to fix some properties. So, what I'm going to"
+    },
+    {
+      "t": 84.4,
+      "text": "some properties. So, what I'm going to do is head over to bar stroke to the"
+    },
+    {
+      "t": 86.0,
+      "text": "do is head over to bar stroke to the shape properties. And here we're going"
+    },
+    {
+      "t": 89.92,
+      "text": "to turn off the fill and we're going to turn on the stroke. Then make sure to"
+    },
+    {
+      "t": 91.92,
+      "text": "turn on the stroke. Then make sure to change the color to white. I'm going to"
+    },
+    {
+      "t": 93.36,
+      "text": "change the color to white. I'm going to hit okay. And then as for the stroke"
+    },
+    {
+      "t": 95.04,
+      "text": "hit okay. And then as for the stroke width, we're going to set it to four."
+    },
+    {
+      "t": 107.2,
+      "text": "red color to black. Let's hit okay. And then we need to create that inner glow."
+    },
+    {
+      "t": 108.88,
+      "text": "then we need to create that inner glow. So, in order to do so, I'm going to"
+    },
+    {
+      "t": 112.88,
+      "text": "right click, go to layer styles, and we're going to pick inner glow. So,"
+    },
+    {
+      "t": 114.48,
+      "text": "we're going to pick inner glow. So, here, if I open it up, we're going to"
+    },
+    {
+      "t": 125.92,
+      "text": "So, essentially, what it did is that inner glow on the sides. So, that inner"
+    },
+    {
+      "t": 128.0,
+      "text": "inner glow on the sides. So, that inner glow is going to help us whenever we add"
+    },
+    {
+      "t": 129.6,
+      "text": "glow is going to help us whenever we add effects to our bar main. So here we're"
+    },
+    {
+      "t": 131.6,
+      "text": "effects to our bar main. So here we're going to have an effect that is going to"
+    },
+    {
+      "t": 133.04,
+      "text": "going to have an effect that is going to cause distortion only on the edges which"
+    },
+    {
+      "t": 137.12,
+      "text": "is going to look pretty nice in terms of that glass effect. Apple uses it a lot"
+    },
+    {
+      "t": 139.04,
+      "text": "that glass effect. Apple uses it a lot and we're going to kind of recreate it."
+    },
+    {
+      "t": 154.64,
+      "text": "below is going to be affected by the effects we're going to add later on. So"
+    },
+    {
+      "t": 156.16,
+      "text": "effects we're going to add later on. So basically here we're going to have our"
+    },
+    {
+      "t": 157.52,
+      "text": "basically here we're going to have our main essence for that glass effect. All"
+    },
+    {
+      "t": 159.2,
+      "text": "main essence for that glass effect. All right. But before we proceed to any"
+    },
+    {
+      "t": 172.4,
+      "text": "size from other layers to the bottom layer. Just like that. Rectangle path"
+    },
+    {
+      "t": 174.56,
+      "text": "layer. Just like that. Rectangle path one. Let's do it like that. And we're"
+    },
+    {
+      "t": 203.92,
+      "text": "rulers. I'm going to take one from the left and attach it to our stroke. And"
+    },
+    {
+      "t": 205.68,
+      "text": "left and attach it to our stroke. And now what you want to do is basically"
+    }
+  ],
+  "technical_snippets": [
+    "bit a little bit. All right, maybe a bit later. We can easy ease the key frames. later. We can easy ease the key frames. At the same time, I would like to",
+    "to do is add gian Then something we need to do is add gian blur effect to these two layers. So I'm blur effect to these two layers. So I'm going to go wi",
+    "hich is have something like that, which is giving us a nice blur. We can eas and giving us a nice blur. We can eas and let's match the key frames. let's m",
+    "tart essentially what you want to do is start with fast box blur. And here we're going with fast box blur. And here we're going to set it up to around 20.",
+    "going to apply the final touch, we're going to apply motion blur to everything. But honestly, motion blur to everything. But honestly, I'm going to go to",
+    "lack. Let's hit okay. And then we need to create that inner glow. then we need to create that inner glow. So, in order to do so, I'm going to So, in order",
+    "ht click, go to layer styles, and we're going to pick inner glow. So, we're going to pick inner glow. So, here, if I open it up, we're going to here, if I",
+    "t it did is that So, essentially, what it did is that inner glow on the sides. So, that inner inner glow on the sides. So, that inner glow is going to hel",
+    "p us whenever we add glow is going to help us whenever we add effects to our bar main. So here we're effects to our",
+    "dges layer styles head over to bar edges layer styles inner glow. And here, if you mess around inner glow. And here, if you mess around with the settings,",
+    "fect, the end, I left the biggest effect, which is the deep glow. You can use which is the deep glow. You can use regular glow. That's fine as well. But r",
+    "egular glow. That's fine as well. But we're going to go to the bar main. And we're going to go to the",
+    "ing. And intense from the very beginning. And actually that glow is staying over here actually that glow is staying over here which is looking extremely c",
+    "te a layers. Actually, shift T. Then create a key frame for opacity. And now this is key frame for opacity. And now this is going to be faded in. So we need",
+    "the At the same time, I would like to do the same thing for opacity. So I'm going to same thing for opacity. So I'm going to hit T. Then we're going to paren",
+    "t hit T. Then we're going to parent opacity from the upper layer to the opacity from the upper layer to the bottom layer. And we're g",
+    "r stationary then it's blinking. So for this we need to use opacity. So I'm this we need to use opacity. So I'm going to hold shift click T create a key goin",
+    "g to hold shift click T create a key frame for opacity and I'm going to move frame for opacity and I'm going to move over here and then I'm goin",
+    "place it over here. And then we're going to fade it in with opacity we're going to fade it in with opacity key frames. So, let's place one over key frames. S",
+    "effect. So, whatever suits you here, you can always change opacity. Maybe even can always change opacity. Maybe even like 65 would be good. And now, as for"
+  ],
+  "reference_frames": [
+    "references/gr-znnBnhpk_ref1_3s.png",
+    "references/gr-znnBnhpk_ref2_11s.png"
+  ],
+  "transcript_segment_count": 675
+}

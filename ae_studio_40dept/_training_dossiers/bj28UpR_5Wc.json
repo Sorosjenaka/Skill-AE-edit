@@ -1,0 +1,225 @@
+{
+  "video_id": "bj28UpR_5Wc",
+  "url": "https://www.youtube.com/watch?v=bj28UpR_5Wc",
+  "channel": "SonduckFilm",
+  "title": "Make Apple-Style Carousel Motion Graphics in After Effects",
+  "duration_sec": 394,
+  "view_count": 274651,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Hello There!"
+    },
+    {
+      "t": 16,
+      "title": "Carousel 1 - Text"
+    },
+    {
+      "t": 88,
+      "title": "Carousel 2 - Video/Photos"
+    },
+    {
+      "t": 180,
+      "title": "Carousel 3 - 3D Text"
+    },
+    {
+      "t": 220,
+      "title": "Carousel 4 - 3D Media"
+    },
+    {
+      "t": 369,
+      "title": "Bonus Carousel - CC Cylinder"
+    }
+  ],
+  "description_excerpt": "45,000+ Templates: https://www.sonduckfilm.com/ - Carousels are the next big thing as they’re spinning their way into motion graphics and we’re taking After Effects for a full rotation. If you want to create those clean, looping animations that make your text and visuals flow with style, this tutorial is for you!\n► 7,500+ Animation & Typography Presets for After Effects:\nhttps://bit.ly/AnimationPresetPack\n\n► 1000+ Transitions for After Effects & Premiere Pro:\nhttps://www.sonduckfilm.com/product/dragdroptransitions/\n\n► Free 100 Template Pack for After Effects & Premiere Pro:\nhttps://bit.ly/Free100Templates\n\n► Get This Tutorial's Project:\nhttps://www.sonduckfilm.com/tutorials/carousel/\n\n#SonduckFilm #AfterEffects #motiongraphics \n\nTimecode:\n0:00 Hello There!\n0:16 Carousel 1 - Text\n1:28 Carousel 2 - Video/Photos\n3:00 Carousel 3 - 3D Text\n3:40 Carousel 4 - 3D Media\n6:09 Bonus Carousel - CC C",
+  "effects_detected": [
+    {
+      "term": "CC Cylinder",
+      "count": 3
+    },
+    {
+      "term": "Linear Wipe",
+      "count": 2
+    },
+    {
+      "term": "Depth of Field",
+      "count": 2
+    },
+    {
+      "term": "Aperture",
+      "count": 2
+    },
+    {
+      "term": "Focus Distance",
+      "count": 2
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 4.48,
+      "text": "thing as they're spinning their way into motion graphics. And today, we're taking"
+    },
+    {
+      "t": 6.88,
+      "text": "motion graphics. And today, we're taking After Effects for a full rotation. So,"
+    },
+    {
+      "t": 9.68,
+      "text": "After Effects for a full rotation. So, if you want to create those clean"
+    },
+    {
+      "t": 61.36,
+      "text": "need. So, you know, I just woke up and chose violence. Anyway, create a null"
+    },
+    {
+      "t": 64.24,
+      "text": "chose violence. Anyway, create a null object and then parent all your titles"
+    },
+    {
+      "t": 67.36,
+      "text": "to it. Also, you're going to have to take the null objects anchor point and"
+    },
+    {
+      "t": 69.28,
+      "text": "take the null objects anchor point and move it over with the pan behind tool"
+    },
+    {
+      "t": 81.28,
+      "text": "stopwatch for rotation and use the time asterric neg5 expression or any value to"
+    },
+    {
+      "t": 84.16,
+      "text": "asterric neg5 expression or any value to get this moving along. And that's about"
+    },
+    {
+      "t": 87.6,
+      "text": "it for text. You can also add other graphics like this arrow if you like."
+    },
+    {
+      "t": 89.44,
+      "text": "graphics like this arrow if you like. Now, what about image or video"
+    },
+    {
+      "t": 142.72,
+      "text": "complete, parent all your shapes to the null object and then move the null's"
+    },
+    {
+      "t": 144.72,
+      "text": "null object and then move the null's anchor point to the center of your"
+    },
+    {
+      "t": 148.56,
+      "text": "carousel and this time add the time expression again to animate this baby."
+    },
+    {
+      "t": 150.8,
+      "text": "expression again to animate this baby. Cute doggos are sold separately. Next"
+    },
+    {
+      "t": 153.04,
+      "text": "Cute doggos are sold separately. Next up, we'll dive into 3D carousels to make"
+    },
+    {
+      "t": 155.12,
+      "text": "up, we'll dive into 3D carousels to make us unstoppable. But become unstoppable"
+    },
+    {
+      "t": 159.12,
+      "text": "and save time by free Premiere Pro and After Effects templates, drag and drop"
+    },
+    {
+      "t": 160.64,
+      "text": "After Effects templates, drag and drop seamless transitions, and cinematic"
+    },
+    {
+      "t": 162.0,
+      "text": "seamless transitions, and cinematic motion graphics that you can customize"
+    },
+    {
+      "t": 163.52,
+      "text": "motion graphics that you can customize in no time. You can access thousands of"
+    },
+    {
+      "t": 179.6,
+      "text": "channel. So, thank you very much. All right, let's go ahead and create some 3D"
+    },
+    {
+      "t": 181.28,
+      "text": "right, let's go ahead and create some 3D carousels. First, we'll start with a"
+    },
+    {
+      "t": 186.72,
+      "text": "understand. So, with a title, make the layer 3D and then create a 3D null"
+    },
+    {
+      "t": 189.12,
+      "text": "layer 3D and then create a 3D null object. You can set the Z position of"
+    },
+    {
+      "t": 193.68,
+      "text": "your title to -500 and then duplicate it. Parent the duplicate to the null"
+    },
+    {
+      "t": 195.28,
+      "text": "it. Parent the duplicate to the null object and then rotate the null by 60°."
+    },
+    {
+      "t": 198.24,
+      "text": "object and then rotate the null by 60°. Then duplicate and unparent one of the"
+    },
+    {
+      "t": 207.52,
+      "text": "time. And when you're done, feel free to create a camera layer. And then use the"
+    },
+    {
+      "t": 209.28,
+      "text": "create a camera layer. And then use the camera tools here at the top to slightly"
+    },
+    {
+      "t": 211.04,
+      "text": "camera tools here at the top to slightly look down on your master design. And of"
+    },
+    {
+      "t": 219.04,
+      "text": "animate the Y rotation to finalize your 3D text spinny object. For 3D image"
+    },
+    {
+      "t": 221.92,
+      "text": "3D text spinny object. For 3D image carousels, we can get a little more"
+    },
+    {
+      "t": 235.44,
+      "text": "shape. And of course, make both layers 3D. You can also add some text as 3D"
+    },
+    {
+      "t": 238.24,
+      "text": "3D. You can also add some text as 3D layers as well if you want. Just be sure"
+    }
+  ],
+  "technical_snippets": [
+    "the next slide. Now, you can make these two key frames easy ease with make these two key frames easy ease with F9 on your keyboard. And then in the F9 on",
+    "mera, what's going to be really cool about this is enabling depth of field to about this is enabling depth of field to make this cinematic. Just increase t",
+    "ase the make this cinematic. Just increase the aperture and blur level. And you may aperture and blur level. And you may also need to adjust the focus dis",
+    "ayer, and use the an adjustment layer, and use the compound blur effect. You're going to compound blur effect. You're going to need a texture image. So, y",
+    "or you can just throw something in and turn it off. Set the blur layer in and turn it off. Set the blur layer to that texture, and then increase the to th",
+    "at texture, and then increase the blur amount. Then back in your main comp blur amount. Then back in your main comp position, ma",
+    "o motion graphics and we’re taking After Effects for a full rotation. If you want to create those clean, looping animations that make your text and visuals fl",
+    "graphics. And today, we're taking After Effects for a full rotation. So, After Effects for a full rotation. So, if you want to create those clean if you want",
+    "plicate until you closed up the full circle. The lower your rotation full circle. The lower your rotation amount is, the more titles that you will amount is,",
+    "clicking the everything, try alt clicking the stopwatch for rotation and use the time stopwatch for rotation and use the time asterric neg5 expression or any",
+    "ject and everything back to the no object and animate the Y rotation to finalize your animate the Y rotation to finalize your 3D text spinny object. For 3D im",
+    "d a key frame for Y expression, let's add a key frame for Y rotation. Move forward by a half second. rotation. Move forward by a half second. Then add a key f",
+    "we'll move forward by another half second and increase the rotation by 60° second and increase the rotation by 60° to show the next slide. Now, you can to sh",
+    "e, we'll continuously rasterize. From here, we'll set the Z rotation to 180 degrees and set the Z rotation to 180 degrees and then position this under everyth",
+    "osition, apply the CC cylinder effect to it and animate the rotation Y effect to it and animate the rotation Y and then set the shading ambient to 100. and th",
+    "time stopwatch for rotation and use the time asterric neg5 expression or any value to asterric neg5 expression or any value to get this moving along. And that'",
+    "this time add the time carousel and this time add the time expression again to animate this baby. expression again to animate this baby. Cute doggos are sold s",
+    "ead of using, say, the time instead of using, say, the time expression, let's add a key frame for Y expression, let's add a key frame for Y rotation. Move forwa",
+    "ike this. handles all the way across like this. And for the expression, type loop out And for the expression, type loop out offset just like this. And this will"
+  ],
+  "reference_frames": [
+    "references/bj28UpR_5Wc_ref1_3s.png",
+    "references/bj28UpR_5Wc_ref2_11s.png"
+  ],
+  "transcript_segment_count": 198
+}

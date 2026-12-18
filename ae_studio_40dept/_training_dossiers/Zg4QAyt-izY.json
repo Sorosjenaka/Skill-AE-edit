@@ -1,0 +1,185 @@
+{
+  "video_id": "Zg4QAyt-izY",
+  "url": "https://www.youtube.com/watch?v=Zg4QAyt-izY",
+  "channel": "Bart_VFX",
+  "title": "Smooth Movement + Bounce = Insane Edits | After Effects Tutorial",
+  "duration_sec": 883,
+  "view_count": 15872,
+  "chapters": [],
+  "description_excerpt": "[Autopromotion] Holiday Sale:\n\nBut 1 Get 1 Free\n\nhttps://editingshift.com/\n\nImage for the tutorial:\n\nhttps://drive.google.com/drive/folders/1bRfgNOIckaIS0G4yy4NDaYWlUcj57OPm?usp=sharing",
+  "effects_detected": [
+    {
+      "term": "Fill",
+      "count": 2
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 23.6,
+      "text": "guys. And now, let's get straight into Adobe After Effects. So, we're back in"
+    },
+    {
+      "t": 25.44,
+      "text": "Adobe After Effects. So, we're back in software after a little break. So, let's"
+    },
+    {
+      "t": 82.64,
+      "text": "I'm going to move over to the poly star one. Then right click polyar path one"
+    },
+    {
+      "t": 84.72,
+      "text": "one. Then right click polyar path one and convert to bezier path. So now if"
+    },
+    {
+      "t": 86.96,
+      "text": "and convert to bezier path. So now if you hit G on the keyboard or just grab"
+    },
+    {
+      "t": 114.08,
+      "text": "position somehow like that. So, we kind of want to imitate the pressing effect"
+    },
+    {
+      "t": 115.44,
+      "text": "of want to imitate the pressing effect over here. But first, we need to slide"
+    },
+    {
+      "t": 134.72,
+      "text": "want to do is easy the key frames. Then go to the graph editor and we're just"
+    },
+    {
+      "t": 136.64,
+      "text": "go to the graph editor and we're just going to create a peak on the left. All"
+    },
+    {
+      "t": 141.6,
+      "text": "we need to create the imitation of the clicking effect. So for this we need"
+    },
+    {
+      "t": 143.12,
+      "text": "clicking effect. So for this we need scale. So I'm going to hold shift click"
+    },
+    {
+      "t": 147.92,
+      "text": "Now we need to move forward a few frames. I'm going to decrease the scale"
+    },
+    {
+      "t": 150.0,
+      "text": "frames. I'm going to decrease the scale and move forward again. And then we're"
+    },
+    {
+      "t": 155.84,
+      "text": "you need to copy and paste over here. So this is a nice clicking effect. I think"
+    },
+    {
+      "t": 157.28,
+      "text": "this is a nice clicking effect. I think we're going to stick with that. We don't"
+    },
+    {
+      "t": 158.48,
+      "text": "we're going to stick with that. We don't even need to ease the key frames. And"
+    },
+    {
+      "t": 160.48,
+      "text": "even need to ease the key frames. And now whenever we're clicking with the"
+    },
+    {
+      "t": 184.88,
+      "text": "comment section below and grab the expression I left for you. So, now if I"
+    },
+    {
+      "t": 186.8,
+      "text": "expression I left for you. So, now if I hold alt and click on the stopwatch over"
+    },
+    {
+      "t": 221.84,
+      "text": "I'm going to expand it a bit. Then go to the graph editor. And here we need to"
+    },
+    {
+      "t": 223.76,
+      "text": "the graph editor. And here we need to apply the mid graph."
+    },
+    {
+      "t": 226.0,
+      "text": "apply the mid graph. Just like that. This is pretty cool. I'm"
+    },
+    {
+      "t": 277.12,
+      "text": "and move it upwards. Right. So we're going to have such an effect. Then what"
+    },
+    {
+      "t": 279.44,
+      "text": "going to have such an effect. Then what I'm going to do is also apply midgraph"
+    },
+    {
+      "t": 281.36,
+      "text": "I'm going to do is also apply midgraph over here. We might need to make it a"
+    },
+    {
+      "t": 287.36,
+      "text": "All right. This is pretty cool. And this is the reason we use the null object"
+    },
+    {
+      "t": 288.72,
+      "text": "is the reason we use the null object because otherwise we wouldn't be able to"
+    },
+    {
+      "t": 304.48,
+      "text": "it covered with the rectangle. And then we need to make sure to trim the"
+    },
+    {
+      "t": 305.68,
+      "text": "we need to make sure to trim the beginning of the layer to the position"
+    },
+    {
+      "t": 335.44,
+      "text": "work on the timing a bit. So, what we could do is actually use the midgraph"
+    },
+    {
+      "t": 337.2,
+      "text": "could do is actually use the midgraph again. And then, obviously, this head"
+    },
+    {
+      "t": 386.72,
+      "text": "what I'm going to do is extend it. And I'm going to make sure to apply midgraph"
+    },
+    {
+      "t": 388.48,
+      "text": "I'm going to make sure to apply midgraph again. I'll go to the graph editor."
+    },
+    {
+      "t": 392.0,
+      "text": "again. I'll go to the graph editor. Okay. Let's see. Pretty good. Let's make"
+    },
+    {
+      "t": 433.12,
+      "text": "that. Right. Let's apply the midgraph."
+    }
+  ],
+  "technical_snippets": [
+    "don't we're going to stick with that. We don't even need to ease the key frames. And even need to ease the key frames. And now whenever we're clicking wit",
+    "ooks with All right, let's see how it looks with the motion blur on. So, I'm just going the motion blur on. So, I'm just going to turn it on everywhere. A",
+    "we need corner. So, in order to do so, we need position and rotation. So, I'm going to position and rotation. So, I'm going to key frame both values. So, now",
+    "et's also going to drag it over here. Let's also change the rotation. And you should have change the rotation. And you should have something like that. The ne",
+    "t. So, with the help of Christmas hat. So, with the help of rotation, we're going to make it look rotation, we're going to make it look like it's kind of reve",
+    ", we're move upwards a bit. And also, we're going to adjust rotation. Maybe a bit going to adjust rotation. Maybe a bit lower. Yeah, I think this is going to",
+    "ame for position and need to set key frame for position and rotation again. rotation again. And I'm going to move over here and I'm And I'm going to move over",
+    "here and I'm just going to adjust rotation like that just going to adjust rotation like that and move it upwards. Right. So we're an",
+    "ing about bigger. And also, I'm thinking about changing the rotation a bit like that changing the rotation a bit like that probably because later on we're goi",
+    "lso play around And then I'm going to also play around with rotation. with rotation. Let's see. So, this is too early. So, Let's see. So, this is too early. S",
+    "'m going to going to key frame and then I'm going to reveal rotation. And also I'm going to reveal rotation. And also I'm going to set a key frame for this. S",
+    ", follow our pointer and the hat. So, we're going to adjust rotation and then we're going to adjust rotation and then we're going to move upwards and a bit we",
+    "act is happening, we need to actually create key frames for opacity for both create key frames for opacity for both text layers. So let's hit alt shift T, te",
+    "ers. So let's hit alt shift T, move forward, and change the opacity to move forward, and change the opacity to 0%. 0%. Okay, this is definitely too slow. So",
+    ". Just make delete these two key frames. Just make sure the opacity is set to 100%. Move it sure the opacity is set to 100%. Move it forward. And we're going",
+    "l right. Pretty cool. I would probably just fade it in with opacity key frames. just fade it in with opacity key frames. Maybe a bit later. Yeah, pretty cool",
+    "st going to seems good enough. I'm just going to change the scale a bit. And also we can change the scale a bit. And also we can add round corners. So this",
+    "t. So for this we need clicking effect. So for this we need scale. So I'm going to hold shift click scale. So I'm going to hold shift click S and we're goi",
+    "eed to move forward a few frames. I'm going to decrease the scale frames. I'm going to decrease the scale and move forward again. And then we're and move f",
+    "here. make sure to place this head over here. I'm going to scale it down just to have I'm going to scale it down just to have it covered with the rectangl"
+  ],
+  "reference_frames": [
+    "references/Zg4QAyt-izY_ref1_3s.png",
+    "references/Zg4QAyt-izY_ref2_11s.png"
+  ],
+  "transcript_segment_count": 453
+}

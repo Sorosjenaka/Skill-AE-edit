@@ -1,0 +1,595 @@
+{
+  "schema_version": "2.0.0",
+  "channel": "SonduckFilm",
+  "channel_url": "https://www.youtube.com/@SonduckFilm/videos",
+  "studied_at": "2026-12-12T20:23:00+07:00",
+  "study_mode": "LOCAL_VIDEO_STUDY_ZERO_AE_MCP",
+  "videos_studied": 5,
+  "gpu_cuda_audit": {
+    "fractal_noise_occurrences": 0,
+    "status": "100%_CUDA_SAFE_ZERO_FRACTAL_NOISE",
+    "third_party_plugins_flagged": [
+      {
+        "plugin": "MotionDuck Template/Asset Pack (optional snow overlay & ink brush transitions)",
+        "seen_in": ["Br_BS5I4E9Y"],
+        "native_ae2026_replacement": "Snow/dust particles via native CC Ball Action (White Solid, Grid Spacing 33, Ball Size 4-8, Scatter 800-1000, Scatter Motion expression: time * 20;); ink brush wipe via animated Shape Mask + ADBE Roughen Edges (Edge Type=Rough, Border=60, Scale=180) + Alpha Track Matte."
+      },
+      {
+        "plugin": "VISINF Grain Implant / ADBE Add Grain (native AE, but notoriously CPU-bottlenecked & slow on 16-bit 60fps renders)",
+        "seen_in": ["2xXl_vFoRcM", "Br_BS5I4E9Y"],
+        "native_ae2026_replacement": "ADBE Noise2 (Amount 2.0-3.5%, Use Color Noise = 0 [Monochromatic], Clip Result = 1) — 100% GPU-accelerated, zero banding in 16-bit, matches Law #8."
+      },
+      {
+        "plugin": "External HDRI/EXR files (Winter_PatchySnow.exr, Studio_Softboxes_And_Lamp.hdr) & Adobe Substance Terrazzo Material",
+        "seen_in": ["DJAR4m4l_PY"],
+        "native_ae2026_replacement": "Generate procedural bright-studio IBL light-map Precomp (ADBE Ramp + soft white box shapes on #E8ECF2 gray) as Environment Light source layer, OR pair Classic 3D dual Rim Spotlights with native micro-speckled CC Ball Action / ADBE Noise2 texture precomp."
+      }
+    ],
+    "critical_es3_gotchas": [
+      "ADBE Glo2-0002 (Glow Threshold) and ADBE Drop Shadow-0002 (Opacity) accept 0..255 even in 16-bit mode — always pass AEStudio.pctTo255(pct), e.g., 100% threshold = 255.0!",
+      "Never use pure #FFFFFF background behind Glow Threshold 100% light-mode scenes (blows out entire frame) — always use cool light-gray #E8ECF2..#EFF2F7 (or Rich Obsidian #08090E in dark-mode Studio comps).",
+      "CC Radial Fast Blur-0003 Zoom enum: 1 = Standard, 2 = Brightest (dark-mode volumetric beams/rims), 3 = Darkest (bright-background liquid light slits & SaaS directional cast shadows).",
+      "Layer Styles (Bevel & Emboss, Outer Glow, Inner Glow, Drop Shadow, Fill Opacity 0%) cannot be directly added via effectParade.addProperty() in ES3; invoke menu commands (app.findMenuCommandId('Bevel and Emboss') / 'Drop Shadow' / 'Outer Glow' / 'Inner Glow') after selecting the layer, OR use pre-saved .ffx presets / native multi-layer glass stack fallback."
+    ]
+  },
+  "signature_graph_editor_curves_60fps": {
+    "sonduck_silky_flythrough": {
+      "description": "Gentle, long-arc Speed Graph pull used on 50mm 3D documentary cameras flying between Z-scenes with a 1.0s story pause (F9 + handles pulled moderately inward, paired with continuous Z-drift parent null).",
+      "key1_out": { "speed": 0, "influence_pct": 68 },
+      "key2_in": { "speed": 0, "influence_pct": 78 },
+      "typical_duration_frames_60fps": { "camera_dive": [75, 135], "story_pause_drift": [45, 75] },
+      "ae_sdk_call": "AEStudio.applyStudioEase(prop, 78, 68)"
+    },
+    "sonduck_saas_snap_settle": {
+      "description": "Crisp fast-launch, silky settle used for SaaS blueprint Trim Paths lines, leading stroke blocks, Bento glass cards, and stepped Apple 3D slab bounces.",
+      "key1_out": { "speed": 0, "influence_pct": 35 },
+      "key2_in": { "speed": 0, "influence_pct": 88 },
+      "typical_duration_frames_60fps": { "trim_path_line": [24, 48], "card_reveal": [30, 50] },
+      "ae_sdk_call": "AEStudio.applyStudioEase(prop, 88, 35)"
+    },
+    "sonduck_light_breath_wiggle": {
+      "description": "Procedural living-light flicker and organic bloom breathing applied to Point Light Intensity, CC Radial Fast Blur Amount, Glow Radius, Brightness & Contrast, and floating zero-gravity UI elements.",
+      "expressions": {
+        "point_light_flicker": "wiggle(2, 1);",
+        "radial_blur_shimmer": "wiggle(1.5, 4);",
+        "glow_radius_breath": "wiggle(1.2, 35);",
+        "projector_brightness_flicker": "wiggle(6, 4);",
+        "zero_g_float_position": "wiggle(0.8, 12);",
+        "infinite_spin_z": "time * 20;",
+        "particle_scatter_drift": "time * 20;"
+      }
+    },
+    "sonduck_puppet_pingpong_loop": {
+      "description": "Subtle living animation on static documentary illustration cutouts (banners, arms, robes) using Puppet Pin keyframes + symmetric ease + loopOut('pingpong').",
+      "key1_out": { "speed": 0, "influence_pct": 55 },
+      "key2_in": { "speed": 0, "influence_pct": 55 },
+      "expression": "loopOut(\"pingpong\");",
+      "typical_duration_frames_60fps": [60, 120]
+    }
+  },
+  "core_sonduck_dna_pillars": [
+    "Dual-Polarity CC Radial Fast Blur Mastery: Zoom=Brightest (2) at 90-96.4 for dark-mode volumetric cones, rim halos, and tapered crescent arcs; Zoom=Darkest (3) at 90-95 for light-mode SaaS directional cast shadows (on black duplicate underneath) and bright-horizon contrast slits.",
+    "Non-Pure-White Light-Mode Law: Never use #FFFFFF behind light-mode SaaS glass or Apple 3D renders; always use cool light-gray (#E8ECF2-#F0F2F5) so Glow Threshold=100% (255/255) selectively blooms only specular highlights without blowing out the background.",
+    "Multi-Pass Exponential Glow + Progressive Haze Stacking: Stack 2-3 ADBE Glo2 passes (tight radius -> wide 220-331 radius) AND stack progressively blurred/trimmed stroke duplicates (stronger Gaussian Blur closer to center, lower Opacity outward) for photographic volumetric light cones.",
+    "Zero-Fractal-Noise Floating Particles: White Solid + CC Ball Action (Grid Spacing 33, Ball Size 4-8, Scatter maxed 800-1000, Scatter Motion = time * 20) delivers silky 3D depth dust with 0% CUDA risk.",
+    "Native Organic Metaball Morphing: Precomp animated stroked shapes + top Adjustment Layer with ADBE Gaussian Blur 2 (100.0 exact) + ADBE Simple Choker (cranked until sharp), then wrap outer comp with directional blur + Glow + Radial Fast Blur Darkest.",
+    "Light-Mode Liquid Glass via Fill Opacity 0% + Layer Styles + Track-Matted Compound Blur: Set Fill Opacity=0% on glass edge plate (Bevel & Emboss Size 1-3 Depth 60% + White Outer/Inner Glow), pair with Alpha Track-Matted Adjustment Layer (Gaussian Blur + Curves + optional Compound Blur texture map) and dark Radial Fast Blur cast shadow underneath.",
+    "Apple Advanced 3D Studio Recipe: Native 3D primitive/extruded SVG + Collapse Transformations precomp + 19-100× radial/stepped copies via Ctrl+Alt+Drag + Environment Light driven by bright flat HDR/EXR + Dual Back/Side Grazing Spotlights (Smooth Falloff) + Shadows Fit to Scene + Glow Threshold 100% + 2% Mono Noise.",
+    "Documentary Infinite 3D Fly-Through: Classic 3D multi-plane Z-space (FG Z=0, 3D Title Z=427 with Orient Towards Camera + Vertical Gradient Ramp blend, Far BG Z=5000 scaled up), nested precomps with Collapse Transformations ON, 50mm Camera (Zoom 2666.7, DOF ON, Focus 2500, Aperture 139, Blur 144%, Octagon Iris) parented to continuous Z-drift Null, finished with Posterize Level 13 + Mono Grain + Wiggle Brightness + CC Vignette."
+  ],
+  "videos": [
+    {
+      "video_id": "2xXl_vFoRcM",
+      "url": "https://www.youtube.com/watch?v=2xXl_vFoRcM",
+      "title": "Make Cinematic Motion Graphics With Light in After Effects",
+      "duration_sec": 545,
+      "views": 25470,
+      "upload_date": "20260727",
+      "primary_depts": [
+        "07-backgrounds-textures-lighting",
+        "08-color-grade-finishing-vfx",
+        "03-typography-kinetic-text"
+      ],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\07-backgrounds-textures-lighting\\references\\sonduck_2xXl_vFoRcM_t00m09s.png",
+          "timestamp_sec": 9.5,
+          "shows": "Full-bleed 3D cardboard box emitting an intense upward volumetric light cone (stacked CC Radial Fast Blur Brightest 96.4 + progressive Gaussian Blur haze duplicates), CC Ball Action floating dust particles, and floating zero-gravity pill UI badges ('Strategy First', 'Build Your Target', 'Design with Purpose')"
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\03-typography-kinetic-text\\references\\sonduck_2xXl_vFoRcM_t00m11s.png",
+          "timestamp_sec": 11.2,
+          "shows": "Full-bleed 'Explore The Future' editorial serif-italic + bold geometric sans typography suspended above a tapered Trim-Paths glowing horizon crescent (Stroke Taper 100%/100%, Gaussian Blur 9.4, CC Radial Fast Blur Brightest 70, Dual Glow, ADBE Tritone crimson-amber midtone)"
+        }
+      ],
+      "comp_settings": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 23.976,
+        "renderer": "Classic 3D",
+        "studio_target_fps": 60,
+        "studio_target_bpc": 16
+      },
+      "techniques_and_layer_hierarchies": {
+        "T1_3d_point_light_rim_eclipse_MAIN1": [
+          "Adjustment Layer 2 (Top Master Finish): ADBE Add Grain (Final Output, Kodak Vision 500T 5279, Mono=ON -> Studio GPU-safe: ADBE Noise2 3% Mono) + Dual ADBE Glo2 (Pass 1 tight + Pass 2 wide radius) + ADBE CurvesCustom (lift shadows / color shift + S-curve)",
+          "Shape Layer 2 & Shape Layer 1 (2x dark circles, 3D=ON, Material Options -> Accepts Lights = OFF so silhouettes stay pure dark)",
+          "Point Light 1 (Key Rim Light: 3D Point Light, Intensity >200% e.g. 250%, Falloff=Smooth, Radius ~536, Falloff Distance ~1840, Casts Shadows=OFF, positioned behind Shape Layer Z & in front of White Background Z at circle rim edge; Intensity expression: wiggle(2, 1);)",
+          "Point Light 2 (Ambient Backdrop Fill: 3D Point Light, Intensity 9%, Falloff=Smooth, wide Falloff Distance to gently lift backdrop; Intensity expression: wiggle(2, 1);)",
+          "Adjustment Layer 1 (placed UNDERNEATH Shape Layers!): CC Radial Fast Blur (Amount 95.6-96.4, Zoom=2 Brightest, Center offset toward rim light to shape spill) + optional ADBE CurvesCustom to lift deep backdrop darks",
+          "White Background (3D White Solid pushed slightly back in Z, scaled up to fill comp, Accepts Lights = ON)"
+        ],
+        "T2_controlled_stroke_light_beam_MAIN2": [
+          "Adjustment Layer (Top Finish): ADBE Add Grain Mono (Studio: ADBE Noise2 3%) + Dual ADBE Glo2 (Pass 1 Threshold 56.5% Radius 100+ -> Pass 2 Maxed Radius 330+, Operation=Add/Screen)",
+          "Main Light Beam (Shape Layer: Stroke-only white line Width=5px + Trim Paths Start/End animated + CC Radial Fast Blur Amount 95.6 Center [960, -551.4] Zoom=2 Brightest + subtle wiggle on Amount)",
+          "Reversed Bounce Beam (Shorter white stroke line + CC Radial Fast Blur pointed opposite direction + Blending Mode = Overlay + ADBE Linear Wipe to fade smoothly into backdrop)"
+        ],
+        "T3_box_ultimate_volumetric_beam_and_particles_MAIN3": [
+          "Adjustment Layer (Top Finish): Dual ADBE Glo2 + Mono Grain",
+          "Particles (White Solid: CC Ball Action — Grid Spacing 33, Ball Size 8.0 [4-8 for fine dust], Coloring Medium, Shading -75.0, Scatter maxed 800-1000, Scatter Motion expression: time * 20;)",
+          "Middle Beam (Short white stroke shape, Opacity 100% + wiggle expression on Opacity, ZERO Gaussian Blur, CC Radial Fast Blur Brightest duplicated multiple times until solid bright white core streak)",
+          "Haze 1..4 (Progressively wider Trim Paths duplicates of beam; Gaussian Blur increases closer to center [e.g. Blurriness 57.7], Opacity decreases outward [24%, 17%, ...]; each running CC Radial Fast Blur Amount 96.4 Center [952.4, 1086.6] Zoom=2 Brightest)",
+          "White Box (Pen-tool white fill inside cardboard box mouth + lower-amount CC Radial Fast Blur Brightest + wiggle)",
+          "Cardboard Box PNG + Floating UI Pill Graphics placed underneath light/box (animated upward Position keyframes + wiggle expression for floating gravity wobble)",
+          "Point Light behind box for rim separation"
+        ],
+        "T4_parented_moving_3d_point_light_MAIN4": [
+          "Orbital Text/Node Graphics (3D=ON, Accepts Lights = ON)",
+          "Hero Glowing Beacon Dot (3D=ON, ADBE Glo2 applied directly) <- Parent of 3D Point Light (Falloff=Smooth) so moving beacon dynamically illuminates nearby orbital elements while distant ones fall into darkness"
+        ],
+        "T5_tapered_horizon_glow_arc_MAIN5": [
+          "Adjustment Layer (Top Finish): ADBE Tritone (Midtones set to fiery crimson-amber #D9381E or curated Studio accent) + ADBE Glo2 + Mono Grain",
+          "Typography ('Explore' Serif Italic + 'The Future' Bold Geometric Sans, pure #F4F6FA)",
+          "Horizon Arc Shape Layer (White stroke-only circle + Trim Paths cut to top arc + Stroke Taper Start Length=100%, End Length=100% + optional Stroke Width keyframe sweep; Effects: ADBE Gaussian Blur 2 Blurriness=9.4 Repeat Edge=ON -> CC Radial Fast Blur Center=[960.0, 663.4] Amount=70.0 Zoom=2 Brightest -> Dual ADBE Glo2: Pass 1 Threshold=60.0% [153/255] Radius=91.0 Intensity=1.0 Composite=Behind Operation=Add; Pass 2 Wide Radius ~240)"
+        ]
+      },
+      "exact_effects_and_params": [
+        { "effect": "CC Radial Fast Blur", "matchName": "CC Radial Fast Blur", "params": { "T1_T2_T3_amount": "95.6 to 96.4", "T5_horizon_amount": 70.0, "zoom_enum": "2 (Brightest)", "T2_center": [960.0, -551.4], "T3_center": [952.4, 1086.6], "T5_center": [960.0, 663.4] } },
+        { "effect": "Glow (Multi-Stack)", "matchName": "ADBE Glo2", "params": { "T5_pass1_threshold_pct": 60.0, "T5_pass1_radius": 91.0, "T5_pass1_intensity": 1.0, "T2_pass1_threshold_pct": 56.5, "composite_original": "Behind (1) / On Top (2)", "operation": "Add (1) -> Studio 16-bit Screen (2)" } },
+        { "effect": "Gaussian Blur", "matchName": "ADBE Gaussian Blur 2", "params": { "T3_haze_blurriness": 57.7, "T5_arc_blurriness": 9.4, "repeat_edge": 1 } },
+        { "effect": "CC Ball Action (GPU-Safe Particles)", "matchName": "CC Ball Action", "params": { "grid_spacing": 33, "ball_size": 8.0, "shading": -75.0, "scatter": "800-1000 (maxed)", "scatter_motion_expr": "time * 20;" } },
+        { "effect": "Tritone", "matchName": "ADBE Tritone", "params": { "midtones": "#D9381E (crimson-amber) or curated Studio accent" } },
+        { "effect": "Linear Wipe", "matchName": "ADBE Linear Wipe", "params": { "purpose": "Feathers reversed Overlay bounce light beam smoothly into backdrop" } },
+        { "effect": "Add Grain -> Studio Noise2", "matchName": "ADBE Noise2", "params": { "tutorial_effect": "Add Grain (Kodak Vision 500T 5279, Final Output, Mono=ON)", "studio_gpu_safe_replacement": "ADBE Noise2 Amount=3.0%, Mono=0, Clip=1" } }
+      ],
+      "expressions": [
+        { "target": "Point Light 1 & 2 -> Light Options -> Intensity", "code": "wiggle(2, 1);" },
+        { "target": "Particles -> CC Ball Action -> Scatter Motion", "code": "time * 20;" },
+        { "target": "Middle Beam -> Transform -> Opacity", "code": "wiggle(4, 15);" },
+        { "target": "Floating UI Badges -> Transform -> Position", "code": "wiggle(0.8, 12);" }
+      ],
+      "colors_hex": ["#08090E", "#12151F", "#F4F6FA", "#D9381E", "#F59E0B", "#38BDF8"],
+      "typography_specs": {
+        "observed_fonts": ["Poppins Light/Bold", "Editorial Serif Italic + Geometric Sans pairing"],
+        "studio_law10_mapping": "Poppins-Black / Poppins-Bold (tracking -40) + SegoeUIVariable-SemiboldText (tracking +160 for corner HUD eyebrows like 'CINE-LIGHT')"
+      },
+      "pacing_and_moodreel": {
+        "rea_cpm": 30.0,
+        "avg_shot_sec": 1.82,
+        "moodreel_notes": "Demo showcases 4 distinct dark-light vignettes in 1.1s-2.1s beats (#3 0.9s eclipse, #4-5 3.9s box beam opening, #6 1.5s Explore The Future horizon, #7 1.7s orbital light tips). Highlight bloom 0.21-0.43, surge peaks up to 20.16x on box beam ignition, 3D perspective signal 14%-24%."
+      }
+    },
+    {
+      "video_id": "8oVLS0ZlKC4",
+      "url": "https://www.youtube.com/watch?v=8oVLS0ZlKC4",
+      "title": "5 Hyper-Cinematic Effects You Should Know in After Effects",
+      "duration_sec": 403,
+      "views": 89816,
+      "upload_date": "20261005",
+      "primary_depts": [
+        "08-color-grade-finishing-vfx",
+        "07-backgrounds-textures-lighting"
+      ],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\07-backgrounds-textures-lighting\\references\\sonduck_8oVLS0ZlKC4_t00m05s.png",
+          "timestamp_sec": 5.2,
+          "shows": "Full-bleed 'Fueling growth with every click' interactive motion-splitting liquid ice-cyan/white light funnel motivated by a leading beacon sphere parting curved Bezier dark occluders"
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\08-color-grade-finishing-vfx\\references\\sonduck_8oVLS0ZlKC4_t00m10s.png",
+          "timestamp_sec": 10.4,
+          "shows": "Full-bleed 'REGISTER / GET A BONUS' hyper-cinematic glowing halo ring built from two inverted 180-deg B&W gradient circles transformed via Gaussian Blur 76.5 + heavy Noise + high-radius Glow + Posterize + Radial Fast Blur + fluted glass ribbing"
+        }
+      ],
+      "comp_settings": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 60.0,
+        "renderer": "Classic 3D / 2D",
+        "studio_target_fps": 60,
+        "studio_target_bpc": 16
+      },
+      "techniques_and_layer_hierarchies": {
+        "T1_and_T2_make_anything_cinematic_and_side_contrast_MAIN1": [
+          "Adjustment Layer 12 (Top Radial & Grit): CC Radial Fast Blur (Amount ~95, Zoom=3 Darkest — critical for bright BG!, wiggle expression on Amount) + ADBE Noise2 (subtle monochrome grit)",
+          "Adjustment Layer 11 (Dual Breathing Glow): 2x ADBE Glo2 (Glow Threshold = 100.0% [255/255], Glow Radius = 331.0 with wiggle expression on Radius, Glow Intensity = 0.4, Composite = Behind, Operation = Add -> Studio Screen)",
+          "Side Contrast Pocket Shapes (T2): Lighter shapes placed along left/right frame borders with directional ADBE Gaussian Blur 2 (Vertical or Horizontal) + wiggle expression",
+          "Top Shape & Bottom Shape (2 large dark navy #040B1A ellipses with bright ice-cyan #7CC4FF Stroke for chromatic edge bleed; ADBE Gaussian Blur 2: Blurriness = 103.6, Blur Dimensions = 3 [Vertical] or 2 [Horizontal], Repeat Edge Pixels = OFF)",
+          "Light Ice-Blue / White Solid Background (#EFF6FF)"
+        ],
+        "T3_organic_liquid_metaball_morph_MAIN2": [
+          "Top Adjustment Layers (Outer Comp): Identical T1 Dual Glow (Thresh 100%, Radius 331, Int 0.4) + CC Radial Fast Blur (Darkest ~95) + ADBE Noise2",
+          "Morph Precomp (with lower-amount ADBE Gaussian Blur 2 applied on outer comp layer): Inside Morph Precomp -> Top Adjustment Layer running ADBE Gaussian Blur 2 (Blurriness = 100.0 exact) + ADBE Simple Choker (Choke Matte increased until blur snaps crisp into gooey bridges) over animated dark stroked shapes (animate Stroke Opacity/Width off when fully fused)",
+          "White / Ice-Blue Solid Background (in Outer Comp)"
+        ],
+        "T4_interactive_motion_splitting_MAIN3": [
+          "Top Adjustment Layers: T1 Glow + CC Radial Fast Blur Darkest + Noise",
+          "Leading White Beacon Sphere (animated along X to motivate the slit opening)",
+          "Custom Curved Pen-Tool Occluder Shapes (Shift-dragged sweeping curves + Alt/Option sharp cusp center break-handle; Bezier Path keyframed expanding open in sync with beacon sphere; lower-amount ADBE Gaussian Blur 2)",
+          "Bright Light Solid Background"
+        ],
+        "T5_make_bad_design_cinematic_MAIN4": [
+          "Adjustment Layer 18 (Low-Amount Radial): CC Radial Fast Blur (low Amount ~25-40) + optional fluted horizontal refraction overlay",
+          "Adjustment Layer 17 (Cinematic Alchemy Stack): ADBE Noise2 (cranked high for filmic texture) -> ADBE Glo2 (high Radius ~250+) -> ADBE Posterize (quantizes smooth blurred falloff into sculptural tonal bands)",
+          "Shape Layer 2 & Shape Layer 1 (2 concentric circles with B&W Linear Gradient Fill; inner circle rotated 180 deg and scaled down; ADBE Gaussian Blur 2: Blurriness = 76.5, Horizontal & Vertical, Repeat Edge Pixels = ON)",
+          "Dark Obsidian Solid Background (#08090E)"
+        ]
+      },
+      "exact_effects_and_params": [
+        { "effect": "Gaussian Blur (Directional Anamorphic Stretch)", "matchName": "ADBE Gaussian Blur 2", "params": { "T1_blurriness": 103.6, "T1_dimensions": "3 (Vertical) or 2 (Horizontal)", "T1_repeat_edge": 0, "T3_morph_blurriness": 100.0, "T5_blurriness": 76.5, "T5_repeat_edge": 1 } },
+        { "effect": "Glow (High-Threshold Wide Halo)", "matchName": "ADBE Glo2", "params": { "threshold_pct": 100.0, "threshold_ae2026_val": 255.0, "radius": 331.0, "intensity": 0.4, "stack_count": 2, "radius_expr": "wiggle(1.2, 35);" } },
+        { "effect": "CC Radial Fast Blur (Darkest Mode)", "matchName": "CC Radial Fast Blur", "params": { "amount": 95.0, "zoom_enum": "3 (Darkest) for bright-BG slits; low 25-40 for T5 dark ring", "amount_expr": "wiggle(1.5, 4);" } },
+        { "effect": "Simple Choker (Metaball Fusion)", "matchName": "ADBE Simple Choker", "params": { "choke_matte": "35 to 50 (tuned until 100px Gaussian Blur snaps to crisp liquid contours)" } },
+        { "effect": "Posterize", "matchName": "ADBE Posterize", "params": { "level": "8 to 16 (sculpts blurred radial gradient into tonal bands)" } },
+        { "effect": "Noise", "matchName": "ADBE Noise2", "params": { "T1_amount": "3-6%", "T5_amount": "15-28%", "use_color_noise": 0 } }
+      ],
+      "expressions": [
+        { "target": "Adjustment Layer 11 -> Glow -> Glow Radius", "code": "wiggle(1.2, 35);" },
+        { "target": "Adjustment Layer 12 -> CC Radial Fast Blur -> Amount", "code": "wiggle(1.5, 4);" },
+        { "target": "T2 Side Contrast Shapes -> Position / Opacity", "code": "wiggle(1.0, 25);" }
+      ],
+      "colors_hex": ["#040B1A", "#08090E", "#7CC4FF", "#38BDF8", "#EFF6FF", "#F4F6FA"],
+      "typography_specs": {
+        "observed_fonts": ["Monument Extended Regular (wide sci-fi display)", "Bold geometric sans ('Fueling growth with every click')"],
+        "studio_law10_mapping": "Poppins-Black (tracking -35) for bold SaaS headers; SegoeUIVariable-SemiboldText (tracking +120) for micro-annotations ('Available for August', 'Cinematic System')"
+      },
+      "pacing_and_moodreel": {
+        "rea_cpm": 33.0,
+        "avg_shot_sec": 1.67,
+        "bpm": 117.5,
+        "moodreel_notes": "Native 60fps showcase! High bloom signature (0.30-0.49 across all 4 vignettes), surge peaks 2.9x-5.96x on motion-split & metaball fusion beats, subtle edge CA 0.49px on T3 morph."
+      }
+    },
+    {
+      "video_id": "qe8_xGizSF0",
+      "url": "https://www.youtube.com/watch?v=qe8_xGizSF0",
+      "title": "5 Trendy SaaS Motion Graphics You Should Know in After Effects",
+      "duration_sec": 466,
+      "views": 104687,
+      "upload_date": "20261116",
+      "primary_depts": [
+        "04-liquid-glass-ui-cards",
+        "06-data-charts-infographics",
+        "07-backgrounds-textures-lighting"
+      ],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\04-liquid-glass-ui-cards\\references\\sonduck_qe8_xGizSF0_t00m11s.png",
+          "timestamp_sec": 11.8,
+          "shows": "Full-bleed 3-card Light-Mode Frosted Liquid Glass Bento UI Row ('75% -2 hours' segmented battery bar, 'Time' analog clock widget, 'TARGET DATE 2023-2030' animated bar chart) using Fill Opacity 0% + Bevel & Emboss (Depth 60%, Size 3) + Outer/Inner White Glow + Track-Matted Blur + directional CC Radial Fast Blur shadows on light-gray #ECEEF1 backdrop"
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\06-data-charts-infographics\\references\\sonduck_qe8_xGizSF0_t00m08s.png",
+          "timestamp_sec": 8.2,
+          "shows": "Full-bleed 'SaaS' Neumorphic architectural showcase featuring Blueprint Repeater Trim-Paths vector lines (Trim Individually), multi-color Alpha Track-Matted stroke reveal, leading bevel blocks, and directional black CC Radial Fast Blur cast shadows"
+        }
+      ],
+      "comp_settings": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 23.976,
+        "renderer": "Classic 3D (T5 Shadow Catcher) / 2D",
+        "studio_target_fps": 60,
+        "studio_target_bpc": 16
+      },
+      "techniques_and_layer_hierarchies": {
+        "T1_neumorphic_cast_shadow_and_white_rim_MAIN1": [
+          "TopShape-1 (Shape matching light-gray BG #ECEEF1; Layer Styles: Bevel & Emboss [Size=1.0, lowered Depth, Highlight Opacity=100%, angled so white rim sits opposite shadow] + Drop Shadow HACK [Color=#FFFFFF, Blend Mode=Normal, Opacity=75%, Use Global Light=OFF, angled toward light source to create directional white specular glow!])",
+          "Shadow-1 (Duplicate of TopShape filled solid #000000/#08090E underneath + CC Radial Fast Blur Amount=90-95 + Center/Anchor Point offset opposite light direction to project soft long volumetric cast shadow)"
+        ],
+        "T2_blueprint_repeater_grid_MAIN1": [
+          "Null 20 (Parent of blueprint line layers; animates Scale & Rotation to dynamically roll geometric grid into scene)",
+          "Blueprint Shape Layers (Medium-gray stroke-only lines + ADBE Vector Filter - Repeater [Copies=N, Position offset] + ADBE Vector Filter - Trim [Start/End 0->100%, Trim Multiple Paths = 2 (Individually) so each repeated line draws sequentially!])"
+        ],
+        "T3_multicolor_track_matted_stroke_and_leading_block_MAIN1": [
+          "Leading Block Shape (Duplicate of letter outline stroke + short-window Trim Paths traveling ahead of reveal + T1 Bevel & Emboss + black CC Radial Fast Blur cast shadow duplicate)",
+          "Shape Layer 1 (Wide pen-tool stroke path overlapping multi-color text, Alpha Track Matted to Text Layer, animated via Trim Paths 0->100% or 0->50%)",
+          "SaaS Text Layer (Individual per-character fill colors, kept visible underneath Track Matte)"
+        ],
+        "T4_light_mode_frosted_liquid_glass_card_MAIN2": [
+          "Top Glass Edge Plate (Rounded Rect matching card; Advanced Blending -> Fill Opacity = 0% [ONLY Layer Styles render!]; Layer Styles: Bevel & Emboss [Inner Bevel, Smooth, Depth=60.0%, Direction=Up, Size=3.0, Soften=0.0, Use Global Light=OFF] + Outer Glow [Color=#FFFFFF, large Size] + Inner Glow [Color=#FFFFFF, soft fadeability])",
+          "Frost Matte Shape (Clean duplicate rounded rect with zero Layer Styles, hidden as Alpha Track Matte source)",
+          "Frost Adjustment Layer (Alpha Track Matted to Frost Matte Shape: ADBE Gaussian Blur 2 + ADBE CurvesCustom slight lift + optional ADBE Compound Blur referencing a subtle texture layer for real frosted/ribbed refraction)",
+          "Graphics (Widget contents: Battery Progress Bars / Clock / Target Date Bar Chart)",
+          "Shadow Plate (Black duplicate rounded rect underneath: CC Radial Fast Blur Amount=90-95, lowered Layer Opacity for soft light-mode glass shadow)",
+          "Light-Gray Background Solid (#ECEEF1 — NEVER pure #FFFFFF!)"
+        ],
+        "T5_3d_floor_shadow_catcher_MAIN3": [
+          "3D Point Light (Casts Shadows = ON, Falloff = Smooth, high Falloff Distance, high Shadow Diffusion for ultra-soft studio floor shadow)",
+          "Hero PNG / UI Graphic Layer (3D=ON, Casts Shadows = ON)",
+          "Floor Solid (Duplicate of BG Solid, 3D=ON, positioned/rotated as floor beneath graphic, scaled up; Material Options -> Accepts Shadows = ONLY [invisible floor catching only soft realistic shadow!])",
+          "Background Solid (2D locked light backdrop)"
+        ]
+      },
+      "exact_effects_and_params": [
+        { "effect": "CC Radial Fast Blur (Directional Cast Shadow Engine)", "matchName": "CC Radial Fast Blur", "params": { "amount": "90 to 95", "zoom_enum": "1 (Standard) or 3 (Darkest) on black duplicate shape", "center_offset": "shifted toward light direction to project directional shadow tail" } },
+        { "effect": "Layer Style: Bevel and Emboss", "matchName": "ADBE Layer Styles -> bevelEmboss", "params": { "T1_size": 1.0, "T4_style": "Inner Bevel", "T4_technique": "Smooth", "T4_depth_pct": 60.0, "T4_direction": "Up", "T4_size": 3.0, "T4_soften": 0.0, "T4_global_light": "Off" } },
+        { "effect": "Layer Style: Drop Shadow (White Specular Glow Hack)", "matchName": "ADBE Layer Styles -> dropShadow", "params": { "color": "#FFFFFF", "blend_mode": "Normal", "opacity_pct": 75, "global_light": "Off", "angle": "opposite cast shadow" } },
+        { "effect": "Layer Style: Outer Glow & Inner Glow", "matchName": "ADBE Layer Styles -> outerGlow / innerGlow", "params": { "color": "#FFFFFF", "purpose": "Edges & interior translucency fade on Fill Opacity 0% light-mode glass card" } },
+        { "effect": "Compound Blur (Textured Frosted Glass)", "matchName": "ADBE Compound Blur", "params": { "blur_layer": "Subtle frosted glass texture image/precomp", "max_blur": "10 to 30" } },
+        { "effect": "Shape Repeater + Trim Paths (Individually)", "matchName": "ADBE Vector Filter - Repeater + ADBE Vector Filter - Trim", "params": { "trim_multiple_paths": "2 (Individually)" } }
+      ],
+      "expressions": [],
+      "colors_hex": ["#ECEEF1", "#FFFFFF", "#1E3A5F", "#0D7A5F", "#D9A441", "#B91C3C", "#2B303A", "#8AC6E8"],
+      "typography_specs": {
+        "observed_fonts": ["Plus Jakarta Sans Bold (100px for hero, crisp geometric sans)", "Clean sans micro-labels ('STYLIZE', 'VISUALIZATION', 'Effortless')"],
+        "studio_law10_mapping": "Poppins-Bold for hero KPIs & SaaS titles; SegoeUIVariable-SemiboldText (tracking +100) for card labels & micro-headers"
+      },
+      "pacing_and_moodreel": {
+        "rea_cpm": 15.0,
+        "avg_shot_sec": 3.5,
+        "bpm": 77.1,
+        "moodreel_notes": "Calm, deliberate SaaS presentation cadence (3.4s-3.7s per hero showcase beat — aligns perfectly with Dept 01's 3.0s-4.0s UI/data readability law!). High key light-mode bloom 0.79-0.86, smooth surge peak 4.76x when Bento cards spring in."
+      }
+    },
+    {
+      "video_id": "DJAR4m4l_PY",
+      "url": "https://www.youtube.com/watch?v=DJAR4m4l_PY",
+      "title": "How Apple Makes Motion Graphics Look So Good (After Effects)",
+      "duration_sec": 471,
+      "views": 25130,
+      "upload_date": "20260824",
+      "primary_depts": [
+        "03-typography-kinetic-text",
+        "04-liquid-glass-ui-cards",
+        "07-backgrounds-textures-lighting",
+        "08-color-grade-finishing-vfx"
+      ],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\03-typography-kinetic-text\\references\\sonduck_DJAR4m4l_PY_t00m08s.png",
+          "timestamp_sec": 8.9,
+          "shows": "Full-bleed 'REAL Modern Motion Design.' Apple-style stepped 3D Terrazzo-textured metallic slabs receding across X/Z with mixed-weight white editorial typography and soft studio light-gray wrap"
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\04-liquid-glass-ui-cards\\references\\sonduck_DJAR4m4l_PY_t00m11s.png",
+          "timestamp_sec": 11.1,
+          "shows": "Full-bleed 'LOOP / ANYTHING WITH PRECISION' Apple industrial perforated metallic card fan with glossy dark specular beveled edges, crisp light-gray negative space, and tracked corner eyebrows"
+        }
+      ],
+      "comp_settings": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 23.976,
+        "renderer": "Advanced 3D (AE 2026 Native)",
+        "renderer_shadow_setting": "Fit to Scene",
+        "studio_target_fps": 60,
+        "studio_target_bpc": 16
+      },
+      "techniques_and_layer_hierarchies": {
+        "apple_advanced_3d_studio_MAIN1": [
+          "Adjustment Layer 1 (Top Subtle Bloom & Grit): ADBE Glo2 (Glow Threshold = 100.0% [255/255], Glow Radius = 10->45 tuned so bright rim highlights softly kiss light-gray BG, Glow Intensity = 1.0, Composite = Behind, Operation = Add -> Studio Screen) + ADBE Noise2 (Amount = 2.0%, Monochromatic)",
+          "Spot Light 2 (Side Grazing Rim Light: positioned to side + slightly behind in Z, Falloff = Smooth, Radius constrained so ONLY outer edge catches wrap light without washing center)",
+          "Spot Light 1 (Back-Wrap Center Halo Light: positioned behind object in Z edging out from middle, elevated Intensity for soft silhouette halo)",
+          "Winter_PatchySnow.exr / Studio_Softboxes_And_Lamp.hdr (Hidden IBL Source Map layer, bright flat studio light)",
+          "Environment Light 1 (LightType.ENVIRONMENT linked to bright flat HDR/EXR map; rotate orientation to sculpt clean directional shadows + slight Intensity boost)",
+          "Null 1 (3D Master Spinner Null, Z Rotation expression: time * 20;)",
+          "19x..100x [Disc-Design-1] Precomp Instances (3D=ON, Collapse Transformations=ON, Anchor Point shifted up to orbit radius, Z Orientation distributed proportionally 0..360 deg via Ctrl+Alt+Drag, Y Rotation = 45 deg for overlapping dimensional blades, all parented to Null 1)",
+          "Inside [Disc-Design-1] Precomp: AE 2026 Cylinder Mesh (X Rotation=90 deg, thin Height ~10, Terrazzo Material: Displacement=0%, BG=Light Gray [NEVER pure white], Accent=Dark Gray, scaled down) + 3D Stroke Ring Workaround (stroke-only circle Width=10-15px Light Gray, 3D=ON, Extrusion Depth > Cylinder thickness, Bevel Style=Convex, Specular Shininess boosted for metallic reflection)",
+          "Light-Gray Background Solid (#EBECEF — NEVER pure #FFFFFF so Threshold 100% Glow never blows out canvas!)"
+        ],
+        "apple_stepped_slabs_and_3d_logos": [
+          "Stepped Slabs ('REAL Modern Motion Design'): Duplicated extruded 3D squares offset along Position X/Z with animated Anchor Point Y-bounce while translating across Position",
+          "Custom 3D Brand Logos: Import SVG/AI -> Create Shapes from Vector Layer -> 3D=ON (Advanced 3D) -> increase Extrusion Depth + Bevel Style = Convex + boost Material Options -> Specular Shininess for brushed anodized reflections"
+        ]
+      },
+      "exact_effects_and_params": [
+        { "effect": "Glow (Light-Mode Specular Rim Bloom)", "matchName": "ADBE Glo2", "params": { "threshold_pct": 100.0, "threshold_ae2026_val": 255.0, "radius": "10.0 to 50.0 (tuned to gently merge rim into light-gray BG)", "intensity": 1.0, "composite": "Behind", "operation": "Add -> Studio Screen" } },
+        { "effect": "Noise (Subtle Apple Studio Film Polish)", "matchName": "ADBE Noise2", "params": { "amount": 2.0, "use_color_noise": 0 } },
+        { "effect": "Advanced 3D Extrusion & Bevel", "matchName": "ADBE Geometry Options (Advanced 3D)", "params": { "bevel_style": "Convex", "stroke_width_for_rim": "10 to 15 px", "specular_shininess": "boosted (70-95%) for brushed metallic sheen", "shadow_fit": "Renderer Options -> Shadows -> Fit to Scene" } }
+      ],
+      "expressions": [
+        { "target": "Null 1 -> Transform -> Z Rotation", "code": "time * 20;" }
+      ],
+      "colors_hex": ["#EBECEF", "#F5F6F8", "#D4D7DD", "#2C3038", "#111318", "#3B82F6"],
+      "typography_specs": {
+        "observed_fonts": ["Montserrat Regular/Black (observed 29px tracking +210 for wide Apple eyebrows!)", "Condensed Bold + Thin Italic contrast ('REAL Modern Motion Design.')"],
+        "studio_law10_mapping": "Poppins-Black (tracking -40) for hero display ('LOOP'); SegoeUIVariable-SemiboldText (tracking +180..+210) for wide minimalist corner eyebrows ('BUILD YOUR PLAN', 'ANYTHING WITH PRECISION')"
+      },
+      "pacing_and_moodreel": {
+        "rea_cpm": 42.0,
+        "avg_shot_sec": 1.33,
+        "bpm": 137.8,
+        "moodreel_notes": "Crisp high-energy Apple product keynote montage! Steady rotational roll 24.5 deg/s (time*20), 3D perspective dominance 8%-15%, controlled bright highlight bloom 0.56-0.66, aggressive lateral whip pans (+597 px/s on perforated card fan)."
+      }
+    },
+    {
+      "video_id": "Br_BS5I4E9Y",
+      "url": "https://www.youtube.com/watch?v=Br_BS5I4E9Y",
+      "title": "Make Documentary Style Motion Graphic Stories in After Effects",
+      "duration_sec": 517,
+      "views": 142212,
+      "upload_date": "20260511",
+      "primary_depts": [
+        "01-director-pacing-story",
+        "06-data-charts-infographics",
+        "03-typography-kinetic-text"
+      ],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\01-director-pacing-story\\references\\sonduck_Br_BS5I4E9Y_t00m09s.png",
+          "timestamp_sec": 9.5,
+          "shows": "Full-bleed 'THE ROMANS' multi-plane 3D documentary story scene (foreground grass & legionaries Z=0, 3D occluded 'THE ROMANS' title at Z=427 with vertical Gradient Ramp integration, far mountains at Z=5000, 50mm Octagon DOF, Posterize Level 13, warm amber grade, falling dust particles)"
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\03-typography-kinetic-text\\references\\sonduck_Br_BS5I4E9Y_t00m16s.png",
+          "timestamp_sec": 16.8,
+          "shows": "Full-bleed 'THE PROPHETS' multi-plane 3D parallax crowd scene demonstrating shallow 50mm Camera DOF (Aperture 139, Blur 144%, Octagon iris) blurring foreground waving silhouettes & background crowd while keeping hero focal plane and occluded 3D typography tack-sharp"
+        }
+      ],
+      "comp_settings": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 23.976,
+        "renderer": "Classic 3D",
+        "studio_target_fps": 60,
+        "studio_target_bpc": 16
+      },
+      "techniques_and_layer_hierarchies": {
+        "documentary_master_comp_MAIN": [
+          "Adjustment Layer 2 (Documentary Master Finishing): ADBE Add Grain (Final Output, Kodak Vision 500T, Mono=ON, lowered Grain Size -> Studio GPU-safe: ADBE Noise2 3.5% Mono) -> ADBE Posterize (Level = 13, unifies vector/PNG cutouts into painterly illustrated bands!) -> ADBE Brightness & Contrast 2 (Brightness wiggle expression for vintage projector flicker) -> CS Vignette (pulls eye straight to center documentary title)",
+          "Particles / Dust Overlay (Tutorial uses MotionDuck snow -> Studio native: CC Ball Action Scatter Drift)",
+          "Null 1 (3D Continuous Drift Null, keyframed gentle steady Z push across entire duration so camera NEVER freezes during 1.0s story pauses!)",
+          "Camera 1 (Two-Node 50mm Camera, parented to Null 1; Zoom = 2666.7 px [39.6 deg H], Depth of Field = ON, Focus Distance = 2500.0 px [keyframed dynamically across scene dives], Aperture = 139.0 px, Blur Level = 144%, Iris Shape = Octagon; Position + Point of Interest keyframed using Dolly Towards Cursor with F9 + extended Speed Graph handles + 1.0s pause between Scene-1 & Scene-2)",
+          "Scene-2 Precomp (3D=ON, Continuously Rasterize / Collapse Transformations = ON, pushed FORWARD in Z past Camera start for infinite seamless fly-through chaining)",
+          "Scene-1 Precomp (3D=ON, Continuously Rasterize / Collapse Transformations = ON) containing: Foreground Master Layers [Grass-1, Legionary-1..2, Grass-2 at Z=0 with Puppet Pin + loopOut('pingpong')], 3D Occluded Title ['THE ROMANS' Position=[960.0, 290.0, 427.0], Auto-Orient = Orient Towards Camera, ADBE Ramp vertical scene-color tint], Mid-BG Soldiers [Z=1200..2500], Far BG Hills/Mountains [Z=5000 scaled up proportionally + ADBE Tile Motion Tile Mirror Edges=ON Output Width/Height expanded to hide edge cutoffs!]",
+          "Master Atmospheric Background Solid (inside MAIN comp so all scenes share unified sky/horizon atmosphere)"
+        ]
+      },
+      "exact_effects_and_params": [
+        { "effect": "50mm Camera DOF (Octagon Bokeh)", "matchName": "ADBE Camera Options Group", "params": { "zoom_px": 2666.7, "dof": "On (1)", "focus_distance_px": 2500.0, "aperture_px": 139.0, "blur_level_pct": 144, "iris_shape": "Octagon (4)" } },
+        { "effect": "Posterize (Documentary Illustration Unifier)", "matchName": "ADBE Posterize", "params": { "level": 13 } },
+        { "effect": "Motion Tile (Seamless Wide-Pan Horizon Extender)", "matchName": "ADBE Tile", "params": { "mirror_edges": 1, "output_width_pct": "150-250", "output_height_pct": "100-150" } },
+        { "effect": "Gradient Ramp (3D Title Color Integration)", "matchName": "ADBE Ramp", "params": { "purpose": "Blends bottom of 3D documentary title into ambient scene color so white text never looks pasted on" } },
+        { "effect": "Brightness & Contrast (Projector Flicker)", "matchName": "ADBE Brightness & Contrast 2", "params": { "brightness_expr": "wiggle(6, 4);" } },
+        { "effect": "CC Vignette", "matchName": "CS Vignette", "params": { "amount": "22 to 32", "pin_highlights": 100 } },
+        { "effect": "Add Grain -> Studio Noise2", "matchName": "ADBE Noise2", "params": { "tutorial_effect": "Add Grain (Kodak Vision 500T, Final Output, Mono=ON)", "studio_gpu_safe_replacement": "ADBE Noise2 Amount=3.5%, Mono=0, Clip=1" } }
+      ],
+      "expressions": [
+        { "target": "Puppet Pin Position (Documentary Cutouts)", "code": "loopOut(\"pingpong\");" },
+        { "target": "Adjustment Layer 2 -> Brightness & Contrast -> Brightness", "code": "wiggle(6, 4);" }
+      ],
+      "colors_hex": ["#1A1008", "#6B3A10", "#D97706", "#F59E0B", "#EAB308", "#F4EFE6"],
+      "typography_specs": {
+        "observed_fonts": ["Bebas Neue Bold (condensed all-caps documentary titles 'THE ROMANS', 'THE PROPHETS', 'ANTIQUITY')"],
+        "studio_law10_mapping": "Poppins-Black (tracking -35, Auto-Orient Towards Camera + vertical ADBE Ramp subtle scene-tint bottom) + SegoeUIVariable-BoldText for historical date subtitles ('800 BC - 400 AD')"
+      },
+      "pacing_and_moodreel": {
+        "rea_cpm": 33.0,
+        "avg_shot_sec": 1.67,
+        "bpm": 92.3,
+        "youtube_heatmap_peak": "04:08-04:18 (Infinite Camera Movement — Z-chaining multiple Collapse-Transformations precomps with 1.0s story pause + continuous Z-drift null)",
+        "moodreel_notes": "Dramatic pull-outs (-7.8%/s to -65.3%/s on rapid scene transitions), surge peaks 4.16x-5.25x on scene dives, strong warm atmospheric bloom 0.44-0.64."
+      }
+    }
+  ],
+  "proposed_new_jsx_functions_by_department": {
+    "01-director-pacing-story": [
+      {
+        "namespace": "AEStudio.Director.chainInfinite3DScenes",
+        "signature": "chainInfinite3DScenes(masterComp, scenePrecomps, opts)",
+        "source_video": "Br_BS5I4E9Y",
+        "spec": "Places an array of 3D documentary/story precomps into masterComp with threeDLayer=true and collapseTransformation=true, offsets each subsequent scene forward/deep along Z (e.g. stepZ=-2600), builds a 50mm Two-Node Camera (Zoom 2666.7, DOF ON, Aperture 139, Blur 144%, Octagon Iris) parented to a continuous Z-drift Null (zero dead frames!), keyframes Position+POI+FocusDistance dives using sonduck_silky_flythrough (78/68) with configurable asymmetric story pauses (1.0s-2.5s)."
+      }
+    ],
+    "03-typography-kinetic-text": [
+      {
+        "namespace": "AEStudio.Typography.createTrackMattedStrokeReveal",
+        "signature": "createTrackMattedStrokeReveal(comp, opts)",
+        "source_video": "qe8_xGizSF0",
+        "spec": "Creates a high-craft SaaS/editorial title revealed via an overlapping vector Stroke path Alpha Track-Matted to the text (animated via ADBE Vector Filter - Trim with sonduck_saas_snap_settle 88/35) plus an optional synchronized short-window leading block stroke with directional cast shadow."
+      },
+      {
+        "namespace": "AEStudio.Typography.apply3DSceneIntegratedTitle",
+        "signature": "apply3DSceneIntegratedTitle(textLayer, opts)",
+        "source_video": "Br_BS5I4E9Y, 2xXl_vFoRcM",
+        "spec": "Positions a 3D headline between foreground and background Z-planes (default Z=427), sets autoOrient = AutoOrientType.CAMERA_OR_POINT_OF_INTEREST so camera orbits never distort readability, and applies a subtle vertical ADBE Ramp blending the lower 30% of the glyphs into the scene's ambient palette."
+      }
+    ],
+    "04-liquid-glass-ui-cards": [
+      {
+        "namespace": "AEStudio.GlassUI.createLightModeFrostedCard",
+        "signature": "createLightModeFrostedCard(comp, opts)",
+        "source_video": "qe8_xGizSF0",
+        "spec": "Builds SonduckFilm's Light-Mode SaaS Liquid Glass Card on cool light-gray (#ECEEF1, NEVER #FFFFFF): (1) Black duplicate shape underneath with CC Radial Fast Blur (Amount 92, directional anchor offset, lowered opacity) for smooth volumetric cast shadow; (2) Alpha Track-Matted Adjustment Layer running ADBE Gaussian Blur 2 + ADBE CurvesCustom lift + optional ADBE Compound Blur texture map; (3) Edge Rim plate (Fill Opacity 0% Layer Style Inner Bevel Depth 60% Size 3 + White Outer/Inner Glow, or native specular rim stroke fallback when headless)."
+      },
+      {
+        "namespace": "AEStudio.GlassUI.createNeumorphicCastShadowPlate",
+        "signature": "createNeumorphicCastShadowPlate(comp, opts)",
+        "source_video": "qe8_xGizSF0",
+        "spec": "Creates a tactile same-as-BG elevated UI plate paired with a directional black CC Radial Fast Blur (90-95) cast shadow underneath and an opposing white rim highlight (Layer Style Bevel Size 1 + White Normal Drop Shadow or specular top-left rim stroke)."
+      },
+      {
+        "namespace": "AEStudio.GlassUI.createAppleRadial3DArray",
+        "signature": "createAppleRadial3DArray(comp, unitPrecomp, count, opts)",
+        "source_video": "DJAR4m4l_PY",
+        "spec": "Instantiates N (default 19) 3D Collapse-Transformations copies of a sleek card/disc precomp, shifts Anchor Point by orbitRadius, distributes Z-Orientation evenly across 360 deg (or fan arc angle), applies Y-Rotation 45 deg blade pitch, and parents all to a 3D Master Null spinning smoothly via time * (opts.degPerSec || 20)."
+      }
+    ],
+    "05-3d-spatial-compositing": [
+      {
+        "namespace": "AEStudio.Spatial3D.addShadowCatcherFloor",
+        "signature": "addShadowCatcherFloor(comp, opts)",
+        "source_video": "qe8_xGizSF0",
+        "spec": "Adds a 3D studio floor solid beneath floating 3D UI/PNG heroes with Material Options -> Accepts Shadows = Only (value 2) + paired 3D Point Light (Casts Shadows=ON, Smooth Falloff, high Shadow Diffusion) for clean Apple/SaaS contact shadows without darkening the backdrop."
+      },
+      {
+        "namespace": "AEStudio.Spatial3D.extendLayerWithMotionTile",
+        "signature": "extendLayerWithMotionTile(layer, outWidthPct, outHeightPct)",
+        "source_video": "Br_BS5I4E9Y",
+        "spec": "Applies ADBE Tile (Motion Tile) with Mirror Edges = 1 and expanded Output Width/Height (default 200x120) so wide 3D parallax hills/backdrops never show clipped hard edges during camera sweeps."
+      }
+    ],
+    "06-data-charts-infographics": [
+      {
+        "namespace": "AEStudio.DataViz.createBlueprintRepeaterGrid",
+        "signature": "createBlueprintRepeaterGrid(comp, opts)",
+        "source_video": "qe8_xGizSF0",
+        "spec": "Generates an animated SaaS architectural blueprint line grid using a single Shape Layer with ADBE Vector Filter - Repeater (configurable copies & XY offset) + ADBE Vector Filter - Trim set to Trim Multiple Paths = Individually (2), parented to a Master Null with eased Scale+Rotation roll-in (88/35)."
+      }
+    ],
+    "07-backgrounds-textures-lighting": [
+      {
+        "namespace": "AEStudio.Backdrop.createPointLightRimEclipse",
+        "signature": "createPointLightRimEclipse(comp, opts)",
+        "source_video": "2xXl_vFoRcM",
+        "spec": "Builds SonduckFilm's Classic 3D Eclipse Lighting rig: pushed-back 3D White Solid (Accepts Lights=ON) + Mid-Stack Adjustment Layer (CC Radial Fast Blur Brightest 96) + Dual 3D Point Lights (Key Rim Intensity 250%, Smooth Falloff Radius 536 / Dist 1840; Ambient Fill 9%; both Intensity=wiggle(2,1)) + Foreground 3D Silhouette Circles (Accepts Lights=OFF)."
+      },
+      {
+        "namespace": "AEStudio.Backdrop.createTaperedHorizonGlowArc",
+        "signature": "createTaperedHorizonGlowArc(comp, opts)",
+        "source_video": "2xXl_vFoRcM",
+        "spec": "Creates the 'Explore The Future' glowing planet/horizon arc: white stroke-only circle trimmed to upper arc with Stroke Taper Start/End Length = 100%, ADBE Gaussian Blur 2 (9.4, Repeat Edge ON), CC Radial Fast Blur (Amount 70, Zoom=2 Brightest), Dual ADBE Glo2 (Threshold 60% / 153, Radius 91 & 240, Screen), tinted cleanly via ADBE Tritone Midtones using AEStudio.safeColor(accent)."
+      },
+      {
+        "namespace": "AEStudio.Backdrop.createStackedVolumetricCone",
+        "signature": "createStackedVolumetricCone(comp, opts)",
+        "source_video": "2xXl_vFoRcM",
+        "spec": "Builds an intense upward/directional volumetric light beam from a core white stroke (0 blur + stacked CC Radial Fast Blur Brightest 96.4 + wiggle opacity) surrounded by 3-4 progressively wider Trim-Path Haze duplicates (higher Gaussian Blur 58 near center, lower Opacity 17-24% outward)."
+      },
+      {
+        "namespace": "AEStudio.Backdrop.createGPUAmbientParticles",
+        "signature": "createGPUAmbientParticles(comp, opts)",
+        "source_video": "2xXl_vFoRcM, Br_BS5I4E9Y",
+        "spec": "Creates 100% GPU-CUDA-safe (ZERO Fractal Noise!) floating atmospheric dust/snow particles using a White Solid + CC Ball Action (Grid Spacing 33, Ball Size 4-8, Shading -75, Scatter 900, Scatter Motion expression: time * 20;)."
+      },
+      {
+        "namespace": "AEStudio.Backdrop.createLiquidContrastSlit",
+        "signature": "createLiquidContrastSlit(comp, opts)",
+        "source_video": "8oVLS0ZlKC4",
+        "spec": "Creates SonduckFilm's Hyper-Cinematic optical light slit / motion-split backdrop: light-tinted BG + opposing dark navy curved/elliptical occluders with bright accent stroke + directional ADBE Gaussian Blur 2 (Blurriness 104, Vertical/Horizontal, Repeat Edge OFF) + Dual ADBE Glo2 (Threshold 100% [255], Radius 331 with wiggle(1.2,35), Intensity 0.4) + CC Radial Fast Blur (Amount 95, Zoom=3 Darkest)."
+      },
+      {
+        "namespace": "AEStudio.Backdrop.createAppleIBLStudioRig",
+        "signature": "createAppleIBLStudioRig(comp, hdrLayer, opts)",
+        "source_video": "DJAR4m4l_PY",
+        "spec": "Sets up AE 2026 Advanced 3D Apple commercial lighting on a non-pure-white light-gray backdrop (#EBECEF): Environment Light referencing bright flat IBL map + Back-Wrap Center Spotlight + Side Grazing Spotlight (Smooth Falloff) + Top Adjustment Layer with Glow Threshold 100% (255/255) + ADBE Noise2 2% Mono."
+      }
+    ],
+    "08-color-grade-finishing-vfx": [
+      {
+        "namespace": "AEStudio.Finishing.createOrganicMetaballMorphPrecomp",
+        "signature": "createOrganicMetaballMorphPrecomp(comp, shapeLayers, opts)",
+        "source_video": "8oVLS0ZlKC4",
+        "spec": "Precomposes animated shape layers and inserts a top Adjustment Layer running ADBE Gaussian Blur 2 (Blurriness = 100.0 exact) + ADBE Simple Choker (Choke Matte ~42) to fuse moving shapes with native gooey liquid bridges — 100% CUDA-safe, zero 3rd-party plugins."
+      },
+      {
+        "namespace": "AEStudio.Finishing.applyPosterizedGlowSculpt",
+        "signature": "applyPosterizedGlowSculpt(comp, opts)",
+        "source_video": "8oVLS0ZlKC4, Br_BS5I4E9Y",
+        "spec": "Adds a stylized sculptural or documentary finishing pass on an Adjustment Layer: ADBE Noise2 (Mono 3.5-20%) + optional high-radius ADBE Glo2 + ADBE Posterize (Level 13 for documentary unification or 8-12 for banded glow rings) + optional ADBE Brightness & Contrast 2 (wiggle(6,4) projector flicker) + CS Vignette."
+      }
+    ]
+  }
+}

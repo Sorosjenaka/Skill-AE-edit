@@ -1,0 +1,120 @@
+// ============================================================================
+// AE_STUDIO_40DEPT — Department 34: AE Expressions & Physics Engine Library
+// DNA: Bart_VFX (JgQrFKR6LGk, Zg4QAyt-izY, DZ8wARtYT1A) + Bricks (XJIr419bY9E)
+//
+// Ready-to-inject, battle-tested After Effects JavaScript Expression Library:
+//   1. injectInertialBounce(prop, { amp, freq, decay, timeMax }) — Ease-out
+//      damped inertial overshoot (ZERO abrupt cutoff snap!)
+//   2. injectElasticSpring(prop, { stiffness, damping }) — Snappy spring physics
+//      ideal for UI badges, pop-ups, and tactile clicks
+//   3. injectWhipDelayTrail(followerProp, leaderLayerName, delayFrames) —
+//      Follows a leader layer's property using `valueAtTime(time - delay)`!
+//   4. injectLoopOut(prop, mode, numKeyframes) — Clean `cycle`/`pingpong`/`continue`
+//   5. injectSmoothFormattedCounter(textProp, sliderLayerName, opts) —
+//      Zero-flicker formatted number counter with prefix/suffix/thousands sep!
+//   6. injectOrganicHoverDrift(prop, amp, freq) — Continuous anti-dead-frame float
+// ============================================================================
+
+(function (S) {
+    S.Expressions = {};
+
+    // 1. Ease-Out Damped Inertial Bounce (amp / freq / decay — zero snap cutoff!)
+    S.Expressions.injectInertialBounce = function (prop, opts) {
+        var o = opts || {};
+        var amp = (o.amp !== undefined) ? o.amp : 0.045;
+        var freq = (o.freq !== undefined) ? o.freq : 1.9;
+        var decay = (o.decay !== undefined) ? o.decay : 3.2;
+        var tMax = (o.timeMax !== undefined) ? o.timeMax : 2.5;
+        prop.expression =
+            "var amp = " + amp + "; var freq = " + freq + "; var decay = " + decay + "; var time_max = " + tMax + ";\r" +
+            "var n = 0;\r" +
+            "if (numKeys > 0) { n = nearestKey(time).index; if (key(n).time > time) n--; }\r" +
+            "var t = (n === 0) ? 0 : (time - key(n).time);\r" +
+            "if (n > 0 && t < time_max) {\r" +
+            "  var v = velocityAtTime(key(n).time - thisComp.frameDuration / 10);\r" +
+            "  var fade = easeOut(t, 0, time_max, 1, 0);\r" +
+            "  value + v * amp * Math.sin(freq * t * 2 * Math.PI) / Math.exp(decay * t) * fade;\r" +
+            "} else { value; }";
+        return prop;
+    };
+
+    // 2. Snappy Elastic Spring Overshoot (Apple / Bart_VFX UI Tactile Pop!)
+    S.Expressions.injectElasticSpring = function (prop, opts) {
+        var o = opts || {};
+        var freq = (o.freq !== undefined) ? o.freq : 2.8;
+        var decay = (o.decay !== undefined) ? o.decay : 5.2;
+        var amp = (o.amp !== undefined) ? o.amp : 0.075;
+        prop.expression =
+            "var amp = " + amp + "; var freq = " + freq + "; var decay = " + decay + ";\r" +
+            "var n = 0;\r" +
+            "if (numKeys > 0) { n = nearestKey(time).index; if (key(n).time > time) n--; }\r" +
+            "if (n === 0) { value; } else {\r" +
+            "  var t = time - key(n).time;\r" +
+            "  if (t < 1.8) {\r" +
+            "    var v = velocityAtTime(key(n).time - thisComp.frameDuration / 10);\r" +
+            "    value + v * amp * Math.sin(freq * t * 2 * Math.PI) / Math.exp(decay * t);\r" +
+            "  } else { value; }\r" +
+            "}";
+        return prop;
+    };
+
+    // 3. Whip Delay Trail (`valueAtTime` chained follower for staggered cascades!)
+    S.Expressions.injectWhipDelayTrail = function (followerProp, leaderLayerName, delayFrames, propChainStr) {
+        var escName = String(leaderLayerName).replace(/"/g, "\\\"");
+        var chain = propChainStr || "transform.position";
+        var df = (delayFrames !== undefined) ? delayFrames : 3;
+        followerProp.expression =
+            "var leader = thisComp.layer(\"" + escName + "\");\r" +
+            "var delay = " + df + " * thisComp.frameDuration;\r" +
+            "leader." + chain + ".valueAtTime(time - delay);";
+        return followerProp;
+    };
+
+    // 4. Clean LoopOut (`cycle` | `pingpong` | `offset` | `continue`)
+    S.Expressions.injectLoopOut = function (prop, mode, numKeysOpt) {
+        var m = mode || "cycle";
+        if (numKeysOpt && numKeysOpt > 0) {
+            prop.expression = "loopOut(\"" + m + "\", " + numKeysOpt + ");";
+        } else {
+            prop.expression = "loopOut(\"" + m + "\");";
+        }
+        return prop;
+    };
+
+    // 5. Smooth Formatted Number Counter (supports > 1,000,000 via optional scale multiplier!)
+    S.Expressions.injectSmoothFormattedCounter = function (textDocProp, sliderLayerName, opts) {
+        var o = opts || {};
+        var escLyr = String(sliderLayerName).replace(/"/g, "\\\"");
+        var fxName = String(o.effectName || "Counter_Value").replace(/"/g, "\\\"");
+        var prefix = String(o.prefix || "").replace(/"/g, "\\\"");
+        var suffix = String(o.suffix || "").replace(/"/g, "\\\"");
+        var decimals = (o.decimals !== undefined) ? o.decimals : 0;
+        var mult = (o.multiplier !== undefined) ? o.multiplier : 1;
+        var sep = String(o.thousandsSep !== undefined ? o.thousandsSep : ",");
+
+        textDocProp.expression =
+            "var raw = thisComp.layer(\"" + escLyr + "\").effect(\"" + fxName + "\")(1) * " + mult + ";\r" +
+            "var neg = raw < 0 ? \"-\" : \"\";\r" +
+            "var fixed = Math.abs(raw).toFixed(" + decimals + ");\r" +
+            "var parts = fixed.split(\".\");\r" +
+            "parts[0] = parts[0].replace(/\\B(?=(\\d{3})+(?!\\d))/g, \"" + sep + "\");\r" +
+            "neg + \"" + prefix + "\" + parts.join(\".\") + \"" + suffix + "\";";
+        return textDocProp;
+    };
+
+    // 6. Continuous Organic Hover Drift (Anti Dead-Frame Sinusoidal Float)
+    S.Expressions.injectOrganicHoverDrift = function (prop, ampPx, freqHz, is3D) {
+        var a = (ampPx !== undefined) ? ampPx : 8;
+        var f = (freqHz !== undefined) ? freqHz : 0.45;
+        if (is3D) {
+            prop.expression =
+                "value + [Math.sin(time * " + (f * 2 * Math.PI).toFixed(3) + ") * " + (a * 0.5).toFixed(2) +
+                ", Math.cos(time * " + (f * 1.7 * Math.PI).toFixed(3) + ") * " + a + ", 0];";
+        } else {
+            prop.expression =
+                "value + [0, Math.sin(time * " + (f * 2 * Math.PI).toFixed(3) + ") * " + a + "];";
+        }
+        return prop;
+    };
+
+})(AEStudio);

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AE Studio 10-Department Adaptation Plan",
+  "type": "object",
+  "required": ["projectTitle", "fps", "bitsPerChannel", "accentColor", "beats"],
+  "properties": {
+    "projectTitle": { "type": "string" },
+    "sourceReference": { "type": "string" },
+    "fps": { "type": "integer", "enum": [60, 30, 24] },
+    "bitsPerChannel": { "type": "integer", "enum": [16, 32] },
+    "accentColor": {
+      "type": "string",
+      "enum": ["cobalt", "iceCyan", "emerald", "violet", "amber", "crimson"]
+    },
+    "beats": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "role", "startSec", "endSec", "focalPoint", "departments"],
+        "properties": {
+          "id": { "type": "string" },
+          "role": { "type": "string", "enum": ["hook", "kinetic_title", "ui_data", "transition", "climax", "outro"] },
+          "startSec": { "type": "number", "minimum": 0 },
+          "endSec": { "type": "number", "exclusiveMinimum": 0 },
+          "focalPoint": { "type": "string" },
+          "headline": { "type": "string" },
+          "cameraEnergy": { "type": "string", "enum": ["drift", "whip_pan", "zoom_through", "match_cut", "orbit_settle"] },
+          "sfxCues": { "type": "array", "items": { "type": "string" } },
+          "departments": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

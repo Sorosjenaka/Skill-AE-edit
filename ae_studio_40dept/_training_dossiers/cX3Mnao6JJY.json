@@ -1,0 +1,207 @@
+{
+  "video_id": "cX3Mnao6JJY",
+  "url": "https://www.youtube.com/watch?v=cX3Mnao6JJY",
+  "channel": "jayd3nfx",
+  "title": "3D Cuboid Transition + Animated Particles Tutorial (PJF) | After Effects",
+  "duration_sec": 416,
+  "view_count": 36521,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Introduction and gratitude"
+    },
+    {
+      "t": 30,
+      "title": "Creating the 3D cube"
+    },
+    {
+      "t": 109,
+      "title": "Customizing cube surfaces"
+    },
+    {
+      "t": 184,
+      "title": "Linking and styling cube"
+    },
+    {
+      "t": 232,
+      "title": "Adding particle effects"
+    },
+    {
+      "t": 341,
+      "title": "Lighting and pre-composing"
+    },
+    {
+      "t": 357,
+      "title": "Transitioning and outro"
+    }
+  ],
+  "description_excerpt": "🔹 PJF: https://mega.nz/folder/MqlDGaCb#GJAh0ugDZ73kQQmIDSmhZw\n-\n⭐️ In today's video, I show you how to make a 3d cuboid, how to add animated particles, and how to transition everything very smooth and easily!🚀\n-\n💙 Thank you so much for 10K everyone!! On top of that, I gained 1,000 subscribes in 3 days... SO THANK YOU FOR 10K & 11K! You guys are seriously the best supporters and here is one of my many gifts... a PJF + the images!! \n---\n🔸 Get PrimeTools here!: https://naughtyyjuan.shop/products/prime-tools-after-effects-plugin\n---\nJoin this channel to get access to perks!!:\nhttps://www.youtube.com/channel/UC0gnFsF2q-E42yTOmbNDaTw/join\n---\nPayhip: https://payhip.com/jayd3nfx\nInstagram: https://www.instagram.com/jayd3nfx/\nTiktok: https://www.tiktok.com/@jayd3nfx",
+  "effects_detected": [
+    {
+      "term": "CC Particle World",
+      "count": 2
+    },
+    {
+      "term": "Fill",
+      "count": 7
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 62.08,
+      "text": "are going to change the width of it so we're just going to decrease"
+    },
+    {
+      "t": 63.84,
+      "text": "we're just going to decrease it to match the image that we"
+    },
+    {
+      "t": 75.2,
+      "text": "total of six so after that what you're going to do is make these 3D so just"
+    },
+    {
+      "t": 77.4,
+      "text": "going to do is make these 3D so just like slide down or click them"
+    },
+    {
+      "t": 79.2,
+      "text": "like slide down or click them individually doesn't matter go to custom"
+    },
+    {
+      "t": 81.4,
+      "text": "individually doesn't matter go to custom V1 press r on your second layer and then"
+    },
+    {
+      "t": 105.68,
+      "text": "have all your layers once you go back to active camera it should look normal"
+    },
+    {
+      "t": 107.92,
+      "text": "active camera it should look normal we're almost done with the cube but"
+    },
+    {
+      "t": 122.28,
+      "text": "duplicate this one more time and then we're also going to make this 3D all"
+    },
+    {
+      "t": 124.32,
+      "text": "we're also going to make this 3D all right and then if we go to custom view"
+    },
+    {
+      "t": 166.96,
+      "text": "layers I'm going to use prime tools again null I'm going to change make this"
+    },
+    {
+      "t": 168.84,
+      "text": "again null I'm going to change make this a different color we're going to make it"
+    },
+    {
+      "t": 178.68,
+      "text": "connect it to the no layer oh make sure the no layer is 3D as well once we"
+    },
+    {
+      "t": 180.32,
+      "text": "the no layer is 3D as well once we rotate it it should rotate then after"
+    },
+    {
+      "t": 231.08,
+      "text": "but I kind of like it as far as the particles it's pretty easy all you have"
+    },
+    {
+      "t": 233.6,
+      "text": "particles it's pretty easy all you have to do is make a new solid yes a solid"
+    },
+    {
+      "t": 238.52,
+      "text": "layer and the color really doesn't matter but I'm just going to make make"
+    },
+    {
+      "t": 239.92,
+      "text": "matter but I'm just going to make make it black and we're going to put this at"
+    },
+    {
+      "t": 241.4,
+      "text": "it black and we're going to put this at the bottom add CC particle world and"
+    },
+    {
+      "t": 245.16,
+      "text": "the bottom add CC particle world and we're just going to put that on there it"
+    },
+    {
+      "t": 288.44,
+      "text": "like little stars floating around so yeah we can also change the particle so"
+    },
+    {
+      "t": 291.84,
+      "text": "yeah we can also change the particle so it's online right now I kind of like"
+    },
+    {
+      "t": 296.2,
+      "text": "line but you can also change it to motion whatever and yeah if we increase"
+    },
+    {
+      "t": 299.12,
+      "text": "motion whatever and yeah if we increase the birth r"
+    },
+    {
+      "t": 300.2,
+      "text": "the birth r we add more particles and then we're"
+    },
+    {
+      "t": 301.92,
+      "text": "we add more particles and then we're going to go under particle change the"
+    },
+    {
+      "t": 303.52,
+      "text": "going to go under particle change the birth size which makes it thicker so you"
+    },
+    {
+      "t": 306.8,
+      "text": "birth size which makes it thicker so you don't want your particles that big yeah"
+    },
+    {
+      "t": 308.88,
+      "text": "don't want your particles that big yeah just like experiment the particles don't"
+    },
+    {
+      "t": 310.88,
+      "text": "just like experiment the particles don't match so we have to change the color"
+    },
+    {
+      "t": 319.24,
+      "text": "to do is animate the rotation of the particle precompose this layer right"
+    },
+    {
+      "t": 321.28,
+      "text": "particle precompose this layer right here I know it's weird you may not have"
+    },
+    {
+      "t": 323.96,
+      "text": "here I know it's weird you may not have the same issue but my After Effects is"
+    },
+    {
+      "t": 326.08,
+      "text": "the same issue but my After Effects is being weird go into it if you go under"
+    },
+    {
+      "t": 329.08,
+      "text": "being weird go into it if you go under extras again and go under effect camera"
+    }
+  ],
+  "technical_snippets": [
+    "ust obviously rotate this so we're just going to move the X rotation and we're going to move the X rotation and we're going to go 90 and to put this on top go",
+    "t like just a little bit y radius to about 960 change the Z rotation to I about 960 change the Z rotation to I change that to around like two and then change",
+    "dark blue once you do that all we have to do is animate the rotation of the to do is animate the rotation of the particle precompose this layer right particle",
+    "tton and then we going to click that button and then we can scale it down and it like shrinks can scale it down and it like shrinks you're just going to ki",
+    "t it black and we're going to put this at the bottom add CC particle world and the bottom add CC particle world and we're just going to put that on there it w",
+    "little stars floating around so yeah we can also change the particle so yeah we can also change the particle so it's online right now I kind of like it's onli",
+    "e're we add more particles and then we're going to go under particle change the going to go under particle change the birth size which makes it thicker so you",
+    "te the rotation of the to do is animate the rotation of the particle precompose this layer right particle precompose this layer right here I know it's weird y",
+    "for deeply love you all right thanks for watching bye stay safe watching bye stay safe [Music]"
+  ],
+  "reference_frames": [
+    "references/cX3Mnao6JJY_ref1_3s.png",
+    "references/cX3Mnao6JJY_ref2_11s.png"
+  ],
+  "transcript_segment_count": 165
+}

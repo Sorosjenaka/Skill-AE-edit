@@ -1,0 +1,262 @@
+{
+  "video_id": "3qtxzm-INHI",
+  "url": "https://www.youtube.com/watch?v=3qtxzm-INHI",
+  "channel": "SonduckFilm",
+  "title": "Create Visual Motion Graphics With Light & Physics in After Effects",
+  "duration_sec": 501,
+  "view_count": 36392,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Hello there!"
+    },
+    {
+      "t": 20,
+      "title": "Step 1 - Setup Elements"
+    },
+    {
+      "t": 85,
+      "title": "Step 2 - Practical Light"
+    },
+    {
+      "t": 193,
+      "title": "Step 3 - Textures"
+    },
+    {
+      "t": 226,
+      "title": "Step 4 - Shadow Lighting"
+    },
+    {
+      "t": 260,
+      "title": "Step 5 - Light Glow"
+    },
+    {
+      "t": 293,
+      "title": "Step 6 - Orbital Light"
+    },
+    {
+      "t": 351,
+      "title": "Step 7 - Camera Whip Pan"
+    },
+    {
+      "t": 401,
+      "title": "Step 8 - Color Lighting"
+    },
+    {
+      "t": 440,
+      "title": "Step 9 - Particles"
+    },
+    {
+      "t": 460,
+      "title": "Step 10 - Depth of Field"
+    }
+  ],
+  "description_excerpt": "7,500+ After Effects Presets: https://bit.ly/AnimationPresetPack - Light, shadow, color, boom. These are the elements that unlock your new hidden power inside After Effects. Creating cinematic and studio-etsc motion graphics is as easy as throwing down a few lights and buffoonery effects to make a work of art.\n► 7,500+ Animation & Typography Presets for After Effects:\nhttps://bit.ly/AnimationPresetPack\n\n► 1000+ Transitions for After Effects & Premiere Pro:\nhttps://www.sonduckfilm.com/product/dragdroptransitions/\n\n► Free 100 Template Pack for After Effects & Premiere Pro:\nhttps://bit.ly/Free100Templates\n\n► Get This Tutorial's Project:\nhttps://www.sonduckfilm.com/tutorials/visual-motion-light/\n\n#SonduckFilm #AfterEffects #motiongraphics \n\nTimecode:\n0:00 Hello there!\n0:20  Step 1 - Setup Elements\n1:25  Step 2 - Practical Light\n3:13  Step 3 - Textures\n3:46 Step 4 - Shadow Lighting\n4:20 Step ",
+  "effects_detected": [
+    {
+      "term": "CC Ball Action",
+      "count": 2
+    },
+    {
+      "term": "Glow",
+      "count": 13
+    },
+    {
+      "term": "Fill",
+      "count": 8
+    },
+    {
+      "term": "Noise",
+      "count": 4
+    },
+    {
+      "term": "Transform",
+      "count": 2
+    },
+    {
+      "term": "Camera Lens Blur",
+      "count": 2
+    },
+    {
+      "term": "Glow",
+      "count": 13
+    },
+    {
+      "term": "Depth of Field",
+      "count": 3
+    },
+    {
+      "term": "wiggle",
+      "count": 4
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 0.0,
+      "text": "Light, shadow, color, boom. These are"
+    },
+    {
+      "t": 7.16,
+      "text": "new hidden power inside of After Effects."
+    },
+    {
+      "t": 8.52,
+      "text": "Effects. &gt;&gt; [music]"
+    },
+    {
+      "t": 13.04,
+      "text": "motion graphics is as easy as throwing"
+    },
+    {
+      "t": 15.24,
+      "text": "motion graphics is as easy as throwing down a few lights and buffoonery effects"
+    },
+    {
+      "t": 17.88,
+      "text": "down a few lights and buffoonery effects that make a work of art. Let's get"
+    },
+    {
+      "t": 22.16,
+      "text": "started. All right, let's turn on the lights, get dizzy with our camera"
+    },
+    {
+      "t": 23.8,
+      "text": "lights, get dizzy with our camera movement, and listen to my terrible"
+    },
+    {
+      "t": 51.8,
+      "text": "scene. Now, before we do any lighting and make the big box, import a master 3D"
+    },
+    {
+      "t": 55.0,
+      "text": "and make the big box, import a master 3D object into your scene like this buck."
+    },
+    {
+      "t": 60.12,
+      "text": "Uh but obviously, if you need a specific 3D object, you know, I've had no problem"
+    },
+    {
+      "t": 62.12,
+      "text": "3D object, you know, I've had no problem finding free 3D models with a quick"
+    },
+    {
+      "t": 64.0,
+      "text": "finding free 3D models with a quick search. Remember, FBX, OBJ, GLB, and"
+    },
+    {
+      "t": 69.36,
+      "text": "glTF are all accepted [music] 3D formats for After Effects. So, just"
+    },
+    {
+      "t": 72.24,
+      "text": "3D formats for After Effects. So, just scale and ensure your 3D object is in"
+    },
+    {
+      "t": 74.8,
+      "text": "scale and ensure your 3D object is in the center of your scene and sitting"
+    },
+    {
+      "t": 91.64,
+      "text": "practical source. For example, let's create a stroke only white circle, make"
+    },
+    {
+      "t": 94.4,
+      "text": "create a stroke only white circle, make it a 3D layer, and push it back into Z"
+    },
+    {
+      "t": 96.92,
+      "text": "it a 3D layer, and push it back into Z position space by a touch, and then"
+    },
+    {
+      "t": 109.24,
+      "text": "scene, and let's go [music] with a spotlight with shadows enabled. Also,"
+    },
+    {
+      "t": 112.12,
+      "text": "spotlight with shadows enabled. Also, let's create a 3D null object and parent"
+    },
+    {
+      "t": 114.76,
+      "text": "let's create a 3D null object and parent the spotlight to it. For me, I just find"
+    },
+    {
+      "t": 119.24,
+      "text": "it easier to move and rotate spotlights around with a null object instead of"
+    },
+    {
+      "t": 121.16,
+      "text": "around with a null object instead of using the regular light controls on that"
+    },
+    {
+      "t": 124.8,
+      "text": "spotlight. But obviously, let's use the null's position and rotation values"
+    },
+    {
+      "t": 126.42,
+      "text": "null's position and rotation values [music] to align the spotlight to where"
+    },
+    {
+      "t": 133.04,
+      "text": "some better visualization, so I would go ahead and create a camera now, then use"
+    },
+    {
+      "t": 135.16,
+      "text": "ahead and create a camera now, then use the dolly towards [music] cursor tool to"
+    },
+    {
+      "t": 160.92,
+      "text": "&gt;&gt; the length of the spotlight creating this powerful backlight effect. But now,"
+    },
+    {
+      "t": 163.72,
+      "text": "this powerful backlight effect. But now, we have officially set up the"
+    },
+    {
+      "t": 171.04,
+      "text": "visuals and save time with my free After Effects and Premiere Pro templates, drag"
+    },
+    {
+      "t": 173.0,
+      "text": "Effects and Premiere Pro templates, drag and drop transitions, animation presets,"
+    },
+    {
+      "t": 174.96,
+      "text": "and drop transitions, animation presets, and cinematic motion graphics that you"
+    },
+    {
+      "t": 176.96,
+      "text": "and cinematic motion graphics that you can customize with a few clicks. You can"
+    },
+    {
+      "t": 181.16,
+      "text": "access thousands of templates directly in After Effects and Premiere Pro, where"
+    }
+  ],
+  "technical_snippets": [
+    "o that it's not under the object so that it's not under the influence. That didn't make any sense, influence. That didn't make any sense, and I told you these",
+    ", and this time let's parent the camera to it. Feel free to keyframe the camera to it. Feel free to keyframe the Y rotation of null object to have this Y rota",
+    "then start from a side view like this, then make that last keyframe easy ease with make that last keyframe easy ease with F9 on your keyboard. Go to the grap",
+    "urther. For instance, we can come here to the spotlight and keyframe the color to the spotlight and keyframe the color to change from white to any color of to",
+    "ain shape layer and go to that [music] rain shape layer and keyframe the fill color to match the keyframe the fill color to match the timing of the light's co",
+    "asily you know, no problem, can be easily done. We can also keyframe the intensity done. We can also keyframe the intensity of the spotlight to have the scene",
+    "om a side view like this, then make that last keyframe easy ease with make that last keyframe easy ease with F9 on your keyboard. Go to the graph F9 on yo",
+    "7:40 Step 10 - Depth of Field",
+    "he of the light to move this away from the center from a 3D depth perspective. center from a 3D depth perspective. Finally, let's create a 3D null object F",
+    "te points to and set the black and white points to create a depth map. Whatever you want to create a depth map. Whatever you want to be in focus needs to e",
+    "and everything else should [music] be white. Then, add the depth of field be white. Then, add the depth of field effect and increase the maximum radius. e",
+    "add the damage, I mean the effects, and add the camera lens blur. Set the blur map to camera lens blur. Set the blur map to the bottom layer, select effec",
+    "he bottom layer, select effects and masks, and dial in your blur amount and masks, and dial in your blur amount and the roundness to complete your overall",
+    "4:20 Step 5 - Light Glow",
+    "hrow in that now, let's go ahead and throw in that glorious glow effect. Though, we glorious glow effect. Though, we primarily want the glow effect to onl",
+    "y primarily want the glow effect to only affect the circle. So, let's go ahead affect the circle. So, let's go ahea",
+    "d and increase the glow threshold and set and increase the glow threshold and set the radius [music] to around 100. And the radius [music] to around 100.",
+    "get, duplicate the strong your scene can get, duplicate the glow and increase the radius by much glow and increase the radius by much more. Absolutely per",
+    "pression to the some sort of wiggle expression to the first glow radius on your adjustment first glow radius on your adjustment layer to finalize the perf",
+    ". Then it, but create a very large shape. Then rotate the X rotation by exactly 90°, rotate the X rotation by exactly 90°, lower it by a touch, and scale it u"
+  ],
+  "reference_frames": [
+    "references/3qtxzm-INHI_ref1_3s.png",
+    "references/3qtxzm-INHI_ref2_11s.png"
+  ],
+  "transcript_segment_count": 245
+}

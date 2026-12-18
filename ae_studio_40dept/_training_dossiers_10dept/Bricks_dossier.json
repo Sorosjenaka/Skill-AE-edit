@@ -1,0 +1,549 @@
+{
+  "schema_version": "2.0.0",
+  "channel": "Bricks (@bricksdept)",
+  "channel_url": "https://www.youtube.com/@bricksdept/videos",
+  "studied_at": "2026-12-12T20:45:00+07:00",
+  "study_mode": "LOCAL_VIDEO_STUDY_ZERO_AE_MCP",
+  "videos_studied": 5,
+  "gpu_cuda_audit": {
+    "fractal_noise_occurrences": 0,
+    "status": "100%_CUDA_SAFE_ZERO_FRACTAL_NOISE",
+    "third_party_plugins_flagged": [
+      {
+        "plugin": "None — 100% Native Adobe After Effects Effects & Expressions across all 5 tutorials (zero paid 3rd-party plugins required!)",
+        "seen_in": ["n0g4HXxx03s", "PdHYC0gqIPA", "XJIr419bY9E", "MpaGgpw9Qys", "hr5DR3LClrM"],
+        "native_ae2026_replacement": "All effects are built-in AE 2026 native matchNames: CC Glass, CC Light Sweep, ADBE Gaussian Blur 2, ADBE Box Blur2, ADBE Brightness & Contrast 2, ADBE Fill, ADBE Geometry2, ADBE 4ColorGradient, ADBE Roughen Edges (Fractal Influence=0.0 — NOT ADBE Fractal Noise!), ADBE Optics Compensation, CS Vignette (UI: CC Vignette), ADBE Angle Control, ADBE Text Animators."
+      },
+      {
+        "plugin": "macOS-only UI fonts (SF Pro, Inter) & external Illustrator (.ai) / Photoshop (.psd) UI mockup packs",
+        "seen_in": ["n0g4HXxx03s", "PdHYC0gqIPA", "XJIr419bY9E", "MpaGgpw9Qys"],
+        "native_ae2026_replacement": "Enforce Studio Law #10 verified Windows AE 2026 fonts: Poppins (Display Bold/SemiBold/Medium) + Segoe UI Variable (UI Bold/Semibold/Regular); construct parametric UI containers natively with ADBE Vector Shape - Rect (Size, Position, Roundness) so shape morphing & property links remain 100% procedural and resolution-independent."
+      },
+      {
+        "plugin": "Tutorial 8-bit / 30fps defaults & pure #000000 / #FFFFFF fills",
+        "seen_in": ["n0g4HXxx03s", "PdHYC0gqIPA", "XJIr419bY9E", "MpaGgpw9Qys", "hr5DR3LClrM"],
+        "native_ae2026_replacement": "Always run AE Studio comps at 16-bit & 60fps (doubling 30fps frame counts: f_60 = 2 * f_30), clamp drop-shadow fills to Rich Obsidian #08090E, foreground typography to Off-White #F4F6FA, and light-mode studio plates to #ECEEF1 (Law #1 & Law #8)."
+      }
+    ],
+    "critical_es3_gotchas": [
+      "CC Glass Refraction Setup: Set CC Glass Light Type to 'AE Lights' and create ONE 3D White Ambient Light (Intensity = 200%) at comp bottom. Set Material Options -> Accepts Lights = 0 (OFF) on EVERY non-glass 3D layer so ONLY the hidden Main Shape bump-map controller receives the 200% ambient light!",
+      "CC Light Sweep Cutout Rim Glow: Set Sweep Intensity = 0.0, Edge Intensity = 60.0, Edge Thickness = 3.0, Width = 100.0, Shape = Smooth (3), Light Reception = Cutout (3) on a property-linked duplicate of Main Shape so ONLY the specular outer rim shimmers without washing out glass clarity.",
+      "Inverted Alpha Track Matte Drop Shadow: Never use basic ADBE Drop Shadow alone on clear Liquid Glass — it bleeds darkly through translucent glass. Duplicate Main Shape underneath, apply ADBE Fill (#08090E) + ADBE Box Blur2 (Radius 40) + ADBE Geometry2 (+Y offset, Opacity 35%), and set Track Matte = Alpha INVERTED to Main Shape!",
+      "UI Name vs MatchName Trap: AE UI displays 'CC Vignette', but the verified AE 2026 internal matchName is 'CS Vignette' (CS Vignette-0001 Amount, -0002 Angle of View, -0005 Pin Highlights).",
+      "ADBE Roughen Edges Rounded-Corner Hack: Setting Edge Sharpness = 10.0, Fractal Influence = 0.0, Border = 25.0 creates non-destructive rounded corners on video/footage layers without masks — 100% CUDA-safe (distinct from banned ADBE Fractal Noise!). Always zoom full-bleed target scale to 102% (not 100%) to push rounded corners cleanly off-screen.",
+      "Shape Morph Rule: NEVER convert parametric rectangles to raw Bezier paths if morphing between cards, squares, circles, and pills — keep ADBE Vector Shape - Rect so Size, Position, and Roundness stay directly animatable and expression-linkable.",
+      "ADBE Angle Control Counter: Linking Source Text to ADBE Angle Control bypasses ADBE Slider Control's 1,000,000 UI clamp (1 revolution = 360 numeric units).",
+      "Bricks Upgraded Inertial Bounce Expression: Multiplies standard damped sine decay by easeFactor = easeOut(t, 0, time_max, 1, 0) with amp = 0.04, freq = 1.8, decay = 3, time_max = 3 — prevents end-of-window snap artifacts when t reaches time_max."
+    ]
+  },
+  "signature_graph_editor_curves_60fps": {
+    "bricks_matched_momentum_exit_J": {
+      "description": "Pure exponential ramp-up J-curve used on outgoing scene whips (Null 9 Spin+Zoom Out in PdHYC0gqIPA; Camera UI Text Null rapid slide-out & Call Out Scale in n0g4HXxx03s). Velocity starts motionless and spikes to 22,000–33,000 px/sec right at the cut frame (trim layers 1 frame before end).",
+      "key1_out": { "speed": 0, "influence_pct": 95 },
+      "key2_in": { "speed": 0, "influence_pct": 5 },
+      "typical_duration_frames_60fps": { "spin_exit": [24, 34], "whip_slide_exit": [24, 30] },
+      "ae_sdk_call": "AEStudio.applyStudioEase(prop, 5, 95)"
+    },
+    "bricks_matched_momentum_entry_L": {
+      "description": "Mirror exponential deceleration L-curve paired immediately after a hard cut (Null 11 Spin+Zoom In in PdHYC0gqIPA; Call Slider Null & iPhone Entry Scale 140->100% in n0g4HXxx03s; Spatial-Distance UI cascade in hr5DR3LClrM). Arrives at peak velocity out of cut and glides effortlessly to zero.",
+      "key1_out": { "speed": 0, "influence_pct": 5 },
+      "key2_in": { "speed": 0, "influence_pct": 95 },
+      "typical_duration_frames_60fps": { "spin_entry": [34, 48], "ui_slide_settle": [40, 50] },
+      "ae_sdk_call": "AEStudio.applyStudioEase(prop, 95, 5)"
+    },
+    "bricks_apple_ui_fast_settle": {
+      "description": "UI-verified Graph Editor tooltip from MpaGgpw9Qys Style 2 (Key 1 Out 33.33%, Key 2 In 74.19%) and hr5DR3LClrM UI cascade (Key 2 In 100%). Fast tactile launch with long silky deceleration.",
+      "key1_out": { "speed": 0, "influence_pct": 33 },
+      "key2_in": { "speed": 0, "influence_pct": 75 },
+      "variants": {
+        "style2_text_verified": { "out_inf": 33.33, "in_inf": 74.19 },
+        "style4_opacity_burst_verified": { "out_inf": 18.44, "in_inf": 92.0 },
+        "spatial_stagger_cascade_verified": { "out_inf": 33.33, "in_inf": 100.0 }
+      },
+      "typical_duration_frames_60fps": { "text_reveal": [30, 60], "ui_cascade": [40, 50] },
+      "ae_sdk_call": "AEStudio.applyStudioEase(prop, 75, 33)"
+    },
+    "bricks_smooth_camera_bell": {
+      "description": "UI-verified smooth symmetrical/slightly-right-weighted Speed Graph used on cascaded overlapping 3D camera Null zooms/pans (PdHYC0gqIPA Null 2 & Null 3; hr5DR3LClrM Video Scale 51->102% tooltip verified at 46.22%). Always overlapped BEFORE the previous Null completes so net velocity never hits zero!",
+      "key1_out": { "speed": 0, "influence_pct": 55 },
+      "key2_in": { "speed": 0, "influence_pct": 65 },
+      "variants": {
+        "documentary_youtube_zoom_verified": { "out_inf": 46.22, "in_inf": 48.0, "duration_frames_60fps": 140 },
+        "cascaded_3d_null_zoom_pan": { "out_inf": 60.0, "in_inf": 65.0, "duration_frames_60fps": [46, 70] }
+      },
+      "ae_sdk_call": "AEStudio.applyStudioEase(prop, 65, 55)"
+    },
+    "bricks_apple_dynamic_bounce_expression": {
+      "description": "Verbatim full-screen expression from XJIr419bY9E (09:40, top YouTube retention peak value=1.0). Applies Apple Dynamic Island / Sutoxoriginals spring overshoot with smooth easeOut(t, 0, time_max, 1, 0) termination.",
+      "params": { "amp": 0.04, "freq": 1.8, "decay": 3.0, "time_max": 3.0 },
+      "code": "amp = .04;\nfreq = 1.8;\ndecay = 3;\nn = 0;\ntime_max = 3;\nif (numKeys > 0) {\n  n = nearestKey(time).index;\n  if (key(n).time > time) { n--; }\n}\nif (n == 0) { t = 0; } else { t = time - key(n).time; }\nif (n > 0 && t < time_max) {\n  v = velocityAtTime(key(n).time - thisComp.frameDuration / 10);\n  easeFactor = easeOut(t, 0, time_max, 1, 0);\n  value + v * amp * Math.sin(freq * t * 2 * Math.PI) / Math.exp(decay * t) * easeFactor;\n} else { value; }"
+    }
+  },
+  "core_bricks_dna_pillars": [
+    "True Native Optical Liquid Glass Stack (n0g4HXxx03s): Master 3D Shape Controller (Accepts Lights=ON, hidden) drives Alpha Track-Matted Adjustment Layer with CC Glass (Bump Map=Main Shape Lightness, Softness 20-35, Height 40-60, Displacement 100-180, Light Type=AE Lights fed by single 200% White Ambient Light) + optional Gaussian Blur 25-28 + Brightness/Contrast polarity (-20 smoked / +30 bright pill) + Overlay 50% 2px White Stroke + CC Light Sweep Cutout Edge Glow (Sweep 0, Edge 60, Thick 3) + Alpha-INVERTED Box-Blurred Drop Shadow underneath — ALL synced live via Property Link expressions!",
+    "Cascaded Overlapping 3D Null Camera Architecture (PdHYC0gqIPA): Dedicate one 3D Null per discrete camera move (Sweep -> Z-Zoom -> X-Pan -> Z-Pullout -> Spin Exit -> Spin Entry) and ALWAYS start Move N+1 keyframes BEFORE Move N settles so velocity curves cross-blend with zero dead pauses and zero Two-Node Camera POI gimbal fights.",
+    "Matched-Momentum J-to-L Hard Cut Transitions (PdHYC0gqIPA, n0g4HXxx03s): Pair an outgoing pure-acceleration J-curve (95% out / 5% in, peaking at 22k-33k px/sec into a cut) with an incoming pure-deceleration L-curve (5% out / 95% in) moving in the exact same rotation/zoom/slide direction for seamless invisible cuts.",
+    "Parametric Single-Shape-Layer Apple Morphing + Eased Bounce (XJIr419bY9E): Keep containers as native AE parametric Rectangles (never convert to Bezier path) to morph seamlessly across Card -> Square -> Circle -> Hold -> Pill via Rectangle Path Size + Position + Roundness + Fill Color, energized by Bricks's easeOut-damped inertial bounce (amp 0.04, freq 1.8, decay 3, time_max 3) and 1-3f@30fps (3-5f@60fps) micro-staggers.",
+    "Dual-Animator Split Typography (MpaGgpw9Qys Style 4): Separate Opacity reveal (Animator 1, Ramp Up, 0.67s, explosive 18.44% out / 92% in) from Optical/Geometric settle (Animator 2: Scale 60%, Rotation +15 deg, Blur 15px, Ramp Up, 1.00s) so words are crisp & readable BEFORE finishing their silky un-blur/scale landing.",
+    "Iman Gadzhi High-Retention Modular UI & Lens Finishing (hr5DR3LClrM): Deconstruct UI from a single swappable precomp (7 masked layers parented to Video with ADBE Roughen Edges Border 25 / Sharpness 10 / Fractal 0 rounded corners), stagger entry via progressive off-screen Y distances on one shared 100%-in-influence curve, overshoot zoom to 102% to hide corners, and wrap with Subtract-Feathered Peripheral Box Blur (Radius 5, Feather 400px) + Optics Compensation (FOV 10, Reverse=ON) + CS Vignette (Amount 70)."
+  ],
+  "videos": [
+    {
+      "video_id": "n0g4HXxx03s",
+      "url": "https://www.youtube.com/watch?v=n0g4HXxx03s",
+      "title": "How to Animate Like Apple in After Effects (Liquid Glass UI Animation)",
+      "duration_sec": 2972,
+      "views": 811046,
+      "upload_date": "20250628",
+      "primary_depts": [
+        "04-liquid-glass-ui-cards",
+        "08-color-grade-finishing-vfx"
+      ],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\04-liquid-glass-ui-cards\\references\\bricks_n0g4HXxx03s_t00m10s.png",
+          "timestamp_sec": 10.0,
+          "shows": "iOS 26 Liquid Glass tab bar with ultra-crisp refracting magnifying glass lens bubble sliding over 'Create' icon — clear CC Glass edge refraction, 2px specular rim, and soft contact shadow"
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\08-color-grade-finishing-vfx\\references\\bricks_n0g4HXxx03s_t00m15s.png",
+          "timestamp_sec": 15.9,
+          "shows": "Dark-mode Apple Liquid Glass widgets ('San Francisco 53°', audio player card 'To watch till The', 'Edit' pill) floating over dark obsidian dunes with subtle 1-2px Overlay specular rim and clean frosted depth"
+        }
+      ],
+      "comp_settings": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "renderer": "Classic 3D",
+        "studio_target_fps": 60,
+        "studio_target_bpc": 16
+      },
+      "layer_hierarchies": {
+        "canonical_liquid_glass_stack_top_to_bottom": [
+          "1. Edge Glow (Shape duplicate of Main Shape, 3D=ON, Mode=Normal, No Matte, Parent=Main Shape, Property-linked to Main Shape): CC Light Sweep (Center=shape center, Direction=0x-30° -> 1x0°, Shape=Smooth, Width=100.0, Sweep Intensity=0.0, Edge Intensity=60.0, Edge Thickness=3.0, Color=#FFFFFF, Light Reception=Cutout)",
+          "2. Stroke (Shape duplicate of Main Shape, 3D=ON, Mode=Overlay, Opacity=50%, No Matte, Parent=Main Shape, Property-linked to Main Shape): Fill=OFF, Stroke=2.0px White (#F4F6FA) placed outside sub-groups so it outlines all merged shapes",
+          "3. Glass (Adjustment Layer, 2D, Mode=Normal, Alpha Track Matte = Main Shape): CC Glass (Bump Map=Main Shape [Source], Property=Lightness, Softness=25 [20 buttons / 35 slider], Height=60 [40 buttons], Displacement=100 [180 high-refraction slider], Light Type=AE Lights) + ADBE Gaussian Blur 2 (Blurriness=25-28 frosted / 15 semi-clear / 0 crystal-clear) + optional ADBE Brightness & Contrast 2 (Brightness=-20 smoked dark / Brightness=+30 Contrast=-10 active bright pill)",
+          "4. Main Shape (Shape Layer, 3D=ON, Eye=OFF, Continuously Rasterize=ON, Material Options Accepts Lights=ON): Master Controller for Size, Position, Roundness, or Vector Path",
+          "5. Drop Shadow (Shape duplicate of Main Shape, 3D=ON, Mode=Normal, Alpha INVERTED Track Matte = Main Shape, Parent=Main Shape, Property-linked to Main Shape): ADBE Fill (#08090E Rich Obsidian) + ADBE Box Blur2 (Radius=40) + ADBE Geometry2 (Transform: slight +Y offset, Opacity=35%)",
+          "6. Non-Glass UI Content & Icons (3D=ON, Material Options Accepts Lights=OFF so 200% Ambient Light never washes out icons/text; 'slide to answer' text uses Blend Mode=Overlay!)",
+          "7. Background (2D or 3D pushed back to Z=+620.0px for automatic parallax; or Solid with ADBE 4ColorGradient: corners 1&4 Off-White, corners 2&3 Light Blue-Violet)",
+          "8. Ambient Light 1 (Single 3D Ambient Light at comp bottom: Color=#FFFFFF, Intensity=200%)"
+        ],
+        "scene1_camera_ui_expansion": [
+          "Slider Null (3D, centers active glass pill via 05f->01:00f S-curve) -> parents Selection Outlines + Text Null",
+          "Text Null (3D, rapid J-curve slide right 15f->01:00f into hard cut; text layers Alpha Track Matted to Text Mask [Group 1 only]; active word split via Cmd+Shift+D to swap fill white->yellow)",
+          "Shapes Outlines (Group 1 menu path expands both sides; Group 2 photo circle -400px X; Group 3 rotate circle +400px X — Stroke & Drop Shadow stay synced via Property Links!)"
+        ],
+        "scene2_ios_call_slider": [
+          "Call Out Animation Null (3D, Scale J-curve zoom-out 01:15f->02:00f, trim layers 1f before end) -> parents Call Button + Call Slider Null",
+          "Call Slider Null (3D, extreme L-curve 01:00f->01:20f peaking 33,000 px/sec on cut -> smooth settle) -> parents Box Outlines (high-refraction Glass: Softness 35, Height 60, Disp 180, Blur 15), 'slide to answer' (Overlay), Background 2 (Z=+620px)"
+        ],
+        "scene3_iphone_music_player": [
+          "Entry Animation Null (3D, Scale 140%->100% L-curve over 25f@30fps = 50f@60fps matching Scene 2 zoom-out momentum) -> parents iPhone Null",
+          "iPhone Null -> parents Music Player Null + Buttons Null (Y slide-up L-curve staggered by 3f@30fps = 6f@60fps [4-5f Studio]) + iPhone Stroke + Track-Matted Wallpaper (Background 3)",
+          "Animated Scrubber Bar: Bottom track at Opacity 50%, Top duplicate revealed by animated Mask Path"
+        ]
+      },
+      "exact_effects_and_params": [
+        { "effect": "CC Glass", "matchName": "CC Glass", "params": { "standard_card": { "bump_map": "Main Shape (Source)", "property": "Lightness", "softness": 25.0, "height": 60.0, "displacement": 100.0, "light_type": "AE Lights" }, "high_refraction_slider": { "softness": 35.0, "height": 60.0, "displacement": 180.0 }, "small_circle_buttons": { "softness": 20.0, "height": 40.0, "displacement": 100.0 } } },
+        { "effect": "Gaussian Blur", "matchName": "ADBE Gaussian Blur 2", "params": { "standard_frost": 25.0, "heavy_frost": 28.0, "semi_clear_pill": 15.0, "crystal_clear": 0.0, "repeat_edge": 1 } },
+        { "effect": "Brightness & Contrast", "matchName": "ADBE Brightness & Contrast 2", "params": { "smoked_dark_glass": { "brightness": -20 }, "bright_active_pill": { "brightness": 30, "contrast": -10 } } },
+        { "effect": "CC Light Sweep (Cutout Rim)", "matchName": "CC Light Sweep", "params": { "shape": "3 (Smooth)", "width": 100.0, "sweep_intensity": 0.0, "edge_intensity": 60.0, "edge_thickness": 3.0, "light_color": "#FFFFFF", "light_reception": "3 (Cutout)", "direction_anim": "0x-30 deg -> 1x0 deg (360 deg orbit)" } },
+        { "effect": "Inverted Drop Shadow Stack", "matchName": "ADBE Fill + ADBE Box Blur2 + ADBE Geometry2", "params": { "fill": "#08090E (tutorial #000000)", "box_blur_radius": 40.0, "transform_opacity": 35.0, "transform_offset_y": "+12 to +20 px", "track_matte": "Alpha Inverted -> Main Shape" } },
+        { "effect": "4-Color Gradient (GPU-Safe BG)", "matchName": "ADBE 4ColorGradient", "params": { "color1_and_4": "#F4F6FA", "color2_and_3": "Light Blue-Violet / Curated Studio Accent" } }
+      ],
+      "expressions": [
+        { "target": "Stroke / Drop Shadow / Edge Glow -> Rect Path Size, Position, Roundness (or Path)", "code": "thisComp.layer(\"Main Shape\").content(\"Rectangle 1\").content(\"Rectangle Path 1\").size // (and .position, .roundness, or .path)" }
+      ],
+      "colors_typography_layout": {
+        "palette_hex": ["#F4F6FA", "#08090E", "#141824", "#38BDF8", "#F59E0B"],
+        "stroke_width_px": 2.0,
+        "stroke_blend": "Overlay @ 50% opacity",
+        "bg_parallax_z_px": 620.0,
+        "fonts_tutorial": ["SF Pro"],
+        "fonts_studio_mapped": ["Poppins-Bold", "SegoeUIVariable-SemiboldText"]
+      },
+      "pacing_and_quantitative": {
+        "rea_summary": "23.3 cpm, 1.53s avg shot, 152.0 BPM, 12 SFX (3 cut hits), 8 shots in 18s demo showcase",
+        "mood_camera": "Continuous 3D pushes (+44% push, +19.9 deg turn, +15 deg tilt), followed by smooth decel holds (-9.1% pull, -28.5 deg tilt)",
+        "stagger_frames": "3f@30fps (6f@60fps; clamp to 4-5f in Studio per Law #4)",
+        "sfx_cues": "Liquid bubble pop on refraction slide, soft glass tap on option switch, silky whoosh synced to J->L velocity spike"
+      }
+    },
+    {
+      "video_id": "PdHYC0gqIPA",
+      "url": "https://www.youtube.com/watch?v=PdHYC0gqIPA",
+      "title": "Smooth Camera Movement in After Effects (Tutorial)",
+      "duration_sec": 1382,
+      "views": 1131405,
+      "upload_date": "20250315",
+      "primary_depts": [
+        "02-camera-rig-transitions",
+        "05-3d-spatial-compositing"
+      ],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\02-camera-rig-transitions\\references\\bricks_PdHYC0gqIPA_t00m04s.png",
+          "timestamp_sec": 4.2,
+          "shows": "Multi-plane 3D floating macOS Video Player showcase ('just like this') during Z zoom-out — secondary player cards positioned closer in -Z sweep in from edges with dramatic 3D parallax"
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\05-3d-spatial-compositing\\references\\bricks_PdHYC0gqIPA_t00m02s.png",
+          "timestamp_sec": 2.4,
+          "shows": "macOS Spotlight Search ('silky smooth animations') floating crisp in foreground Z-plane above shallow-DOF blurred Notes app window with staggered Safari suggestion rows"
+        }
+      ],
+      "comp_settings": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "renderer": "Classic 3D",
+        "studio_target_fps": 60,
+        "studio_target_bpc": 16
+      },
+      "layer_hierarchies": {
+        "cascaded_overlapping_3d_null_rig": [
+          "1. Notes Null (3D, Y sweep in from below, fastOut) -> parents Notes UI layers + Text (Style 2, Pos Y=40) + staggered sidebar notes (X slide + Opacity fade)",
+          "2. Null 2 (3D, parents Notes Null + Background): Z zoom into word 1 (starts BEFORE Notes Null finishes! Symmetrical bell ~60/65% inf)",
+          "3. Null 3 (3D, parents Null 2): X pan right tracking text reveal to last word (starts BEFORE Null 2 finishes!)",
+          "4. Spotlight Null (3D, placed IN FRONT in -Z space): Scale-in UI, Text Style 1, Highlighted Item scale, Divider fade, Safari links Y-slide + Opacity staggered 2-3f@30fps (4-6f@60fps)",
+          "5. Null 5 (3D, parents Spotlight Null + Null 3): Z zoom into Spotlight search first word",
+          "6. Null 6 (3D, parents Null 5): X pan right across Spotlight query",
+          "7. Null 7 (3D, parents Null 6): Y slide-down transition pulling entire desktop out of frame, physically uncovering Video Players scene positioned behind in +Z space!",
+          "8. Video Players Null (3D, starts zoomed on 'just like this' [Text Style 4 + matched Y slide-down]; pulls back in +Z to reveal Video Player 1/2/3 pushed closer in -Z for automatic 3D edge parallax; Background 2 placed deep in +Z and scaled up, parented to Video Players Null)",
+          "9. Null 9 (3D, parents Video Players Null): Matched-Momentum Spin+Zoom EXIT (Position Z -> -1795, Orientation Z -> +26 deg, pure J-curve 95% out / 5% in, layers split & deleted at peak frame)",
+          "10. HARD CUT -> Null 11 (3D, parents XUI Null): Matched-Momentum Spin+Zoom ENTRY (continues exact same Z-zoom-in & Orientation Z spin direction, mirror L-curve 5% out / 95% in)",
+          "11. Null 12 (3D, parents Null 11): Z zoom-out breathing space",
+          "12. Null 13 (3D, parents Null 12): X pan across X tweet text (Text Style 2, Pos Y=40)"
+        ]
+      },
+      "exact_effects_and_params": [
+        { "effect": "Native 3D Null Cascade + Motion Blur", "matchName": "Layer.threeDLayer + Layer.motionBlur + Transform Position/Orientation", "params": { "null9_spin_exit_z": -1795.0, "null9_spin_exit_rot_z_deg": 26.0, "video_player_parallax_z_offset": "Secondary cards -250 to -600px closer than hero; Background +400 to +800px deeper", "overlap_rule": "Start Null N+1 first keyframe 30-50% before Null N final keyframe" } },
+        { "effect": "Text Animator Presets Reused", "matchName": "ADBE Text Animators", "params": { "notes_and_x_text": "Text Style 2 with Position Y lowered from 140 to 40", "spotlight_text": "Text Style 1", "video_player_title": "Text Style 4 (compressed keyframe duration)" } }
+      ],
+      "expressions": [],
+      "colors_typography_layout": {
+        "palette_hex": ["#08090E", "#12151F", "#1D2671", "#F4F6FA", "#3B82F6"],
+        "proportional_grid_alignment": "Use AE Proportional Grid to align first word center on zoom-in and final word center on tracking pan",
+        "fonts_tutorial": ["SF Pro", "Inter"],
+        "fonts_studio_mapped": ["Poppins-Bold", "SegoeUIVariable-RegularText"]
+      },
+      "pacing_and_quantitative": {
+        "rea_summary": "26.7 cpm, 2.0s avg shot, 143.6 BPM, 9 SFX (3 cut hits), 82% 3D render + 18% code render",
+        "mood_camera": "Continuous overlapping velocity: push +46.2% (6.1%/s), roll +27.5 to +45.4 deg, turn +26.5 deg, 3D perspective fit 22% on multi-plane showcase, surge ratios 1.78x-7.54x, highlight bloom 0.37-0.64",
+        "stagger_frames": "2-3f@30fps (4-6f@60fps) on Safari suggestions & sidebar notes",
+        "sfx_cues": "Airy whoosh on Null 7 slide-down & Null 9->11 spin cut, soft typing clicks on Spotlight/Notes reveal"
+      }
+    },
+    {
+      "video_id": "XJIr419bY9E",
+      "url": "https://www.youtube.com/watch?v=XJIr419bY9E",
+      "title": "How To Shape Morph Like Apple in After Effects",
+      "duration_sec": 2254,
+      "views": 277585,
+      "upload_date": "20250406",
+      "primary_depts": [
+        "04-liquid-glass-ui-cards",
+        "06-data-charts-infographics"
+      ],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\04-liquid-glass-ui-cards\\references\\bricks_XJIr419bY9E_t00m13s.png",
+          "timestamp_sec": 13.1,
+          "shows": "Dark-mode Apple Dynamic-Island style morphed pill ('is a mix of') paired with circular bounced icon badges ('Bouncy Expressions', 'Shape Morphing') over soft dark obsidian gradient"
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\06-data-charts-infographics\\references\\bricks_XJIr419bY9E_t00m16s.png",
+          "timestamp_sec": 16.0,
+          "shows": "Apple iMessage blue shape-morphed audio waveform pill ('To transition' + multi-bar amplitude waveform + 00:03 timestamp + crisp pause button)"
+        }
+      ],
+      "comp_settings": {
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0,
+        "renderer": "Classic 3D",
+        "note": "Vertical 9:16 tutorial; parametric morph engine is 100% aspect-ratio agnostic for 1920x1080 16:9 60fps Studio",
+        "studio_target_fps": 60,
+        "studio_target_bpc": 16
+      },
+      "layer_hierarchies": {
+        "parametric_morph_and_bounce_stack": [
+          "1. Single Master Parametric Shape Layer ('Shape Layer'): Native ADBE Vector Shape - Rect (NEVER convert to Bezier path!). Animates Rectangle Path Size, Position, Roundness, and Fill Color across 4 states: Video Holder Rounded Rect -> Instagram Square (Roundness=0, W=H) -> Perfect Circle (W=H=pillHeight, Roundness=H/2) -> Hold (4-6f) -> Expanded Horizontal Pill (W=pillWidth) with Color Swap keyframed BEFORE track-matted video fades out!",
+          "2. Dual-Video Precision Switcher Hierarchy: Video Holder Null (comp-center anchor for zoom-out reveal) -> Video Switcher Null (animates X by exact -1000px to swap Video Holder 1 [X=0] with Shape Layer [placed at X=+1000px]!) -> Demo Videos Alpha Track Matted & parented to their holders",
+          "3. Per-Component UI Nulls (Back Icon Null, Text Null, Close Icon Null, Thumbnails Null, Share/Bottom/Delete Icon Nulls): Anchored at comp center, Scale 140%->100% with Bricks easeOut Inertial Bounce Expression, sequenced by 1f@30fps (3f@60fps Studio)",
+          "4. Instagram UI Reveal Stack (placed UNDERNEATH Shape Layer so elements emerge from behind morphed post!): Profile Picture Null, Username, 3 Dots (top row) + Like Null, Comment Null, Message Null, Bookmark (bottom row) — Position Y pop-out with Inertial Bounce, 1f@30fps sequential stagger",
+          "5. Angle-Control Animated Metric Counters: Like/Comment/Message text layers with ADBE Angle Control linked to Source Text + comma-formatting expression (e.g. 2x + 352 deg = '1,072')",
+          "6. Expanded Pill Badge Micro-Animations: Circle Icon scales 0->100% (Bounce Expression) midway through Circle->Pill morph and slides left in sync with morph; Clock Minute Hand (2x = 720 deg) + Hour Hand (+60 deg) anchored precisely on Proportional Grid crosshair; Label Text slides left-to-right Alpha Track-Matted to Feathered Rectangle Mask Solid ('Text Mask')"
+        ]
+      },
+      "exact_effects_and_params": [
+        { "effect": "Parametric Rectangle Morph", "matchName": "ADBE Vector Shape - Rect", "params": { "properties_keyframed": ["ADBE Vector Rect Size", "ADBE Vector Rect Position", "ADBE Vector Rect Roundness", "ADBE Vector Fill Color"], "circle_formula": "Size = [H, H], Roundness = H / 2", "pill_formula": "Size = [W_pill, H], Roundness = H / 2", "bounce_on": "ADBE Vector Rect Size" } },
+        { "effect": "Angle Control Counter", "matchName": "ADBE Angle Control", "params": { "param": "ADBE Angle Control-0001", "advantage": "No 1,000,000 Slider Control cap; 1x = 360 numeric count", "example_verified": "2x + 352.0 deg -> renders '1,072'" } },
+        { "effect": "Feathered Solid Track Matte", "matchName": "ADBE Mask Atom", "params": { "mask_mode": "Add", "mask_feather": "Soft horizontal feather inside pill bounds so text dissolves smoothly out from behind icon" } }
+      ],
+      "expressions": [
+        { "target": "UI Null Scale / Position / Rect Path Size (Verbatim from 09:40 screen)", "code": "amp = .04;\nfreq = 1.8;\ndecay = 3;\nn = 0;\ntime_max = 3;\nif (numKeys > 0) {\n  n = nearestKey(time).index;\n  if (key(n).time > time) { n--; }\n}\nif (n == 0) { t = 0; } else { t = time - key(n).time; }\nif (n > 0 && t < time_max) {\n  v = velocityAtTime(key(n).time - thisComp.frameDuration / 10);\n  easeFactor = easeOut(t, 0, time_max, 1, 0);\n  value + v * amp * Math.sin(freq * t * 2 * Math.PI) / Math.exp(decay * t) * easeFactor;\n} else { value; }" },
+        { "target": "Metric Counter Source Text (Angle Control + Thousands Comma)", "code": "n = effect(\"Angle Control\")(\"Angle\");\nMath.round(n).toString().replace(/\\B(?=(\\d{3})+(?!\\d))/g, \",\");" }
+      ],
+      "colors_typography_layout": {
+        "palette_hex": ["#FFFFFF", "#12151F", "#2589FF", "#F4C430", "#FF2D55"],
+        "typography_verified": { "pill_label": "SF Pro Medium 100px, Leading 150px, Tracking +20", "ig_counters": "SF Pro Semibold 27.6px, Tracking +12" },
+        "fonts_studio_mapped": ["Poppins-Medium", "SegoeUIVariable-SemiboldText"]
+      },
+      "pacing_and_quantitative": {
+        "rea_summary": "16.7 cpm, 3.0s avg shot, 136.0 BPM, 12 SFX (4 cut hits), 77% code render + 23% 3D render",
+        "mood_camera": "High-contrast morph surges (3.67x-12.99x median), clean holds between morph beats, bright highlight bloom 0.39-0.60, 8%-10% 3D perspective depth",
+        "stagger_frames": "1f@30fps (2-3f@60fps; Studio Law #4 minimum 3f@60fps)",
+        "sfx_cues": "Elastic pop/boing on inertial bounce landings, quick swipe whoosh on -1000px video swap, subtle mechanical tick on counters"
+      }
+    },
+    {
+      "video_id": "MpaGgpw9Qys",
+      "url": "https://www.youtube.com/watch?v=MpaGgpw9Qys",
+      "title": "How to Animate Text in After Effects (Free Presets)",
+      "duration_sec": 422,
+      "views": 588944,
+      "upload_date": "20250221",
+      "primary_depts": [
+        "03-typography-kinetic-text"
+      ],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\03-typography-kinetic-text\\references\\bricks_MpaGgpw9Qys_t00m04s.png",
+          "timestamp_sec": 4.2,
+          "shows": "Dark architectural grid editorial title lockup ('an [Ae] After Effects Pro') pairing bold geometric sans with condensed high-contrast serif and glowing lavender-blue curved underline"
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\03-typography-kinetic-text\\references\\bricks_MpaGgpw9Qys_t00m09s.png",
+          "timestamp_sec": 9.4,
+          "shows": "2x2 Dark Obsidian Bento card comparison of all 4 Bricks native AE Text Animator presets ('This is Style 1..4') with glowing 1px lavender border and 'Bonus' pill highlighting Style 4"
+        }
+      ],
+      "comp_settings": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "renderer": "Classic 3D",
+        "studio_target_fps": 60,
+        "studio_target_bpc": 16
+      },
+      "layer_hierarchies": {
+        "style_1_word_rise_fade": [
+          "Single Text Layer (Motion Blur=ON) -> ADBE Text Animator 1: Position=[0, 80, 0], Opacity=0%",
+          "Range Selector 1: Advanced -> Units=Percentage(1), Based On=Words(3), Shape=Square(1), Ease High=20%, Ease Low=100%",
+          "Keyframes: Offset 0% (t=0) -> 100% (t=15f@30fps = 0.50s = 30f@60fps; apply subtle Studio Bezier ease so Law #5 has zero linear keys)"
+        ],
+        "style_2_char_pop_rise": [
+          "Single Text Layer (Motion Blur=ON) -> ADBE Text Animator 1: Position=[0, 140, 0] (use [0, 40, 0] for subtle inline UI text), Scale=[20, 20], Opacity=0%",
+          "Range Selector 1: Advanced -> Units=Percentage(1), Based On=Characters Excluding Spaces(2), Shape=Square(1), Ease High=0%, Ease Low=100%",
+          "Keyframes: Start 0% (t=0) -> 100% (t=1.00s = 60f@60fps), Verified Graph Editor Tooltip: Key 1 Out Inf=33.33%, Key 2 In Inf=74.19%"
+        ],
+        "style_3_tight_tracking_swirl_unpack": [
+          "Single Text Layer (Motion Blur=ON) -> ADBE Text Animator 1: Scale=[40, 40], Rotation=+30 deg, Opacity=0%, Tracking Type=Before & After(1), Tracking Amount=-45 (bunches glyphs completely on top of each other)",
+          "Range Selector 1: Advanced -> Units=Percentage(1), Based On=Characters Excluding Spaces(2)",
+          "Keyframes: Start 0% (t=0) -> 100% (t=20f@30fps = 0.67s = 40f@60fps), Graph Editor: Easy Ease + Key 2 In Inf=~75%"
+        ],
+        "style_4_bonus_dual_animator_split": [
+          "Single Text Layer (Motion Blur=ON) -> TWO DECOUPLED ANIMATORS so text finishes fading in BEFORE un-blurring/rotating/scaling finishes!",
+          "Animator 1 (Fast Legibility Fade): Opacity=0% ONLY; Range Selector 1 -> Based On=Characters Excluding Spaces(2), Shape=Ramp Up(2), Ease High=0%, Ease Low=0%; Keyframes (0 -> 20f@30fps = 0.67s = 40f@60fps): Start 0%->100% AND Offset -100%->0%; Verified Graph Editor Tooltip: Key 1 Out Inf=18.44% (600%/sec explosive launch!), Key 2 In Inf=~92%",
+          "Animator 2 (Extended Optical Settle): Scale=[60, 60], Rotation=+15 deg, Blur=[15, 15]; Range Selector 1 -> Based On=Characters Excluding Spaces(2), Shape=Ramp Up(2); Keyframes (0 -> 1.00s = 60f@60fps, extending 0.33s past Animator 1): Start 0%->100% AND Offset -100%->+100%"
+        ]
+      },
+      "exact_effects_and_params": [
+        { "effect": "AE Native Text Animators", "matchName": "ADBE Text Animators", "params": { "style1": { "posY": 80, "op": 0, "basedOn": 3, "easeHigh": 20, "easeLow": 100, "offset_sec": 0.50 }, "style2": { "posY": 140, "posY_ui_compact": 40, "scale": 20, "op": 0, "basedOn": 2, "easeLow": 100, "start_sec": 1.00, "in_inf": 74.19 }, "style3": { "tracking": -45, "scale": 40, "rot": 30, "op": 0, "basedOn": 2, "start_sec": 0.67, "in_inf": 75.0 }, "style4_anim1": { "op": 0, "shape": 2, "basedOn": 2, "dur_sec": 0.67, "start": [0, 100], "offset": [-100, 0], "out_inf": 18.44, "in_inf": 92.0 }, "style4_anim2": { "scale": 60, "rot": 15, "blur": 15, "shape": 2, "basedOn": 2, "dur_sec": 1.00, "start": [0, 100], "offset": [-100, 100] } } }
+      ],
+      "expressions": [],
+      "colors_typography_layout": {
+        "palette_hex": ["#08090E", "#12151F", "#F4F6FA", "#8B5CF6", "#A6B0C3"],
+        "typography_verified": "Inter Bold 100px, Leading 158px, Tracking +7 (Properties panel verified); Studio maps to Poppins-Bold / Segoe UI Variable",
+        "bento_showcase": "2x2 Obsidian gradient cards with 1px subtle border; active Bonus card has #8B5CF6 lavender stroke + soft outer glow"
+      },
+      "pacing_and_quantitative": {
+        "mood_dossier": "Motion comes in crisp event surges (peaks 8.56x median), controlled glow bloom 0.20, clean dark studio luma 25.35, subtle grain 0.76",
+        "reveal_durations_sec": { "style1": 0.50, "style2": 1.00, "style3": 0.67, "style4_fade": 0.67, "style4_settle": 1.00 },
+        "sfx_cues": "Whisper-soft brush/whoosh on Style 4 settle, gentle tactile tick on Style 2/3 char unpack"
+      }
+    },
+    {
+      "video_id": "hr5DR3LClrM",
+      "url": "https://www.youtube.com/watch?v=hr5DR3LClrM",
+      "title": "Edit Like Iman Gadzhi in After Effects 2025 (YouTube UI Animation)",
+      "duration_sec": 853,
+      "views": 32992,
+      "upload_date": "20250207",
+      "primary_depts": [
+        "01-director-pacing-story",
+        "04-liquid-glass-ui-cards",
+        "06-data-charts-infographics",
+        "09-audio-sync-sfx-design"
+      ],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\06-data-charts-infographics\\references\\bricks_hr5DR3LClrM_t00m04s.png",
+          "timestamp_sec": 4.2,
+          "shows": "Iman Gadzhi 3D tilted high-contrast social metric cards ('5,460,000 Subscribers' dark obsidian card with subtle crimson corner glow vs '2,000,000 Followers' crisp light card) floating on subtle dark architectural grid"
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\01-director-pacing-story\\references\\bricks_hr5DR3LClrM_t00m11s.png",
+          "timestamp_sec": 11.3,
+          "shows": "Clean Iman Gadzhi YouTube UI showcase on bright studio canvas with ADBE Roughen Edges rounded video corners (Border 25), Subtract-Feathered peripheral blur, Optics Compensation barrel corner wrap (FOV 10), and CS Vignette (Amount 70)"
+        }
+      ],
+      "comp_settings": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "renderer": "Classic 3D",
+        "studio_target_fps": 60,
+        "studio_target_bpc": 16
+      },
+      "layer_hierarchies": {
+        "iman_gadzhi_modular_ui_stack_top_to_bottom": [
+          "1. FX (Top Adjustment Layer): ADBE Optics Compensation (FOV=10.0, Reverse Lens Distortion=ON [1], Horizontal) + CS Vignette [UI: CC Vignette] (Amount=70.0, Angle of View=45.0, Pin Highlights=0.0 [use 100 on dark-mode Studio comps])",
+          "2. Blur (Adjustment Layer #2): ADBE Box Blur2 (Blur Radius=5.0, Iterations=3, H&V, Repeat Edge Pixels=ON) + Centered Ellipse Mask 1 (Mode=Subtract, scaled inward, Mask Feather=[400.0, 400.0] px)",
+          "3. [Video] (Precomp, Master Parent of all 7 UI slices!): ADBE Roughen Edges (Edge Type=Roughen, Border=25.0, Edge Sharpness=10.0, Fractal Influence=0.0 -> non-destructive rounded corners!); Animates Scale 51%->102% + Position centering over 20f->03:00f@30fps (2.33s = 140f@60fps, verified Influence=46.22% S-curve; 102% pushes rounded corners completely off-screen!)",
+          "4-10. 7 Masked Instances of single [Screenshot] Precomp (Mic, Search Bar, YouTube, Menu, Title, Channel Info, Description — ALL parented to [Video]!): Animated 00:00f->00:20f@30fps (0.67s = 40f@60fps) with Spatial-Distance Stagger (progressive off-screen Y start distances: top 168/250/313/384px, bottom 1428/1530/1679px) + verified 100.00% incoming influence L-curve + Motion Blur ON",
+          "11. [Background] (Solid: #ECEEF1 Studio cool light-gray or #08090E dark-mode)"
+        ],
+        "essential_graphics_mogrt_architecture": [
+          "Primary Comp = UI Animation; expose [Screenshot] inner image layer + [Video] inner media layer to Essential Graphics Panel so swapping 1 screenshot automatically updates all 7 masked UI slices!"
+        ]
+      },
+      "exact_effects_and_params": [
+        { "effect": "Roughen Edges (Rounded Corners Hack)", "matchName": "ADBE Roughen Edges", "params": { "edge_type": "1 (Roughen)", "border": 25.0, "edge_sharpness": 10.0, "fractal_influence": 0.0, "scale": 100.0, "complexity": 2, "cuda_status": "100% SAFE (distinct from ADBE Fractal Noise)" } },
+        { "effect": "Fast Box Blur (Peripheral Lens Falloff)", "matchName": "ADBE Box Blur2", "params": { "blur_radius": 5.0, "iterations": 3, "blur_dimensions": "1 (H&V)", "repeat_edge_pixels": 1, "mask": "Ellipse Subtract, Mask Feather = [400.0, 400.0] px" } },
+        { "effect": "Optics Compensation (Subtle Cinema Barrel)", "matchName": "ADBE Optics Compensation", "params": { "fov": 10.0, "reverse_lens_distortion": 1, "fov_orientation": "1 (Horizontal)" } },
+        { "effect": "CC Vignette (Internal MatchName: CS Vignette)", "matchName": "CS Vignette", "params": { "amount": 70.0, "angle_of_view": 45.0, "pin_highlights": "0.0 light-mode / 100.0 dark-mode Studio" } }
+      ],
+      "expressions": [],
+      "colors_typography_layout": {
+        "palette_hex": ["#08090E", "#12151F", "#ECEEF1", "#F4F6FA", "#EF4444", "#F59E0B"],
+        "video_corner_radius_px": 25.0,
+        "full_bleed_overshoot_scale_pct": 102.0,
+        "fonts_tutorial": ["Inter", "YouTube Sans / Roboto", "Script display accent"],
+        "fonts_studio_mapped": ["Poppins-Bold", "SegoeUIVariable-RegularText"]
+      },
+      "pacing_and_quantitative": {
+        "rea_summary": "20.0 cpm, 2.57s avg shot, 114.8 BPM Fmajor, 5 SFX (2 cut hits), 75% code render + 25% 3D render",
+        "mood_camera": "Deliberate asymmetric pacing: 0.67s fast UI cascade (100% in-inf) -> 2.33s smooth zoom to 102% (+79.8% push, 46.22% inf S-curve) -> clean holds; surge peaks 4.41x-8.38x; bloom 0.28-0.47",
+        "sfx_cues": "Soft pop/click cascade on UI arrival, subtle rising swoosh across 2.33s full-bleed zoom, clean thud on 3D metric card reveal"
+      }
+    }
+  ],
+  "proposed_new_jsx_functions": {
+    "01-director-pacing-story": [
+      {
+        "namespace": "AEStudio.Director.buildModularUIPrecompShell",
+        "signature": "buildModularUIPrecompShell(comp, sourcePrecomp, maskRects, opts)",
+        "source_video": "hr5DR3LClrM",
+        "spec": "Instantiates N masked slices of a single swappable UI precomp (e.g., 7 YouTube/SaaS chrome components), parents all slices to a master hero video/card precomp with ADBE Roughen Edges (Border 25, Sharpness 10, Fractal Influence 0), animates spatial-distance staggered arrival over 0.67s (100% in-inf / 33% out-inf), and performs a smooth 102% overshoot full-bleed zoom (46% S-curve) so rounded corners clear frame edges."
+      }
+    ],
+    "02-camera-rig-transitions": [
+      {
+        "namespace": "AEStudio.Camera.addOverlappingNullMove",
+        "signature": "addOverlappingNullMove(comp, parentTargetNull, moveSpec)",
+        "source_video": "PdHYC0gqIPA",
+        "spec": "Implements Bricks's Cascaded Overlapping 3D Null Rig: spawns a new 3D Null at comp center, parents parentTargetNull to it, and keyframes Position/Orientation starting 30-50% BEFORE the previous Null's final keyframe using bricks_smooth_camera_bell (65/55) — guaranteeing continuous compound inertia with zero dead stops."
+      },
+      {
+        "namespace": "AEStudio.Camera.addMatchedMomentumSpinCut",
+        "signature": "addMatchedMomentumSpinCut(exitNull, entryNull, tCut, opts)",
+        "source_video": "PdHYC0gqIPA, n0g4HXxx03s",
+        "spec": "Pairs an outgoing J-curve acceleration (Position Z push + Orientation Z spin, 5% in / 95% out, layers trimmed 1f before tCut) on exitNull with an incoming mirror L-curve deceleration (95% in / 5% out, continuing exact same Z-zoom & spin sign) on entryNull right at tCut for an invisible high-velocity Apple/Bricks cut."
+      }
+    ],
+    "03-typography-kinetic-text": [
+      {
+        "namespace": "AEStudio.Typography.createDualAnimatorBlurReveal",
+        "signature": "createDualAnimatorBlurReveal(comp, opts)",
+        "source_video": "MpaGgpw9Qys (Style 4 Bonus)",
+        "spec": "Builds Bricks's flagship 2-Animator decoupled text reveal: Animator 1 animates Opacity 0% (Ramp Up, Chars Excl Spaces, Start 0->100% & Offset -100->0% over 0.67s, Out Inf 18.44% / In Inf 92%) while Animator 2 animates Scale 60% + Rotation +15 deg + Blur [15,15] (Ramp Up, Start 0->100% & Offset -100->+100% over 1.00s) so words become crisp & readable before finishing their optical settle."
+      },
+      {
+        "namespace": "AEStudio.Typography.createTrackingSwirlUnpack",
+        "signature": "createTrackingSwirlUnpack(comp, opts)",
+        "source_video": "MpaGgpw9Qys (Style 3)",
+        "spec": "Creates Bricks's compact swirl-unpack reveal using a single native Text Animator: Tracking Type=Before & After, Tracking Amount=-45, Scale=[40,40], Rotation=+30 deg, Opacity=0%, Based On=Chars Excl Spaces, Start 0->100% over 0.67s with Key 2 In Inf=75% and Motion Blur ON."
+      },
+      {
+        "namespace": "AEStudio.Typography.createCharPopRise",
+        "signature": "createCharPopRise(comp, opts)",
+        "source_video": "MpaGgpw9Qys (Style 2), PdHYC0gqIPA",
+        "spec": "Creates Bricks's versatile Apple UI text pop-rise: Position Y=140 (or compact UI mode Y=40), Scale=[20,20], Opacity=0%, Based On=Chars Excl Spaces, Ease Low=100%, Start 0->100% over 1.00s with verified Graph Editor ease (33.33% out / 74.19% in)."
+      }
+    ],
+    "04-liquid-glass-ui-cards": [
+      {
+        "namespace": "AEStudio.GlassUI.createRefractiveLiquidGlassRig",
+        "signature": "createRefractiveLiquidGlassRig(comp, opts)",
+        "source_video": "n0g4HXxx03s",
+        "spec": "Upgrades Dept 04 with Bricks's true optical refraction Apple Liquid Glass stack (100% native AE 2026, 0% Fractal Noise): ensures single 200% White 3D Ambient Light exists (setting Accepts Lights=OFF on non-glass 3D layers), creates hidden 3D Main Shape controller, Alpha Track-Matted Adjustment Layer with CC Glass (Bump=Main Shape Lightness, Softness 20-35, Height 40-60, Disp 100-180, AE Lights) + Gaussian Blur (0-28) + optional Brightness/Contrast (-20/+30), Overlay 50% 2px White Stroke, optional CC Light Sweep Cutout Edge Glow (Sweep 0, Edge 60, Thick 3, 360 deg Direction anim), and Alpha-INVERTED Box-Blurred Drop Shadow (Radius 40, Opacity 35%) — all property-linked to Main Shape so live size/roundness/path morphs stay 100% locked!"
+      },
+      {
+        "namespace": "AEStudio.GlassUI.createParametricShapeMorph",
+        "signature": "createParametricShapeMorph(comp, statesArray, opts)",
+        "source_video": "XJIr419bY9E",
+        "spec": "Creates a single native ADBE Vector Shape - Rect layer that smoothly morphs across arbitrary UI states (e.g. Card -> Square -> Circle [W=H, r=H/2] -> Hold -> Pill) by keyframing Rect Path Size, Position, Roundness, and Fill Color, applying Bricks's easeOut-damped inertial bounce expression (amp 0.04, freq 1.8, decay 3, time_max 3) to Size, plus optional feathered Solid Text Mask for internal pill copy reveals."
+      },
+      {
+        "namespace": "AEStudio.GlassUI.applySpatialDistanceStagger",
+        "signature": "applySpatialDistanceStagger(layers, tStart, tEnd, axis, stepPx, opts)",
+        "source_video": "hr5DR3LClrM",
+        "spec": "Animates an array of UI layers sharing identical start/end keyframe times (default 0.67s) while offsetting each layer's off-screen starting coordinate progressively by stepPx with a verified 100%-in-influence / 33%-out-influence curve + Motion Blur for synchronized cascading UI assembly."
+      },
+      {
+        "namespace": "AEStudio.GlassUI.applyBricksDynamicBounce",
+        "signature": "applyBricksDynamicBounce(prop, amp, freq, decay, timeMax)",
+        "source_video": "XJIr419bY9E",
+        "spec": "Applies Bricks's verbatim Sutoxoriginals/Apple inertial bounce expression featuring easeFactor = easeOut(t, 0, time_max, 1, 0) (defaults: amp=0.04, freq=1.8, decay=3, timeMax=3) for zero-snap Dynamic Island spring physics."
+      }
+    ],
+    "05-3d-spatial-compositing": [
+      {
+        "namespace": "AEStudio.Spatial3D.arrangeParallaxShowcaseCards",
+        "signature": "arrangeParallaxShowcaseCards(comp, heroLayer, satelliteLayers, bgLayer, opts)",
+        "source_video": "PdHYC0gqIPA, n0g4HXxx03s",
+        "spec": "Places satellite UI cards closer in -Z (-250 to -600px, outside initial zoomed camera FOV) and pushes backdrop deep in +Z (+620px scaled up, Accepts Lights=OFF) parented to a master 3D showcase Null so pulling back in Z automatically sweeps peripheral cards in from screen edges with true multi-plane 3D parallax."
+      }
+    ],
+    "06-data-charts-infographics": [
+      {
+        "namespace": "AEStudio.DataViz.createAngleControlCounter",
+        "signature": "createAngleControlCounter(comp, opts)",
+        "source_video": "XJIr419bY9E",
+        "spec": "Creates a high-capacity animated metric counter driven by ADBE Angle Control (bypassing Slider Control's 1,000,000 cap!) with automatic regex thousands-comma formatting, Studio Bezier easing, and motionBlur=false to prevent digit smearing."
+      },
+      {
+        "namespace": "AEStudio.DataViz.createTiltedMetricComparisonPair",
+        "signature": "createTiltedMetricComparisonPair(comp, darkMetricOpts, lightMetricOpts, opts)",
+        "source_video": "hr5DR3LClrM",
+        "spec": "Constructs Iman Gadzhi / Bricks dual-polarity 3D tilted metric cards (Rich Obsidian card with subtle curated corner glow vs crisp Off-White card) with synchronized animated counters, staggered 3D tilt-in entrance, and subtle ambient drop shadows."
+      }
+    ],
+    "08-color-grade-finishing-vfx": [
+      {
+        "namespace": "AEStudio.Finishing.applyBricksOpticalLensWrap",
+        "signature": "applyBricksOpticalLensWrap(comp, opts)",
+        "source_video": "hr5DR3LClrM",
+        "spec": "Adds Bricks's Iman Gadzhi 2-layer optical UI finishing pass below Master Finish: (1) Peripheral Blur Adjustment Layer running ADBE Box Blur2 (Radius 5, Iterations 3, Repeat Edge ON) masked via Subtract Ellipse (Feather 400x400px); (2) Lens Wrap Adjustment Layer running ADBE Optics Compensation (FOV 10, Reverse Lens Distortion=ON) + CS Vignette (Amount 35-70, Pin Highlights 100 in dark-mode)."
+      },
+      {
+        "namespace": "AEStudio.Finishing.applyNonDestructiveRoundedCorners",
+        "signature": "applyNonDestructiveRoundedCorners(layer, radiusPx)",
+        "source_video": "hr5DR3LClrM",
+        "spec": "Applies ADBE Roughen Edges (Edge Sharpness=10.0, Fractal Influence=0.0, Border=radiusPx [default 25]) directly to video/footage/precomp layers for crisp parametric rounded corners without masks — 100% GPU-CUDA safe."
+      }
+    ],
+    "09-audio-sync-sfx-design": [
+      {
+        "namespace": "AEStudio.Audio.buildBricksUISfxCueMap",
+        "signature": "buildBricksUISfxCueMap(events, fps)",
+        "source_video": "n0g4HXxx03s, PdHYC0gqIPA, XJIr419bY9E, hr5DR3LClrM",
+        "spec": "Generates frame-accurate SFX marker cues aligned to Bricks's velocity peaks: soft tactile pop/click at UI cascade landings (0f offset), elastic spring thump on bounce peak (+2f@60fps), and velocity-synced airy whoosh peaking at the exact J->L cut frame (riser lead -14f@60fps)."
+      }
+    ]
+  }
+}

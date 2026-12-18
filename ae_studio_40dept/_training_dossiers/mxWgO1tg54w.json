@@ -1,0 +1,209 @@
+{
+  "video_id": "mxWgO1tg54w",
+  "url": "https://www.youtube.com/watch?v=mxWgO1tg54w",
+  "channel": "Bart_VFX",
+  "title": "How to Create a Viral Hook for Instagram Reels",
+  "duration_sec": 499,
+  "view_count": 6974,
+  "chapters": [],
+  "description_excerpt": "My Editing Shop:\n\nhttps://editingshift.com/\n\n[Autopromotion]",
+  "effects_detected": [
+    {
+      "term": "Radial Fast Blur",
+      "count": 4
+    },
+    {
+      "term": "CC Radial Fast Blur",
+      "count": 4
+    },
+    {
+      "term": "CC Light Sweep",
+      "count": 1
+    },
+    {
+      "term": "Deep Glow",
+      "count": 2
+    },
+    {
+      "term": "Glow",
+      "count": 22
+    },
+    {
+      "term": "Transform",
+      "count": 2
+    },
+    {
+      "term": "Glow",
+      "count": 22
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 1.28,
+      "text": "a very sexy hook for Instagram reels."
+    },
+    {
+      "t": 3.12,
+      "text": "a very sexy hook for Instagram reels. Just check it out."
+    },
+    {
+      "t": 16.8,
+      "text": "But before we begin, I just wanted to let you know that I recently released a"
+    },
+    {
+      "t": 18.36,
+      "text": "let you know that I recently released a bundle that is combining three of my"
+    },
+    {
+      "t": 26.4,
+      "text": "being said, we're going to get straight into Adobe After Effects. All right, so"
+    },
+    {
+      "t": 28.28,
+      "text": "into Adobe After Effects. All right, so we're back in software here. I got the"
+    },
+    {
+      "t": 34.64,
+      "text": "is just grab the type tool and we're going to type in hook. I'm going to"
+    },
+    {
+      "t": 36.16,
+      "text": "going to type in hook. I'm going to probably bump up the font size. I'm"
+    },
+    {
+      "t": 37.88,
+      "text": "probably bump up the font size. I'm going to re-center and then I'm going to"
+    },
+    {
+      "t": 45.44,
+      "text": "Then I'll just select the bottom line and I'll change the font size like that"
+    },
+    {
+      "t": 47.92,
+      "text": "and I'll change the font size like that and something like that should do. All"
+    },
+    {
+      "t": 66.6,
+      "text": "things. So, basically change the shape from square to ramp up and then ease low"
+    },
+    {
+      "t": 69.12,
+      "text": "from square to ramp up and then ease low needs to be set to 100%. Then in order"
+    },
+    {
+      "t": 75.32,
+      "text": "offset over here to -100. We're going to create a keyframe and if we move forward"
+    },
+    {
+      "t": 78.24,
+      "text": "create a keyframe and if we move forward and set it to 100% this time,"
+    },
+    {
+      "t": 100.48,
+      "text": "text and I'll hit enter. Then we need to create a glowing line that is going to"
+    },
+    {
+      "t": 101.72,
+      "text": "create a glowing line that is going to be traveling across the text and it's"
+    },
+    {
+      "t": 104.92,
+      "text": "going to be lighting it up with a little bit of light sweep and glow. And by the"
+    },
+    {
+      "t": 106.64,
+      "text": "bit of light sweep and glow. And by the way, if I go back to the text, just make"
+    },
+    {
+      "t": 130.96,
+      "text": "I'm going to open up properties, go to contents, shape one, path one, and we're"
+    },
+    {
+      "t": 133.76,
+      "text": "contents, shape one, path one, and we're going to create a keyframe for path."
+    },
+    {
+      "t": 135.44,
+      "text": "going to create a keyframe for path. Now, we're going to move it forward, and"
+    },
+    {
+      "t": 154.56,
+      "text": "to do is select these two points, I'll hit F9, and I'll go to the graph editor."
+    },
+    {
+      "t": 156.96,
+      "text": "hit F9, and I'll go to the graph editor. Here, what you want to do is just create"
+    },
+    {
+      "t": 169.96,
+      "text": "point, to the last keyframe, and we're going to"
+    },
+    {
+      "t": 171.4,
+      "text": "to the last keyframe, and we're going to extend it to the size of our text. So,"
+    },
+    {
+      "t": 180.36,
+      "text": "control D for that layer, and I'm going to rename it to glow. Here in the glow,"
+    },
+    {
+      "t": 181.92,
+      "text": "to rename it to glow. Here in the glow, you want to add the effect that is"
+    },
+    {
+      "t": 183.24,
+      "text": "you want to add the effect that is called CC Radial Fast Blur."
+    },
+    {
+      "t": 186.44,
+      "text": "called CC Radial Fast Blur. Like here. Let's hit enter. Right off"
+    },
+    {
+      "t": 197.96,
+      "text": "And now what we want to do is parent the glow to the line, and we're going to"
+    },
+    {
+      "t": 199.48,
+      "text": "glow to the line, and we're going to create a keyframe for positioning our"
+    },
+    {
+      "t": 200.8,
+      "text": "create a keyframe for positioning our line. So, I'm going to hit alt shift P,"
+    },
+    {
+      "t": 220.6,
+      "text": "order to do so, we need to go to the glow, and we need to keyframe center in"
+    },
+    {
+      "t": 223.24,
+      "text": "glow, and we need to keyframe center in our CC Radial Fast Blur, and then hit U,"
+    }
+  ],
+  "technical_snippets": [
+    "going to offset over here to -100. We're going to create a keyframe and if we move forward create a keyframe and if we move forward and set it to 100% this t",
+    "contents, shape one, path one, and we're going to create a keyframe for path. going to create a keyframe for path. Now, we're going to move it forward, and N",
+    "ayer. I'm going to go to the last point, point, to the last keyframe, and we're going to to the last keyframe, and we're going to extend it to the size of our",
+    "e're going to glow to the line, and we're going to create a keyframe for positioning our create a keyframe for positioning our line. So, I'm going to hit alt",
+    "e order to do so, we need to go to the glow, and we need to keyframe center in glow, and we need to keyframe center in our CC Radial Fast Blur, and then hit U",
+    "our CC Radial Fast Blur, and then hit U, and make sure that keyframe is in the and make sure that keyframe is in the beginning, and then we're just going to b",
+    ". I'm going to have the play head in the beginning and I'll keyframe mask the beginning and I'll keyframe mask path. I'll move over here path. I'll move over",
+    "is basically And what you want to do is basically create a keyframe for scale, then move create a keyframe for scale, then move to the beginning and change i",
+    "basically change the shape from square to ramp up and then ease low from square to ramp up and then ease low needs to be set to 100%. Then in order needs",
+    "is you want to add the effect that is called CC Radial Fast Blur. called CC Radial Fast Blur. Like here. Let's hit enter. Right off Like here. Let's hit e",
+    "glow, and we need to keyframe center in our CC Radial Fast Blur, and then hit U, our CC Radial Fast Blur, and then hit U, and make sure that keyframe is",
+    "the name to And then you want to change the name to radial blur. radial blur. I'm going to add the same effect. I'm going to add the same effect. And tha",
+    "g to be lighting it up with a little bit of light sweep and glow. And by the bit of light sweep and glow. And by the way, if I go back to the text, just m",
+    "ing control D for that layer, and I'm going to rename it to glow. Here in the glow, to rename it to glow. Here in the glow, you want to add the effect tha",
+    "o do is parent the And now what we want to do is parent the glow to the line, and we're going to glow to the line, and we're going to create a keyframe fo",
+    ", we need to go to the order to do so, we need to go to the glow, and we need to keyframe center in glow, and we need to keyframe center in our CC Radial",
+    "be renamed to And that text is going to be renamed to text glow. text glow. It's pretty self-explanatory, but we It's pretty self-explanatory, but we nee",
+    "ou want to do next is add CC light sweep effect to our text glow. light sweep effect to our text glow. And our goal now is to have the light And our goal",
+    "he right. to the right. And then what you want to do is add glow And then what you want to do is add glow effect to this or deep glow if you got effect to",
+    "this or deep glow if you got that plugin. that plugin. Looks good but probably a bit too Looks good but pro"
+  ],
+  "reference_frames": [
+    "references/mxWgO1tg54w_ref1_3s.png",
+    "references/mxWgO1tg54w_ref2_11s.png"
+  ],
+  "transcript_segment_count": 267
+}

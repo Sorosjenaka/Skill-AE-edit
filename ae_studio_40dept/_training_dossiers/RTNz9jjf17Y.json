@@ -1,0 +1,209 @@
+{
+  "video_id": "RTNz9jjf17Y",
+  "url": "https://www.youtube.com/watch?v=RTNz9jjf17Y",
+  "channel": "jayd3nfx",
+  "title": "Time Remap w/ Reverse Edit Tutorial | After Effects",
+  "duration_sec": 335,
+  "view_count": 37208,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Footage organization"
+    },
+    {
+      "t": 93,
+      "title": "Applying transition effects"
+    },
+    {
+      "t": 154,
+      "title": "Adjusting brightness"
+    },
+    {
+      "t": 203,
+      "title": "Adding glitch effects"
+    },
+    {
+      "t": 254,
+      "title": "Shake and final styling"
+    },
+    {
+      "t": 313,
+      "title": "Outro and closing"
+    }
+  ],
+  "description_excerpt": "In this video, I teach you how to make a time remap edit!😼\nVelocity Edit with no plugins!! (for the most part lol)💙\nThis is also my first time using time remap so it's not perfect, but enjoy :)\n---\nJoin this channel to get access to perks!!:\nhttps://www.youtube.com/channel/UC0gnFsF2q-E42yTOmbNDaTw/join\n---\nPayhip: https://payhip.com/jayd3nfx\nInstagram: https://www.instagram.com/jayd3nfx/\nTiktok: https://www.tiktok.com/@jayd3nfx",
+  "effects_detected": [
+    {
+      "term": "Motion Tile",
+      "count": 2
+    },
+    {
+      "term": "Echo",
+      "count": 2
+    },
+    {
+      "term": "Value Graph",
+      "count": 2
+    },
+    {
+      "term": "Time Remapping",
+      "count": 1
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 38.04,
+      "text": "you're going to make another key frame to make a graph so first we have to"
+    },
+    {
+      "t": 40.36,
+      "text": "to make a graph so first we have to select both of them and then you're"
+    },
+    {
+      "t": 47.8,
+      "text": "is the same Easy E but now you're going to go into your graph editor value graph"
+    },
+    {
+      "t": 51.0,
+      "text": "to go into your graph editor value graph and then you're going to make one like"
+    },
+    {
+      "t": 68.44,
+      "text": "so then it reverses now if we play this back you may need to edit the graph as"
+    },
+    {
+      "t": 71.24,
+      "text": "back you may need to edit the graph as well too to fix like this like I don't"
+    },
+    {
+      "t": 91.08,
+      "text": "my time remapping is all done it's time"
+    },
+    {
+      "t": 98.32,
+      "text": "[Music] effects all right so as far as the extra"
+    },
+    {
+      "t": 100.92,
+      "text": "effects all right so as far as the extra effects I'm just going to make this like"
+    },
+    {
+      "t": 102.52,
+      "text": "effects I'm just going to make this like a glitchy type edit it's going to be"
+    },
+    {
+      "t": 104.96,
+      "text": "a glitchy type edit it's going to be good it's going to be good this going to"
+    },
+    {
+      "t": 119.96,
+      "text": "next clip after I am going to add some blur I'm going to do BCC blur you can"
+    },
+    {
+      "t": 122.76,
+      "text": "blur I'm going to do BCC blur you can also do gajian blur I'm going to make a"
+    },
+    {
+      "t": 125.48,
+      "text": "also do gajian blur I'm going to make a stopwatch for Iris scale and then I'm"
+    },
+    {
+      "t": 137.12,
+      "text": "and change it to 15 again but it might be a little bit too blurry so I'm going"
+    },
+    {
+      "t": 138.48,
+      "text": "be a little bit too blurry so I'm going to change this to about like 10 and then"
+    },
+    {
+      "t": 144.04,
+      "text": "highlight all of them right click one of them key frame assistant easy ease or"
+    },
+    {
+      "t": 146.04,
+      "text": "them key frame assistant easy ease or press F9 into your graph editor then we"
+    },
+    {
+      "t": 148.4,
+      "text": "press F9 into your graph editor then we can just do a graph"
+    },
+    {
+      "t": 150.56,
+      "text": "can just do a graph like"
+    },
+    {
+      "t": 187.04,
+      "text": "like -50 cuz we kind of want it to like flash easy ease them you really don't"
+    },
+    {
+      "t": 189.28,
+      "text": "flash easy ease them you really don't need to do the graph but I'm going to do"
+    },
+    {
+      "t": 192.2,
+      "text": "need to do the graph but I'm going to do like a little graph towards the"
+    },
+    {
+      "t": 207.92,
+      "text": "now what we're going to do is add the one frame glitches so the first I'm"
+    },
+    {
+      "t": 210.04,
+      "text": "one frame glitches so the first I'm going to add is Echo this is kind of"
+    },
+    {
+      "t": 212.28,
+      "text": "going to add is Echo this is kind of like this effect right here I don't know"
+    },
+    {
+      "t": 214.76,
+      "text": "like this effect right here I don't know how to explain it I'm actually going to"
+    },
+    {
+      "t": 223.68,
+      "text": "we are actually going to add turb turbulent displays and then we're going"
+    },
+    {
+      "t": 225.8,
+      "text": "turbulent displays and then we're going to change these settings horizontal yeah"
+    },
+    {
+      "t": 259.0,
+      "text": "here so what this really needs is some shakes probably so I'm going to make"
+    },
+    {
+      "t": 261.0,
+      "text": "shakes probably so I'm going to make another adjustment layer for the shakes"
+    },
+    {
+      "t": 262.56,
+      "text": "another adjustment layer for the shakes control l y and then for the shakes I"
+    },
+    {
+      "t": 265.36,
+      "text": "control l y and then for the shakes I really don't do shakes from scratch so"
+    },
+    {
+      "t": 267.6,
+      "text": "really don't do shakes from scratch so I'm going to use my plugins but I'm I'm"
+    },
+    {
+      "t": 271.56,
+      "text": "sure there's other tutorials out there without plugins this is the shake"
+    }
+  ],
+  "technical_snippets": [
+    "ll of them right click one of them key frame assistant easy ease or them key frame assistant easy ease or press F9 into your graph editor then we press F9",
+    "to like like -50 cuz we kind of want it to like flash easy ease them you really don't flash easy ease them you really don't need to do the graph but I'm",
+    "am going to add some next clip after I am going to add some blur I'm going to do BCC blur you can blur I'm going to do BCC blur you can also do gajian blu",
+    "r I'm going to make a also do gajian blur I'm going to make a stopwatch for Iris scale and then I'm stopwatch for Iris scale and th",
+    "en twitch amount 30 and then enable slide I need add motion tile then enable slide I need add motion tile because after effects loves to put that because",
+    "also do gajian blur I'm going to make a stopwatch for Iris scale and then I'm stopwatch for Iris scale and then I'm going to go towards the end well towar",
+    "his is the shake without plugins this is the shake settings amplitude one to zero and then settings amplitude one to zero and then this is y Shake settings X s",
+    "ctually going to add turb we are actually going to add turb turbulent displays and then we're going turbulent displays and then we're going to change these set",
+    "ere's other tutorials out there without plugins this is the shake without plugins this is the shake settings amplitude one to zero and then settings amplit",
+    "ude one to zero and then this is y Shake settings X shake this is y Shake settings X shake settings and then twitch amount 30 and settings and then"
+  ],
+  "reference_frames": [],
+  "transcript_segment_count": 120
+}

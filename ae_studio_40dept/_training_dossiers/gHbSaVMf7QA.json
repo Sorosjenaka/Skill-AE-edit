@@ -1,0 +1,218 @@
+{
+  "video_id": "gHbSaVMf7QA",
+  "url": "https://www.youtube.com/watch?v=gHbSaVMf7QA",
+  "channel": "SonduckFilm",
+  "title": "Master Infinite Camera Movement With Motion Graphics in After Effects",
+  "duration_sec": 398,
+  "view_count": 27382,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Hello There!"
+    },
+    {
+      "t": 17,
+      "title": "Motion Graphic Depth"
+    },
+    {
+      "t": 140,
+      "title": "Make Anything Have Motion Graphic Depth"
+    },
+    {
+      "t": 187,
+      "title": "Vector Depth"
+    },
+    {
+      "t": 234,
+      "title": "Vector Depth Setup"
+    },
+    {
+      "t": 300,
+      "title": "Combing Multiple Scenes Together"
+    }
+  ],
+  "description_excerpt": "45,000+ Templates: https://www.sonduckfilm.com/ - Learn how to master cinematic camera movement in After Effects. Discover pro tips, smooth motion techniques, and creative tricks to bring your projects to life with dynamic visuals.\n► 7,500+ Animation & Typography Presets for After Effects:\nhttps://bit.ly/AnimationPresetPack\n\n► 1000+ Transitions for After Effects & Premiere Pro:\nhttps://www.sonduckfilm.com/product/dragdroptransitions/\n\n► Free 100 Template Pack for After Effects & Premiere Pro:\nhttps://bit.ly/Free100Templates\n\n► Get This Tutorial's Project:\nhttps://www.sonduckfilm.com/tutorials/camera/\n\n#SonduckFilm #AfterEffects #motiongraphics \n\nTimecode:\n0:00 Hello There!\n0:17 Motion Graphic Depth\n2:20 Make Anything Have Motion Graphic Depth\n3:07 Vector Depth\n3:54 Vector Depth Setup\n5:00 Combing Multiple Scenes Together",
+  "effects_detected": [
+    {
+      "term": "Depth of Field",
+      "count": 4
+    },
+    {
+      "term": "Aperture",
+      "count": 2
+    },
+    {
+      "term": "Focus Distance",
+      "count": 4
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 4.72,
+      "text": "away from creating the best motion graphics. And this technique is simply"
+    },
+    {
+      "t": 6.8,
+      "text": "graphics. And this technique is simply called camera depth movement. And by"
+    },
+    {
+      "t": 9.44,
+      "text": "called camera depth movement. And by unlocking this hidden power in After"
+    },
+    {
+      "t": 11.12,
+      "text": "unlocking this hidden power in After Effects, you'll be able to take your"
+    },
+    {
+      "t": 12.64,
+      "text": "Effects, you'll be able to take your work from boring to cinematic in no"
+    },
+    {
+      "t": 19.36,
+      "text": "There's many things that you can create with camera depth. But to help first"
+    },
+    {
+      "t": 21.92,
+      "text": "with camera depth. But to help first visualize how professional camera"
+    },
+    {
+      "t": 23.68,
+      "text": "visualize how professional camera movement works, let's create a practical"
+    },
+    {
+      "t": 26.08,
+      "text": "movement works, let's create a practical motion graphic scene using only simple"
+    },
+    {
+      "t": 29.12,
+      "text": "motion graphic scene using only simple shapes first. Then of course after I"
+    },
+    {
+      "t": 34.32,
+      "text": "promise we'll dive into this epic scene. So we need to make a scene 3D. And we"
+    },
+    {
+      "t": 37.12,
+      "text": "So we need to make a scene 3D. And we can do this with any simple shape,"
+    },
+    {
+      "t": 42.24,
+      "text": "title, or literally any type of image or graphic. But you just need to make the"
+    },
+    {
+      "t": 44.24,
+      "text": "graphic. But you just need to make the layer 3D. And if you want, you can set"
+    },
+    {
+      "t": 46.4,
+      "text": "layer 3D. And if you want, you can set it Y rotation to 90°. and I'll"
+    },
+    {
+      "t": 57.68,
+      "text": "And just like any typical motion graphic, we can animate, say, their"
+    },
+    {
+      "t": 59.2,
+      "text": "graphic, we can animate, say, their position, for example, to slide over by"
+    },
+    {
+      "t": 63.2,
+      "text": "alt clicking the stopwatch, I'll add the loop out pingpong expression to each"
+    },
+    {
+      "t": 65.36,
+      "text": "loop out pingpong expression to each copy's position. And this will create a"
+    },
+    {
+      "t": 83.28,
+      "text": "that's done, let's click on continuously rasterize and make the layer 3D again."
+    },
+    {
+      "t": 86.16,
+      "text": "rasterize and make the layer 3D again. Now, we can push this back into Z"
+    },
+    {
+      "t": 98.24,
+      "text": "melts. All right, perfect. Now, let's actually move on to the camera movement"
+    },
+    {
+      "t": 99.84,
+      "text": "actually move on to the camera movement by creating, you guessed it, a camera."
+    },
+    {
+      "t": 102.56,
+      "text": "by creating, you guessed it, a camera. And all we have to do is add a key frame"
+    },
+    {
+      "t": 111.92,
+      "text": "dolly towards cursor tool to push the camera all the way down the hallway. And"
+    },
+    {
+      "t": 114.0,
+      "text": "camera all the way down the hallway. And that's essentially depth in a nutshell."
+    },
+    {
+      "t": 122.16,
+      "text": "scene as well. And one of the best parts of the camera is enabling depth of field"
+    },
+    {
+      "t": 125.36,
+      "text": "of the camera is enabling depth of field and adjusting the aperture and blur"
+    },
+    {
+      "t": 127.44,
+      "text": "and adjusting the aperture and blur level to create that cinematic blur. But"
+    },
+    {
+      "t": 130.4,
+      "text": "level to create that cinematic blur. But try messing around with the focus"
+    },
+    {
+      "t": 135.6,
+      "text": "will lie. And that's essentially the basic rundown on camera movement, but"
+    },
+    {
+      "t": 137.92,
+      "text": "basic rundown on camera movement, but now you have an awesome motion graphic"
+    },
+    {
+      "t": 140.48,
+      "text": "now you have an awesome motion graphic scene. The same tactics can actually be"
+    },
+    {
+      "t": 147.2,
+      "text": "have, say, JPEG or PNG images. Just make those layers 3D as before, and then you"
+    },
+    {
+      "t": 148.96,
+      "text": "those layers 3D as before, and then you can push them forward or back in"
+    }
+  ],
+  "technical_snippets": [
+    "0:17 Motion Graphic Depth",
+    "2:20 Make Anything Have Motion Graphic Depth",
+    "3:07 Vector Depth",
+    "3:54 Vector Depth Setup",
+    "simply graphics. And this technique is simply called camera depth movement. And by called camera depth movement. And by unlocking this hidden power in Afte",
+    "create There's many things that you can create with camera depth. But to help first with camera depth. But to help first visualize how professional camera",
+    "we really topic, to make a six scene, do we really need the depth? Since we've already need the depth? Since we've already added position key frames, let's",
+    "we can push this back into Z position space to further our depth. And position space to further our depth. And let's continue to duplicate and Z let's con",
+    "camera all the way down the hallway. And that's essentially depth in a nutshell. that's essentially depth in a nutshell. Keep in mind you may always revisi",
+    "s well. And one of the best parts of the camera is enabling depth of field of the camera is enabling depth of field and adjusting the aperture and blur and",
+    "infinite movement where you can combine multiple scenes of depth you can combine multiple scenes of depth together and ensure you always produce together",
+    "the steps for creating ballgame, but the steps for creating depth and camera movement are very depth and camera movement are very similar. First, you're go",
+    "already have in your scene and say recycle them into your Z depth to help recycle them into your Z depth to help build out a more detailed composition in b",
+    "g what we And that's absolutely amazing what we can do. For depth of field, you may want can do. For depth of field, you may want to key frame the focus di",
+    "a is enabling depth of field and adjusting the aperture and blur and adjusting the aperture and blur level to create that cinematic blur. But level to cre",
+    "ate that cinematic blur. But try messing around with the focus try messing around with the focus distance to dete",
+    "orget to turn on scenes. And don't forget to turn on motion blur for all your scene layers. motion blur for all your scene layers. And that's absolutely a",
+    "nt, you can set layer 3D. And if you want, you can set it Y rotation to 90°. and I'll it Y rotation to 90°. and I'll reposition it off to say the side like re",
+    "e, I would background in your new scene, I would animate it opacity from zero to 100% to animate it opacity from zero to 100% to create that natural fade for",
+    "d then you may need to adjust the composition size and then scale your the composition size and then scale your graphics as needed. But this gives you grap"
+  ],
+  "reference_frames": [
+    "references/gHbSaVMf7QA_ref1_3s.png",
+    "references/gHbSaVMf7QA_ref2_11s.png"
+  ],
+  "transcript_segment_count": 196
+}

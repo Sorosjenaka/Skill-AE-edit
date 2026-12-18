@@ -1,0 +1,193 @@
+{
+  "video_id": "26_0KahdQ2k",
+  "url": "https://www.youtube.com/watch?v=26_0KahdQ2k",
+  "channel": "STUDIOX",
+  "title": "This Speed Ramp Effect Makes Your Videos Look INSANE 🔥 | After Effects",
+  "duration_sec": 588,
+  "view_count": 250,
+  "chapters": [],
+  "description_excerpt": "Learn how to create smooth **speed ramping** and modern **Instagram Reels effects** in Adobe After Effects. In this tutorial, I’ll show you how to make your edits faster, smoother, and more engaging using simple techniques.\n\nPerfect for **video editors, content creators, and beginners** looking to create modern Instagram and TikTok-style edits.\n\n🎬 Software: Adobe After Effects\n⚡ Topics: Speed Ramping, Reels Effects, Motion Graphics, Instagram Editing\n\n#AfterEffects #SpeedRamping #InstagramReels #VideoEditing #MotionGraphics #ReelsEditing",
+  "effects_detected": [
+    {
+      "term": "Curves",
+      "count": 2
+    },
+    {
+      "term": "Speed Graph",
+      "count": 2
+    },
+    {
+      "term": "Time Remapping",
+      "count": 32
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 5.24,
+      "text": "modern Instagram speed ramping effect in"
+    },
+    {
+      "t": 7.32,
+      "text": "modern Instagram speed ramping effect in After Effects and by the end of this"
+    },
+    {
+      "t": 8.96,
+      "text": "After Effects and by the end of this video you will learn everything about"
+    },
+    {
+      "t": 10.6,
+      "text": "video you will learn everything about speed ramping. All right, so let's"
+    },
+    {
+      "t": 12.04,
+      "text": "speed ramping. All right, so let's create a new composition and I'll make"
+    },
+    {
+      "t": 23.36,
+      "text": "this is the video on which I'll be adding this effect and I have shot it"
+    },
+    {
+      "t": 25.28,
+      "text": "adding this effect and I have shot it personally myself. So I will go to this"
+    },
+    {
+      "t": 45.4,
+      "text": "composition. So basically I've shot this horizontally so I'll make it vertical by"
+    },
+    {
+      "t": 47.4,
+      "text": "horizontally so I'll make it vertical by pressing R on this layer and rotating it"
+    },
+    {
+      "t": 68.56,
+      "text": "will expand this layer and I will go to this audio and then waveform. Let's zoom"
+    },
+    {
+      "t": 71.04,
+      "text": "this audio and then waveform. Let's zoom in a little and now let's check this"
+    },
+    {
+      "t": 104.68,
+      "text": "can add your beats like this. All right, so now it's time for time remapping so I"
+    },
+    {
+      "t": 106.4,
+      "text": "so now it's time for time remapping so I will go to the start and I will right"
+    },
+    {
+      "t": 110.24,
+      "text": "click on this and then I will go to time and enable time remapping. The shortcut"
+    },
+    {
+      "t": 112.44,
+      "text": "and enable time remapping. The shortcut is control alt and T. Now guys, this"
+    },
+    {
+      "t": 118.12,
+      "text": "everything will happen in this time remapping. So, let's Now, let's add a"
+    },
+    {
+      "t": 120.6,
+      "text": "remapping. So, let's Now, let's add a keyframe at the start and then move a"
+    },
+    {
+      "t": 122.72,
+      "text": "keyframe at the start and then move a few frames away"
+    },
+    {
+      "t": 124.56,
+      "text": "few frames away like this and then change its speed to"
+    },
+    {
+      "t": 127.4,
+      "text": "like this and then change its speed to the right side so it moves a little"
+    },
+    {
+      "t": 129.08,
+      "text": "the right side so it moves a little fast. Now, I will add the keyframe at"
+    },
+    {
+      "t": 131.12,
+      "text": "fast. Now, I will add the keyframe at the start and then I will go to this"
+    },
+    {
+      "t": 132.92,
+      "text": "the start and then I will go to this marker and then I will change its speed"
+    },
+    {
+      "t": 134.88,
+      "text": "marker and then I will change its speed to the right side to something like"
+    },
+    {
+      "t": 138.8,
+      "text": "this. And now, I will select these both keyframes and I'll press F9 for easy"
+    },
+    {
+      "t": 141.24,
+      "text": "keyframes and I'll press F9 for easy ease and now we need to go inside the"
+    },
+    {
+      "t": 143.2,
+      "text": "ease and now we need to go inside the chart so I will click on this chart."
+    },
+    {
+      "t": 145.4,
+      "text": "chart so I will click on this chart. Then click on this time remapping like"
+    },
+    {
+      "t": 147.24,
+      "text": "Then click on this time remapping like this."
+    },
+    {
+      "t": 150.8,
+      "text": "Now, let's zoom this a little more. So, this is the curve of our time remapping"
+    },
+    {
+      "t": 152.88,
+      "text": "this is the curve of our time remapping so I will select this point for now and"
+    },
+    {
+      "t": 172.88,
+      "text": "again and I will make this a little flat. So, my speed goes up and then it"
+    },
+    {
+      "t": 175.68,
+      "text": "flat. So, my speed goes up and then it stays same and then it goes up again."
+    },
+    {
+      "t": 177.72,
+      "text": "stays same and then it goes up again. And now, let's split this layer at this"
+    },
+    {
+      "t": 179.4,
+      "text": "And now, let's split this layer at this keyframe so I will go to this point and"
+    }
+  ],
+  "technical_snippets": [
+    "giving it from 8.80 to 9.20. 9.20. So guys, this is how my speed graph So guys, this is how my speed graph curves looks and now let's move to the curves looks a",
+    "et's Now, let's add a remapping. So, let's Now, let's add a keyframe at the start and then move a keyframe at the start and then move a few frames away few fr",
+    "e right side so it moves a little fast. Now, I will add the keyframe at fast. Now, I will add the keyframe at the start and then I will go to this the start a",
+    "this layer at this And now, let's split this layer at this keyframe so I will go to this point and keyframe so I will go to this point and I will press contr",
+    "will press control shift D to split. And let's delete this keyframe and we And let's delete this keyframe and we need to add another keyframe at this need to",
+    "add another keyframe at this point so I will change its speed to a point so I will change its speed to a littl",
+    "delete this previous keyframes. Let's delete this previous keyframe. keyframe. &gt;&gt; [music] &gt;&gt; [music] &gt;&gt; So guys, this is what we have creat",
+    "y remapping. Now I will go to the very start and I'll add a keyframe at this start and I'll add a keyframe at this point and then after a few frames I'll poin",
+    "I'll press F9 for easy keyframes and I'll press F9 for easy ease and now we need to go inside the ease and now we need to go inside the chart so I will cl",
+    "l press F9 for select these both and I'll press F9 for easy ease and now I will open the chart. easy ease and now I will open the chart. And now by select",
+    "And now I will select these both and I'll press F9 for easy ease and then I I'll press F9 for easy ease and then I will open the chart. will open the char",
+    "d press F9 for let's select all these and press F9 for easy ease. All right, so this is the easy ease. All right, so this is the time remapping which we h",
+    "Mercedes logo. in my case is this Mercedes logo. And I will blur this a little, so I will And I will blur this a little, so I will go to effects and prese",
+    "and I will go to effects and presets and I will search for blur. And now let's make a search for blur. And now let's make a duplicate of this layer by pr",
+    "effect this bottom layer we can add effect called CC cross blur. All right, so now called CC cross blur. All right, so now everything is a little blur ex",
+    "cept this everything is a little blur except this circle and you can also adjust this by circle and you can also adjust this by",
+    "I will add this for example and then I will add this cross blur to this bottom layer again cross blur to this bottom layer again and I will make this rad",
+    "for rotate and I'll give it a 90° angle. I will press S for scale a 90° angle. I will press S for scale and I'll scale this a little more and I and I'll sc",
+    "the timeline. And let's import this in the timeline. Let's scale it a little bit up, so I'll Let's scale it a little bit up, so I'll press S and I'll scal",
+    "e it up. And now we press S and I'll scale it up. And now we need to do the time remapping with this need to do the time remapping w"
+  ],
+  "reference_frames": [
+    "references/26_0KahdQ2k_ref1_3s.png",
+    "references/26_0KahdQ2k_ref2_11s.png"
+  ],
+  "transcript_segment_count": 267
+}

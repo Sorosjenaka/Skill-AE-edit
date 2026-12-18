@@ -1,0 +1,182 @@
+{
+  "video_id": "JgQrFKR6LGk",
+  "url": "https://www.youtube.com/watch?v=JgQrFKR6LGk",
+  "channel": "Bart_VFX",
+  "title": "Every Editor Uses that Bounce Effect - You Should Too",
+  "duration_sec": 372,
+  "view_count": 48354,
+  "chapters": [],
+  "description_excerpt": "My Editing Shop:\n\nhttps://editingshift.com/\n\n[Autopromotion]",
+  "effects_detected": [
+    {
+      "term": "Fill",
+      "count": 2
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 2.4,
+      "text": "covering how you can create that extremely viral bouncing effect. It's"
+    },
+    {
+      "t": 4.16,
+      "text": "extremely viral bouncing effect. It's been used by a lot of editors in the"
+    },
+    {
+      "t": 5.52,
+      "text": "been used by a lot of editors in the space and I've seen this effect go viral"
+    },
+    {
+      "t": 7.36,
+      "text": "space and I've seen this effect go viral so many times, so it's good to have it"
+    },
+    {
+      "t": 15.68,
+      "text": "further ado, let's get straight into Adobe After Effects. All right, so we're"
+    },
+    {
+      "t": 17.2,
+      "text": "Adobe After Effects. All right, so we're back in the software. I'm just going to"
+    },
+    {
+      "t": 29.84,
+      "text": "whatever. I'm just going to go with my logo and I'm going to drop it on the"
+    },
+    {
+      "t": 31.44,
+      "text": "logo and I'm going to drop it on the timeline. Okay. Now, let's go ahead and"
+    },
+    {
+      "t": 36.64,
+      "text": "ahead and create a background for the logo. So, I'm just going to go here and"
+    },
+    {
+      "t": 38.48,
+      "text": "logo. So, I'm just going to go here and I'm going to pick rounded rectangle tool"
+    },
+    {
+      "t": 46.88,
+      "text": "up the roundness. We need to reorder so the logo is on top. And I'm going to"
+    },
+    {
+      "t": 48.48,
+      "text": "the logo is on top. And I'm going to rename it to logo bg. Okay. Uh I just"
+    },
+    {
+      "t": 51.68,
+      "text": "rename it to logo bg. Okay. Uh I just feel like the logo is a bit to the left."
+    },
+    {
+      "t": 53.2,
+      "text": "feel like the logo is a bit to the left. So, I'm going to adjust it with arrow"
+    },
+    {
+      "t": 59.2,
+      "text": "couple of values. So, I'm going to go to the logo bg and I'm going to click P on"
+    },
+    {
+      "t": 61.36,
+      "text": "the logo bg and I'm going to click P on the keyboard. That way, we got the"
+    },
+    {
+      "t": 74.16,
+      "text": "constraint proportions. And let's move it forward as well. As for the logo,"
+    },
+    {
+      "t": 76.32,
+      "text": "it forward as well. As for the logo, we're going to key frame position."
+    },
+    {
+      "t": 98.08,
+      "text": "like that. Also, I want to reveal the logo over here together with the"
+    },
+    {
+      "t": 99.52,
+      "text": "logo over here together with the background. So, for this, we can head"
+    },
+    {
+      "t": 103.12,
+      "text": "over to the mode. And I'm going to change the trackmat to logo PG. It"
+    },
+    {
+      "t": 105.44,
+      "text": "change the trackmat to logo PG. It automatically disabled the layer. So,"
+    },
+    {
+      "t": 112.64,
+      "text": "this is our movement so far. And now in order to make it bounce, which is"
+    },
+    {
+      "t": 114.24,
+      "text": "order to make it bounce, which is probably the most important component"
+    },
+    {
+      "t": 115.68,
+      "text": "probably the most important component here, is adding an expression. So we're"
+    },
+    {
+      "t": 117.52,
+      "text": "here, is adding an expression. So we're going to make sure to hold alt on the"
+    },
+    {
+      "t": 121.92,
+      "text": "stopwatch. Now here you want to paste the expression that I left in the"
+    },
+    {
+      "t": 123.2,
+      "text": "the expression that I left in the comment. So just go to the comment, copy"
+    },
+    {
+      "t": 125.04,
+      "text": "comment. So just go to the comment, copy and paste the expression over here. I'm"
+    },
+    {
+      "t": 126.88,
+      "text": "and paste the expression over here. I'm going to click away and then I'm going"
+    },
+    {
+      "t": 132.32,
+      "text": "let's alt click the stopwatch here. Paste the expression and also here."
+    },
+    {
+      "t": 137.12,
+      "text": "Paste the expression and also here. Okay. So now we got something like that."
+    },
+    {
+      "t": 140.32,
+      "text": "It's already gaining a little bit of bounce, but it's too slow. So to speed"
+    },
+    {
+      "t": 142.24,
+      "text": "bounce, but it's too slow. So to speed it up, we're just going to select last"
+    },
+    {
+      "t": 154.4,
+      "text": "you can notice, everything has the same movement. It looks like the logo is"
+    }
+  ],
+  "technical_snippets": [
+    "it's a bit offset it's a bit offset and wait for the motion blur because and wait for the motion blur because it's going to make a lot of difference. it's",
+    "e it already a fire animation. Let's see it with the motion blur on. with the motion blur on. This is so smooth. This is so smooth. And then if you add a",
+    "lso a little bit that extra bounce and also a little bit of rotation and we'll make the whole of rotation and we'll make the whole thing more seamless. thing",
+    "more seamless. All right. So, that extra rotation is All right. So, that extra rotation is actually making a lot of difference actually mak",
+    "let's go ahead and timeline. Okay. Now, let's go ahead and scale it down. And then I'm going to go scale it down. And then I'm going to go ahead and creat",
+    "up. Okay. And we to round the corners up. Okay. And we can scale it down. And we're just going can scale it down. And we're just going to put it somewhere",
+    "ing. And let me pre-ompose the whole thing. And let me just scale it down a bit. So, here's how just scale it down a bit. So, here's how you can create tha",
+    "nt probably the most important component here, is adding an expression. So we're here, is adding an expression. So we're going to make sure to hold alt on the g",
+    "you want to paste stopwatch. Now here you want to paste the expression that I left in the the expression that I left in the comment. So just go to the comment,",
+    "copy comment. So just go to the comment, copy and paste the expression over here. I'm and paste the expression over here. I'm going to click away and then I'm g",
+    "opwatch here. let's alt click the stopwatch here. Paste the expression and also here. Paste the expression and also here. Okay. So now we got something like tha",
+    "in this is our movement so far. And now in order to make it bounce, which is order to make it bounce, which is probably the most important component probabl",
+    "aining a little bit of It's already gaining a little bit of bounce, but it's too slow. So to speed bounce, but it's too slow. So to speed it up, we're just",
+    ", we're also going to use this one, we're also going to use bounce. So, I'm going to key frame bounce. So, I'm going to key frame position, then move backwa",
+    "so need to Okay, pretty cool. But we also need to have that bounce over here. So I'm going have that bounce over here. So I'm going to open it up, copy, and",
+    "o give it properly. So, this is going to give it that extra bounce and also a little bit that extra bounce and also a little bit of rotation and we'll make",
+    "This is so smooth. This is so smooth. And then if you add a shake on top, this And then if you add a shake on top, this is going to make the whole thing lo"
+  ],
+  "reference_frames": [
+    "references/JgQrFKR6LGk_ref1_3s.png",
+    "references/JgQrFKR6LGk_ref2_11s.png"
+  ],
+  "transcript_segment_count": 199
+}

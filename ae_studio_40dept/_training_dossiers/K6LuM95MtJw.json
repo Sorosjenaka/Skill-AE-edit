@@ -1,0 +1,197 @@
+{
+  "video_id": "K6LuM95MtJw",
+  "url": "https://www.youtube.com/watch?v=K6LuM95MtJw",
+  "channel": "STUDIOX",
+  "title": "How to Turn ANY Shape, Text & Logo Into 3D in After Effects",
+  "duration_sec": 387,
+  "view_count": 1474,
+  "chapters": [],
+  "description_excerpt": "Want to turn any shape, text, or logo into a 3D object in Adobe After Effects? 🔥\n\nIn this tutorial, I’ll show you a simple technique to transform flat 2D graphics into realistic 3D objects directly inside After Effects. You can use this technique for logos, typography, shapes, titles, motion graphics, and more.\n\nIn this tutorial:\n🔹 Turn 2D shapes into 3D\n🔹 Convert text into 3D\n🔹 Make logos look 3D\n🔹 Add depth and extrusion\n🔹 Create realistic lighting and shadows\n🔹 Improve the overall 3D look\n🔹 Tips for creating clean 3D motion graphics\n\nWhether you're a beginner or an experienced motion designer, this technique can be useful for creating modern 3D animations, logo reveals, titles, and social media content.\n\nSoftware: Adobe After Effects\n\nIf you found this tutorial helpful, LIKE 👍, SUBSCRIBE 🔔, and share it for more After Effects tutorials!\n\n#AfterEffects #AfterEffectsTutorial #3DAnimatio",
+  "effects_detected": [
+    {
+      "term": "Transform",
+      "count": 1
+    },
+    {
+      "term": "Classic 3D",
+      "count": 1
+    },
+    {
+      "term": "Cinema 4D",
+      "count": 2
+    },
+    {
+      "term": "Extrusion Depth",
+      "count": 4
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 1.88,
+      "text": "shape, text, or logo into a 3D object"
+    },
+    {
+      "t": 4.32,
+      "text": "shape, text, or logo into a 3D object and that too in After Effects? And the"
+    },
+    {
+      "t": 6.32,
+      "text": "and that too in After Effects? And the best part is you don't need any"
+    },
+    {
+      "t": 11.4,
+      "text": "right, so let's get started with After Effects."
+    },
+    {
+      "t": 13.1,
+      "text": "Effects. &gt;&gt; [music]"
+    },
+    {
+      "t": 24.84,
+      "text": "duration is around 9 seconds, which is fine and now we need to change this 3D"
+    },
+    {
+      "t": 26.72,
+      "text": "fine and now we need to change this 3D renderer. Make sure, guys, you choose"
+    },
+    {
+      "t": 30.32,
+      "text": "this Cinema 4D instead of this classic 3D or advanced 4D because we will be"
+    },
+    {
+      "t": 32.28,
+      "text": "3D or advanced 4D because we will be using this engine. All right, so let's"
+    },
+    {
+      "t": 41.48,
+      "text": "click on okay. And now I will go to effects and presets and I will search"
+    },
+    {
+      "t": 43.04,
+      "text": "effects and presets and I will search for gradient, four color gradient. I"
+    },
+    {
+      "t": 88.6,
+      "text": "center. Now, guys, in order to make this shape into a 3D layer, I will click on"
+    },
+    {
+      "t": 90.6,
+      "text": "shape into a 3D layer, I will click on this 3D box and now it's in 3D, but we"
+    },
+    {
+      "t": 93.68,
+      "text": "this 3D box and now it's in 3D, but we still can't see much difference. So, to"
+    },
+    {
+      "t": 99.6,
+      "text": "to this geometry options and I will increase the extrusion depth to around,"
+    },
+    {
+      "t": 101.72,
+      "text": "increase the extrusion depth to around, let's say, 50. Now, if you rotate this"
+    },
+    {
+      "t": 134.84,
+      "text": "go to the settings of this light, you can increase the intensity to whatever"
+    },
+    {
+      "t": 136.84,
+      "text": "can increase the intensity to whatever value you want. So, I'll make it let's"
+    },
+    {
+      "t": 223.12,
+      "text": "I will select these both key frames, and I'll press F9 for easy ease. And now, to"
+    },
+    {
+      "t": 225.92,
+      "text": "I'll press F9 for easy ease. And now, to make this animation a little more"
+    },
+    {
+      "t": 241.88,
+      "text": "and I'll go to the start. I'll add a keyframe on all of these at the start"
+    },
+    {
+      "t": 244.08,
+      "text": "keyframe on all of these at the start and then after a few frames, let's say"
+    },
+    {
+      "t": 259.96,
+      "text": "this layer and I'll press U to check the previous keyframes. So I'll make these"
+    },
+    {
+      "t": 261.96,
+      "text": "previous keyframes. So I'll make these according to this."
+    },
+    {
+      "t": 265.28,
+      "text": "And now by selecting these all four keyframes, I'll press F9 for easy ease."
+    },
+    {
+      "t": 268.4,
+      "text": "keyframes, I'll press F9 for easy ease. And now if I click on this chart, I will"
+    },
+    {
+      "t": 283.32,
+      "text": "have made so far. All right, so this is how you make any shape into a 3D object"
+    },
+    {
+      "t": 285.68,
+      "text": "how you make any shape into a 3D object and let's repeat this process again with"
+    },
+    {
+      "t": 292.56,
+      "text": "text layer and I'll add my text. So guys, in order to make this text 3D,"
+    },
+    {
+      "t": 294.28,
+      "text": "guys, in order to make this text 3D, I'll go and click on this 3D box and"
+    },
+    {
+      "t": 296.64,
+      "text": "I'll go and click on this 3D box and then I'll go to this geometry options"
+    },
+    {
+      "t": 343.4,
+      "text": "frames, I'll make it complete 100 or 72. I will select these both keyframes and"
+    },
+    {
+      "t": 345.0,
+      "text": "I will select these both keyframes and and press F9 for easy ease. And if you"
+    },
+    {
+      "t": 347.68,
+      "text": "and press F9 for easy ease. And if you go to this chart, I'll make it something"
+    },
+    {
+      "t": 368.32,
+      "text": "can make it 100 like this. So guys, this is how you make any object into 3D or"
+    }
+  ],
+  "technical_snippets": [
+    "the start. I'll add a and I'll go to the start. I'll add a keyframe on all of these at the start keyframe on all of these at the start and then after a few f",
+    "ll select these both key frames, and I'll press F9 for easy ease. And now, to I'll press F9 for easy ease. And now, to make this animation a little more m",
+    "selecting these all four keyframes, I'll press F9 for easy ease. keyframes, I'll press F9 for easy ease. And now if I click on this chart, I will And now",
+    "will select these both keyframes and and press F9 for easy ease. And if you and press F9 for easy ease. And if you go to this chart, I'll make it somethi",
+    "🔹 Add depth and extrusion",
+    "can't see much difference. So, to give this shape a little depth, I'll go give this shape a little depth, I'll go to this geometry options and I will to t",
+    "his geometry options and I will increase the extrusion depth to around, increase the extrusion depth to around, let's say, 50. Now, if you rotate this",
+    "the shape and on the Y axis, you can see the shape and its depth. Let's close this shape layer its depth. Let's close this shape layer for now and now we",
+    "l go to this geometry options and I'll change its extrusion depth to and I'll change its extrusion depth to let's say around 50. And now if I click let's s",
+    "can see there is some and rotate, you can see there is some depth with this text. So let's make it depth with this text. So let's make it to the center. An",
+    "and I will to this geometry options and I will increase the extrusion depth to around, increase the extrusion depth to around, let's say, 50. Now, if you rotat",
+    "s then I'll go to this geometry options and I'll change its extrusion depth to and I'll change its extrusion depth to let's say around 50. And now if I click l",
+    "we can this is our scale animation and we can also do some rotation. So I'll select also do some rotation. So I'll select this layer and I'll press R for rot",
+    "ation this layer and I'll press R for rotation and I'll go to the start. I'll add a and I'll go to the start. I'll add a keyframe on all",
+    "y depends on you if you want to give it something like this rotation or give it something like this rotation or any rotation you want. So I'll select any rota",
+    "d now if I click on this chart, I will choose these X and Y rotation both and I choose these X and Y rotation both and I will select and I will make them like",
+    "We can play with the which we can do. We can play with the opacity of this Studio X. So, I will opacity of this Studio X. So, I will select this and then I'",
+    "ll press T for select this and then I'll press T for opacity and I'll make it zero at this opacity and I'll make it zero at this point. And then after",
+    "s circle, I'll go to this shape layer, and I'll press S for scale, and layer, and I'll press S for scale, and I'll make it zero at the start. And I'll I'll",
+    "So guys, this to something like this. So guys, this is our scale animation and we can this is our scale animation and we can also do some rotation. So I'l"
+  ],
+  "reference_frames": [
+    "references/K6LuM95MtJw_ref1_3s.png",
+    "references/K6LuM95MtJw_ref2_11s.png"
+  ],
+  "transcript_segment_count": 182
+}

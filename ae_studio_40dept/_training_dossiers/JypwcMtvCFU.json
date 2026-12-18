@@ -1,0 +1,191 @@
+{
+  "video_id": "JypwcMtvCFU",
+  "url": "https://www.youtube.com/watch?v=JypwcMtvCFU",
+  "channel": "STUDIOX",
+  "title": "Create an EPIC Saber Logo Reveal in After Effects (2026) ⚡",
+  "duration_sec": 326,
+  "view_count": 218,
+  "chapters": [],
+  "description_excerpt": "Want to create an epic cinematic logo reveal using the Saber plugin in After Effects 2026? In this tutorial, I'll show you step by step how to create a powerful electric energy logo animation that looks professional and is easy to recreate.\n\nWhether you're making intros for YouTube, gaming channels, esports, brands, or client projects, this technique will help you create eye-catching logo reveals in just a few minutes.\n\n🎯 In this tutorial, you'll learn:\n• How to create a cinematic Saber logo reveal\n• How to customize the electric energy effect\n• How to animate the logo for maximum impact\n• How to add glow, flashes, and finishing touches\n• Tips to make your logo reveal look more professional\n\nIf this video helped you, don't forget to Like, Subscribe, and leave a comment about what After Effects tutorial you'd like to see next!\n\n#AfterEffects #Saber #LogoReveal #AfterEffectsTutorial #Motio",
+  "effects_detected": [
+    {
+      "term": "Radial Fast Blur",
+      "count": 2
+    },
+    {
+      "term": "Glow",
+      "count": 3
+    },
+    {
+      "term": "Glow",
+      "count": 3
+    },
+    {
+      "term": "Saber",
+      "count": 13
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 4.28,
+      "text": "Guys, this is one of the coolest logo"
+    },
+    {
+      "t": 5.96,
+      "text": "effect that you can make in After"
+    },
+    {
+      "t": 7.44,
+      "text": "effect that you can make in After Effects in less than 5 minutes. And in"
+    },
+    {
+      "t": 9.72,
+      "text": "Effects in less than 5 minutes. And in this video, I'll show you how you can"
+    },
+    {
+      "t": 18.96,
+      "text": "&gt;&gt; First, import your logo."
+    },
+    {
+      "t": 21.6,
+      "text": "&gt;&gt; First, import your logo. And now let's create a new composition."
+    },
+    {
+      "t": 27.04,
+      "text": "so I'll click on just okay. Now I'll import my logo into the new composition,"
+    },
+    {
+      "t": 29.52,
+      "text": "import my logo into the new composition, and let's scale it down. So this size"
+    },
+    {
+      "t": 41.48,
+      "text": "composition, and then click on okay. So now I need to make a mask around this"
+    },
+    {
+      "t": 43.2,
+      "text": "now I need to make a mask around this shape and this outer box, and I can do"
+    },
+    {
+      "t": 59.08,
+      "text": "channel, and click on okay. So guys, we have got a mask around the outer layer,"
+    },
+    {
+      "t": 60.8,
+      "text": "have got a mask around the outer layer, but we still need to do it with this"
+    },
+    {
+      "t": 72.2,
+      "text": "and then click on okay. So guys, my masking is now complete, and now I need"
+    },
+    {
+      "t": 74.08,
+      "text": "masking is now complete, and now I need to add effect on this, and I'll search"
+    },
+    {
+      "t": 75.96,
+      "text": "to add effect on this, and I'll search for saber effect in the effects."
+    },
+    {
+      "t": 78.72,
+      "text": "for saber effect in the effects. Drag and drop this onto your this"
+    },
+    {
+      "t": 87.28,
+      "text": "I'll make it around two, not 52, just two. And I'll make its glow intensity to"
+    },
+    {
+      "t": 89.84,
+      "text": "two. And I'll make its glow intensity to around 25%. And now guys, I'll click on"
+    },
+    {
+      "t": 95.96,
+      "text": "this saber, and I'll choose this layer masks. So now guys, let's do some"
+    },
+    {
+      "t": 98.0,
+      "text": "masks. So now guys, let's do some animation with this saber effect. So"
+    },
+    {
+      "t": 99.64,
+      "text": "animation with this saber effect. So I'll go to this customize core again,"
+    },
+    {
+      "t": 109.44,
+      "text": "And I will make this start offset 200, and I'll put a keyframe, and then after"
+    },
+    {
+      "t": 111.48,
+      "text": "and I'll put a keyframe, and then after a few frames, I'll make it zero. This is"
+    },
+    {
+      "t": 132.08,
+      "text": "whatever time you want to make this effect happen. So, I'll click on this"
+    },
+    {
+      "t": 134.68,
+      "text": "effect happen. So, I'll click on this end offset and I'll make it 100 here."
+    },
+    {
+      "t": 143.04,
+      "text": "And now I will select all these keyframes and I'll press F9 for easy"
+    },
+    {
+      "t": 145.2,
+      "text": "keyframes and I'll press F9 for easy ease to make this animation a little"
+    },
+    {
+      "t": 147.12,
+      "text": "ease to make this animation a little more smooth."
+    },
+    {
+      "t": 173.0,
+      "text": "change the color of the uh sorry, the presets of these uh Saber effects. So,"
+    },
+    {
+      "t": 175.12,
+      "text": "presets of these uh Saber effects. So, you can make it anything you want."
+    },
+    {
+      "t": 199.52,
+      "text": "And I'll put it on the top and I'll delete all the effects on this."
+    },
+    {
+      "t": 201.96,
+      "text": "delete all the effects on this. And guys, also the mask."
+    },
+    {
+      "t": 204.48,
+      "text": "And guys, also the mask. And now guys, add a radial wipe effect"
+    },
+    {
+      "t": 206.4,
+      "text": "And now guys, add a radial wipe effect on it."
+    },
+    {
+      "t": 209.96,
+      "text": "I will select my layer and I will double click on it and this effect will be"
+    }
+  ],
+  "technical_snippets": [
+    "200, And I will make this start offset 200, and I'll put a keyframe, and then after and I'll put a keyframe, and then after a few frames, I'll make it zero.",
+    "I'll press F9 for easy keyframes and I'll press F9 for easy ease to make this animation a little ease to make this animation a little more smooth. more sm",
+    "dial wipe and select these key frames and press F9 for easy ease. And now we and press F9 for easy ease. And now we need to add another effect which is ne",
+    "s F9 to make your key frames and press F9 to make them easy ease. This will make your them easy ease. This will make your animations a little more smoothe",
+    "h is need to add another effect which is called radial fast blur. called radial fast blur. Now let's drag it on to our layer and Now let's drag it on to o",
+    "• How to add glow, flashes, and finishing touches",
+    "'ll make it around two, not 52, just two. And I'll make its glow intensity to two. And I'll make its glow intensity to around 25%. And now guys, I'll clic",
+    "art and I'll change its go to the start and I'll change its rotation and also scale. rotation and also scale. I'll make it bigger. I will put a key I'll make",
+    "a key frame on this scale and I'll put a key frame on this rotation as well. And frame on this rotation as well. And after a few frames, I'll make it smaller",
+    "fter a few frames, I'll make it smaller and I'll change its rotation to normal. And guys, don't forget to select all your key frames and press F9 to make your",
+    "osition, import my logo into the new composition, and let's scale it down. So this size and let's scale it down. So this size works for me, and now I will",
+    "s to four layers and I'll parent this to null. And now if I scale, it will scale null. And now if I scale, it will scale up. And guys, you can also rotate",
+    "e its go to the start and I'll change its rotation and also scale. rotation and also scale. I'll make it bigger. I will put a key I'll make it bigger. I wi",
+    "ll put a key frame on this scale and I'll put a key frame on this scale and I'll put a key frame on this rotation as well."
+  ],
+  "reference_frames": [
+    "references/JypwcMtvCFU_ref1_3s.png",
+    "references/JypwcMtvCFU_ref2_11s.png"
+  ],
+  "transcript_segment_count": 156
+}

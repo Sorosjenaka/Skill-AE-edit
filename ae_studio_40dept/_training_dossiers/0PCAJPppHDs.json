@@ -1,0 +1,176 @@
+{
+  "video_id": "0PCAJPppHDs",
+  "url": "https://www.youtube.com/watch?v=0PCAJPppHDs",
+  "channel": "Bricks",
+  "title": "How to Edit Like Iman Gadzhi (Lower Thirds)",
+  "duration_sec": 564,
+  "view_count": 17918,
+  "chapters": [],
+  "description_excerpt": "Learn How to Edit Like Iman Gadzhi and Create his Signature Lower Third Animation in After Effects.\n\nDownload the .MOGRT file below:\nhttps://discord.gg/q7mESNyuVA\n\nStay connected with me and check out my X: https://x.com/bricksdept\n\nLooking for a skilled editor for your next project? Feel free to get in contact.\n\nDownload the FREE assets below to follow along with this guide:\nhttps://drive.google.com/drive/folders/15mfEWKbIH9VhFpzWn57ZcAsKQvoMG4rM?usp=sharing",
+  "effects_detected": [
+    {
+      "term": "Transform",
+      "count": 5
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 89.76,
+      "text": "inter extra light but you're free to use what whatever font you like drag it into"
+    },
+    {
+      "t": 93.44,
+      "text": "what whatever font you like drag it into position and then press crl D on your"
+    },
+    {
+      "t": 100.0,
+      "text": "move the new text layer underneath and change the font to inter"
+    },
+    {
+      "t": 102.12,
+      "text": "change the font to inter regular and we can also replace the text"
+    },
+    {
+      "t": 116.68,
+      "text": "time to add some designs to our shape from the effects panel let's search for"
+    },
+    {
+      "t": 118.68,
+      "text": "from the effects panel let's search for Four Color gradient and drag it onto the"
+    },
+    {
+      "t": 120.48,
+      "text": "Four Color gradient and drag it onto the shap layer this gradient effect has four"
+    },
+    {
+      "t": 123.28,
+      "text": "shap layer this gradient effect has four different colors and you can set the"
+    },
+    {
+      "t": 207.2,
+      "text": "animation to finish off the box design we can add a white stroke head to the"
+    },
+    {
+      "t": 209.44,
+      "text": "we can add a white stroke head to the layer menu and then layer Styles and"
+    },
+    {
+      "t": 212.76,
+      "text": "select stroke open up the stroke settings and"
+    },
+    {
+      "t": 215.12,
+      "text": "stroke open up the stroke settings and set the color to white and the size to"
+    },
+    {
+      "t": 247.16,
+      "text": "it's looking a bit too linear we want to add some speed to this animation to do"
+    },
+    {
+      "t": 249.96,
+      "text": "add some speed to this animation to do this we can highlight our key frames"
+    },
+    {
+      "t": 251.64,
+      "text": "this we can highlight our key frames right click and then select easy ease"
+    },
+    {
+      "t": 254.08,
+      "text": "right click and then select easy ease and then press the graph editor so that"
+    },
+    {
+      "t": 255.92,
+      "text": "and then press the graph editor so that we can change the curve highlight the"
+    },
+    {
+      "t": 268.0,
+      "text": "for now let's animate our bottom texttile after effect has a bunch of"
+    },
+    {
+      "t": 270.6,
+      "text": "texttile after effect has a bunch of built-in text presets that we can take"
+    },
+    {
+      "t": 275.36,
+      "text": "advantage of search for the decoder fade in preset in the effects panel and drag"
+    },
+    {
+      "t": 277.52,
+      "text": "in preset in the effects panel and drag it onto the text"
+    },
+    {
+      "t": 303.08,
+      "text": "the scale now go back to zero and decrease"
+    },
+    {
+      "t": 305.72,
+      "text": "scale now go back to zero and decrease the X percentage to around"
+    },
+    {
+      "t": 311.48,
+      "text": "23% and just like earlier we can easy ease the key frames to smooth out our"
+    },
+    {
+      "t": 315.08,
+      "text": "ease the key frames to smooth out our animation we've got this so far but as"
+    },
+    {
+      "t": 362.28,
+      "text": "easy ease adjust the curve to about"
+    },
+    {
+      "t": 365.6,
+      "text": "ease adjust the curve to about 90% And now we've got the finished"
+    },
+    {
+      "t": 463.24,
+      "text": "position key frames and applying easy ease finally we can offset the layers so"
+    },
+    {
+      "t": 466.08,
+      "text": "ease finally we can offset the layers so that they appear at different"
+    },
+    {
+      "t": 491.96,
+      "text": "drag the morot file onto the essential Graphics panel now you can drag this"
+    },
+    {
+      "t": 494.2,
+      "text": "Graphics panel now you can drag this straight onto your timeline and you're"
+    },
+    {
+      "t": 525.12,
+      "text": "settings so you can change the gradient colors stroke color and even the stroke"
+    },
+    {
+      "t": 529.36,
+      "text": "colors stroke color and even the stroke thickness open up the font settings tab"
+    },
+    {
+      "t": 531.72,
+      "text": "thickness open up the font settings tab to change the font or color of the title"
+    },
+    {
+      "t": 533.52,
+      "text": "to change the font or color of the title and body"
+    }
+  ],
+  "technical_snippets": [
+    "n highlight our key frames right click and then select easy ease right click and then select easy ease and then press the graph editor so that and then pr",
+    "e earlier we can easy 23% and just like earlier we can easy ease the key frames to smooth out our ease the key frames to smooth out our animation we've go",
+    "n applying highlighting of them and then applying easy easy ease adjust the curve to about ease adjust the curve to about 90% And now we've got the finish",
+    "mes and applying easy position key frames and applying easy ease finally we can offset the layers so ease finally we can offset the layers so that they ap",
+    "he icon's transform properties and set the position and the rotation key frames at position and the rotation key frames at 2 seconds now move back to zero and",
+    "the position key frame our icon now comes in with a little rotation but now comes in with a little rotation but it's looking a bit too linear we want to it's",
+    "open up the transform controls and set the position and the opacity key and set the position and the opacity key frames at 2 seconds now let's go back to fra",
+    "e and zero and drag our comp down a little and also set the opacity to zero we can also set the opacity to zero we can smoothing out the position key frames",
+    "l set the key frame at 2 seconds for all layers open up the opacity controls and layers open up the opacity controls and do the same now go back to zero and",
+    "tle and drag the composition down a little and then set the opacity to zero smoothing then set the opacity to zero smoothing it all out by highlighting all o",
+    "y frame for go to 2 seconds and set a key frame for the the scale now go back to zero and decrease scale now go back to zero and decrease the X percentage"
+  ],
+  "reference_frames": [
+    "references/0PCAJPppHDs_ref1_3s.png",
+    "references/0PCAJPppHDs_ref2_11s.png"
+  ],
+  "transcript_segment_count": 249
+}

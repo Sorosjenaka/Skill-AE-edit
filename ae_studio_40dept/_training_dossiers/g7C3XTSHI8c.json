@@ -1,0 +1,209 @@
+{
+  "video_id": "g7C3XTSHI8c",
+  "url": "https://www.youtube.com/watch?v=g7C3XTSHI8c",
+  "channel": "STUDIOX",
+  "title": "This Is NOT Blender… It’s After Effects! Easy 3d pop up Animation Tutorial",
+  "duration_sec": 765,
+  "view_count": 1063,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Project setup and assets"
+    },
+    {
+      "t": 81,
+      "title": "Text design and camera setup"
+    },
+    {
+      "t": 200,
+      "title": "Integrating 3D products"
+    },
+    {
+      "t": 344,
+      "title": "Animating objects and text"
+    },
+    {
+      "t": 504,
+      "title": "Refining animation sequence"
+    },
+    {
+      "t": 647,
+      "title": "Lighting and final shadows"
+    }
+  ],
+  "description_excerpt": "Create this awesome 3D pop-up animation in After Effects — without Blender! 🔥 In this tutorial, I’ll show you how to create a smooth 3D model pop-up animation step-by-step using After Effects.\n\nPerfect for motion designers, editors, and anyone looking to add eye-catching 3D animations to their videos.\n\n🎬 Software: Adobe After Effects\n🔥 Effect: 3D Pop-Up Animation\n💡 Level: Beginner-Friendly\n\nTo Hire me for video editing work \nReach me at whatsapp on : +92 300 5370770  \nOr Email  : malikaliraza423@gmail.com\n\nSubscribe for more After Effects tutorials, motion graphics & creative effects!",
+  "effects_detected": [
+    {
+      "term": "Advanced 3D",
+      "count": 2
+    },
+    {
+      "term": "Classic 3D",
+      "count": 2
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 4.68,
+      "text": "&gt;&gt; This is not Blender or any other complex 3D software. This is After Effects and"
+    },
+    {
+      "t": 7.12,
+      "text": "3D software. This is After Effects and that too without any plugin."
+    },
+    {
+      "t": 13.4,
+      "text": "work on 3D models in After Effects and"
+    },
+    {
+      "t": 15.48,
+      "text": "work on 3D models in After Effects and make amazing product videos. All right,"
+    },
+    {
+      "t": 19.52,
+      "text": "so without any delay let's jump into After Effects. First of all, create a"
+    },
+    {
+      "t": 21.4,
+      "text": "After Effects. First of all, create a new composition and let's change its"
+    },
+    {
+      "t": 28.24,
+      "text": "1080 which is fine and duration is 12 second and now we need to go to this 3D"
+    },
+    {
+      "t": 30.6,
+      "text": "second and now we need to go to this 3D renderer. Now guys, in this renderer"
+    },
+    {
+      "t": 32.28,
+      "text": "renderer. Now guys, in this renderer make sure you choose this advanced 3D"
+    },
+    {
+      "t": 34.0,
+      "text": "make sure you choose this advanced 3D not this classic 3D and then click on"
+    },
+    {
+      "t": 36.04,
+      "text": "not this classic 3D and then click on okay. Now in order to download 3D models"
+    },
+    {
+      "t": 38.48,
+      "text": "okay. Now in order to download 3D models I use this website called sketchfab.com."
+    },
+    {
+      "t": 42.84,
+      "text": "You can pick any model and you can download it. So guys, this is a 3D model"
+    },
+    {
+      "t": 45.28,
+      "text": "download it. So guys, this is a 3D model of a Samsung phone S25 Ultra and you can"
+    },
+    {
+      "t": 58.56,
+      "text": "I've downloaded and imported five different 3D models of different Samsung"
+    },
+    {
+      "t": 60.72,
+      "text": "different 3D models of different Samsung products. And now guys, for the lighting"
+    },
+    {
+      "t": 103.68,
+      "text": "on this align. Now let's change this font to Samsung font so I'll click on"
+    },
+    {
+      "t": 105.76,
+      "text": "font to Samsung font so I'll click on here and I'll choose this. All right."
+    },
+    {
+      "t": 168.28,
+      "text": "middle. Now guys, since we are working in 3D, so I'll select all these by"
+    },
+    {
+      "t": 170.0,
+      "text": "in 3D, so I'll select all these by pressing shift and I'll click on this 3D"
+    },
+    {
+      "t": 172.12,
+      "text": "pressing shift and I'll click on this 3D to make all of these 3D. All right. So,"
+    },
+    {
+      "t": 174.56,
+      "text": "to make all of these 3D. All right. So, now it's time to add camera. So, I'll"
+    },
+    {
+      "t": 176.08,
+      "text": "now it's time to add camera. So, I'll click on this new and then click on this"
+    },
+    {
+      "t": 178.08,
+      "text": "click on this new and then click on this camera and I will select this 24 mm"
+    },
+    {
+      "t": 181.12,
+      "text": "camera and I will select this 24 mm preset and then I'll click on okay."
+    },
+    {
+      "t": 183.64,
+      "text": "preset and then I'll click on okay. Now guys, in order to move this camera,"
+    },
+    {
+      "t": 185.2,
+      "text": "Now guys, in order to move this camera, we need to create a new null layer as"
+    },
+    {
+      "t": 187.04,
+      "text": "we need to create a new null layer as well. So, I'll click on new and then"
+    },
+    {
+      "t": 188.6,
+      "text": "well. So, I'll click on new and then I'll click on this null object."
+    },
+    {
+      "t": 190.61,
+      "text": "I'll click on this null object. &gt;&gt; [snorts]"
+    },
+    {
+      "t": 190.84,
+      "text": "&gt;&gt; [snorts] &gt;&gt; And I will make it 3D and I will link"
+    },
+    {
+      "t": 193.04,
+      "text": "&gt;&gt; And I will make it 3D and I will link this parent this to the null. All right."
+    },
+    {
+      "t": 195.68,
+      "text": "this parent this to the null. All right. So, now it's time to give some animation"
+    },
+    {
+      "t": 245.36,
+      "text": "guys, the fun part begins. I will select all my 3D models and I will drag and"
+    },
+    {
+      "t": 247.32,
+      "text": "all my 3D models and I will drag and drop them them into my main composition."
+    }
+  ],
+  "technical_snippets": [
+    "n this. Let's layer and I will press P on this. Let's add a keyframe at the start at this add a keyframe at the start at this position. And now on this Z spac",
+    "elect all the key frames till the end and press F9 for easy ease and the end and press F9 for easy ease and now click on your this graph. now click on you",
+    "down a little like this. And guys, you can also adjust the rotation of these 3D models. So, I will rotation of these 3D models. So, I will rotate them a litt",
+    "give view. So now guys, we need to give position, scale and rotation key frames position, scale and rotation key frames to these all 3D objects. So, I will to",
+    "P and then for the position by pressing P and then for the rotation by pressing R. for the rotation by pressing R. All right, so we are done with the key All",
+    "g. let's scale it a little big. And we can play it with its rotation. And we can play it with its rotation. &gt;&gt; [music] &gt;&gt; So guys, this is how I w",
+    "d I will press R for will make it 3D and I will press R for rotation. And now I'm going to rotate it rotation. And now I'm going to rotate it along the x-axis",
+    "and I'll press R for environment light and I'll press R for rotation. And now if you change the angles, you will see the shadows are appearing like will see t",
+    "these, the models. Now by selecting all these, press S for scale and decrease the scale press S for scale and decrease the scale to around 60 so I can we",
+    "s. So, I will select each one by one. And I will adjust the scale individually as well. as well. And as you can see this watch is big so And as you can see",
+    "this watch is big so I will scale it down a little like this. And guys, you can also adjust the rotation of these 3D models",
+    "e need to give view. So now guys, we need to give position, scale and rotation key frames position, scale and rotation key frames to these all 3D objects.",
+    "objects select all these 3D objects and I will press S for scale. and I will press S for scale. And now at the very first frame, I will And now at the ver",
+    "y first frame, I will put a key frame on the scale and same put a key frame on the scale and same for the position by pressing P and then fo",
+    "start and now few frames away from the start and now let's scale it a little big. let's scale it a little big. And we can play it with its rotation. And w"
+  ],
+  "reference_frames": [
+    "references/g7C3XTSHI8c_ref1_3s.png",
+    "references/g7C3XTSHI8c_ref2_11s.png"
+  ],
+  "transcript_segment_count": 345
+}

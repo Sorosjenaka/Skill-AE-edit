@@ -1,0 +1,694 @@
+{
+  "schema_version": "2.0.0",
+  "channel": "STUDIO.X",
+  "channel_handle": "@STUDIOXEDITING",
+  "channel_url": "https://www.youtube.com/@STUDIOXEDITING/videos",
+  "studied_at": "2026-12-12T20:43:00+07:00",
+  "study_mode": "LOCAL_VIDEO_STUDY_ZERO_AE_MCP",
+  "videos_studied": 5,
+  "gpu_cuda_audit": {
+    "fractal_noise_occurrences": 0,
+    "status": "CUDA_SAFE_ZERO_FRACTAL_NOISE_WITH_2_DEEP_GLOW_2_REPLACED",
+    "third_party_plugins_flagged": [
+      {
+        "plugin": "Deep Glow 2 (Plugin Everything)",
+        "seen_in": ["71_onM_Fgfs", "zmADBEcBbgA"],
+        "exact_tutorial_params": {
+          "71_onM_Fgfs_orbs": "Glow Mode=Exponential, Blend Mode=Screen, Radius=1000.00, Exposure=1.00, Source Opacity=100%, Unmult=ON (applied to Glow & Glow 2 background orbs after Fast Box Blur Radius=21, Iterations=3)",
+          "zmADBEcBbgA_spotlight": "Glow Mode=Exponential, Blend Mode=Screen, Radius=2000.00, Exposure=1.12 (applied to masked interactive Blue Solid 1 dot-matrix layer despite description claiming no plugins!)"
+        },
+        "native_ae2026_replacement": "16-bit 3-Stack Procedural Exponential Multi-Glow via native ADBE Glo2 (Tight Radius=24 / Mid Radius=115 / Wide Radius=340, Threshold=AEStudio.pctTo255(52/66/78), Intensity=0.60/0.40/0.25, Composite=On Top [2], Operation=Screen [2]) paired with an optional additive/Screen feathered ADBE Ramp + ADBE Box Blur2 (Radius=85, Iterations=3) radial halo solid expression-linked to cursor/orb position."
+      }
+    ],
+    "anti_slop_and_bitdepth_audits": [
+      {
+        "issue": "8 bpc Project Bit Depth in 71_onM_Fgfs and zmADBEcBbgA",
+        "risk": "Causes quantization stair-stepping on ADBE Displacement Map bevel refraction edges and concentric color banding in wide radial dot-matrix / orb blooms.",
+        "studio_fix": "Force app.project.bitsPerChannel = 16 via AEStudio.initProComp() (Ironclad Law #8)."
+      },
+      {
+        "issue": "Pure #000000 Black & Raw RGB Programmer Primaries in 71_onM_Fgfs, 8re2JUCv_dA, K6LuM95MtJw",
+        "risk": "Violates Anti-AI-Slop Law #1 (pure #000000 void + uncurated #0000FF / #00FFFF / #FFFF00 / #FF00FF).",
+        "studio_fix": "Route all colors through AEStudio.safeColor(): Rich Obsidian #08090E/#0C0E14 base + curated scene accents (cobalt #3B82F6, iceCyan #38BDF8, amber #F59E0B, violet #8B5CF6, crimson #EF4444) and Off-White #F4F6FA text."
+      },
+      {
+        "issue": "GUI-Only Layer Style 'Inner Glow' on Glass Displacement Source (71_onM_Fgfs)",
+        "risk": "ExtendScript ES3 cannot cleanly add/parameterize Layer Styles via effectParade.addProperty() without fragile menu command selection.",
+        "studio_fix": "Generate an identical mathematically smooth white-edge-to-black-center bevel displacement map 100% in pure ES3: rounded-rect Shape Layer (black fill + white inside-clipped stroke Width=52px + ADBE Box Blur2 Radius=26, Iterations=3 clipped to card alpha via Track Matte or precomp)."
+      },
+      {
+        "issue": "Direct Camera Position + Point of Interest Keyframing (fzyCIXpdScU)",
+        "risk": "Locks camera into rigid stops (dead frames between words) and breaks modular continuous drift.",
+        "studio_fix": "Drive via Dept 02 canonical 3-Tier Camera Null Rig (Null_Continuous_Drift -> Null_XY_Pan -> Null_Z_Zoom_Orbit -> STUDIO_CAM_3D) + dynamic Focus Distance expression tracking the active 3D word."
+      }
+    ],
+    "critical_es3_gotchas": [
+      "ADBE Displacement Map-0001 (Map Layer) must point to the displacement source layer WITH 'Effects & Masks' evaluated — in ES3, precomping the procedural bevel map (or referencing a precomp layer directly) guarantees 100% deterministic luminance sampling without AE 'Source vs Effects & Masks' dropdown quirks.",
+      "ADBE Glo2-0002 (Glow Threshold) expects 0..255 even in 16-bit projects — ALWAYS wrap percentages in AEStudio.pctTo255(pct) (e.g., 60% = 153.0).",
+      "ADBE CurvesCustom (Alpha channel step crush in 8re2JUCv_dA) cannot be authored cleanly via ES3 keyframe arrays alone — pure ES3 native equivalent is ADBE Simple Choker (-2 to -6) or ADBE Levels2 (Channel=Alpha, Input Black=0.02, Input White=0.14, Gamma=1.0) which produces an identical razor-sharp expanded silhouette from CC Radial Blur!",
+      "Cinema 4D / Advanced 3D geometry extrusion (ADBE Extrsn Depth) requires comp.renderer = 'ADBE Picasso' (Cinema 4D) or 'ADBE Advanced 3d' (Advanced 3D in AE 2026); note that Cinema 4D disables 3D Adjustment Layers and Layer Styles on 3D layers, whereas Advanced 3D in AE 2026 supports GPU-accelerated extrusion + IBL + crisp shadows."
+    ]
+  },
+  "signature_graph_editor_curves_60fps": {
+    "studiox_liquid_glass_morph": {
+      "description": "Silky, frictionless Apple SaaS morph used on Glass base Rectangle Path Size/Roundness and orbiting background light orbs (71_onM_Fgfs @ 59.97fps).",
+      "key1_out": { "speed": 0, "influence_pct": 80 },
+      "key2_in": { "speed": 0, "influence_pct": 85 },
+      "typical_duration_frames_60fps": { "card_morph": [36, 54], "text_stagger": [4, 5], "orb_orbit_half_cycle": [120, 180] },
+      "ae_sdk_call": "AEStudio.applyStudioEase(prop, 85, 80)"
+    },
+    "studiox_camera_pointed_peak_whip": {
+      "description": "Pointed Speed Graph mountain peaks verified directly in fzyCIXpdScU Graph Editor (all bottom speed handles pulled tightly inward to create sharp velocity spikes between 3D text stops).",
+      "key1_out": { "speed": 0, "influence_pct": 85 },
+      "key2_in": { "speed": 0, "influence_pct": 85 },
+      "typical_duration_frames_60fps": { "word_to_word_hop": [42, 48], "pullback_beat": [45, 56] },
+      "ae_sdk_call": "AEStudio.applyStudioEase(prop, 85, 85)"
+    },
+    "studiox_prismatic_sweep_glide": {
+      "description": "Smooth asymmetric decelerating wipe for the prismatic hollow outline slit mask and trailing solid text mask (8re2JUCv_dA @ 60fps).",
+      "key1_out": { "speed": 0, "influence_pct": 42 },
+      "key2_in": { "speed": 0, "influence_pct": 86 },
+      "typical_duration_frames_60fps": { "outline_sweep": [90, 140], "solid_fill_trail_offset": [4, 8] },
+      "ae_sdk_call": "AEStudio.applyStudioEase(prop, 86, 42)"
+    },
+    "studiox_3d_extrusion_snap_in": {
+      "description": "Exponential late-accelerating Value Graph verified directly in K6LuM95MtJw (f_232.jpg Scale & f_275.jpg X/Y Rotation): slow initial drift followed by steep high-velocity snap into final lock.",
+      "key1_out": { "speed": 0, "influence_pct": 88 },
+      "key2_in": { "speed": 0, "influence_pct": 35 },
+      "typical_duration_frames_60fps": { "ring_scale_spin": [75, 90], "inner_text_pop_stagger": [30, 45] },
+      "ae_sdk_call": "AEStudio.applyStudioEase(prop, \"snapIn\") // in=35, out=88"
+    },
+    "studiox_cursor_spotlight_glide": {
+      "description": "Responsive fast-out, silky-settle cursor travel across the interactive CC Ball Action dot-matrix grid (zmADBEcBbgA).",
+      "key1_out": { "speed": 0, "influence_pct": 38 },
+      "key2_in": { "speed": 0, "influence_pct": 88 },
+      "typical_duration_frames_60fps": { "cursor_hop": [50, 82], "hue_shift": [24, 36] },
+      "ae_sdk_call": "AEStudio.applyStudioEase(prop, 88, 38)"
+    }
+  },
+  "core_studiox_dna_pillars": [
+    "True Optical Liquid Glass Refraction (Master-Driven Architecture): One 'Glass base' rounded-rect drives Size/Roundness expressions across 4 stacked layers — hidden radial bevel map ('Glass displacement source') -> Shape Adjustment Layer ('Glass displacement': Fast Box Blur 48 + Transform micro-scale + Displacement Map Luminance 35px) -> Dual Orthogonal Edge-Only CC Light Sweep ('Glass rim light': 62° & 152°, Sweep Int=0, Edge Int=82, Edge Thick=4.9, Add @ 21%) -> crisp 1px 'Glass outline' (Add).",
+    "Procedural Variable-Weight Rim Outline Reveal (Zero Stroke Paths): Generate sculpted beveled hollow text outlines from ANY font or logo using CC Radial Blur (Fading Zoom, Amount=-21, Quality=50, offset Center) + Alpha Channel Step Crush (Curves / Levels2) + Alpha Inverted Track Matte, then colorize with 4-Color Gradient + dual Add-stacked Glow precomps swept ahead of solid typography by feathered rectangular slit masks.",
+    "Shallow-DOF 3D Spatial Text Cascade: Anchor the composition with a vibrant ADBE Roughen Edges solid card at Z=0, then arrange words progressively closer in Z (-835, -1463, -2171, -2800) with slight Y/X rotations while a 35mm Camera (Zoom=1866.7, DOF=ON, Aperture=300) pulls backward (-1867 -> -5055) with pointed 85% Speed Graph spikes.",
+    "Native 3-Point Spotlight 3D Extrusion (Zero Element 3D): Switch comp renderer to Cinema 4D / Advanced 3D, set Extrusion Depth=50 on stroked shapes, text, and vector logos, stage over a moody 4-Color Gradient obsidian-violet-cobalt backdrop, and sculpt with 3 Spotlights (Key Cobalt 350-365% front-left + Crisp White Rim top-right + Back Cobalt graze placed in 2-View Top mode).",
+    "Interactive Cursor-Reactive Dot-Matrix + 3D Extruded Glass Cursor: Build a GPU-safe dark tech dot-matrix via CC Ball Action (Grid Spacing=4, Ball Size=31, Shading=-75, Base Opacity=26%), duplicate on top with a feathered circular Mask (Feather=21px, Expansion=11px) synced to an Advanced 3D extruded pointer arrow (Extrusion Depth=32, Bevel Depth=10, Ambient=100%, Specular=50%, Shininess=42%, Metal=100%, Orientation=[311°, 359°, 335°]) plus exponential radial bloom."
+  ],
+  "videos": [
+    {
+      "video_id": "71_onM_Fgfs",
+      "url": "https://www.youtube.com/watch?v=71_onM_Fgfs",
+      "title": "Create this EPIC Saas style | liquid glass animation in After Effects | Tutorial",
+      "duration_sec": 645,
+      "view_count": 596,
+      "upload_date": "20261023",
+      "primary_depts": ["04-liquid-glass-ui-cards", "08-color-grade-finishing-vfx"],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\04-liquid-glass-ui-cards\\references\\studiox_71_onM_Fgfs_t00m03s.png",
+          "timestamp_sec": 3.0,
+          "shows": "Full-bleed SaaS Liquid Glass rounded card refracting orbiting cyan & warm amber light orbs over a dark technical grid, with crisp 'LIQUID GLASS SAAS ANIMATION' headline and 'UI/UX Design' label inside the frosted refracted glass."
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\08-color-grade-finishing-vfx\\references\\studiox_71_onM_Fgfs_t00m06s.png",
+          "timestamp_sec": 6.8,
+          "shows": "Dual-orb cyan/amber optical bloom wrapping seamlessly around the beveled refractive glass rim highlights (Dual CC Light Sweep + Displacement Map Luminance 35px)."
+        }
+      ],
+      "comp_settings": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 59.972,
+        "tutorial_bpc": 8,
+        "studio_target_fps": 60,
+        "studio_target_bpc": 16
+      },
+      "moodreel_metrics_demo_18s": {
+        "shot_0_0_to_3_5": { "speed_px_s": 10.9, "surges": 4.77, "glow": 0.4172, "fringe_px": 0.105, "grain": 1.6117, "luma": 34.93, "saturated": 0.148 },
+        "shot_3_5_to_7_6": { "speed_px_s": 5.4, "surges": 2.06, "glow": 0.3603, "fringe_px": 0.46, "grain": 1.565, "luma": 31.05, "saturated": 0.1298 }
+      },
+      "ae_layer_hierarchy_top_to_bottom": [
+        "1. [Null 2] — Master Transform Controller Null at [910.0, 540.0] (parents Glass base + all UI text layers)",
+        "2. UI/UX Glass Morphing — Text Layer, parented to Null 2 (staggered in @ 03:45)",
+        "3. SAAS Video animation — Text Layer, parented to Null 2 (staggered in @ 03:00)",
+        "4. Smooth Liquid Glass Animation — Text Layer, parented to Null 2 (staggered in @ 02:15)",
+        "5. Glass outline — Shape Layer (Mode=Add, parented to Glass base; Rectangle Path Size & Roundness expression-linked to Glass base; crisp 1-2px outer specular stroke)",
+        "6. Glass rim light — Shape Layer (Mode=Add, Opacity=21%, parented to Glass base; Size & Roundness linked to Glass base; Dual orthogonal CC Light Sweep + Fast Box Blur 3.0)",
+        "7. Glass displacement — Shape Layer with Adjustment Layer switch ON (Mode=Normal, parented to Glass base; Size & Roundness linked to Glass base; Fast Box Blur 48 + Transform micro-scale + Displacement Map referencing layer 8)",
+        "8. Glass displacement source — Hidden Shape Layer (Eye OFF, parented to Glass base; Size & Roundness linked to Glass base; black fill + white soft radial inner bevel map via Layer Style Inner Glow -> Studio pure ES3 procedural inner stroke + blur matte)",
+        "9. Glass base — Master Rounded Rectangle Shape Layer (parented to Null 2; animated Size morph e.g. [140,140] -> [280,223] -> [399,223] -> [460.8,310] -> [787.1,329.1], Roundness=41..69)",
+        "10. Glow 2 — Orbiting Cyan Orb Shape Layer (Opacity=81%, Fast Box Blur Radius=21 Iterations=3 + Deep Glow 2 [FLAGGED -> Studio 3-Stack ADBE Glo2])",
+        "11. Glow — Orbiting Warm Amber Orb Shape Layer (Opacity=81%, Fast Box Blur Radius=21 Iterations=3 + Deep Glow 2 [FLAGGED -> Studio 3-Stack ADBE Glo2])",
+        "12. [Demo Background] Subtle Dark Technical Line Grid (ADBE Grid on Rich Obsidian #08090E, Opacity ~6-8%)"
+      ],
+      "exact_effects_and_matchnames": [
+        {
+          "layer": "Glass displacement",
+          "effect": "Fast Box Blur",
+          "matchName": "ADBE Box Blur2",
+          "params": { "Blur Radius (-0001)": 48.0, "Iterations (-0002)": 3, "Blur Dimensions (-0003)": "Horizontal and Vertical (1)", "Repeat Edge Pixels (-0004)": 1 }
+        },
+        {
+          "layer": "Glass displacement",
+          "effect": "Transform (micro lens magnification)",
+          "matchName": "ADBE Geometry2",
+          "params": { "Uniform Scale (-0003)": 1, "Scale Height/Width (-0004)": "104-108%" }
+        },
+        {
+          "layer": "Glass displacement",
+          "effect": "Displacement Map",
+          "matchName": "ADBE Displacement Map",
+          "params": {
+            "Displacement Map Layer (-0001)": "Glass displacement source (Effects & Masks)",
+            "Use For Horizontal (-0002)": "Luminance (5)",
+            "Max Horizontal Displacement (-0003)": 35.0,
+            "Use For Vertical (-0004)": "Luminance (5)",
+            "Max Vertical Displacement (-0005)": 35.0,
+            "Displacement Map Behavior (-0006)": "Center Map (1)",
+            "Wrap Pixels Around (-0007)": 0,
+            "Expand Output (-0008)": 1
+          }
+        },
+        {
+          "layer": "Glass rim light",
+          "effect": "CC Light Sweep #1 & #2 (Orthogonal Edge-Only Specular Rim)",
+          "matchName": "CC Light Sweep",
+          "params": {
+            "Sweep 1 Center (-0001)": [960.0, 270.0],
+            "Sweep 1 Direction (-0002)": "62.0° (2x+62.0°)",
+            "Sweep 2 Direction (-0002)": "152.0° (+90° orthogonal)",
+            "Shape (-0003)": "Sharp (2)",
+            "Width (-0004)": "127.0 / 128.0",
+            "Sweep Intensity (-0005)": 0.0,
+            "Edge Intensity (-0006)": 82.0,
+            "Edge Thickness (-0007)": 4.90,
+            "Light Color (-0008)": "#F4F6FA",
+            "Light Reception (-0009)": "Add (1)"
+          }
+        },
+        {
+          "layer": "Glass rim light",
+          "effect": "Fast Box Blur (Rim Softener)",
+          "matchName": "ADBE Box Blur2",
+          "params": { "Blur Radius (-0001)": 3.0, "Iterations (-0002)": 3, "Repeat Edge Pixels (-0004)": 1 }
+        },
+        {
+          "layer": "Glass displacement source",
+          "effect": "Layer Style: Inner Glow (GUI -> Replace with Pure ES3 Inner Bevel Matte)",
+          "matchName": "ES3_PROCEDURAL_BEVEL_REPLACEMENT",
+          "params": { "Tutorial Inner Glow": "Blend=Screen, Opacity=75%, Color=#FFFFFF, Technique=Softer, Source=Edge, Choke=0%, Size=50, Range=50%", "Studio ES3 Replacement": "Precomp rounded-rect white inner stroke (Width=52px) + ADBE Box Blur2 (Radius=26, Iterations=3) matte-clipped to card shape over #000000" }
+        },
+        {
+          "layer": "Glow / Glow 2 (Orbs)",
+          "effect": "Fast Box Blur + Deep Glow 2 [3RD-PARTY FLAGGED]",
+          "matchName": "ADBE Box Blur2 + STUDIO_3STACK_ADBE_GLO2",
+          "params": { "Fast Box Blur": "Radius=21.0, Iterations=3, Repeat Edge=1", "Flagged Deep Glow 2": "Exponential, Screen, Radius=1000, Exposure=1.0, Unmult=ON", "Studio Native Replacement": "3-Stack ADBE Glo2 (Radius 24/115/340, Threshold pctTo255(45/55/65), Intensity 0.65/0.45/0.30, Screen)" }
+        }
+      ],
+      "colors_and_typography": {
+        "bg_obsidian": "#08090E",
+        "orb_cyan": "#38BDF8",
+        "orb_amber": "#F5B83D",
+        "rim_specular": "#F4F6FA",
+        "grid_lines": "#1B2230",
+        "headline_font_studio": "Poppins-Medium / Poppins-SemiBold (wide tracking +60..+100 for uppercase SaaS header)",
+        "card_ui_font_studio": "SegoeUIVariable-SemiboldText (28-36px)"
+      },
+      "pacing_and_sfx": {
+        "orb_motion": "Continuous slow orbital drift behind card (~3-5s loop)",
+        "card_morph_beats": "0.6s-0.9s smooth morph expansions with staggered text fade-in (+4f per UI line)",
+        "sfx_cues": "Soft glassy whoosh on morph expansion + subtle crystalline chime/click on UI label reveal"
+      }
+    },
+    {
+      "video_id": "fzyCIXpdScU",
+      "url": "https://www.youtube.com/watch?v=fzyCIXpdScU",
+      "title": "Crazy 3D Camera Text Animation in after effects - Tutorial",
+      "duration_sec": 430,
+      "view_count": 603,
+      "upload_date": "20260820",
+      "primary_depts": ["02-camera-rig-transitions", "03-typography-kinetic-text", "05-3d-spatial-compositing"],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\02-camera-rig-transitions\\references\\studiox_fzyCIXpdScU_t00m02s.png",
+          "timestamp_sec": 2.0,
+          "shows": "3D camera pulling out from the blue Roughen Edges anchor card ('This') revealing Z-staggered flanking 3D typography ('CAMERA' left, '3D' right) with crisp perspective separation."
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\05-3d-spatial-compositing\\references\\studiox_fzyCIXpdScU_t00m07s.png",
+          "timestamp_sec": 7.0,
+          "shows": "Dark-mode 3D spatial text cascade ('LEARN THIS / 3D / TEXT / ANIMATION') demonstrating shallow 35mm Camera Depth of Field (Aperture ~300) blurring background anchor while foreground angled words remain sharp."
+        }
+      ],
+      "comp_settings": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 29.97,
+        "renderer": "Classic 3D",
+        "studio_target_fps": 60,
+        "studio_target_bpc": 16
+      },
+      "moodreel_metrics_demo_18s": {
+        "shot_0_0_to_2_2": { "speed_px_s": 472.9, "zoom_pct_s": -15.8, "perspective": 0.133, "surges": 1.81 },
+        "shot_2_2_to_3_9": { "speed_px_s": 510.6, "pan_y_px_s": -204.5, "zoom_pct_s": -9.1, "perspective": 0.157, "surges": 2.39 },
+        "shot_3_9_to_6_4": { "speed_px_s": 529.2, "pan_x_px_s": -201.6, "zoom_pct_s": -14.4, "perspective": 0.211, "surges": 2.27 },
+        "shot_6_4_to_7_9": { "speed_px_s": 655.0, "zoom_pct_s": -13.1, "roll_deg_s": -1.6, "perspective": 0.152 },
+        "shot_7_9_to_10_4": { "speed_px_s": 526.8, "zoom_pct_s": 16.9, "travel_push_pct": 51.6, "perspective": 0.18 }
+      },
+      "ae_layer_hierarchy_top_to_bottom": [
+        "1. Camera 1 — Two-Node 35mm 3D Camera (Zoom=1866.7px, Focus Distance=1866.7px, Depth of Field=ON, Aperture=300px, Blur Level=100%, Iris Shape=Fast Rectangle) -> Studio Upgrade: drive via 3-Tier Null Rig + dynamic Focus Distance expression",
+        "2. CRAZY — 3D Text Layer (Z ~ -3200, lower Y ~ 2100)",
+        "3. is — 3D Text Layer (Z ~ -2650, lower Y ~ 1450)",
+        "4. Animation — 3D Text Layer (Pos=[941.5, 1.2, -2170.8], Orientation=[0°, 355.7°, 0°])",
+        "5. CAMERA — 3D Text Layer (Pos=[200.8, 531.2, -1463.2])",
+        "6. 3D — 3D Text Layer (Pos=[1710.3, 579.8, -834.5])",
+        "7. This — 3D Text Layer centered over Royal Blue anchor card (Z = -2, Pos=[960, 540, -2])",
+        "8. Royal Blue Solid 1 — 3D Solid Anchor Card (Scale=59%, Z=0, ADBE Roughen Edges)",
+        "9. Dark Gray Solid 1 — 2D Backdrop Solid (#3C3C3C demo 1 / #121214 demo 2 -> Studio Rich Obsidian #08090E)"
+      ],
+      "exact_effects_and_matchnames": [
+        {
+          "layer": "Royal Blue Solid 1",
+          "effect": "Roughen Edges",
+          "matchName": "ADBE Roughen Edges",
+          "params": {
+            "Edge Type (-0001)": "Roughen (1)",
+            "Border (-0003)": 8.0,
+            "Edge Sharpness (-0004)": 1.0,
+            "Fractal Influence (-0005)": 1.0,
+            "Scale (-0006)": 100.0,
+            "Stretch Width/Height (-0007)": 0.0,
+            "Complexity (-0009)": 2,
+            "Evolution (-0010)": 0.0
+          }
+        },
+        {
+          "layer": "Camera 1",
+          "effect": "Camera Options Group",
+          "matchName": "ADBE Camera Options Group",
+          "params": {
+            "ADBE Camera Zoom": 1866.7,
+            "ADBE Camera Depth of Field": 1,
+            "ADBE Camera Focus Distance": 1866.7,
+            "ADBE Camera Aperture": 300.0,
+            "ADBE Camera Blur Level": 100.0,
+            "ADBE Camera Iris Shape": "Fast Rectangle (1) -> Studio: Octagon/Hexagon (6-8)"
+          }
+        }
+      ],
+      "z_space_coordinates": {
+        "anchor_card_and_word1": [960.0, 540.0, 0.0],
+        "word2_right_3D": [1710.3, 579.8, -834.5],
+        "word3_left_CAMERA": [200.8, 531.2, -1463.2],
+        "word4_top_Animation": [941.5, 1.2, -2170.8],
+        "camera_z_pullback_range": [-1866.7, -3555.2, -5054.7],
+        "z_step_per_word_avg": -720
+      },
+      "colors_and_typography": {
+        "anchor_card_blue": "#3B8CF8",
+        "demo2_anchor_cobalt": "#3459A8",
+        "demo2_accent_gold_gradient": "#F5C422 -> #E84B9B",
+        "text_white": "#F4F6FA",
+        "bg_dark": "#08090E",
+        "font_tutorial": "Montserrat ExtraBold (177px, Leading 153px, Tracking +48)",
+        "font_studio": "Poppins-Black / Poppins-Bold (140-177px, Tracking -25..-40)"
+      },
+      "pacing_and_sfx": {
+        "keyframe_cadence_60fps": "Every 42-48 frames (~0.70-0.80s) per word hop, creating rhythmic 5-beat zoom-out cascade followed by rapid punch-back zoom-in",
+        "speed_graph_shape": "Pointed symmetrical velocity spikes (85% in / 85% out) on both Position and Point of Interest (translated to Null_XY_Pan + Null_Z_Zoom_Orbit)",
+        "sfx_cues": "Directional whip-whoosh peaked exactly at midpoint of each pointed speed spike + sub-bass thump on final zoom-in punch"
+      }
+    },
+    {
+      "video_id": "8re2JUCv_dA",
+      "url": "https://www.youtube.com/watch?v=8re2JUCv_dA",
+      "title": "EPIC Glow Text Reveal in After Effects | Easy Tutorial",
+      "duration_sec": 457,
+      "view_count": 1089,
+      "upload_date": "20260928",
+      "primary_depts": ["03-typography-kinetic-text", "08-color-grade-finishing-vfx"],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\03-typography-kinetic-text\\references\\studiox_8re2JUCv_dA_t00m02s.png",
+          "timestamp_sec": 2.1,
+          "shows": "Full-bleed 'STUDIO X' mid-reveal: crisp solid white letters ('STUDI') crystallizing directly behind a sweeping chromatic glowing hollow rim outline ('O X') over a subtle dark indigo grid."
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\08-color-grade-finishing-vfx\\references\\studiox_8re2JUCv_dA_t00m05s.png",
+          "timestamp_sec": 5.0,
+          "shows": "'GLOW TEXT' prismatic cyan-to-gold rim glow sweep demonstrating dual Add-stacked ADBE Glo2 + 4-Color Gradient outline luminance rolloff."
+        }
+      ],
+      "comp_settings": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 60.0,
+        "ae_version_seen": "Adobe After Effects 2026",
+        "studio_target_fps": 60,
+        "studio_target_bpc": 16
+      },
+      "moodreel_metrics_demo_18s": {
+        "shot_0_0_to_18_0": { "speed_px_s": 72.1, "surges": 7.01, "linework_width_px": 3.075, "glow": 0.0693, "grain": 1.4467, "luma": 18.78 }
+      },
+      "ae_layer_hierarchy_top_to_bottom": [
+        "[Comp: main]",
+        "  1. ooutline (Pass 1 — Top Bloom) — Precomp, Mode=Add, Mask 1 tall slit (Add, Feather=[73,73], Mask Path sweeps left->right 00:00f -> 02:20f @ 60fps); Effects: 4-Color Gradient + ADBE Glo2",
+        "  2. ooutline (Pass 2 — Intensity Stack) — Duplicate Precomp, Mode=Add, Mask 1 sweeping 00:00f -> 02:18f @ 60fps",
+        "  3. text — Precomp, Mode=Normal, staggered +4f (inPoint/Mask Path 00:04f -> 02:24f @ 60fps), trailing Mask 1 (Add, soft Feather=[35,35]) revealing solid white text right behind the leading prismatic rim slit",
+        "[Precomp: ooutline (Sculpted Beveled Hollow Outline)]",
+        "  1. text — Original Precomp (Eye OFF; acts as Track Matte source)",
+        "  2. text (Expanded Silhouette) — Duplicate Precomp, Track Matte = '1. text' Alpha Inverted; Effects: CC Radial Blur (Fading Zoom, Amount=-21.0, Quality=50.0, Center=[1258.0, 646.0]) + Curves (Channel=Alpha crushed to hard step -> Studio ES3: ADBE Levels2 Alpha Input Black=0.02, Input White=0.14)",
+        "[Precomp: text]",
+        "  1. STUDIO X — Bold geometric sans-serif text layer centered at [960, 540], Fill=#F4F6FA"
+      ],
+      "exact_effects_and_matchnames": [
+        {
+          "layer": "ooutline / text (layer 2)",
+          "effect": "CC Radial Blur",
+          "matchName": "CC Radial Blur",
+          "params": {
+            "Type (-0001)": "Fading Zoom (2)",
+            "Amount (-0002)": -21.0,
+            "Quality (-0003)": 50.0,
+            "Center (-0004)": [1258.0, 646.0]
+          }
+        },
+        {
+          "layer": "ooutline / text (layer 2)",
+          "effect": "Curves (Alpha Step Crush -> ES3 Levels2 Equivalent)",
+          "matchName": "ADBE CurvesCustom (ES3-scriptable equivalent: ADBE Levels2)",
+          "params": {
+            "Tutorial Curves": "Channel=Alpha, diagonal pulled steeply left to crush soft radial fade into solid expanded rim",
+            "Studio Pure ES3 Levels2": "ADBE Levels2-0002 (Channel)=Alpha(5), Input Black=0.02, Input White=0.14, Gamma=1.0"
+          }
+        },
+        {
+          "layer": "main / ooutline",
+          "effect": "4-Color Gradient",
+          "matchName": "ADBE 4ColorGradient",
+          "params": {
+            "Point 1 (-0001)": [426.0, 282.0],
+            "Color 1 (-0002)": "Tutorial Blue -> Studio Cobalt #3B82F6",
+            "Point 2 (-0003)": [1408.0, 282.0],
+            "Color 2 (-0004)": "Tutorial Yellow -> Studio Amber #F59E0B",
+            "Point 3 (-0005)": [477.0, 860.0],
+            "Color 3 (-0006)": "Tutorial Cyan -> Studio IceCyan #38BDF8",
+            "Point 4 (-0007)": [1460.0, 848.0],
+            "Color 4 (-0008)": "Tutorial Coral Red -> Studio Crimson #EF4444 (or Violet #8B5CF6)",
+            "Blend (-0009)": 100.0,
+            "Jitter (-0010)": 0.0,
+            "Opacity (-0011)": 100.0
+          }
+        },
+        {
+          "layer": "main / ooutline",
+          "effect": "Glow (Native, Stacked x2 via Duplicate Precomp in Add Mode)",
+          "matchName": "ADBE Glo2",
+          "params": {
+            "Glow Based On (-0001)": "Color Channels (2)",
+            "Glow Threshold (-0002)": "60.0% -> AEStudio.pctTo255(60) = 153.0",
+            "Glow Radius (-0003)": 33.0,
+            "Glow Intensity (-0004)": 1.0,
+            "Composite Original (-0005)": "Behind (1)",
+            "Glow Operation (-0006)": "Add (1) -> Studio 16-bit: Screen (2) on Pass 2 Wide (Radius=95, Int=0.45)",
+            "Glow Colors (-0007)": "Original Colors (1)"
+          }
+        }
+      ],
+      "colors_and_typography": {
+        "bg_obsidian": "#08090E",
+        "grid_tint": "#0F1326",
+        "text_fill": "#F4F6FA",
+        "prism_accents_curated": ["#3B82F6", "#38BDF8", "#F59E0B", "#8B5CF6"],
+        "font_studio": "Poppins-Black / Poppins-Bold (108-136px, Tracking -35)"
+      },
+      "pacing_and_sfx": {
+        "sweep_duration_60fps": "138-140 frames (~2.30s) for cinematic hero reveal; tighten to 55-75 frames (~1.0-1.25s) for fast SaaS title hooks",
+        "trail_stagger_frames": "4-6 frames delay on solid text reveal mask behind leading outline slit mask",
+        "sfx_cues": "Crystalline shimmer sweep / high-frequency light-whoosh synced across mask travel"
+      }
+    },
+    {
+      "video_id": "K6LuM95MtJw",
+      "url": "https://www.youtube.com/watch?v=K6LuM95MtJw",
+      "title": "How to Turn ANY Shape, Text & Logo Into 3D in After Effects",
+      "duration_sec": 387,
+      "view_count": 1473,
+      "upload_date": "20260918",
+      "primary_depts": ["05-3d-spatial-compositing", "04-liquid-glass-ui-cards", "07-backgrounds-textures-lighting"],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\05-3d-spatial-compositing\\references\\studiox_K6LuM95MtJw_t00m04s.png",
+          "timestamp_sec": 4.0,
+          "shows": "Clean side-by-side comparison ('Did you know?') contrasting flat 2D white circle & TEXT on left vs Cinema 4D / Advanced 3D extruded ring & 3D TEXT lit with cobalt directional spotlights on right."
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\07-backgrounds-textures-lighting\\references\\studiox_K6LuM95MtJw_t00m11s.png",
+          "timestamp_sec": 11.0,
+          "shows": "Hero 'STUDIO X' 3D extruded typography nested inside an extruded 3D ring (Extrusion Depth=50) sculpted by a 3-point Cobalt/White Spotlight rig over a 4-Color Gradient violet-obsidian-cobalt stage."
+        }
+      ],
+      "comp_settings": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 59.958,
+        "duration_sec": 9.0,
+        "renderer": "Cinema 4D (ADBE Picasso) — AE 2026 GPU Alternative: Advanced 3D (ADBE Advanced 3d)",
+        "studio_target_fps": 60,
+        "studio_target_bpc": 16
+      },
+      "moodreel_metrics_demo_18s": {
+        "shot_0_0_to_18_0": { "speed_px_s": 95.4, "surges": 18.11, "perspective": 0.103, "glow": 0.175, "grain": 1.1, "luma": 20.67, "saturated": 0.1871 }
+      },
+      "ae_layer_hierarchy_top_to_bottom": [
+        "1. Spot Light 2 — 3D Rim Spotlight (Color=Crisp Off-White #F4F6FA, Intensity=180-250%, Cone Angle=90°, Feather=50%, Falloff=Smooth, positioned top-right-back to carve metallic edge glint)",
+        "2. Spot Light 1 — 3D Key Spotlight (Color=Cobalt #3B82F6, Intensity=365% [~350%], Cone Angle=90.0°, Cone Feather=50%, Falloff=Smooth, Radius=500.0, Falloff Distance=500.0, Casts Shadows=ON, Shadow Darkness=100%, positioned front-left aimed at ring center)",
+        "3. Spot Light 3 — 3D Back/Fill Spotlight (Color=Cobalt #3B82F6, Intensity=250-350%, Falloff=Smooth, placed behind-right [Z > 0] via 2-View Top layout to backlight extrusion interior)",
+        "4. STUDIO X — 3D Extruded Text Layer (Extrusion Depth=50.0, aligned in Z with ring center via Top View, rotated to match ring Orientation [0°, 30°, 0°], Scale 0% -> 72% + Opacity 0% -> 100% staggered +30-45f)",
+        "5. Shape Layer 1 — 3D Extruded Ring (Ellipse Size=[381.2, 381.2], Fill=None, Stroke=#F4F6FA Width=15px, Extrusion Depth=50.0, Orientation=[0°, 30°, 0°], Scale 0% -> 100% & X/Y Rotation 0° -> 184°/182° over 90f @ 60fps)",
+        "6. Black Solid 1 — 2D Backdrop Solid (ADBE 4ColorGradient: TL Deep Violet, TR Rich Obsidian #08090E, BL Rich Obsidian #08090E, BR Deep Cobalt, Blend=100)"
+      ],
+      "exact_effects_and_matchnames": [
+        {
+          "layer": "Shape Layer 1 & STUDIO X Text",
+          "effect": "Geometry Options (Cinema 4D / Advanced 3D)",
+          "matchName": "ADBE Geometry Options Group",
+          "params": {
+            "ADBE Extrsn Depth": 50.0,
+            "ADBE Extrsn Bevel Style": "Angular (2) or Convex (3) optional for studio polish",
+            "ADBE Extrsn Bevel Depth": "2.0 - 4.0 (optional chamfer highlight catch)"
+          }
+        },
+        {
+          "layer": "Spot Light 1 / 2 / 3",
+          "effect": "Light Options Group (3-Point Stage Rig)",
+          "matchName": "ADBE Light Options Group",
+          "params": {
+            "Spot Light 1 (Key)": "Type=Spot, Intensity=365%, Color=#3B82F6, Cone Angle=90°, Feather=50%, Falloff=Smooth, Radius=500, Falloff Dist=500, Casts Shadows=1",
+            "Spot Light 2 (Rim)": "Type=Spot, Intensity=220%, Color=#F4F6FA, Cone Angle=90°, Feather=50%, Falloff=Smooth",
+            "Spot Light 3 (Back Fill)": "Type=Spot, Intensity=280%, Color=#3B82F6, Cone Angle=90°, Feather=50%, Falloff=Smooth, Z=+450"
+          }
+        },
+        {
+          "layer": "Black Solid 1",
+          "effect": "4-Color Gradient",
+          "matchName": "ADBE 4ColorGradient",
+          "params": {
+            "Point 1 (-0001)": [192.0, 108.0],
+            "Color 1 (-0002)": "Curated Deep Violet #5B1A8A",
+            "Point 2 (-0003)": [1728.0, 108.0],
+            "Color 2 (-0004)": "Rich Obsidian #08090E",
+            "Point 3 (-0005)": [192.0, 972.0],
+            "Color 3 (-0006)": "Rich Obsidian #08090E",
+            "Point 4 (-0007)": [1728.0, 972.0],
+            "Color 4 (-0008)": "Curated Deep Cobalt #1A2E8F",
+            "Blend (-0009)": 100.0
+          }
+        }
+      ],
+      "colors_and_typography": {
+        "bg_obsidian": "#08090E",
+        "bg_violet_corner": "#5B1A8A",
+        "bg_cobalt_corner": "#1A2E8F",
+        "spot_key_cobalt": "#3B82F6",
+        "spot_rim_white": "#F4F6FA",
+        "extruded_ring_stroke": "#F4F6FA (Width 15px)",
+        "font_studio": "Poppins-Bold (extruded depth 50px, Scale 72%)"
+      },
+      "pacing_and_sfx": {
+        "ring_spin_duration_60fps": "90 frames (1.50s) with snap-in exponential acceleration (Value Graph steep end-ramp -> applyStudioEase(prop, 'snapIn'))",
+        "text_stagger_60fps": "Delayed +30-45 frames after ring launch; snaps in over 30-40 frames with simultaneous Opacity 0->100%",
+        "sfx_cues": "Spinning mechanical whoosh building into crisp metallic lock-in thud at frame 90"
+      }
+    },
+    {
+      "video_id": "zmADBEcBbgA",
+      "url": "https://www.youtube.com/watch?v=zmADBEcBbgA",
+      "title": "Create High-End Interactive Backgrounds & 3D Glass Cursors in After Effects",
+      "duration_sec": 254,
+      "view_count": 465,
+      "upload_date": "20261106",
+      "primary_depts": ["07-backgrounds-textures-lighting", "04-liquid-glass-ui-cards"],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\07-backgrounds-textures-lighting\\references\\studiox_zmADBEcBbgA_t00m02s.png",
+          "timestamp_sec": 2.0,
+          "shows": "Full-bleed cobalt interactive CC Ball Action dot-matrix background (Grid Spacing=4, Ball Size=31, Base Opacity=26%) dynamically illuminated by a circular radial aura tracking the beveled 3D cursor."
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\04-liquid-glass-ui-cards\\references\\studiox_zmADBEcBbgA_t00m05s.png",
+          "timestamp_sec": 5.5,
+          "shows": "Violet/magenta color-shifted variant showcasing the 3D extruded pointer cursor silhouette (Extrusion Depth=32, Bevel Depth=10, Metal=100%, Orientation=[311°, 359°, 335°]) casting concentrated bloom onto the interactive matrix."
+        }
+      ],
+      "comp_settings": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 29.97,
+        "tutorial_bpc": 8,
+        "renderer": "Advanced 3D (ADBE Advanced 3d)",
+        "studio_target_fps": 60,
+        "studio_target_bpc": 16
+      },
+      "moodreel_metrics_demo_18s": {
+        "shot_0_0_to_18_0": { "speed_px_s": 10.5, "linework_pct": 15.86, "glow": 0.0965, "grain": 2.6517, "luma": 27.38, "saturated": 0.0474 }
+      },
+      "ae_layer_hierarchy_top_to_bottom": [
+        "1. Shape Layer 1 — 3D Extruded Glass/Metallic Pointer Cursor (3D=ON, Advanced 3D renderer, Fill=#4072FF -> curated Cobalt #3B82F6, Stroke=None, Scale=[56%, 56%, 56%], Orientation=[310.9°, 358.5°, 335.0°], Z=-28.0, animated Position gliding across screen)",
+        "2. Blue Solid 1 (Interactive Illuminated Dot Matrix) — 2D Solid (#4072FF -> Cobalt #3B82F6), CC Ball Action (Grid Spacing=4, Ball Size=31, Shading=-75) + Circular Mask 1 (Add, Feather=[21,21], Expansion=11px, animated Mask Path / Track Matte parented to cursor screen XY!) + Deep Glow 2 [FLAGGED -> Studio 3-Stack ADBE Glo2 + radial aura]",
+        "3. Blue Solid 1 (Ambient Base Dot Matrix) — 2D Solid (#4072FF -> Cobalt #3B82F6), Opacity=26% (initially 47%, dialed down to 26% for strong cursor contrast!), CC Ball Action (Grid Spacing=4, Ball Size=31, Shading=-75)",
+        "4. [Optional Theme Shifter] Adjustment Layer with ADBE HUE SATURATION to morph theme accent (Cobalt -> Violet/Emerald/Amber)"
+      ],
+      "exact_effects_and_matchnames": [
+        {
+          "layer": "Blue Solid 1 (Base & Interactive Duplicate)",
+          "effect": "CC Ball Action",
+          "matchName": "CC Ball Action",
+          "params": {
+            "Grid Spacing (-0007)": 4,
+            "Ball Size (-0008)": 31.0,
+            "Coloring (-0009)": "Medium",
+            "Shading (-0010)": -75.0,
+            "Scatter (-0001)": 0.0,
+            "Displace (-0011)": 0.0
+          }
+        },
+        {
+          "layer": "Blue Solid 1 (Interactive Illuminated Duplicate)",
+          "effect": "Deep Glow 2 [3RD-PARTY FLAGGED — Hidden in 'no plugins' video!]",
+          "matchName": "STUDIO_3STACK_ADBE_GLO2_REPLACEMENT",
+          "params": {
+            "Flagged Deep Glow 2": "Glow Mode=Exponential, Blend Mode=Screen, Radius=2000.00, Exposure=1.12",
+            "Studio Native Replacement": "3-Stack ADBE Glo2 (Tight R=26/T=64%/I=0.55, Mid R=120/T=72%/I=0.38, Wide R=360/T=80%/I=0.25, Screen) + soft feathered radial spotlight solid (Opacity=36%, Screen, Position expression: thisComp.layer('UI_CURSOR_3D').toComp([0,0,0]))"
+          }
+        },
+        {
+          "layer": "Shape Layer 1 (3D Glass Cursor)",
+          "effect": "Geometry Options + Material Options (Advanced 3D)",
+          "matchName": "ADBE Geometry Options Group + ADBE Material Options Group",
+          "params": {
+            "ADBE Extrsn Bevel Depth": 10.0,
+            "ADBE Extrsn Hole Bevel Depth": 61.0,
+            "ADBE Extrsn Depth": 32.0,
+            "ADBE Casts Shadows": 1,
+            "ADBE Accepts Shadows": 0,
+            "ADBE Accepts Lights": 1,
+            "ADBE Ambient Coefficient": 100.0,
+            "ADBE Diffuse Coefficient": 50.0,
+            "ADBE Specular Coefficient": 50.0,
+            "ADBE Shininess Coefficient": 42.0,
+            "ADBE Metal Coefficient": 100.0
+          }
+        }
+      ],
+      "colors_and_typography": {
+        "bg_obsidian": "#08090E",
+        "matrix_cobalt_tutorial": "#4072FF",
+        "matrix_cobalt_studio": "#3B82F6",
+        "matrix_violet_variant": "#9B3CF5 (Studio curated Violet #8B5CF6)",
+        "base_matrix_opacity_pct": 26
+      },
+      "pacing_and_sfx": {
+        "cursor_glide_60fps": "50-82 frames (~0.85-1.37s) smooth fast-out/silky-settle moves between UI hotspots",
+        "studio_expression_upgrade": "Instead of manually keyframing Mask 1 Path on Blue Solid 1 to follow the 3D cursor, use an Alpha Track Matte Circle Shape Layer whose 2D Position has expression `var p = thisComp.layer('UI_CURSOR_3D').toComp([0,0,0]); [p[0], p[1]];` — guarantees 100% pixel-locked interactive illumination on ANY cursor path automatically!",
+        "sfx_cues": "Subtle soft air-glide whoosh on cursor travel + crisp damped glass tap on click/hover state"
+      }
+    }
+  ],
+  "proposed_new_es3_jsx_functions": {
+    "02-camera-rig-transitions": [
+      {
+        "function_name": "AEStudio.Camera.flyThrough3DWordCascade(rig, wordLayers, opts)",
+        "source_video": "fzyCIXpdScU",
+        "purpose": "Animates the 3-Tier Camera Null Rig (Null_XY_Pan + Null_Z_Zoom_Orbit) through an ordered array of Z-staggered 3D word layers with STUDIO.X pointed 85% Speed Graph peaks, subtle Z-roll accent, and automatic live Focus Distance expression locking DOF onto each active word at high Aperture (180-300).",
+        "signature_opts": "{ beatSec: 0.75, startSec: 0.2, easeInfluence: 85, pullBackZOffset: 1866, aperture: 240, returnToAnchorAtEnd: true }",
+        "laws_enforced": ["3-Tier Null Rig (zero direct camera position keyframing)", "Zero linear keyframes (applyStudioEase 85/85)", "Continuous Null_Continuous_Drift alive", "16-bit & motionBlur=true"]
+      }
+    ],
+    "03-typography-kinetic-text": [
+      {
+        "function_name": "AEStudio.Typography.createPrismaticOutlineReveal(comp, opts)",
+        "source_video": "8re2JUCv_dA",
+        "purpose": "Builds STUDIO.X's signature sweeping prismatic glowing rim outline text reveal 100% procedurally in pure ES3: generates text precomp -> sculpted beveled outline precomp (CC Radial Blur Fading Zoom Amount=-21 + pure-ES3 ADBE Levels2 Alpha step crush + Alpha Inverted Track Matte) -> dual Add-stacked 4-Color Gradient (curated palette!) + ADBE Glo2 passes swept across by a feathered slit Mask 4-6 frames ahead of the trailing solid typography mask.",
+        "signature_opts": "{ text: 'STUDIO X', fontSize: 120, inPoint: 0, outPoint: 4.0, sweepSec: 1.4, trailFrames: 5, featherPx: 73, radialAmount: -21, prismColors: ['cobalt','amber','iceCyan','violet'] }",
+        "laws_enforced": ["16-bit pctTo255(60) glow threshold", "Curated anti-slop palette via safeColor()", "No GUI Curves dependency (uses pure ES3 ADBE Levels2 Alpha)", "applyStudioEase(86, 42)", "sourceRectAtTime safe fit"]
+      },
+      {
+        "function_name": "AEStudio.Typography.create3DWordCascadeScene(comp, words, opts)",
+        "source_video": "fzyCIXpdScU",
+        "purpose": "Lays out a roughened-edge anchor card (ADBE Roughen Edges Border=8, Scale=100, Complexity=2) at Z=0 plus 3-6 kinetic 3D text layers stepping progressively closer in Z (-720px per beat) with balanced alternating X/Y framing and subtle Y orientation tilt, returning the ordered array for Camera.flyThrough3DWordCascade().",
+        "signature_opts": "{ anchorWord: 'LEARN', cascadeWords: ['THIS','3D','TEXT','ANIMATION'], zStep: -720, accentColor: 'cobalt', fontSize: 150, roughenBorder: 8 }",
+        "laws_enforced": ["Zero ADBE Fractal Noise", "Poppins-Bold verified font", "safeColor() obsidian + curated accent", "sourceRectAtTime anchor centering"]
+      }
+    ],
+    "04-liquid-glass-ui-cards": [
+      {
+        "function_name": "AEStudio.GlassUI.createRefractiveLiquidGlassCard(comp, opts)",
+        "source_video": "71_onM_Fgfs",
+        "purpose": "Upgrades standard flat frost cards into STUDIO.X true optical Apple Liquid Glass refraction: creates 1 master 'Glass base' morphable rounded-rect driving expression-linked Size/Roundness across (1) pure-ES3 procedural radial inner-bevel displacement precomp, (2) Shape Adjustment Layer with Fast Box Blur (48, Iter=3) + Transform micro-scale (105%) + ADBE Displacement Map (Luminance, 35px H/V), (3) Dual Orthogonal Edge-Only CC Light Sweep rim layer (62° & 152°, Sweep Int=0, Edge Int=82, Edge Thick=4.9, Add @ 21%), and (4) crisp 1px Glass outline (Add), plus optional morph keyframes (pill -> card).",
+        "signature_opts": "{ width: 780, height: 330, roundness: 64, morphFromSize: [240, 220], blurRadius: 48, displacePx: 35, rimOpacity: 21, rimAngleDeg: 62, inPoint: 0, outPoint: 6.0 }",
+        "laws_enforced": ["16-bit anti-banding refraction", "Zero GUI Layer Style Inner Glow hack (100% ES3 procedural matte)", "Zero ADBE Fractal Noise", "applyStudioEase(85, 80) morph curves", ">=48px safe padding"]
+      },
+      {
+        "function_name": "AEStudio.GlassUI.create3DGlassCursor(comp, opts)",
+        "source_video": "zmADBEcBbgA",
+        "purpose": "Builds an extruded 3D glass/metallic pointer cursor shape (Advanced 3D / Cinema 4D renderer: Extrusion Depth=32, Bevel Depth=10, Ambient=100%, Diffuse=50%, Specular=50%, Shininess=42%, Metal=100%, Orientation=[311°, 359°, 335°]) with smooth waypoint glide animation and click-dip scale, exposing its layer name for pixel-locked toComp() interactive background illumination.",
+        "signature_opts": "{ waypoints: [[620,680,-28],[1180,540,-28],[960,540,-28]], accentColor: 'cobalt', extrusionDepth: 32, bevelDepth: 10, scalePct: 56, hopSec: 1.1 }",
+        "laws_enforced": ["Zero linear keyframes (applyStudioEase 88/38)", "Curated accentColor via safeColor()", "motionBlur=true", "Zero Deep Glow 2 dependency"]
+      }
+    ],
+    "05-3d-spatial-compositing": [
+      {
+        "function_name": "AEStudio.Spatial3D.createExtruded3DHeroObject(comp, opts)",
+        "source_video": "K6LuM95MtJw",
+        "purpose": "Switches comp to AE 2026 Advanced 3D (or Cinema 4D), extrudes any vector Shape (ring, star, rounded frame, icon) or Text layer to configurable depth (default 50px) with optional chamfer bevel, builds STUDIO.X's 3-Point Spotlight Stage Rig (Key Cobalt 350% front-left + Crisp White Rim 220% top-right + Back Cobalt 280% graze), and animates Scale + X/Y Rotation using verified snapIn ease (in=35, out=88).",
+        "signature_opts": "{ shapeType: 'ring'|'rect'|'text', text: 'STUDIO X', extrusionDepth: 50, bevelDepth: 3, strokeWidth: 15, accentColor: 'cobalt', animateSpin: true, spinSec: 1.5 }",
+        "laws_enforced": ["Zero Element 3D plugin (100% native AE 2026 3D)", "Zero ADBE Fractal Noise", "applyStudioEase('snapIn')", "Curated obsidian + cobalt/white lighting"]
+      }
+    ],
+    "07-backgrounds-textures-lighting": [
+      {
+        "function_name": "AEStudio.Backdrop.createInteractiveDotMatrix(comp, opts)",
+        "source_video": "zmADBEcBbgA",
+        "purpose": "Creates STUDIO.X's cursor-reactive dark dot-matrix studio backdrop using 100% GPU-CUDA-safe CC Ball Action (Grid Spacing=4, Ball Size=31, Shading=-75): bottom ambient matrix at 26% opacity + top full-brightness matrix Track-Matted by a feathered circular Shape Layer dynamically locked to a target 3D/2D cursor via `toComp([0,0,0])` + native 16-bit 3-Stack Exponential ADBE Glo2 + radial aura bloom.",
+        "signature_opts": "{ targetCursorLayerName: 'UI_CURSOR_3D', accentColor: 'cobalt', gridSpacing: 4, ballSize: 31, baseOpacity: 26, spotlightRadius: 210, spotlightFeather: 95 }",
+        "laws_enforced": ["ZERO ADBE Fractal Noise (uses CC Ball Action)", "ZERO Deep Glow 2 (native 3-stack ADBE Glo2)", "16-bit anti-banding", "Auto toComp() cursor sync"]
+      },
+      {
+        "function_name": "AEStudio.Backdrop.createOrbitingGlassLightOrbs(comp, opts)",
+        "source_video": "71_onM_Fgfs",
+        "purpose": "Spawns 2 contrasting ambient gradient light orbs (e.g., iceCyan #38BDF8 + amber #F59E0B) with smooth sinusoidal orbital expressions behind Liquid Glass UI cards, softened via ADBE Box Blur2 (Radius=21-38, Iterations=3) and native 16-bit 3-Stack ADBE Glo2 so optical glass refraction stays constantly alive.",
+        "signature_opts": "{ colors: ['iceCyan','amber'], orbDiameter: 340, orbitRadiusXY: [280, 190], orbitSpeedRad: 0.7, opacityPct: 81, blurRadius: 28 }",
+        "laws_enforced": ["Zero Deep Glow 2 dependency", "Zero dead frames (continuous trig orbital expressions)", "Zero ADBE Fractal Noise", "Curated Law #1 colors"]
+      }
+    ],
+    "08-color-grade-finishing-vfx": [
+      {
+        "function_name": "AEStudio.Finishing.applyDualOrthogonalEdgeRim(layer, opts)",
+        "source_video": "71_onM_Fgfs",
+        "purpose": "Applies STUDIO.X's signature edge-only double-pass CC Light Sweep (Direction θ and θ+90°, Shape=Sharp, Sweep Intensity=0.0, Edge Intensity=82, Edge Thickness=4.9, Light Reception=Add) + micro ADBE Box Blur2 (Radius=3.0, Iterations=3) to any glass card, 3D logo, or UI plate for photographic Apple-grade bevel rim lighting without washing out interior text.",
+        "signature_opts": "{ angleDeg: 62, width: 127, edgeIntensity: 82, edgeThickness: 4.9, blurRadius: 3.0, color: 'offWhite', layerOpacity: 21 }",
+        "laws_enforced": ["100% native AE 2026", "Zero blowout (Sweep Intensity=0, Edge-only)", "16-bit highlight precision"]
+      }
+    ]
+  }
+}

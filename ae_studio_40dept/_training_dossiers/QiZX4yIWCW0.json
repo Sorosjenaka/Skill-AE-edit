@@ -1,0 +1,188 @@
+{
+  "video_id": "QiZX4yIWCW0",
+  "url": "https://www.youtube.com/watch?v=QiZX4yIWCW0",
+  "channel": "STUDIOX",
+  "title": "Create a 3D Fly Through Text Effect in After Effects",
+  "duration_sec": 363,
+  "view_count": 586,
+  "chapters": [],
+  "description_excerpt": "Learn how to create a cinematic 3D camera fly-through text effect in Adobe After Effects! 🚀\n\nIn this tutorial, I’ll show you how to set up 3D text, animate the camera, create smooth movement, and add depth and motion blur for a professional-looking result.\n\nPerfect for intros, promotional videos, social media edits, and motion graphics.\n\nProject file link\nhttps://drive.google.com/drive/folders/1JpXC89Wl9h5pfuQwKMsovkjMzCnyBRht?usp=sharing\n\nIf you find this tutorial helpful, don’t forget to Like, Subscribe & Share! 🔥",
+  "effects_detected": [
+    {
+      "term": "Classic 3D",
+      "count": 2
+    },
+    {
+      "term": "Depth of Field",
+      "count": 5
+    },
+    {
+      "term": "Aperture",
+      "count": 2
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 3.04,
+      "text": "&gt;&gt; This camera fly through text effect"
+    },
+    {
+      "t": 8.32,
+      "text": "actually super easy to create in After Effects. Let's break it down in After"
+    },
+    {
+      "t": 10.2,
+      "text": "Effects. Let's break it down in After Effects."
+    },
+    {
+      "t": 11.79,
+      "text": "Effects. &gt;&gt; [music]"
+    },
+    {
+      "t": 21.52,
+      "text": "fine and the duration is around 10 seconds and now let's go to this 3D"
+    },
+    {
+      "t": 23.44,
+      "text": "seconds and now let's go to this 3D renderer and from here you have to"
+    },
+    {
+      "t": 25.48,
+      "text": "renderer and from here you have to choose this classic 3D. Now click on"
+    },
+    {
+      "t": 27.64,
+      "text": "choose this classic 3D. Now click on okay. Let's create the background first."
+    },
+    {
+      "t": 67.72,
+      "text": "text. So now guys, we need to add a camera to make this environment into 3D."
+    },
+    {
+      "t": 69.84,
+      "text": "camera to make this environment into 3D. So I'll right click here again and I"
+    },
+    {
+      "t": 73.32,
+      "text": "will go to this new and then I'll click on this camera. The preset which I'm"
+    },
+    {
+      "t": 75.08,
+      "text": "on this camera. The preset which I'm using is 35 mm and rest all the settings"
+    },
+    {
+      "t": 81.44,
+      "text": "click on okay. Now after adding this camera, we need to control this camera"
+    },
+    {
+      "t": 83.2,
+      "text": "camera, we need to control this camera as well with the null layer. So I will"
+    },
+    {
+      "t": 84.8,
+      "text": "as well with the null layer. So I will right click here and I will click on new"
+    },
+    {
+      "t": 86.6,
+      "text": "right click here and I will click on new and then I will click on this null"
+    },
+    {
+      "t": 87.96,
+      "text": "and then I will click on this null object. Now guys, first convert your"
+    },
+    {
+      "t": 89.76,
+      "text": "object. Now guys, first convert your text and your null into 3D object and"
+    },
+    {
+      "t": 92.36,
+      "text": "text and your null into 3D object and now you can parent your camera to this"
+    },
+    {
+      "t": 94.64,
+      "text": "now you can parent your camera to this null. And if you don't see this parent"
+    },
+    {
+      "t": 96.52,
+      "text": "null. And if you don't see this parent and link option, just right click here,"
+    },
+    {
+      "t": 102.24,
+      "text": "parent and link. Now let's animate the position of camera. So I will go to my"
+    },
+    {
+      "t": 104.04,
+      "text": "position of camera. So I will go to my this null layer and then I will press P"
+    },
+    {
+      "t": 105.88,
+      "text": "this null layer and then I will press P for position and I'll add a keyframe at"
+    },
+    {
+      "t": 107.72,
+      "text": "for position and I'll add a keyframe at this point. And now let's move this"
+    },
+    {
+      "t": 109.64,
+      "text": "this point. And now let's move this keyframe to around four or five seconds."
+    },
+    {
+      "t": 112.08,
+      "text": "keyframe to around four or five seconds. This depends on you totally. And in the"
+    },
+    {
+      "t": 124.68,
+      "text": "of field in this. So, in order to do that I'll expand this camera and then"
+    },
+    {
+      "t": 126.52,
+      "text": "that I'll expand this camera and then I'll go to this camera options. So,"
+    },
+    {
+      "t": 128.12,
+      "text": "I'll go to this camera options. So, guys, in these camera options, turn on"
+    },
+    {
+      "t": 129.92,
+      "text": "guys, in these camera options, turn on this depth of field and move your"
+    },
+    {
+      "t": 142.08,
+      "text": "Now, simply just select your both key frames and press F9 to easy ease. And"
+    },
+    {
+      "t": 144.8,
+      "text": "frames and press F9 to easy ease. And after this, go to your this graph editor"
+    },
+    {
+      "t": 146.84,
+      "text": "after this, go to your this graph editor and I will select this and I'll make"
+    },
+    {
+      "t": 166.16,
+      "text": "top view and this is the front view and this is your camera right here. So, this"
+    }
+  ],
+  "technical_snippets": [
+    "l layer and then I will press P for position and I'll add a keyframe at for position and I'll add a keyframe at this point. And now let's move this this point",
+    ". And now let's move this keyframe to around four or five seconds. keyframe to around four or five seconds. This depends on",
+    "acity and now I will press T for the opacity and I'll add a keyframe at this point and I'll add a keyframe at this point and I'll make it zero. And then after",
+    "ition. Now camera and press P for position. Now guys, put a keyframe on this position guys, put a keyframe on this position and then move it a little away and",
+    "n and then create a go to the start again and then create a keyframe at this point as well. And now keyframe at this point as well. And now in the middle of t",
+    "imply just select your both key frames and press F9 to easy ease. And frames and press F9 to easy ease. And after this, go to your this graph editor after",
+    "d now I will select all of these and I'll press F9 for easy ease. and I'll press F9 for easy ease. All right, guys. So there is one last All right, guys.",
+    "D text, animate the camera, create smooth movement, and add depth and motion blur for a professional-looking result.",
+    "round minus 2000 almost. All right. So, now I need to add a depth All right. So, now I need to add a depth of field in this. So, in order to do of field in",
+    "ptions, turn on guys, in these camera options, turn on this depth of field and move your this depth of field and move your aperture from 17 to something li",
+    "this. and then you can move it like this. Let's change the depth of field to a Let's change the depth of field to a little more. All right. So this is how",
+    "he camera, create smooth movement, and add depth and motion blur for a professional-looking result.",
+    "and I'll press R I'll go to this null and I'll press R for rotation and I will click on this Z for rotation and I will click on this Z rotation and I will ma",
+    "ke it to something rotation and I will make it to something around 30 like this. And then after a around 30 like this",
+    "by pressing shift and click. And now I will press T for the opacity and now I will press T for the opacity and I'll add a keyframe at this point and I'll add"
+  ],
+  "reference_frames": [
+    "references/QiZX4yIWCW0_ref1_3s.png",
+    "references/QiZX4yIWCW0_ref2_11s.png"
+  ],
+  "transcript_segment_count": 166
+}

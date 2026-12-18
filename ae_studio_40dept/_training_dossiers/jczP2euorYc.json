@@ -1,0 +1,212 @@
+{
+  "video_id": "jczP2euorYc",
+  "url": "https://www.youtube.com/watch?v=jczP2euorYc",
+  "channel": "Bart_VFX",
+  "title": "Creating UI Animation that feels 3D",
+  "duration_sec": 780,
+  "view_count": 5562,
+  "chapters": [],
+  "description_excerpt": "My editing shop: \n\nhttps://editingshift.com/\n\nImages used in the tutorial:\n\nhttps://drive.google.com/drive/folders/1cj35XA28Sb0NP5F0fQRRI6Iv_17jnGaB?usp=sharing\n\n[Autopromotion]",
+  "effects_detected": [
+    {
+      "term": "Deep Glow",
+      "count": 2
+    },
+    {
+      "term": "Glow",
+      "count": 2
+    },
+    {
+      "term": "Fill",
+      "count": 2
+    },
+    {
+      "term": "Glow",
+      "count": 2
+    },
+    {
+      "term": "Depth of Field",
+      "count": 3
+    },
+    {
+      "term": "Aperture",
+      "count": 2
+    },
+    {
+      "term": "Focus Distance",
+      "count": 2
+    },
+    {
+      "term": "wiggle",
+      "count": 4
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 23.76,
+      "text": "got there are basically the tools from After Effects. And you got the numbers."
+    },
+    {
+      "t": 25.76,
+      "text": "After Effects. And you got the numbers. So, all we need to do is just select"
+    },
+    {
+      "t": 47.68,
+      "text": "I'm going to select everything again, hit F9, and I'm going to go to the graph"
+    },
+    {
+      "t": 49.76,
+      "text": "hit F9, and I'm going to go to the graph editor here. What we want to do is just"
+    },
+    {
+      "t": 61.2,
+      "text": "And it'd be wonderful if it was After Effects beta because we would be able to"
+    },
+    {
+      "t": 62.8,
+      "text": "Effects beta because we would be able to do it very fast. But since we don't have"
+    },
+    {
+      "t": 90.4,
+      "text": "going to drag it lower like that. I'm going to add a graph to this. So I'm"
+    },
+    {
+      "t": 92.08,
+      "text": "going to add a graph to this. So I'm going to head over here. We can actually"
+    },
+    {
+      "t": 100.4,
+      "text": "right. Really nice. I'll probably just speed it"
+    },
+    {
+      "t": 102.0,
+      "text": "Really nice. I'll probably just speed it up a bit."
+    },
+    {
+      "t": 125.44,
+      "text": "that. All right, we can use one of the graphs. Let's say mid graph."
+    },
+    {
+      "t": 128.56,
+      "text": "graphs. Let's say mid graph. Let's extend the movement."
+    },
+    {
+      "t": 136.0,
+      "text": "eight. So for this, we can select everything over here. I'm going to trim"
+    },
+    {
+      "t": 137.6,
+      "text": "everything over here. I'm going to trim the layers. And also we can use the shy"
+    },
+    {
+      "t": 153.84,
+      "text": "be creating that rectangle. So let's make sure to turn on stroke."
+    },
+    {
+      "t": 156.56,
+      "text": "make sure to turn on stroke. I'm going to use a bit darker color over"
+    },
+    {
+      "t": 170.24,
+      "text": "here. And we're just going to parent number eight to the null. So now we can"
+    },
+    {
+      "t": 172.32,
+      "text": "number eight to the null. So now we can create a key frame for position and also"
+    },
+    {
+      "t": 196.32,
+      "text": "going to select everything and I'm going to apply the mid graph. Here you have"
+    },
+    {
+      "t": 198.08,
+      "text": "to apply the mid graph. Here you have it. And let's see."
+    },
+    {
+      "t": 202.48,
+      "text": "I think we could speed up the movement a"
+    },
+    {
+      "t": 293.44,
+      "text": "Just before that, we're going to apply the midgraph."
+    },
+    {
+      "t": 308.08,
+      "text": "like it. I know you all want to see it. Let's turn on the motion blur."
+    },
+    {
+      "t": 334.48,
+      "text": "to cover. And make sure to turn off the stroke over here. So now we can go to"
+    },
+    {
+      "t": 336.8,
+      "text": "stroke over here. So now we can go to the subscribe button. I'm going to hit"
+    },
+    {
+      "t": 368.48,
+      "text": "opacity to 30%. We might also want to change the stroke"
+    },
+    {
+      "t": 369.92,
+      "text": "We might also want to change the stroke width to like maybe two. All right. Now,"
+    },
+    {
+      "t": 383.04,
+      "text": "second part of the animation. But for this, we need a new camera. So, I'm just"
+    },
+    {
+      "t": 384.8,
+      "text": "this, we need a new camera. So, I'm just going to go over here. We're going to"
+    },
+    {
+      "t": 389.44,
+      "text": "grab 35 mm preset. I'm going to hit okay. Let's create a new null object and"
+    },
+    {
+      "t": 392.4,
+      "text": "okay. Let's create a new null object and we're going to rename it to cam control."
+    },
+    {
+      "t": 395.6,
+      "text": "we're going to rename it to cam control. I'm going to pen the camera to the null."
+    },
+    {
+      "t": 397.52,
+      "text": "I'm going to pen the camera to the null. Going to select both. Definitely change"
+    },
+    {
+      "t": 402.8,
+      "text": "the color and I'm going to drag it below all. Let's turn on the 3D on everything."
+    },
+    {
+      "t": 405.28,
+      "text": "all. Let's turn on the 3D on everything. And we need some more assets. So"
+    }
+  ],
+  "technical_snippets": [
+    "'s not all the same. That way, we're going to get that nice depth. way, we're going to get that nice depth. You can play around with rotation, You can play",
+    "oing to go to camera options and we're going to turn on the depth of field going to turn on the depth of field here. I'm going to set the operator to here.",
+    "s the zoom out effect. So, we need to kind of activate that depth of need to kind of activate that depth of field around this time. field around this time.",
+    "it. I know you all want to see it. Let's turn on the motion blur. Okay, that's nice. And here you want to grab the type tool and we're just going grab the",
+    "me. Move back and change it to zero. So, we kind of want to blur out So, we kind of want to blur out everything over here. So, I'm just going everything o",
+    "So, we're just going to change it to 50. So, just a little blur. I'm going to alt key just a little blur. I'm going to alt key this stopwatch for point o",
+    "sly, you could spice it up with the light sweep or the deep glow up with the light sweep or the deep glow or things like that or with the poster or things",
+    "ition and also create a key frame for position and also for rotation. I'm going to hit you over for rotation. I'm going to hit you over here for reference. An",
+    "is play around with what we want to do is play around with rotation just like so. And move to the rotation just like so. And move to the left bottom corner.",
+    "number one to number two. And let's key frame position and rotation. let's key frame position and rotation. I'm going to put the key frames over I'm going to",
+    "er. Let's move it like that. And now let's play around with rotation. And now let's play around with rotation. Now I'm going to go ahead and apply the Now I'm",
+    "also something that would be pretty cool here is start the rotation earlier. cool here is start the rotation earlier. So I'm just going to drag that key fram",
+    "e're going to get that nice depth. You can play around with rotation, You can play around with rotation, orientation. That's fine as well. Let's orientation.",
+    "oing to change the fill, and we're just going to change the opacity to 30%. opacity to 30%. We might also want to change the stroke We might also want to cha",
+    "ame for position. And also key frame for position. And also opacity. I'm going to drag the opacity opacity. I'm going to drag the opacity forward. I'm going",
+    "probably kind of in the middle. Going to probably have the opacity key frames over here. have the opacity key frames over here. I'm going to easy them. I'm",
+    "what we want to do with this tool is create key frames for opacity to nicely create key frames for opacity to nicely fade it in. And then we're going to fad",
+    "is stopwatch for point of interest and I'm going to type in wiggle 1 comma I'm going to type in wiggle 1 comma let's say 12. So this is going to give let's",
+    "say 12. So this is going to give us that extra wiggle and make the whole us that extra wiggle and make the whole scene a bit more realistic. On"
+  ],
+  "reference_frames": [
+    "references/jczP2euorYc_ref1_3s.png",
+    "references/jczP2euorYc_ref2_11s.png"
+  ],
+  "transcript_segment_count": 370
+}

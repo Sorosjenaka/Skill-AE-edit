@@ -1,0 +1,183 @@
+{
+  "video_id": "BVfJAGPIvG0",
+  "url": "https://www.youtube.com/watch?v=BVfJAGPIvG0",
+  "channel": "Bart_VFX",
+  "title": "How to Animate IPhone Calendar",
+  "duration_sec": 622,
+  "view_count": 6705,
+  "chapters": [],
+  "description_excerpt": "My Editing Shop:\n\nhttps://editingshift.com/\n\n[Autopromotion]",
+  "effects_detected": [
+    {
+      "term": "Fill",
+      "count": 8
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 16.48,
+      "text": "said, let's get straight into Adobe After Effects. All right, so we're back"
+    },
+    {
+      "t": 17.92,
+      "text": "After Effects. All right, so we're back in software here. Got the comp settings,"
+    },
+    {
+      "t": 42.96,
+      "text": "semi bolt. So you can copy the exact same font. And then our goal is to have"
+    },
+    {
+      "t": 44.64,
+      "text": "same font. And then our goal is to have the first three letters right in the"
+    },
+    {
+      "t": 58.64,
+      "text": "going to hit okay. And then as for this text, you want to look for the effect"
+    },
+    {
+      "t": 60.0,
+      "text": "text, you want to look for the effect called typewriter."
+    },
+    {
+      "t": 65.28,
+      "text": "going to hit you and we're going to get the typewriting effect. And what you"
+    },
+    {
+      "t": 66.88,
+      "text": "the typewriting effect. And what you want to do next is make sure that the"
+    },
+    {
+      "t": 87.36,
+      "text": "for this text, we're just going to change the font to open suns. Open sun"
+    },
+    {
+      "t": 90.16,
+      "text": "change the font to open suns. Open sun light is fine. And then we're going to"
+    },
+    {
+      "t": 98.24,
+      "text": "want to have a bigger number over here so we can mess around with the font"
+    },
+    {
+      "t": 100.16,
+      "text": "so we can mess around with the font size. Let's recenter. And I'm going to"
+    },
+    {
+      "t": 155.04,
+      "text": "Hit F9 in order to eas. And we're going to go to the graph editor. And now here"
+    },
+    {
+      "t": 156.72,
+      "text": "to go to the graph editor. And now here you want to create a pig in the middle."
+    },
+    {
+      "t": 194.88,
+      "text": "should do. And then make sure fill is turned off and stroke is on. We can also"
+    },
+    {
+      "t": 196.88,
+      "text": "turned off and stroke is on. We can also run the cap. And then what you want to"
+    },
+    {
+      "t": 208.08,
+      "text": "Here we need to do the opposite job. So I'm going to turn off stroke and I'll"
+    },
+    {
+      "t": 210.08,
+      "text": "I'm going to turn off stroke and I'll turn on fill color. And we're also going"
+    },
+    {
+      "t": 238.0,
+      "text": "values a bit. So, I'm going to uncheck constraint proportions. I'll decrease it"
+    },
+    {
+      "t": 240.48,
+      "text": "constraint proportions. I'll decrease it a bit probably. Now, expand the Y. It's"
+    },
+    {
+      "t": 284.4,
+      "text": "to definitely scale it down with the help of font size over here. And as for"
+    },
+    {
+      "t": 286.4,
+      "text": "help of font size over here. And as for this text, we're going to make it"
+    },
+    {
+      "t": 287.6,
+      "text": "this text, we're going to make it thinner by changing the font size to"
+    },
+    {
+      "t": 289.92,
+      "text": "thinner by changing the font size to regular, maybe even smaller. That's what"
+    },
+    {
+      "t": 295.6,
+      "text": "time when the rectangle is expanding, we're going to trim these three layers."
+    },
+    {
+      "t": 297.2,
+      "text": "we're going to trim these three layers. Maybe even here. Then what I'm going to"
+    },
+    {
+      "t": 311.28,
+      "text": "something like that. And now what we're going to do is add an expression in"
+    },
+    {
+      "t": 312.48,
+      "text": "going to do is add an expression in order to have that bouncy movement. So,"
+    },
+    {
+      "t": 315.68,
+      "text": "just head over to the comment, copy the expression, and then you need to alt"
+    },
+    {
+      "t": 317.28,
+      "text": "expression, and then you need to alt click the stopwatch over here. So, now"
+    },
+    {
+      "t": 401.44,
+      "text": "it at that. So now we want to add a little bit of shake to the entire thing."
+    },
+    {
+      "t": 402.96,
+      "text": "little bit of shake to the entire thing. So in order to do so, I'm going to right"
+    },
+    {
+      "t": 430.72,
+      "text": "And we're also going to add that bouncy effect. But first, we're going to key"
+    },
+    {
+      "t": 432.24,
+      "text": "effect. But first, we're going to key frame rotation in our flick, just like"
+    },
+    {
+      "t": 444.72,
+      "text": "should have. And now what we need to do is add the expression. So you can go to"
+    }
+  ],
+  "technical_snippets": [
+    "t. Looks nice. I'm going to make sure to turn on the motion blur to how sure to turn on the motion blur to how it's going to look. it's going to look. So",
+    "re going to key effect. But first, we're going to key frame rotation in our flick, just like frame rotation in our flick, just like that. And we're going to m",
+    "w hold alt, copy the expression, and now hold alt, click on rotation, paste it here, and do click on rotation, paste it here, and do the same for position in",
+    "to key frames. And also, I'm going to select the first two rotation key select the first two rotation key frames, and I'll hit F9. Now, as for the frames, an",
+    "oundness a bit. Also, as for this, we want to turn down the opacity to we want to turn down the opacity to around 50%. So, that's what you should around 50%.",
+    "to rectangle one, and we're going to probably turn down the opacity to 25. probably turn down the opacity to 25. Yeah, that should do. Now, we can Yeah, that",
+    "we're going to frame again. And then we're going to control opacity only with the frame. So control opacity only with the frame. So I'm going to hit alt shif",
+    "in order to I'm going to hit alt shift t in order to create opacity key frame. And I'll go create opacity key frame. And I'll go back and I'll set it to 0%.",
+    "e two layers and we're going to key frame position and also scale. Now if I frame position and also scale. Now if I move forward, we want to expand the mov",
+    "re going to move our text to the left. Also, we're going to scale it left. Also, we're going to scale it down. You kind of want to have it in the down. You",
+    "going So, let's type in 4 to 5 p.m. I'm going to definitely scale it down with the to definitely scale it down with the help of font size over here. And as",
+    "mething like that. And now what we're going to do is add an expression in going to do is add an expression in order to have that bouncy movement. So, order to h",
+    "e comment, copy the just head over to the comment, copy the expression, and then you need to alt expression, and then you need to alt click the stopwatch over h",
+    "ed to do should have. And now what we need to do is add the expression. So you can go to is add the expression. So you can go to the position in task two, open",
+    "it up, the position in task two, open it up, copy the expression, and now hold alt, copy the expression, and now hold alt, click on rotation, paste it her",
+    "e we're going to add that also here we're going to add that expression. So, I'm going to alt click expression. So, I'm going to alt click the stopwatch and past",
+    "e the expression. the stopwatch and paste the expression. Then click away. All right, this looks Then click away. All right, this looks good, but",
+    "to add a it at that. So now we want to add a little bit of shake to the entire thing. little bit of shake to the entire thing. So in order to do so, I'm g"
+  ],
+  "reference_frames": [
+    "references/BVfJAGPIvG0_ref1_3s.png",
+    "references/BVfJAGPIvG0_ref2_11s.png"
+  ],
+  "transcript_segment_count": 334
+}

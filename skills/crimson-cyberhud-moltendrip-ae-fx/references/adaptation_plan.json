@@ -1,0 +1,109 @@
+{
+  "projectTitle": "Crimson_CyberHUD_MoltenDrip_Promo_AE2026",
+  "sourceReference": "document_6116264803687211757.mp4 (R7ANIED 21.25s 60fps Text Tutorial Promo)",
+  "fps": 60,
+  "bitsPerChannel": 16,
+  "accentColor": "crimson",
+  "secondaryShockAccent": "amber",
+  "beats": [
+    {
+      "id": "B01_HUD_NOTIFICATION_HOOK",
+      "role": "hook",
+      "startSec": 0.0,
+      "endSec": 1.35,
+      "focalPoint": "Curved crimson glass HUD Notification card over reflective obsidian floor with floating red/white bokeh",
+      "headline": "YOU REACHED 4K",
+      "cameraEnergy": "orbit_settle",
+      "sfxCues": ["sub_hit@0.05", "ui_pop@0.55"],
+      "departments": ["02-camera-rig-transitions", "04-liquid-glass-ui-cards", "05-3d-spatial-compositing", "07-backgrounds-textures-lighting", "08-color-grade-finishing-vfx", "09-audio-sync-sfx-design"]
+    },
+    {
+      "id": "B02_DRIP_TITLE_AND_PROMISE",
+      "role": "kinetic_title",
+      "startSec": 1.35,
+      "endSec": 3.62,
+      "focalPoint": "Metallic liquid-drip hero title rising over DOF-blurred HUD card followed by glowing promise line",
+      "headline": "TYSM FOR THE SUPPORT",
+      "cameraEnergy": "zoom_through",
+      "sfxCues": ["whoosh@1.35", "click@2.40", "riser@3.38"],
+      "departments": ["02-camera-rig-transitions", "03-typography-kinetic-text", "05-3d-spatial-compositing", "08-color-grade-finishing-vfx", "09-audio-sync-sfx-design"]
+    },
+    {
+      "id": "B03_3D_HERO_ICON_CLICK",
+      "role": "ui_data",
+      "startSec": 3.62,
+      "endSec": 5.50,
+      "focalPoint": "3D extruded crimson hero app/brand icon traced by electric perimeter stroke, loading bar, and 3D cursor click",
+      "headline": "LOADING ENGINE",
+      "cameraEnergy": "whip_pan",
+      "sfxCues": ["whoosh@3.62", "sub_hit@3.65", "cursor_click@5.30", "riser@5.27"],
+      "departments": ["02-camera-rig-transitions", "04-liquid-glass-ui-cards", "05-3d-spatial-compositing", "06-data-charts-infographics", "07-backgrounds-textures-lighting", "09-audio-sync-sfx-design"]
+    },
+    {
+      "id": "B04_RADIAL_CALLOUT_HUD",
+      "role": "ui_data",
+      "startSec": 5.50,
+      "endSec": 6.87,
+      "focalPoint": "3D radial spec diagram expanding from center icon with angled 45-deg Trim-Paths leader lines and nodes",
+      "headline": "SHORTCUTS YOU SHOULD KNOW",
+      "cameraEnergy": "orbit_settle",
+      "sfxCues": ["whoosh@5.50", "ui_pop@5.70", "riser@6.63"],
+      "departments": ["02-camera-rig-transitions", "03-typography-kinetic-text", "06-data-charts-infographics", "07-backgrounds-textures-lighting", "09-audio-sync-sfx-design"]
+    },
+    {
+      "id": "B05_3CARD_GOLD_CONTRAST_WALL",
+      "role": "transition",
+      "startSec": 6.87,
+      "endSec": 9.45,
+      "focalPoint": "3-card layered 3D tilted showcase wall escalating from dark amber rim to blinding gold flash across 3 proof teasers",
+      "headline": "WANT THIS STYLE?",
+      "cameraEnergy": "zoom_through",
+      "sfxCues": ["whoosh@6.87", "sub_hit@7.80", "sub_hit@8.23", "sub_hit@8.85", "riser@9.22"],
+      "departments": ["02-camera-rig-transitions", "03-typography-kinetic-text", "05-3d-spatial-compositing", "07-backgrounds-textures-lighting", "08-color-grade-finishing-vfx", "09-audio-sync-sfx-design"]
+    },
+    {
+      "id": "B06_GLASS_SHATTER_KINETIC_LEAD",
+      "role": "transition",
+      "startSec": 9.45,
+      "endSec": 11.27,
+      "focalPoint": "Radial 3D black-extruded Glass Shatter exploding into dark character close-up with rapid fiery kinetic words",
+      "headline": "LET'S SEE THE RESULT",
+      "cameraEnergy": "match_cut",
+      "sfxCues": ["sub_hit@9.45", "click@9.85", "click@10.35", "click@10.75", "riser@11.03"],
+      "departments": ["02-camera-rig-transitions", "03-typography-kinetic-text", "05-3d-spatial-compositing", "08-color-grade-finishing-vfx", "09-audio-sync-sfx-design"]
+    },
+    {
+      "id": "B07_RESULT_1_CONTEXT_TO_VOID",
+      "role": "climax",
+      "startSec": 11.27,
+      "endSec": 14.50,
+      "focalPoint": "Result #1 molten metallic-crimson dripping wordmark composited over dark character footage then isolated on dark obsidian void",
+      "headline": "FIGHT TATAKAE",
+      "cameraEnergy": "drift",
+      "sfxCues": ["sub_hit@11.30", "whoosh@13.03", "sub_hit@13.40"],
+      "departments": ["02-camera-rig-transitions", "03-typography-kinetic-text", "05-3d-spatial-compositing", "08-color-grade-finishing-vfx", "09-audio-sync-sfx-design"]
+    },
+    {
+      "id": "B08_RESULT_2_LIQUID_METAL_SWEEP",
+      "role": "climax",
+      "startSec": 14.50,
+      "endSec": 18.30,
+      "focalPoint": "Result #2 jagged bronze-crimson liquid-metal dripping title with word-by-word silver specular sweep synced to vocal hit",
+      "headline": "I'M EREN YEAGER",
+      "cameraEnergy": "drift",
+      "sfxCues": ["sub_hit@14.50", "whoosh@15.20", "whoosh@16.55"],
+      "departments": ["02-camera-rig-transitions", "03-typography-kinetic-text", "07-backgrounds-textures-lighting", "08-color-grade-finishing-vfx", "09-audio-sync-sfx-design"]
+    },
+    {
+      "id": "B09_AVATAR_TO_PILL_CTA_OUTRO",
+      "role": "outro",
+      "startSec": 18.30,
+      "endSec": 21.25,
+      "focalPoint": "Circular glowing avatar morphing smoothly into crimson-rimmed dark glass pill badge with curved arc CTA below",
+      "headline": "LINK IN BIO",
+      "cameraEnergy": "orbit_settle",
+      "sfxCues": ["ui_pop@18.30", "whoosh@18.85", "click@19.65"],
+      "departments": ["02-camera-rig-transitions", "04-liquid-glass-ui-cards", "03-typography-kinetic-text", "08-color-grade-finishing-vfx", "09-audio-sync-sfx-design"]
+    }
+  ]
+}

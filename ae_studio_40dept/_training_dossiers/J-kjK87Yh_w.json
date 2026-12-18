@@ -1,0 +1,204 @@
+{
+  "video_id": "J-kjK87Yh_w",
+  "url": "https://www.youtube.com/watch?v=J-kjK87Yh_w",
+  "channel": "jayd3nfx",
+  "title": "Text Morph Animation Tutorial (Easy) | After Effects",
+  "duration_sec": 484,
+  "view_count": 14977,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Basic text morphing"
+    },
+    {
+      "t": 178,
+      "title": "Refining with levels"
+    },
+    {
+      "t": 291,
+      "title": "Advanced shape morphing"
+    },
+    {
+      "t": 448,
+      "title": "Conclusion and wrap up"
+    }
+  ],
+  "description_excerpt": "In today's video, I show you how to do this very easy text morph animation. Takes 3 minutes max! I show you 2 ways that I've learned how to do, but lmk which text morph looks better in the comments!⭐︎\n---\nJoin this channel to get access to perks!!:\nhttps://www.youtube.com/channel/UC0gnFsF2q-E42yTOmbNDaTw/join\n---\nPayhip: https://payhip.com/jayd3nfx\nInstagram: https://www.instagram.com/jayd3nfx/\nTiktok: https://www.tiktok.com/@jayd3nfx\n\n#aftereffects #mograph #textanimation",
+  "effects_detected": [
+    {
+      "term": "Glow",
+      "count": 6
+    },
+    {
+      "term": "Drop Shadow",
+      "count": 6
+    },
+    {
+      "term": "Glow",
+      "count": 6
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 57.68,
+      "text": "we're going to click this. But with this font, it's a little off. So, I'm going"
+    },
+    {
+      "t": 59.44,
+      "text": "font, it's a little off. So, I'm going to move this over just a smidge. All"
+    },
+    {
+      "t": 88.88,
+      "text": "forward a few more frames. And depending on how long you want it to morph, go for"
+    },
+    {
+      "t": 91.28,
+      "text": "on how long you want it to morph, go for like I don't know, maybe one or two"
+    },
+    {
+      "t": 125.92,
+      "text": "press shift command C, and then this is going to pop up text morph animation."
+    },
+    {
+      "t": 129.6,
+      "text": "going to pop up text morph animation. And then I'm going to press okay. Search"
+    },
+    {
+      "t": 131.12,
+      "text": "And then I'm going to press okay. Search for gaj and blur. And it should be right"
+    },
+    {
+      "t": 133.2,
+      "text": "for gaj and blur. And it should be right here. And then I'm going to put this on"
+    },
+    {
+      "t": 141.04,
+      "text": "this. So in between where it's like blurring between both letters or words."
+    },
+    {
+      "t": 143.92,
+      "text": "blurring between both letters or words. change the blurriness to a higher"
+    },
+    {
+      "t": 145.44,
+      "text": "change the blurriness to a higher amount. Uh, we basically want it to be"
+    },
+    {
+      "t": 148.0,
+      "text": "amount. Uh, we basically want it to be blurred out. Um, so around here is okay."
+    },
+    {
+      "t": 150.88,
+      "text": "blurred out. Um, so around here is okay. Click the stopwatch and then we're going"
+    },
+    {
+      "t": 158.08,
+      "text": "then we're going to go forward a few more frames after it blurs and put it"
+    },
+    {
+      "t": 160.64,
+      "text": "more frames after it blurs and put it back to zero. If you press U, you can"
+    },
+    {
+      "t": 170.16,
+      "text": "that, I'm just going to easy. And to easy ease something, just right click"
+    },
+    {
+      "t": 171.84,
+      "text": "easy ease something, just right click one of the key frames, key frame"
+    },
+    {
+      "t": 173.68,
+      "text": "one of the key frames, key frame assistant, easy ease. And this is"
+    },
+    {
+      "t": 175.84,
+      "text": "assistant, easy ease. And this is optional, but yeah, so it'll pop."
+    },
+    {
+      "t": 185.04,
+      "text": "time. Okay. And then after that, we're going to search for the effect levels."
+    },
+    {
+      "t": 187.04,
+      "text": "going to search for the effect levels. So we're going to add that to our"
+    },
+    {
+      "t": 188.4,
+      "text": "So we're going to add that to our pre-MP. Go to the part where it morphs."
+    },
+    {
+      "t": 191.04,
+      "text": "pre-MP. Go to the part where it morphs. And since we don't want it to be blurry,"
+    },
+    {
+      "t": 192.96,
+      "text": "And since we don't want it to be blurry, we want it to be like solid. Like we"
+    },
+    {
+      "t": 222.8,
+      "text": "basically what the levels does is it removes the blur. So yeah, that's how"
+    },
+    {
+      "t": 224.88,
+      "text": "removes the blur. So yeah, that's how you do it. And if you want to copy these"
+    },
+    {
+      "t": 234.4,
+      "text": "your text or however many times you want it to morph, you get something like"
+    },
+    {
+      "t": 235.92,
+      "text": "it to morph, you get something like that. And then if you want, you can go"
+    },
+    {
+      "t": 254.32,
+      "text": "to change the color to something nice. And then I'm going to add drop shadow to"
+    },
+    {
+      "t": 256.48,
+      "text": "And then I'm going to add drop shadow to this. So we're going to search for the"
+    },
+    {
+      "t": 258.4,
+      "text": "this. So we're going to search for the effect drop shadow. Add that on there."
+    },
+    {
+      "t": 262.48,
+      "text": "effect drop shadow. Add that on there. And then change the distance. And then"
+    },
+    {
+      "t": 275.2,
+      "text": "else. And then I'm going to duplicate this. In fact, I'm going to add his glow"
+    },
+    {
+      "t": 277.12,
+      "text": "this. In fact, I'm going to add his glow because glow is tough. I don't know"
+    },
+    {
+      "t": 279.36,
+      "text": "because glow is tough. I don't know about y'all, but I love glow. And then"
+    }
+  ],
+  "technical_snippets": [
+    "g to easy. And to that, I'm just going to easy. And to easy ease something, just right click easy ease something, just right click one of the key frames,",
+    "key frame one of the key frames, key frame assistant, easy ease. And this is assistant, easy ease. And this is optional, but yeah, so it'll pop. optional",
+    "rame assistant. Easy one of them. Key frame assistant. Easy ease. And then we can actually like do a ease. And then we can actually like do a little graph",
+    "Search And then I'm going to press okay. Search for gaj and blur. And it should be right for gaj and blur. And it should be right here. And then I'm going",
+    "does is it basically what the levels does is it removes the blur. So yeah, that's how removes the blur. So yeah, that's how you do it. And if you want to",
+    "it. We can to add like some more ump to it. We can add some blur. So you can either use RSB add some blur. So you can either use RSB or force motion blur.",
+    "And what this is or force motion blur. And what this is going to do is just give it a little bit going to do is just give it a",
+    "I think the extra motion to it. So yeah, I think the motion blur helps a lot. And period. And motion blur helps a lot. And period. And then after that, we",
+    "I'm going to duplicate this. In fact, I'm going to add his glow this. In fact, I'm going to add his glow because glow is tough. I don't know because glow",
+    "is tough. I don't know about y'all, but I love glow. And then about y'all, but I love glow. And then I'm going to change the radius. lower I'",
+    "this to zero. And then I'm going to click the stopwatch for opacity. Go to click the stopwatch for opacity. Go forward to this key frame. And then I'm forwar",
+    "this to 100 for the I'm going to change this to 100 for the opacity. And then I can like change the opacity. And then I can like change the color. And then I",
+    "do is click on the layer, press S, and then we're going to scale this up. And then we're going to scale this up. And then what we're going to do is align",
+    "too long, not too short, but I love you guys so much. Stay safe and I love you guys so much. Stay safe and I will see you guys in the next video. Bye wil"
+  ],
+  "reference_frames": [
+    "references/J-kjK87Yh_w_ref1_3s.png",
+    "references/J-kjK87Yh_w_ref2_11s.png"
+  ],
+  "transcript_segment_count": 217
+}

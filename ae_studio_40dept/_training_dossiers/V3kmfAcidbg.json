@@ -1,0 +1,180 @@
+{
+  "video_id": "V3kmfAcidbg",
+  "url": "https://www.youtube.com/watch?v=V3kmfAcidbg",
+  "channel": "Bart_VFX",
+  "title": "How to actually Morph Shapes for UI Animations",
+  "duration_sec": 583,
+  "view_count": 10489,
+  "chapters": [],
+  "description_excerpt": "Sign up for 30 lessons in 30 days to elevate your editing career:\n\nhttps://bartvfx.carrd.co/\n\nMy editing store: \n\nhttps://editingshift.com/\n\n\n\n[Autopromotion]",
+  "effects_detected": [],
+  "key_transcript_segments": [
+    {
+      "t": 1.04,
+      "text": "how you can morph shapes and at the same"
+    },
+    {
+      "t": 2.64,
+      "text": "how you can morph shapes and at the same time, we're going to add a little bit of"
+    },
+    {
+      "t": 3.84,
+      "text": "time, we're going to add a little bit of bounce to this. That morphing effect has"
+    },
+    {
+      "t": 5.6,
+      "text": "bounce to this. That morphing effect has been going viral like crazy, especially"
+    },
+    {
+      "t": 14.4,
+      "text": "being said, I'm going to take you straight to Adobe After Effects and show"
+    },
+    {
+      "t": 15.84,
+      "text": "straight to Adobe After Effects and show you how you can also stand out with"
+    },
+    {
+      "t": 25.52,
+      "text": "hit okay. And the only thing I prepared for today is Apple logo. So, I'm going"
+    },
+    {
+      "t": 27.2,
+      "text": "for today is Apple logo. So, I'm going to drop it onto the timeline. And you"
+    },
+    {
+      "t": 45.44,
+      "text": "got these lines that will help us to create a mask. Actually, two masks. One"
+    },
+    {
+      "t": 47.44,
+      "text": "create a mask. Actually, two masks. One for this shape and the other one for"
+    },
+    {
+      "t": 55.04,
+      "text": "low. So, in this occasion, I'm going to set it to four. So that way the mask"
+    },
+    {
+      "t": 56.96,
+      "text": "set it to four. So that way the mask will be made with fewer points because"
+    },
+    {
+      "t": 93.84,
+      "text": "hit M on the keyboard, you're going to notice two masks. And we also have key"
+    },
+    {
+      "t": 96.08,
+      "text": "notice two masks. And we also have key frames. Our interest for now is the"
+    },
+    {
+      "t": 97.76,
+      "text": "frames. Our interest for now is the second mask over here, which is the"
+    },
+    {
+      "t": 99.44,
+      "text": "second mask over here, which is the green one. So what I'm going to do is go"
+    },
+    {
+      "t": 114.16,
+      "text": "head over to the rectangle and I'm going to right click rectangle path one and"
+    },
+    {
+      "t": 117.12,
+      "text": "to right click rectangle path one and I'm going to convert it to basier path."
+    },
+    {
+      "t": 119.28,
+      "text": "I'm going to convert it to basier path. That way if we open it up we're able to"
+    },
+    {
+      "t": 121.52,
+      "text": "That way if we open it up we're able to set a key frame for the path. So now"
+    },
+    {
+      "t": 123.76,
+      "text": "set a key frame for the path. So now we're going to take our time indicator"
+    },
+    {
+      "t": 143.36,
+      "text": "play it back. You're going to notice the morphing effect, which is looking"
+    },
+    {
+      "t": 144.88,
+      "text": "morphing effect, which is looking absolutely horrible at this moment, but"
+    },
+    {
+      "t": 152.0,
+      "text": "the description. The thing that I found that works the best for morphing is"
+    },
+    {
+      "t": 154.16,
+      "text": "that works the best for morphing is setting the right vertex. What is the"
+    },
+    {
+      "t": 158.64,
+      "text": "vertex? Vertex is basically the biggest point on the mask. So, I'm just going to"
+    },
+    {
+      "t": 160.4,
+      "text": "point on the mask. So, I'm just going to show you real quick. I'm going to select"
+    },
+    {
+      "t": 185.36,
+      "text": "probably go to this particular point. I'm going to right click, go to mask and"
+    },
+    {
+      "t": 187.28,
+      "text": "I'm going to right click, go to mask and shape path and I'm going to set first"
+    },
+    {
+      "t": 189.36,
+      "text": "shape path and I'm going to set first vertex. That way this point became the"
+    },
+    {
+      "t": 204.08,
+      "text": "go to that particular point. I'm going to right click mask and shape path and"
+    },
+    {
+      "t": 206.32,
+      "text": "to right click mask and shape path and set first"
+    },
+    {
+      "t": 232.32,
+      "text": "So what we need to do is go to object compound path and make. Now I'm going to"
+    },
+    {
+      "t": 234.88,
+      "text": "compound path and make. Now I'm going to select it again, hit Ctrl + C, and I'm"
+    },
+    {
+      "t": 285.04,
+      "text": "both of them and I'm going to hit F9. Let's head over to the graph editor and"
+    }
+  ],
+  "technical_snippets": [
+    "we turn on the looks really nice. And we turn on the motion blur. It's going to be even motion blur. It's going to be even better. So, basically, when you",
+    "turn on the cool. Obviously, we need to turn on the motion blur for all of them. And to me, motion blur for all of them. And to me, it looks absolutely a",
+    "play around with point. And now if you play around with the rotation, it's going to look like the rotation, it's going to look like that. So what we want to d",
+    "So what we want to do here is basically set a key frame for rotation. basically set a key frame for rotation. Move back and change the rotation to a Move back",
+    "and change the rotation to a negative number. Something like that negative number. Something like that should do.",
+    "the stopwatch for Ctrl + C, then alt key the stopwatch for rotation, and paste it over here. rotation, and paste it over here. So here as well, we're going t",
+    ", and I'm going to hold control and shift, and I'm going to scale it down. All right, a bit better. Just as I'm looking at this, I feel like I'm I'm lookin",
+    "to set a key click S, and I'm going to set a key frame for scale. Then, I'm going to move frame for scale. Then, I'm going to move it forward, let's say,",
+    "'m going to hit S for shape layer. And I'm going to pin the scale over here. So that way pin the scale over here. So that way it's just going to follow the",
+    "scale it's just going to follow the scale which is pretty cool. Then what we want which is pretty cool. Then what we want to do for",
+    "the magical component that will make it bouncy is adding an expression. So it bouncy is adding an expression. So for this I'm going to hold alt, click for this",
+    "omment and copy description or to the comment and copy that expression I left for you. So that that expression I left for you. So that way with the expression i",
+    "t's going to be way with the expression it's going to be bouncy, which is pretty cool. You can bouncy, which is pretty cool. You",
+    "ust going to quickly do that. And we're going to borrow the expression from going to borrow the expression from here. So I'm going to open it up, hit here. So I",
+    "dd a little bit of time, we're going to add a little bit of bounce to this. That morphing effect has bounce to this. That morphing effect has been going vir",
+    "ncy it's just head over to the frequency it's just going to bounce more times. So for going to bounce more times. So for example if we set it to example if",
+    "g to be like that. Then 10 it's going to be like that. Then decay is kind of like how long it's decay is kind of like how long it's going to last. So if we",
+    "e going to be way more intense. Then if we head over to the frequency it's just head over to the frequency it's just going to bounce more times. So for going t",
+    "want. you got adjust the settings if you want. you got the amplitude over here. So we let's say the amplitude over here. So we let's say bump it up to I don't",
+    "dding a the second thing is actually adding a little bit of shake. So, I'm going to little bit of shake. So, I'm going to move these key frames forward. An"
+  ],
+  "reference_frames": [
+    "references/V3kmfAcidbg_ref1_3s.png",
+    "references/V3kmfAcidbg_ref2_11s.png"
+  ],
+  "transcript_segment_count": 306
+}

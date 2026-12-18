@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "4.0.0",
+  "studioName": "AE_STUDIO_40DEPT_PRO",
+  "probedEnvironment": {
+    "aeVersion": "26.0x67",
+    "deepGlowInstalled": false,
+    "gpuSafePolicy": "ZERO_ADBE_FRACTAL_NOISE",
+    "probedDate": "2026-12-15",
+    "trainedChannels": ["jayd3nfx", "Bart_VFX", "SonduckFilm", "Bricks", "STUDIO.X"],
+    "trainedVideoCount": 91,
+    "totalDepartments": 40
+  },
+  "compDefaults": {
+    "width": 1920,
+    "height": 1080,
+    "frameRate": 60,
+    "bitsPerChannel": 16,
+    "motionBlur": true,
+    "shutterAngle": 180,
+    "shutterPhase": -90
+  },
+  "safeLayout": {
+    "safeAreaRatio": 0.85,
+    "marginXRatio": 0.075,
+    "marginYRatio": 0.075,
+    "opticalCenterYRatio": 0.47,
+    "minNegativeSpaceRatio": 0.35,
+    "maxFocalPointsPerShot": 1,
+    "maxHeadlineWords": 6,
+    "maxStaticHoldSec": 3.0,
+    "glassMinPaddingPx": 48,
+    "glassCornerRadiusPx": 28,
+    "bentoGutterPx": 24,
+    "vertical9x16Safe": {
+      "topCutRatio": 0.11,
+      "bottomCutRatio": 0.22,
+      "rightCutRatio": 0.14,
+      "leftCutRatio": 0.06
+    }
+  },
+  "motionLaws": {
+    "staggerMinFrames": 3,
+    "staggerDefaultFrames": 4,
+    "staggerMaxFrames": 5,
+    "defaultEaseInfluence": 85,
+    "whipEaseInfluence": 92,
+    "driftPushPercent": 3.0,
+    "driftWiggleFreq": 0.45,
+    "driftWiggleAmp": 2.8,
+    "sfxRiserLeadFrames": 14,
+    "verifiedEasePresets": {
+      "studio": { "inInf": 85, "outInf": 85 },
+      "whip": { "inInf": 92, "outInf": 92 },
+      "fastOut": { "inInf": 88, "outInf": 32 },
+      "bart_left_peak": { "inInf": 88, "outInf": 32 },
+      "bart_mid_whip": { "inInf": 82, "outInf": 76 },
+      "mographGlide": { "inInf": 81.36, "outInf": 33 },
+      "tunnelReveal": { "inInf": 90, "outInf": 38 },
+      "sonduck_fly": { "inInf": 78, "outInf": 68 },
+      "jCutExit": { "inInf": 5, "outInf": 95 },
+      "lCutEntry": { "inInf": 95, "outInf": 5 },
+      "snapIn": { "inInf": 35, "outInf": 88 },
+      "bricksCharPop": { "inInf": 74.19, "outInf": 33.33 },
+      "bricksOpacityBurst": { "inInf": 92, "outInf": 18.44 },
+      "gentle": { "inInf": 74, "outInf": 74 },
+      "pingpong": { "inInf": 45, "outInf": 45 }
+    }
+  },
+  "typography": {
+    "maxFamiliesPerComp": 2,
+    "display": {
+      "familyName": "Poppins",
+      "black": "Poppins-Black",
+      "bold": "Poppins-Bold",
+      "semiBold": "Poppins-SemiBold",
+      "medium": "Poppins-Medium",
+      "regular": "Poppins-Regular",
+      "headlineTracking": -40,
+      "subheadTracking": -18
+    },
+    "ui": {
+      "familyName": "Segoe UI Variable",
+      "displayBold": "SegoeUIVariable-BoldDisplay",
+      "bold": "SegoeUIVariable-BoldText",
+      "semiBold": "SegoeUIVariable-SemiboldText",
+      "regular": "SegoeUIVariable-RegularText",
+      "light": "SegoeUIVariable-LightText",
+      "labelTracking": 80,
+      "appleEyebrowTracking": 195,
+      "bodyTracking": 0
+    },
+    "editorialSerif": {
+      "primaryItalic": "BodoniMT-Italic",
+      "primaryBoldItalic": "BodoniMT-BoldItalic",
+      "secondaryItalic": "Georgia-Italic",
+      "secondaryBold": "Georgia-Bold",
+      "classicItalic": "Garamond-Italic",
+      "palatinoItalic": "PalatinoLinotype-Italic"
+    },
+    "displayAlt": {
+      "familyName": "LT Superior",
+      "bold": "LTSuperior-Bold",
+      "semiBold": "LTSuperior-SemiBold",
+      "regular": "LTSuperior-Regular",
+      "light": "LTSuperior-Light"
+    },
+    "mono": {
+      "bold": "Consolas-Bold",
+      "regular": "Consolas"
+    },
+    "scalePx": {
+      "heroDisplay": 108,
+      "sectionHeadline": 74,
+      "metricNumber": 84,
+      "cardTitle": 34,
+      "body": 24,
+      "eyebrow": 18,
+      "caption": 16
+    }
+  },
+  "palette": {
+    "obsidianDeep": "#08090E",
+    "obsidianSurface": "#0C0E14",
+    "obsidianElevated": "#12151F",
+    "obsidianCardFill": "#141824",
+    "obsidianRim": "#1F2638",
+    "offWhite": "#F4F6FA",
+    "lightStudioGray": "#ECEEF1",
+    "appleStudioGray": "#EBECEF",
+    "slateSecondary": "#A6B0C3",
+    "slateMuted": "#6B768C",
+    "curatedAccents": {
+      "cobalt": "#3B82F6",
+      "iceCyan": "#38BDF8",
+      "emerald": "#10B981",
+      "violet": "#8B5CF6",
+      "amber": "#F59E0B",
+      "crimson": "#EF4444"
+    },
+    "defaultSceneAccent": "iceCyan",
+    "bannedHex": [
+      "#000000",
+      "#00FF00",
+      "#00FFFF",
+      "#FF00FF",
+      "#FF0000",
+      "#0000FF"
+    ]
+  },
+  "finishing": {
+    "glowMode": "AUTO_DEEP_GLOW_OR_EXPONENTIAL_3STACK",
+    "exponentialGlow": [
+      { "name": "ExpGlow_Tight", "thresholdPct": 86, "radius": 18, "intensity": 0.36 },
+      { "name": "ExpGlow_Mid", "thresholdPct": 89, "radius": 75, "intensity": 0.22 },
+      { "name": "ExpGlow_Wide", "thresholdPct": 92, "radius": 220, "intensity": 0.13 }
+    ],
+    "monoFilmGrainPct": 3.0,
+    "vignetteAmount": 22,
+    "vignettePinHighlights": 100,
+    "unsharpAmount": 14,
+    "unsharpRadius": 1.0
+  }
+}

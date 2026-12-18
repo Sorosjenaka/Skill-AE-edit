@@ -1,0 +1,193 @@
+{
+  "video_id": "WD1fG3W21Ps",
+  "url": "https://www.youtube.com/watch?v=WD1fG3W21Ps",
+  "channel": "Bart_VFX",
+  "title": "These Minimalistic Animations Take Over Instagram! | After Effects Tutorial",
+  "duration_sec": 629,
+  "view_count": 10833,
+  "chapters": [],
+  "description_excerpt": "My Editing Shop:\n\nhttps://editingshift.com/\n\nAsset for the tutorial:\n\nhttps://drive.google.com/drive/folders/1JBssmEpQ3mBaEP6-hKV7L2xsEpR_dZYW?usp=sharing\n\n[Autopromotion]",
+  "effects_detected": [
+    {
+      "term": "Fill",
+      "count": 6
+    },
+    {
+      "term": "Transform",
+      "count": 4
+    },
+    {
+      "term": "Trim Paths",
+      "count": 2
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 21.92,
+      "text": "we're going to get straight into Adobe After Effects. All right, we're back in"
+    },
+    {
+      "t": 23.6,
+      "text": "After Effects. All right, we're back in software. Here we got the com settings."
+    },
+    {
+      "t": 48.4,
+      "text": "that as well. All right. First thing I'm going to do is just decrease the scale."
+    },
+    {
+      "t": 50.16,
+      "text": "going to do is just decrease the scale. And then what we want to do is create a"
+    },
+    {
+      "t": 51.6,
+      "text": "And then what we want to do is create a stroke around it. So, I'm going to grab"
+    },
+    {
+      "t": 53.28,
+      "text": "stroke around it. So, I'm going to grab the ellipse tool and I'm just going to"
+    },
+    {
+      "t": 57.44,
+      "text": "create a circle. I'm going to recenter and I'll swap fill with stroke and I'll"
+    },
+    {
+      "t": 59.84,
+      "text": "and I'll swap fill with stroke and I'll make sure it's exactly in the middle"
+    },
+    {
+      "t": 64.8,
+      "text": "positioning shape transform. We're going to bump up the stroke with a bit. Yeah,"
+    },
+    {
+      "t": 66.72,
+      "text": "to bump up the stroke with a bit. Yeah, this is pretty good. I'm going to call"
+    },
+    {
+      "t": 71.92,
+      "text": "is go to add over here and we're going to pick trim paths. I'm going to open it"
+    },
+    {
+      "t": 73.92,
+      "text": "to pick trim paths. I'm going to open it up and I'll key frame end. I'll move it"
+    },
+    {
+      "t": 88.56,
+      "text": "now is actually bump up the width a little bit for the stroke. And we're"
+    },
+    {
+      "t": 90.24,
+      "text": "little bit for the stroke. And we're going to increase the size. I'm going to"
+    },
+    {
+      "t": 92.0,
+      "text": "going to increase the size. I'm going to also adjust the position. Yeah, this"
+    },
+    {
+      "t": 156.24,
+      "text": "higher. And here we kind of want to have a thin font style. So we're going to go"
+    },
+    {
+      "t": 158.4,
+      "text": "a thin font style. So we're going to go for regular probably. It looks pretty"
+    },
+    {
+      "t": 161.68,
+      "text": "cool. I'm going to probably bump up the font size a bit. Make sure to have it in"
+    },
+    {
+      "t": 163.44,
+      "text": "font size a bit. Make sure to have it in the middle and then drag it a bit"
+    },
+    {
+      "t": 180.32,
+      "text": "change it here. So what you want to do is turn off the stroke and turn on the"
+    },
+    {
+      "t": 182.16,
+      "text": "is turn off the stroke and turn on the fill. And here we're going to pick a"
+    },
+    {
+      "t": 200.32,
+      "text": "sure shape one is selected. And we're going to change fill with stroke. All"
+    },
+    {
+      "t": 202.32,
+      "text": "going to change fill with stroke. All right, it's a bit too thick. So we're"
+    },
+    {
+      "t": 203.76,
+      "text": "right, it's a bit too thick. So we're going to decrease the stroke width. And"
+    },
+    {
+      "t": 205.76,
+      "text": "going to decrease the stroke width. And then we're going to change the line cap"
+    },
+    {
+      "t": 212.8,
+      "text": "here. This should do. Then I'm definitely going to change the stroke"
+    },
+    {
+      "t": 214.16,
+      "text": "definitely going to change the stroke width. And by the way, if your spikes"
+    },
+    {
+      "t": 247.84,
+      "text": "And here, what you want to do is just change the font style to something"
+    },
+    {
+      "t": 249.36,
+      "text": "change the font style to something bolder. We might pick semi-bold. I'm"
+    },
+    {
+      "t": 252.08,
+      "text": "bolder. We might pick semi-bold. I'm going to probably just decrease the"
+    },
+    {
+      "t": 253.2,
+      "text": "going to probably just decrease the scale for the blue check a bit. Okay. a"
+    },
+    {
+      "t": 279.84,
+      "text": "like that. And then, we're going to add the expression. So all you need to do is"
+    },
+    {
+      "t": 281.52,
+      "text": "the expression. So all you need to do is just go to the comment, grab the"
+    },
+    {
+      "t": 283.04,
+      "text": "just go to the comment, grab the expression I left for you and we're"
+    },
+    {
+      "t": 284.48,
+      "text": "expression I left for you and we're going to paste it in the expression"
+    }
+  ],
+  "technical_snippets": [
+    "looks already pretty sick. I'm going to turn on the motion blur. And going to turn on the motion blur. And let's see. All right, we're pretty much let's",
+    "ng a a lot of difference is actually adding a little bit of blur to this. So that way little bit of blur to this. So that way we're going to be able to fo",
+    "reate a new adjustment layer and this is going to be called blur. Here this is going to be called blur. Here we're going to add gian blur effect and we're",
+    "going to add gian blur effect and I'm going to create a key frame for I'm going to create a key frame for blurri",
+    "lso Okay. Already pretty cool look. I'm also going to apply opacity key frames, but going to apply opacity key frames, but not to everything. We're going to",
+    "for selected is key frame ellipse for selected is key frame opacity in shape transform. I'm going to opacity in shape transform. I'm going to make sure to go",
+    "then to 20. Now, I'm going to alt click the stop button for opacity alt click the stop button for opacity and I'll type in loop out. and I'll type in loop ou",
+    "All right. First thing I'm going to do is just decrease the scale. going to do is just decrease the scale. And then what we want to do is create a And then",
+    "m going All right, seems pretty good. I'm going to probably scale it down over here. And to probably scale it down over here. And then what we want to do i",
+    "bably just decrease the going to probably just decrease the scale for the blue check a bit. Okay. a scale for the blue check a bit. Okay. a little adjustme",
+    "a we're just going to drag that ellipse a bit lower. We can scale it down with the bit lower. We can scale it down with the size like that. And then we're",
+    "re. Now, we're just going to put it here. Now, I'm going to scale it down again. And I'm going to scale it down again. And something like that should do. A",
+    "'ll change the color to white. Let's hit okay. I'm going to scale it Let's hit okay. I'm going to scale it down. And then what you want to do with down. An",
+    "te a key frame for going to actually create a key frame for scale. I'm going to move back and I'll scale. I'm going to move back and I'll change it to zero",
+    "re going to add like that. And then, we're going to add the expression. So all you need to do is the expression. So all you need to do is just go to the comment",
+    ", grab the just go to the comment, grab the expression I left for you and we're expression I left for you and we're going to paste it in the exp",
+    "ression going to paste it in the expression window. So in order to open up window. So in order to open up expression window, you need",
+    "to alt click expression window, you need to alt click the stopwatch for position and then you the stopwatch for p",
+    "going to drag it lower like that. Then make sure to add the expression to make sure to add the expression to everything. So alt click the stopwatch everything.",
+    "So alt click the stopwatch for position. Paste the expression like for position. Paste the expression like that. that. and we should be good. All right"
+  ],
+  "reference_frames": [
+    "references/WD1fG3W21Ps_ref1_3s.png",
+    "references/WD1fG3W21Ps_ref2_11s.png"
+  ],
+  "transcript_segment_count": 343
+}

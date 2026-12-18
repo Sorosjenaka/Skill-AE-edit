@@ -1,0 +1,193 @@
+{
+  "video_id": "rdBJa35FwHw",
+  "url": "https://www.youtube.com/watch?v=rdBJa35FwHw",
+  "channel": "STUDIOX",
+  "title": "3 Modern & Cinematic Text Animations in After Effects 2026",
+  "duration_sec": 332,
+  "view_count": 391,
+  "chapters": [],
+  "description_excerpt": "# Description\n\nWant to make your text animations look clean, modern, and professional? In this tutorial, I'll show you **3 modern text animations in Adobe After Effects** that are easy to create and perfect for YouTube videos, commercials, social media, promos, and motion graphics.\n\nWhether you're a beginner or an experienced motion designer, these techniques will help you create smooth, eye-catching typography that instantly improves your edits.\n\n**In this tutorial you'll learn:**\n• Modern text animation techniques\n• Smooth and professional motion\n• Clean typography animation workflow\n• Easy-to-follow After Effects tips\n• Motion graphics techniques you can use in any project\n\nIf you enjoyed this tutorial, don't forget to **Like 👍, Comment 💬, and Subscribe 🔔** for more After Effects tutorials every week!\n\nLink to project file\nhttps://drive.google.com/drive/folders/1KdQC0JeatKGoMxTCwDIKTN",
+  "effects_detected": [
+    {
+      "term": "Glow",
+      "count": 16
+    },
+    {
+      "term": "Fill",
+      "count": 4
+    },
+    {
+      "term": "Glow",
+      "count": 16
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 0.0,
+      "text": "These three text effects will instantly"
+    },
+    {
+      "t": 5.92,
+      "text": "modern, cinematic, and incredibly easy to create in After Effects."
+    },
+    {
+      "t": 13.44,
+      "text": "Effects. Create a new composition, add"
+    },
+    {
+      "t": 16.04,
+      "text": "Effects. Create a new composition, add any text you want."
+    },
+    {
+      "t": 19.52,
+      "text": "After adding your text, choose your font. And after choosing your font,"
+    },
+    {
+      "t": 21.64,
+      "text": "font. And after choosing your font, adjust the size of your text. And if you"
+    },
+    {
+      "t": 55.28,
+      "text": "by pressing Ctrl D. And rename this to glow."
+    },
+    {
+      "t": 58.04,
+      "text": "And rename this to glow. Now guys, expand this glow. And go to"
+    },
+    {
+      "t": 60.52,
+      "text": "Now guys, expand this glow. And go to the animator of this. And then in this"
+    },
+    {
+      "t": 90.32,
+      "text": "Now guys, on this top layer, we need to remove the fill and add stroke. So, I"
+    },
+    {
+      "t": 92.4,
+      "text": "remove the fill and add stroke. So, I will go to this stroke."
+    },
+    {
+      "t": 94.64,
+      "text": "will go to this stroke. And I will choose white. And I will"
+    },
+    {
+      "t": 99.24,
+      "text": "uncheck this fill. Let's reduce its stroke to around four. Okay guys, so now"
+    },
+    {
+      "t": 101.56,
+      "text": "stroke to around four. Okay guys, so now let's add color to this stroke. I'll"
+    },
+    {
+      "t": 103.2,
+      "text": "let's add color to this stroke. I'll create a new solid."
+    },
+    {
+      "t": 110.72,
+      "text": "a four-color gradient. Now guys, since I'm giving this a glow"
+    },
+    {
+      "t": 112.4,
+      "text": "Now guys, since I'm giving this a glow touch, so I will choose all the yellow"
+    },
+    {
+      "t": 122.44,
+      "text": "this to this glow layer. And guys, you"
+    },
+    {
+      "t": 124.48,
+      "text": "this to this glow layer. And guys, you can also change the position of these"
+    },
+    {
+      "t": 129.12,
+      "text": "So, I'll make these a little near. Now, on this stroke layer, I will add a glow"
+    },
+    {
+      "t": 130.88,
+      "text": "on this stroke layer, I will add a glow effect"
+    },
+    {
+      "t": 133.8,
+      "text": "and decrease its intensity to around 4.4"
+    },
+    {
+      "t": 137.28,
+      "text": "and increase the glow radius."
+    },
+    {
+      "t": 140.16,
+      "text": "and increase the glow radius. And now make a duplicate of this glow by"
+    },
+    {
+      "t": 142.12,
+      "text": "And now make a duplicate of this glow by pressing Ctrl D. And in this second"
+    },
+    {
+      "t": 144.4,
+      "text": "pressing Ctrl D. And in this second glow, change the radius to around 400."
+    },
+    {
+      "t": 147.84,
+      "text": "glow, change the radius to around 400. And increase the intensity to around 1."
+    },
+    {
+      "t": 150.4,
+      "text": "And increase the intensity to around 1. And guys, the last thing in this effect"
+    },
+    {
+      "t": 151.92,
+      "text": "And guys, the last thing in this effect is to enable this text layer and your"
+    },
+    {
+      "t": 153.8,
+      "text": "is to enable this text layer and your effect is complete. This is how it's"
+    },
+    {
+      "t": 155.88,
+      "text": "effect is complete. This is how it's going to look."
+    },
+    {
+      "t": 165.76,
+      "text": "And let's align it to the center. And let's change its font."
+    },
+    {
+      "t": 168.4,
+      "text": "And let's change its font. All right. So, this is the final text."
+    },
+    {
+      "t": 174.52,
+      "text": "and go to this animator and click on this blur"
+    },
+    {
+      "t": 175.8,
+      "text": "this blur and then go to this add and click on"
+    }
+  ],
+  "technical_snippets": [
+    "tor and zero and expand this range selector and then make a keyframe on this offset and then make a keyframe on this offset and make it minus 100. make it min",
+    "nd don't touch this square to ramp up. And don't touch this ease high and make this ease low to ease high and make this ease low to around 50%. And also m",
+    "and click on this shape from square to ramp up and set your ease high square to ramp up and set your ease high to 25% to 25% and ease low to 100%. Now guy",
+    "s, we need and ease low to 100%. Now guys, we need to add motion blur, so I will click on to add motion blur,",
+    "ator and click on and go to this animator and click on this blur this blur and then go to this add and click on and then go to this add and click on this",
+    "opacity, we have guys, we have added opacity, we have added blur, now we need to add scale. added blur, now we need to add scale. So, I will go to this pr",
+    "50, the opacity to be zero, the opacity to be zero, and the blur to around 100. and the blur to around 100. Now guys, if you expand this selector, Now guy",
+    "need and ease low to 100%. Now guys, we need to add motion blur, so I will click on to add motion blur, so I will click on this toggle switches and I wil",
+    "switches and I will click on this. So, it will add a motion blur to this. So, it will add a motion blur to this. this. So guys, this was all about the tex",
+    "by pressing Ctrl D. by pressing Ctrl D. And rename this to glow. And rename this to glow. Now guys, expand this glow. And go to Now guys, expand this glo",
+    "t. a four-color gradient. Now guys, since I'm giving this a glow Now guys, since I'm giving this a glow touch, so I will choose all the yellow touch, so I",
+    "&gt;&gt; And now in this track mat, I'll link this to this glow layer. And guys, you this to this glow layer. And guys, you can also change the position",
+    "hese a little near. Now, on this stroke layer, I will add a glow on this stroke layer, I will add a glow effect and decrease its intensity to around 4.4 a",
+    "nd increase the glow radius. and increase the glow radius. And now make a duplicate of this glow by And now make a duplicate of this glow by",
+    "l D. And in this second pressing Ctrl D. And in this second glow, change the radius to around 400. glow, change the radius to around 400. And increase the",
+    "Click on it and click on animator. Click on it and click on opacity. Turn off the opacity for now. opacity. Turn off the opacity for now. And if you expand y",
+    "then go to this add and click on this property and then add opacity. So this property and then add opacity. So guys, we have added opacity, we have guys, we",
+    "have added opacity, we have added blur, now we need to add scale. added blur, now we need to add scale. So,",
+    ", we need the scale to be around 150, to be around 150, the opacity to be zero, the opacity to be zero, and the blur to around 100. and the blur to around 10",
+    "er property which is and then add another property which is opacity. opacity. Now guys, I want my text letters to Now guys, I want my text letters to appear"
+  ],
+  "reference_frames": [
+    "references/rdBJa35FwHw_ref1_3s.png",
+    "references/rdBJa35FwHw_ref2_11s.png"
+  ],
+  "transcript_segment_count": 146
+}

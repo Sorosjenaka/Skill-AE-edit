@@ -1,0 +1,254 @@
+{
+  "video_id": "RdsmHq1VdAc",
+  "url": "https://www.youtube.com/watch?v=RdsmHq1VdAc",
+  "channel": "Bricks",
+  "title": "How To Edit Like Iman Gadzhi in After Effects (Title Sequence)",
+  "duration_sec": 952,
+  "view_count": 24726,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Introduction to style"
+    },
+    {
+      "t": 24,
+      "title": "Setting up the background"
+    },
+    {
+      "t": 108,
+      "title": "Creating text and elements"
+    },
+    {
+      "t": 182,
+      "title": "Designing the text box"
+    },
+    {
+      "t": 298,
+      "title": "Adding decorative lines"
+    },
+    {
+      "t": 401,
+      "title": "Animating the number"
+    },
+    {
+      "t": 514,
+      "title": "Animating the text"
+    },
+    {
+      "t": 636,
+      "title": "Text box and line animation"
+    },
+    {
+      "t": 734,
+      "title": "Background animation"
+    },
+    {
+      "t": 836,
+      "title": "Final effects and touches"
+    }
+  ],
+  "description_excerpt": "Learn How to Edit Like Iman Gadzhi and recreate one of his signature Title Sequence Animations in After Effects.\n\nJoin the Discord for exclusive content:\nhttps://discord.gg/q7mESNyuVA\n\nDownload Automatic Backgrounds below:\nhttps://bricksdept.gumroad.com/\n\nFeaturing two customisable MOGRTs and over 600+ dynamic elements. Includes Gradients, Grids, Topographic Maps, Dot Pattern, Film Grain and so much more!\n\nStay connected with me and check out my X: https://x.com/bricksdept\n\nLooking for a skilled editor for your next project? Feel free to get in contact.",
+  "effects_detected": [
+    {
+      "term": "Turbulent Displace",
+      "count": 4
+    },
+    {
+      "term": "Gradient Ramp",
+      "count": 3
+    },
+    {
+      "term": "Glow",
+      "count": 8
+    },
+    {
+      "term": "Fill",
+      "count": 9
+    },
+    {
+      "term": "Curves",
+      "count": 5
+    },
+    {
+      "term": "Noise",
+      "count": 2
+    },
+    {
+      "term": "Transform",
+      "count": 2
+    },
+    {
+      "term": "Glow",
+      "count": 8
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 40.28,
+      "text": "solid I'll name it background now add the gradient ramp"
+    },
+    {
+      "t": 44.56,
+      "text": "background now add the gradient ramp effect set the start color to a dark"
+    },
+    {
+      "t": 48.68,
+      "text": "effect set the start color to a dark red and the end color to a bold"
+    },
+    {
+      "t": 57.48,
+      "text": "lines and apply the grid effect"
+    },
+    {
+      "t": 74.72,
+      "text": "towards the bottom of this grid so we'll mask it with the ellipse tool first"
+    },
+    {
+      "t": 76.92,
+      "text": "mask it with the ellipse tool first precompose this layer and name it"
+    },
+    {
+      "t": 82.08,
+      "text": "grid then select the ellipse tool and then double click it to create a mask in"
+    },
+    {
+      "t": 83.8,
+      "text": "then double click it to create a mask in the middle of the composition now we can"
+    },
+    {
+      "t": 88.24,
+      "text": "adjust the shape slightly so we get our desired effect"
+    },
+    {
+      "t": 96.12,
+      "text": "mask settings and set the fever to"
+    },
+    {
+      "t": 98.72,
+      "text": "mask settings and set the fever to 250 press t on your keyboard to open up"
+    },
+    {
+      "t": 128.28,
+      "text": "it's not perfect because we'll fix it up later I've set the font size to 74"
+    },
+    {
+      "t": 131.12,
+      "text": "later I've set the font size to 74 pixels and the curing to about minus"
+    },
+    {
+      "t": 133.76,
+      "text": "pixels and the curing to about minus 30 apply a glow effect and set the"
+    },
+    {
+      "t": 136.48,
+      "text": "30 apply a glow effect and set the radius to 30 and the intensity to"
+    },
+    {
+      "t": 147.8,
+      "text": "vertical bold at about 140"
+    },
+    {
+      "t": 151.96,
+      "text": "vertical bold at about 140 pixels select the ellipse tool and set"
+    },
+    {
+      "t": 154.64,
+      "text": "pixels select the ellipse tool and set the fill to none and the stroke to 8"
+    },
+    {
+      "t": 156.72,
+      "text": "the fill to none and the stroke to 8 pixels we will draw a ring around the"
+    },
+    {
+      "t": 194.12,
+      "text": "stroke in the properties tab unlink the"
+    },
+    {
+      "t": 239.28,
+      "text": "outline we can remove the fill from this shape and add a white stroke with a"
+    },
+    {
+      "t": 241.6,
+      "text": "shape and add a white stroke with a thickness of three"
+    },
+    {
+      "t": 247.64,
+      "text": "pixels set the layer opacity to 60% now let's add a glow with a radius"
+    },
+    {
+      "t": 250.44,
+      "text": "60% now let's add a glow with a radius of 50 and intensity of"
+    },
+    {
+      "t": 253.48,
+      "text": "of 50 and intensity of 0.5 copy and paste this glow to the"
+    },
+    {
+      "t": 255.96,
+      "text": "0.5 copy and paste this glow to the number and ring"
+    },
+    {
+      "t": 263.0,
+      "text": "ramp I'll pick the colors for it from"
+    },
+    {
+      "t": 280.32,
+      "text": "glow open up the Inner Glow settings and"
+    },
+    {
+      "t": 299.32,
+      "text": "10 now let's add in the lines select the pen tool and set the stroke to 8 pixels"
+    },
+    {
+      "t": 302.56,
+      "text": "pen tool and set the stroke to 8 pixels draw a line at the bottom slightly"
+    },
+    {
+      "t": 336.08,
+      "text": "settings and paste it directly over the stroke and now rename this layer to line"
+    },
+    {
+      "t": 339.24,
+      "text": "stroke and now rename this layer to line two we can add some more lines to the"
+    },
+    {
+      "t": 348.04,
+      "text": "left we should still have the stroke"
+    },
+    {
+      "t": 431.76,
+      "text": "zero this looks okay but we can make it even better with easy EAS easy ease will"
+    },
+    {
+      "t": 434.6,
+      "text": "even better with easy EAS easy ease will make our key frames feel so much"
+    }
+  ],
+  "technical_snippets": [
+    "ooks okay but we can make it even better with easy EAS easy ease will even better with easy EAS easy ease will make our key frames feel so much make our k",
+    "e shape to ramp up now let's select our key frames and easy ease them select our key frames and easy ease them I'm going to drag the left side in a I'm go",
+    "e can go to 1 second and set them both to both to zero easy ease the key frames and then go into the graph edor and drag in the sides a and drag in the si",
+    "e key frames 100% High I like the scale key frames and easy ease and easy ease them now we can open the graph editor them now we can open the graph editor",
+    "then move to 1 second 10 frames and set the end to 100 easy ease these and set the end to 100 easy ease these key frames and once again in the gra key fra",
+    "t and then move about 20 frames and set the end to 100 easy ease the key frames and then copy it over to the other line shape move the right line layer to",
+    "k the colors for it from the background this will give some depth the background this will give some depth to our design iust adjust the color to our desig",
+    "he curves I'll drag in both points now let's add in a f box blur to the number change the blur amount to five and set a key frame at the start then at 10",
+    "frames change the blur amount to amount to zero now we have a smooth blur animation zero now we have a smooth bl",
+    "des animator and add the opacity opacity scale rotation and blur effects drag scale rotation and blur effects drag your timeline to the start and set the",
+    "0 the rotation to about 70 the rotation to about 10 and the blur to 15 10 and the blur to 15 the opacity to the opacity to zero then open up the range sel",
+    "about minus pixels and the curing to about minus 30 apply a glow effect and set the 30 apply a glow effect and set the radius to 30 and the intensity to r",
+    "city to pixels set the layer opacity to 60% now let's add a glow with a radius 60% now let's add a glow with a radius of 50 and intensity of of 50 and int",
+    "ensity of 0.5 copy and paste this glow to the 0.5 copy and paste this glow to the number and ring number and ring two on the sha",
+    "till it looks just right now from the top menu add an inner glow open up the Inner Glow settings and set the blend mode To set the blend mode To None chan",
+    "say in the middle of the number now press R to open up the rotation controls press R to open up the rotation controls and rotate it sideways something like a",
+    "ne set a key frame for the timeline set a key frame for the rotation go to 1 second 20 frames and rotation go to 1 second 20 frames and change the rotation to",
+    "change the rotation to zero this looks okay but we can make it zero this looks okay but we can make it even b",
+    "add the besides animator and add the opacity opacity scale rotation and blur effects drag scale rotation and blur effects drag your timeline to the start and",
+    "timeline to the start and set the scale to scale to 70 the rotation to about 70 the rotation to about 10 and the blur to 15 10 and the blur to 15 the opacity"
+  ],
+  "reference_frames": [
+    "references/RdsmHq1VdAc_ref1_3s.png",
+    "references/RdsmHq1VdAc_ref2_11s.png"
+  ],
+  "transcript_segment_count": 339
+}

@@ -1,0 +1,233 @@
+{
+  "video_id": "ACz18GHdbjI",
+  "url": "https://www.youtube.com/watch?v=ACz18GHdbjI",
+  "channel": "Bart_VFX",
+  "title": "Documentary Editing + 3D is Insane! | After Effects Tutorial",
+  "duration_sec": 1510,
+  "view_count": 71034,
+  "chapters": [],
+  "description_excerpt": "Black Friday Early Access:\n\nhttps://editingshift.com/\n\nAssets for the tutorial:\n\nhttps://drive.google.com/drive/folders/1JODJfzka60e47Tp2pIaqDo3AAW31T8OM?usp=sharing\n\n[Autopromotion]",
+  "effects_detected": [
+    {
+      "term": "Gaussian Blur",
+      "count": 2
+    },
+    {
+      "term": "CC Light Sweep",
+      "count": 2
+    },
+    {
+      "term": "CC Cylinder",
+      "count": 2
+    },
+    {
+      "term": "CC Page Turn",
+      "count": 3
+    },
+    {
+      "term": "Posterize Time",
+      "count": 4
+    },
+    {
+      "term": "Drop Shadow",
+      "count": 3
+    },
+    {
+      "term": "Fill",
+      "count": 2
+    },
+    {
+      "term": "Tint",
+      "count": 2
+    },
+    {
+      "term": "Tritone",
+      "count": 2
+    },
+    {
+      "term": "Curves",
+      "count": 4
+    },
+    {
+      "term": "Transform",
+      "count": 4
+    },
+    {
+      "term": "Roughen Edges",
+      "count": 1
+    },
+    {
+      "term": "wiggle",
+      "count": 4
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 17.68,
+      "text": "documentary editing style with the 3D"
+    },
+    {
+      "t": 19.4,
+      "text": "documentary editing style with the 3D space. We'll create realistic depth and"
+    },
+    {
+      "t": 43.28,
+      "text": "let's get back to the video. So, we're back in After Effects here."
+    },
+    {
+      "t": 44.24,
+      "text": "So, we're back in After Effects here. Got the comp settings if you want to"
+    },
+    {
+      "t": 61.16,
+      "text": "first layer, and right off the bat, we're going to get into the 3D space."
+    },
+    {
+      "t": 63.16,
+      "text": "we're going to get into the 3D space. So, I'm going to right-click, go to new,"
+    },
+    {
+      "t": 65.16,
+      "text": "So, I'm going to right-click, go to new, and for the 3D space, we're going to"
+    },
+    {
+      "t": 66.48,
+      "text": "and for the 3D space, we're going to need a camera. So, let's click here. And"
+    },
+    {
+      "t": 68.28,
+      "text": "need a camera. So, let's click here. And as for the type, we're going to set it"
+    },
+    {
+      "t": 69.76,
+      "text": "as for the type, we're going to set it to two-node camera, and then preset is"
+    },
+    {
+      "t": 72.0,
+      "text": "to two-node camera, and then preset is going to be 35 mm. Let's hit okay. I"
+    },
+    {
+      "t": 75.0,
+      "text": "going to be 35 mm. Let's hit okay. I preferably like to keep my camera at the"
+    },
+    {
+      "t": 76.8,
+      "text": "preferably like to keep my camera at the bottom of the layers, so I'm going to"
+    },
+    {
+      "t": 89.92,
+      "text": "And then we're going to make sure to parent the camera to the null, so that"
+    },
+    {
+      "t": 91.76,
+      "text": "parent the camera to the null, so that we're going to be able to control"
+    },
+    {
+      "t": 94.52,
+      "text": "everything with this. Then make sure to turn on the 3D, and we're also going to"
+    },
+    {
+      "t": 96.64,
+      "text": "turn on the 3D, and we're also going to change the color for these two. So, we"
+    },
+    {
+      "t": 123.04,
+      "text": "And also what we could do is just decrease the size of the upper text, so"
+    },
+    {
+      "t": 125.08,
+      "text": "decrease the size of the upper text, so it's even on the sides. By the way, you"
+    },
+    {
+      "t": 133.8,
+      "text": "un-solo the layer. And now what you want to do before you turn it into 3D"
+    },
+    {
+      "t": 136.4,
+      "text": "to do before you turn it into 3D is actually pre-composing that layer."
+    },
+    {
+      "t": 141.32,
+      "text": "I'm going to rename it to text. Let's turn on the 3D. And now we're"
+    },
+    {
+      "t": 143.0,
+      "text": "Let's turn on the 3D. And now we're ready to start creating the depth for"
+    },
+    {
+      "t": 186.8,
+      "text": "this layer, we're going to need to add two effects. One of them is going to be"
+    },
+    {
+      "t": 188.48,
+      "text": "two effects. One of them is going to be exposure."
+    },
+    {
+      "t": 189.8,
+      "text": "exposure. And if we decrease it, we're going to"
+    },
+    {
+      "t": 191.24,
+      "text": "And if we decrease it, we're going to notice that these papers are standing"
+    },
+    {
+      "t": 196.6,
+      "text": "focused on the middle, we can also add Gaussian blur effect to this."
+    },
+    {
+      "t": 198.68,
+      "text": "Gaussian blur effect to this. And if we bump it up, then this is going"
+    },
+    {
+      "t": 230.08,
+      "text": "this time it's going to be a bit closer to the camera. And with Z rotation, we"
+    },
+    {
+      "t": 232.88,
+      "text": "to the camera. And with Z rotation, we want to set it like that. And as for"
+    },
+    {
+      "t": 247.72,
+      "text": "select these three, and then with scale, I'm going to decrease it a bit, and this"
+    },
+    {
+      "t": 249.56,
+      "text": "I'm going to decrease it a bit, and this should be perfect. It's kind of random,"
+    },
+    {
+      "t": 265.4,
+      "text": "hold shift, click R, and what you want to keyframe is Z rotation and position."
+    },
+    {
+      "t": 268.12,
+      "text": "to keyframe is Z rotation and position. We can hit U to close other values, and"
+    }
+  ],
+  "technical_snippets": [
+    "and what you want hold shift, click R, and what you want to keyframe is Z rotation and position. to keyframe is Z rotation and position. We can hit U to close",
+    "going to look fire. to look fire. So I'm going to set that keyframe in the So I'm going to set that keyframe in the beginning. beginning. And then I'm going",
+    "yer I'm going to do is hit U for that layer and on the last keyframe I'm going to and on the last keyframe I'm going to make sure the position is set to 2018.",
+    "going to do is hit M on the keyboard. And now I'll create a keyframe for mask And now I'll create a keyframe for mask path. Let's set it somewhere here. path.",
+    "and delete the this important hit the O and delete the last keyframe. last keyframe. And I'll parent one to two. And I'll parent one to two. So, that way we'r",
+    "rol, hit U, delete the last control, hit U, delete the last keyframe, and parent to 23. And now what keyframe, and parent to 23. And now what you want to do w",
+    "R, and we're going to hold shift key R, and we're going to keyframe the rotation as well. I'm going keyframe the rotation as well. I'm going to align it with",
+    "that keyframe over to align it with that keyframe over here, and we're going to get it closer here, and we're going to get it closer to the",
+    "going to create bit, then hit R, and I'm going to create a keyframe for rotation. I'll move it a keyframe for rotation. I'll move it forward, and then in the",
+    "over here, to do is go to the rotation over here, and I'll keyframe all three values. and I'll keyframe all three values. Let's hit U, and I'm going to just",
+    "e playback I'll hit U. So now if I put the playback on that keyframe, and I'll go back, I on that keyframe, and I'll go back, I will know that the movement fi",
+    "ght play around with rotation a little bit, so I'm going to keyframe a little bit, so I'm going to keyframe Z. Z. And let's just see what we can do with And l",
+    "e're going to bottom, but I'm afraid we're going to have to keyframe position as well. have to keyframe position as well. So, I'm going to hit Alt Shift P. So",
+    "ary editing style with the 3D space. We'll create realistic depth and space. We'll create realistic depth and at the end I will show you how to turn at the",
+    "s turn on the 3D. And now we're ready to start creating the depth for ready to start creating the depth for our layers. So, I'm going to open up the our la",
+    "ing like that. Ooh. Ooh. And now you're going to notice the depth And now you're going to notice the depth effect when we start playing around with effect",
+    "r behind that paper will be better. We're going to get more depth. We might We're going to get more depth. We might be onto something here. Let's actually",
+    "n different Z position, so that way we're going to get that depth that way we're going to get that depth effect. effect. Also, we might play around with ro",
+    "add a little a lot. I think we should add a little bit more depth, especially with that bit more depth, especially with that $100 bill on the right. So, wh",
+    "oking like Yeah, it's going to be looking like there's more depth. there's more depth. It's All right, it's barely noticeable, It's All right, it's barely"
+  ],
+  "reference_frames": [
+    "references/ACz18GHdbjI_ref1_3s.png",
+    "references/ACz18GHdbjI_ref2_11s.png"
+  ],
+  "transcript_segment_count": 795
+}

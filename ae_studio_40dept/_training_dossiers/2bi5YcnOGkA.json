@@ -1,0 +1,216 @@
+{
+  "video_id": "2bi5YcnOGkA",
+  "url": "https://www.youtube.com/watch?v=2bi5YcnOGkA",
+  "channel": "SonduckFilm",
+  "title": "Create the Best 3D Motion Graphics in After Effects 2026",
+  "duration_sec": 491,
+  "view_count": 132900,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Hello there!"
+    },
+    {
+      "t": 19,
+      "title": "Step 1 - New Setup"
+    },
+    {
+      "t": 45,
+      "title": "Step 2 - Initial Layout"
+    },
+    {
+      "t": 81,
+      "title": "Step 3 - Model Visualization"
+    },
+    {
+      "t": 155,
+      "title": "Step 4 - Model Objects"
+    },
+    {
+      "t": 226,
+      "title": "Step 5 - Lighting"
+    },
+    {
+      "t": 277,
+      "title": "Step 6 - Texturing"
+    },
+    {
+      "t": 352,
+      "title": "Step 7 - Camera"
+    },
+    {
+      "t": 389,
+      "title": "Step 8 - Animation"
+    },
+    {
+      "t": 448,
+      "title": "Step 9 - Shadows"
+    }
+  ],
+  "description_excerpt": "7,500+ After Effects Presets: https://bit.ly/AnimationPresetPack - Are you ready to harness the brand new features of After Effects and create the best visual motion graphics like never before? The new After Effects update provides a host of new tools and motion graphics for us to use.\n► 7,500+ Animation & Typography Presets for After Effects:\nhttps://bit.ly/AnimationPresetPack\n\n► 1000+ Transitions for After Effects & Premiere Pro:\nhttps://www.sonduckfilm.com/product/dragdroptransitions/\n\n► Free 100 Template Pack for After Effects & Premiere Pro:\nhttps://bit.ly/Free100Templates\n\n► Get This Tutorial's Project:\nhttps://www.sonduckfilm.com/tutorials/visual-2026/\n\n► Adobe Community Assets / Textures:\nhttps://substance3d.adobe.com/community-assets\n\n#SonduckFilm #AfterEffects #motiongraphics \n\nTimecode:\n0:00 Hello there!\n0:19 Step 1 - New Setup\n0:45 Step 2 - Initial Layout\n1:21 Step 3 -  Model",
+  "effects_detected": [
+    {
+      "term": "Transform",
+      "count": 2
+    },
+    {
+      "term": "Trim Paths",
+      "count": 2
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 2.08,
+      "text": "features of After [music] Effects and"
+    },
+    {
+      "t": 3.6,
+      "text": "features of After [music] Effects and create the best visual motion graphics"
+    },
+    {
+      "t": 6.24,
+      "text": "create the best visual motion graphics like never before? Well, this took me"
+    },
+    {
+      "t": 31.04,
+      "text": "create a very large light gray shape. As you may already know, make the layer 3D"
+    },
+    {
+      "t": 32.96,
+      "text": "you may already know, make the layer 3D and set it X rotation to 90° and lower"
+    },
+    {
+      "t": 51.74,
+      "text": "all about the initial layout with basic [music] 3D shapes. You can use any of"
+    },
+    {
+      "t": 54.16,
+      "text": "[music] 3D shapes. You can use any of the 3D tools to design say a cube that"
+    },
+    {
+      "t": 56.96,
+      "text": "the 3D tools to design say a cube that can easily be modeled with the mesh"
+    },
+    {
+      "t": 114.0,
+      "text": "my next assets are going. But most importantly, if you click draft 3D, not"
+    },
+    {
+      "t": 116.72,
+      "text": "importantly, if you click draft 3D, not only will this prevent your computer's"
+    },
+    {
+      "t": 130.0,
+      "text": "move forward to finishing your awesome motion graphic. But in the meantime,"
+    },
+    {
+      "t": 131.84,
+      "text": "motion graphic. But in the meantime, produce awesome work and save time with"
+    },
+    {
+      "t": 133.44,
+      "text": "produce awesome work and save time with my free Premiere Pro and After Effects"
+    },
+    {
+      "t": 135.04,
+      "text": "my free Premiere Pro and After Effects templates, drag and drop seamless"
+    },
+    {
+      "t": 138.16,
+      "text": "transitions, and cinematic motion graphics that you can customize in a few"
+    },
+    {
+      "t": 140.48,
+      "text": "graphics that you can customize in a few clicks. You can access thousands of"
+    },
+    {
+      "t": 161.52,
+      "text": "moment, but for now, step three is all about modeling and free 3D assets. If"
+    },
+    {
+      "t": 164.96,
+      "text": "about modeling and free 3D assets. If you want detailed custom objects for"
+    },
+    {
+      "t": 166.72,
+      "text": "you want detailed custom objects for your scene, you can search for free 3D"
+    },
+    {
+      "t": 168.96,
+      "text": "your scene, you can search for free 3D models and specifically you're looking"
+    },
+    {
+      "t": 171.12,
+      "text": "models and specifically you're looking for After Effects 3D compatible formats,"
+    },
+    {
+      "t": 173.44,
+      "text": "for After Effects 3D compatible formats, which are OBJ, GB, FBX, and GLTF."
+    },
+    {
+      "t": 185.44,
+      "text": "of your floor. Now, for my favorite place to find free 3D models is on Adobe"
+    },
+    {
+      "t": 188.4,
+      "text": "place to find free 3D models is on Adobe Stock because you can load these"
+    },
+    {
+      "t": 204.0,
+      "text": "an important note, you might want to turn off any glass layers within your"
+    },
+    {
+      "t": 206.16,
+      "text": "turn off any glass layers within your model as After Effects just might not"
+    },
+    {
+      "t": 208.0,
+      "text": "model as After Effects just might not accept them. But when you're done,"
+    },
+    {
+      "t": 213.2,
+      "text": "export the scene as a GLTF. Then import that right into After Effects and"
+    },
+    {
+      "t": 214.88,
+      "text": "that right into After Effects and position, rotation, and scale it all"
+    },
+    {
+      "t": 232.16,
+      "text": "lighting as this has the most visual impact on your final graphics. So,"
+    },
+    {
+      "t": 234.88,
+      "text": "impact on your final graphics. So, create a new light and set it to an"
+    },
+    {
+      "t": 236.8,
+      "text": "create a new light and set it to an environment light with cast shadows"
+    },
+    {
+      "t": 239.04,
+      "text": "environment light with cast shadows checked. Keep in mind, you may want to"
+    },
+    {
+      "t": 241.52,
+      "text": "checked. Keep in mind, you may want to deselect 3D. And if the shadows don't"
+    },
+    {
+      "t": 244.08,
+      "text": "deselect 3D. And if the shadows don't appear for some reason, just restart"
+    }
+  ],
+  "technical_snippets": [
+    "yer 3D you may already know, make the layer 3D and set it X rotation to 90° and lower and set it X rotation to 90° and lower it downward [music] while increas",
+    "ter Effects and that right into After Effects and position, rotation, and scale it all position, rotation, and scale it all into place. But remember, use the",
+    "u can use the null's to start. Also, you can use the null's rotation to easily rotate the camera, rotation to easily rotate the camera, which gives you some u",
+    "ile increasing the it downward [music] while increasing the scale to max out your floor. Step one scale to max out your floor. Step one done, just a backgr",
+    "d that right into After Effects and position, rotation, and scale it all position, rotation, and scale it all into place. But remember, use the two into pl",
+    "ation. key frames and some great animation. Consider adding scale key frames for Consider adding scale key frames for objects so that they will like animat"
+  ],
+  "reference_frames": [
+    "references/2bi5YcnOGkA_ref1_3s.png",
+    "references/2bi5YcnOGkA_ref2_11s.png"
+  ],
+  "transcript_segment_count": 233
+}

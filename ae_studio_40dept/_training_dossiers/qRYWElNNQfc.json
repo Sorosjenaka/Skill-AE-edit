@@ -1,0 +1,197 @@
+{
+  "video_id": "qRYWElNNQfc",
+  "url": "https://www.youtube.com/watch?v=qRYWElNNQfc",
+  "channel": "Bart_VFX",
+  "title": "That Shake Effect is the Sauce for Transitions",
+  "duration_sec": 338,
+  "view_count": 6220,
+  "chapters": [],
+  "description_excerpt": "My editing shop: \n\nhttps://editingshift.com/\n\n[Autopromotion]",
+  "effects_detected": [
+    {
+      "term": "Deep Glow",
+      "count": 4
+    },
+    {
+      "term": "Glow",
+      "count": 4
+    },
+    {
+      "term": "Transform",
+      "count": 4
+    },
+    {
+      "term": "Glow",
+      "count": 4
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 0.96,
+      "text": "showing you how to create a dope shake"
+    },
+    {
+      "t": 2.48,
+      "text": "showing you how to create a dope shake effect. It's been highly requested, so"
+    },
+    {
+      "t": 4.24,
+      "text": "effect. It's been highly requested, so today's the day. And also, these types"
+    },
+    {
+      "t": 6.08,
+      "text": "today's the day. And also, these types of shakes are in motion boost, so I'm"
+    },
+    {
+      "t": 7.92,
+      "text": "of shakes are in motion boost, so I'm literally going to be giving you a"
+    },
+    {
+      "t": 15.04,
+      "text": "So, without further ado, let's get straight into Adobe After Effects. All"
+    },
+    {
+      "t": 16.64,
+      "text": "straight into Adobe After Effects. All right, first things first, let me just"
+    },
+    {
+      "t": 30.4,
+      "text": "I'm going to hit okay and I'm going to recenter. Maybe let's bump up the font"
+    },
+    {
+      "t": 32.16,
+      "text": "recenter. Maybe let's bump up the font size. And then around this time I'm"
+    },
+    {
+      "t": 50.96,
+      "text": "pretty much perfect. It doesn't really matter. I just want to have a different"
+    },
+    {
+      "t": 52.16,
+      "text": "matter. I just want to have a different scene from the previous one. We might"
+    },
+    {
+      "t": 53.84,
+      "text": "scene from the previous one. We might also want to decrease the scale. Before"
+    },
+    {
+      "t": 55.92,
+      "text": "also want to decrease the scale. Before we add that shake, it'll be good to"
+    },
+    {
+      "t": 57.44,
+      "text": "we add that shake, it'll be good to actually add the movement. So I'm going"
+    },
+    {
+      "t": 66.24,
+      "text": "both key frames and I'm going to apply easy ease. Now I'm going to head over to"
+    },
+    {
+      "t": 67.92,
+      "text": "easy ease. Now I'm going to head over to the graph editor and let me just create"
+    },
+    {
+      "t": 69.76,
+      "text": "the graph editor and let me just create a pig on the left. And literally at this"
+    },
+    {
+      "t": 72.4,
+      "text": "a pig on the left. And literally at this time we're going to have that shake"
+    },
+    {
+      "t": 73.6,
+      "text": "time we're going to have that shake effect. So for this we need to create a"
+    },
+    {
+      "t": 75.36,
+      "text": "effect. So for this we need to create a new adjustment layer. So I'm going to"
+    },
+    {
+      "t": 81.68,
+      "text": "things first, I'm just going to rename the layer and I'm going to trim it to"
+    },
+    {
+      "t": 83.52,
+      "text": "the layer and I'm going to trim it to that position. So what you want to do is"
+    },
+    {
+      "t": 85.6,
+      "text": "that position. So what you want to do is literally add transform effect. So you"
+    },
+    {
+      "t": 87.52,
+      "text": "literally add transform effect. So you just head over to the effect and presets"
+    },
+    {
+      "t": 89.04,
+      "text": "just head over to the effect and presets tab and you pick transform. So what we"
+    },
+    {
+      "t": 95.04,
+      "text": "the stopwatch for position and you need to paste the expression that you can"
+    },
+    {
+      "t": 96.32,
+      "text": "to paste the expression that you can find in the comment. So I'm going to go"
+    },
+    {
+      "t": 99.52,
+      "text": "ahead and do that. Here we got the full expression and we also need to do it for"
+    },
+    {
+      "t": 101.52,
+      "text": "expression and we also need to do it for rotation. So I'm going to alt click the"
+    },
+    {
+      "t": 102.96,
+      "text": "rotation. So I'm going to alt click the stopwatch and paste the same expression."
+    },
+    {
+      "t": 105.04,
+      "text": "stopwatch and paste the same expression. All right, we're pretty much set now."
+    },
+    {
+      "t": 116.0,
+      "text": "with the values. So I'm going to decrease the rotation. And also we're"
+    },
+    {
+      "t": 118.48,
+      "text": "decrease the rotation. And also we're just going to do something like that."
+    },
+    {
+      "t": 137.6,
+      "text": "movement. But obviously if you wanted to have motion blur over here, you would"
+    },
+    {
+      "t": 139.28,
+      "text": "have motion blur over here, you would need to head over to use compositions"
+    }
+  ],
+  "technical_snippets": [
+    "going to apply both key frames and I'm going to apply easy ease. Now I'm going to head over to easy ease. Now I'm going to head over to the graph editor",
+    "ted to movement. But obviously if you wanted to have motion blur over here, you would have motion blur over here, you would need to head over to use compo",
+    "you started scenes, but imagine if you started adding deep glow or literally had a adding deep glow or literally had a character over here, it would star",
+    "is going to look. So, say we had, I don't know, maybe deep glow over here. don't know, maybe deep glow over here. Let me just change the values. It's Let",
+    "lly maybe just going to do here is basically maybe just use rotation. Also I'm going to use rotation. Also I'm going to duplicate drop it above. We can bump u",
+    "need to do it for expression and we also need to do it for rotation. So I'm going to alt click the rotation. So I'm going to alt click the stopwatch and past",
+    "key frame position and I'm going to key frame position and rotation. Let's hit you. And we're just rotation. Let's hit you. And we're just going to move thes",
+    "I'm going to with the values. So I'm going to decrease the rotation. And also we're decrease the rotation. And also we're just going to do something like tha",
+    "mess previous one. Obviously, you can mess around with the rotation as well. Let's around with the rotation as well. Let's see. This also a pretty interestin",
+    "We can bump up duplicate drop it above. We can bump up the scale. I'm going to duplicate again. the scale. I'm going to duplicate again. Let's do it like",
+    "e from the previous one. We might also want to decrease the scale. Before also want to decrease the scale. Before we add that shake, it'll be good to we ad",
+    "ene one. I'm going to hit alt shift s and I'm just going to scale it shift s and I'm just going to scale it up over here. Now I'm going to select up over h",
+    "o this. But something you could do is also head over to the scale. So, I'm going to head over to the scale. So, I'm going to key frame the scale. Let's hit",
+    "U. And key frame the scale. Let's hit U. And I'm actually going to zoom in. So, let's I'm actually going to zoom in.",
+    "or and move forward with the time indicator and bump up the scale. So, here we would bump up the scale. So, here we would need to apply some graphs. So, I'",
+    "h. It's more intense. Also fire. Remember, whenever you add scale to this, it's just going to look scale to this, it's just going to look so much better. S",
+    "u need the stopwatch for position and you need to paste the expression that you can to paste the expression that you can find in the comment. So I'm going to go",
+    "ere we got the full ahead and do that. Here we got the full expression and we also need to do it for expression and we also need to do it for rotation. So I'm g",
+    "So I'm going to alt click the stopwatch and paste the same expression. stopwatch and paste the same expression. All right, we're pretty much set now. All right",
+    "then all here, starting from the basic, then all the way to turbulent shakes. I'm just the way to turbulent shakes. I'm just going to show you in a second. But"
+  ],
+  "reference_frames": [
+    "references/qRYWElNNQfc_ref1_3s.png",
+    "references/qRYWElNNQfc_ref2_11s.png"
+  ],
+  "transcript_segment_count": 177
+}

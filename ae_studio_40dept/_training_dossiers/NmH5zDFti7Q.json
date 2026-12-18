@@ -1,0 +1,183 @@
+{
+  "video_id": "NmH5zDFti7Q",
+  "url": "https://www.youtube.com/watch?v=NmH5zDFti7Q",
+  "channel": "STUDIOX",
+  "title": "This Masking Transition Looks INSANE! | After Effects Tutorial",
+  "duration_sec": 304,
+  "view_count": 228,
+  "chapters": [],
+  "description_excerpt": "Want to create a smooth masking transition in After Effects? In this tutorial, I’ll show you step-by-step how to create this modern mask transition effect where the subject moves from one scene into another.\n\nYou’ll learn how to:\n\nCreate and animate masks in After Effects\nCut out and isolate a moving subject\nCreate a smooth scene-to-scene transition\nUse keyframes for precise masking\nMake the transition look clean and seamless\nAdd finishing touches for a more dynamic result\n\nThis technique is perfect for motorcycle edits, reels, Instagram videos, YouTube Shorts, cinematic edits, and modern social media transitions.\n\nSoftware: Adobe After Effects\n\nIf you found this tutorial helpful, LIKE 👍, SUBSCRIBE 🔔, and let me know in the comments what After Effects effect you want to learn next!\n\n#AfterEffects #MaskingTransition #AfterEffectsTutorial #MaskTransition #VideoEditing #MotionGraphics #Afte",
+  "effects_detected": [
+    {
+      "term": "Directional Blur",
+      "count": 4
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 5.76,
+      "text": "dynamic? Let's create this insane cutout transition in After Effects in less than"
+    },
+    {
+      "t": 7.52,
+      "text": "transition in After Effects in less than 5 minutes."
+    },
+    {
+      "t": 42.76,
+      "text": "And this second clip is a little longer. So, I will trim it down at this point by"
+    },
+    {
+      "t": 44.84,
+      "text": "So, I will trim it down at this point by pressing control shift D. Now, guys, we"
+    },
+    {
+      "t": 46.8,
+      "text": "pressing control shift D. Now, guys, we need to trim this overlapping portion."
+    },
+    {
+      "t": 48.52,
+      "text": "need to trim this overlapping portion. So, I will go to this point and I'll"
+    },
+    {
+      "t": 52.0,
+      "text": "press control shift D. And now, by selecting this, we need to mask out this"
+    },
+    {
+      "t": 53.92,
+      "text": "selecting this, we need to mask out this bike. So, in order to do that, I'll"
+    },
+    {
+      "t": 57.28,
+      "text": "select this clip and I'll go to this object matte tool and I will go to this"
+    },
+    {
+      "t": 59.56,
+      "text": "object matte tool and I will go to this quick selection tool. And now, guys, to"
+    },
+    {
+      "t": 61.48,
+      "text": "quick selection tool. And now, guys, to mask out this bike completely at this"
+    },
+    {
+      "t": 63.36,
+      "text": "mask out this bike completely at this portion, I will select this and I'll go"
+    },
+    {
+      "t": 65.08,
+      "text": "portion, I will select this and I'll go to this object matte tool and I'll"
+    },
+    {
+      "t": 67.32,
+      "text": "to this object matte tool and I'll select this quick selection tool. Now,"
+    },
+    {
+      "t": 79.92,
+      "text": "And guys, make sure you do the masking"
+    },
+    {
+      "t": 106.48,
+      "text": "minutes depending on the length of your video. So, my masking is now done and it"
+    },
+    {
+      "t": 108.72,
+      "text": "video. So, my masking is now done and it looks perfect. So, I will click on this"
+    },
+    {
+      "t": 112.4,
+      "text": "freeze button. And this is going to freeze all the frames and mask out the"
+    },
+    {
+      "t": 114.4,
+      "text": "freeze all the frames and mask out the bike. Now, guys, let's move to the main"
+    },
+    {
+      "t": 127.28,
+      "text": "press P for position, and I'll add a keyframe at this point. And similarly,"
+    },
+    {
+      "t": 129.32,
+      "text": "keyframe at this point. And similarly, I'll press S for scale, and I'll add a"
+    },
+    {
+      "t": 131.0,
+      "text": "I'll press S for scale, and I'll add a keyframe on the scale as well. And now,"
+    },
+    {
+      "t": 132.92,
+      "text": "keyframe on the scale as well. And now, by selecting this video, press U to"
+    },
+    {
+      "t": 134.76,
+      "text": "by selecting this video, press U to check all the keyframes. So, these are"
+    },
+    {
+      "t": 136.4,
+      "text": "check all the keyframes. So, these are my both keyframes of scale and position."
+    },
+    {
+      "t": 138.44,
+      "text": "my both keyframes of scale and position. Now, let's move to the start. And I want"
+    },
+    {
+      "t": 146.92,
+      "text": "position is fine for now, so I'll add a keyframe at this point. Now guys, after"
+    },
+    {
+      "t": 149.28,
+      "text": "keyframe at this point. Now guys, after a few seconds, I want my this bike to go"
+    },
+    {
+      "t": 163.6,
+      "text": "still need to do a few tweaks. So, I will select all these keyframes, and"
+    },
+    {
+      "t": 165.36,
+      "text": "will select all these keyframes, and I'll press F9 for easy ease. And now"
+    },
+    {
+      "t": 167.64,
+      "text": "I'll press F9 for easy ease. And now guys, to make this animation a little"
+    },
+    {
+      "t": 216.16,
+      "text": "select this, and I'll go to this Object Matte tool again, and I will select"
+    },
+    {
+      "t": 217.72,
+      "text": "Matte tool again, and I will select Quick Selection tool again. I will"
+    },
+    {
+      "t": 272.56,
+      "text": "top. Now, on this adjustment layer, what I'll do is I'll put a effect called"
+    },
+    {
+      "t": 274.28,
+      "text": "I'll do is I'll put a effect called directional blur. Now, guys, on this"
+    }
+  ],
+  "technical_snippets": [
+    "sition, and I'll add a press P for position, and I'll add a keyframe at this point. And similarly, keyframe at this point. And similarly, I'll press S for sca",
+    "le, and I'll add a I'll press S for scale, and I'll add a keyframe on the scale as well. And now, keyframe on the scale as well. And now, by selecting this",
+    "now, so I'll add a position is fine for now, so I'll add a keyframe at this point. Now guys, after keyframe at this point. Now guys, after a few seconds, I w",
+    "will select all these keyframes, and I'll press F9 for easy ease. And now I'll press F9 for easy ease. And now guys, to make this animation a little guys,",
+    "fect called I'll do is I'll put a effect called directional blur. Now, guys, on this directional blur. Now, guys, on this adjustment layer, I'll add effec",
+    "called adjustment layer, I'll add effect called directional blur. I'll drag and drop directional blur. I'll drag and drop this onto this adjustment layer",
+    "to this adjustment layer like this and then I'll change its blur this and then I'll change its blur length to let's say around 30 or 40. length to let's s",
+    "and I'll I will go to this first clip and I'll press S for scale and I'll scale it to press S for scale and I'll scale it to fit the screen. fit the scree",
+    "ly, keyframe at this point. And similarly, I'll press S for scale, and I'll add a I'll press S for scale, and I'll add a keyframe on the scale as well. And",
+    "now, keyframe on the scale as well. And now, by selecting this video, press U to by selecting this video, press U to",
+    "check all the keyframes. So, these are my both keyframes of scale and position. my both keyframes of scale and position. Now, let's move to the start. And",
+    "I want Now, let's move to the start. And I want my scale to be very small, so I will my scale to be very small, so I will make it something like t",
+    "ge its position to something like this. And I will make the scale to a little smaller to something like this. So, this smaller to something like this. So,",
+    "ething like this. something like this. And if you go to the scale, you can do And if you go to the scale, you can do this with the scale as well. So, I wil",
+    "l this with the scale as well. So, I will select this, I'll make it pointed like select this, I'll make it poin",
+    "I'll go to this select this clip and I'll go to this object matte tool and I will go to this object matte tool and I will go to this quick selection tool.",
+    "l go portion, I will select this and I'll go to this object matte tool and I'll to this object matte tool and I'll select this quick selection tool. Now, s",
+    "l go to this Object select this, and I'll go to this Object Matte tool again, and I will select Matte tool again, and I will select Quick Selection tool ag"
+  ],
+  "reference_frames": [
+    "references/NmH5zDFti7Q_ref1_3s.png",
+    "references/NmH5zDFti7Q_ref2_11s.png"
+  ],
+  "transcript_segment_count": 149
+}

@@ -1,0 +1,162 @@
+{
+  "video_id": "qoihLiG8LXI",
+  "url": "https://www.youtube.com/watch?v=qoihLiG8LXI",
+  "channel": "Bart_VFX",
+  "title": "Eye-Catching Text Animations for Instagram Reels | After Effects Tutorial",
+  "duration_sec": 635,
+  "view_count": 10052,
+  "chapters": [],
+  "description_excerpt": "My Editing Shop:\n\nhttps://editingshift.com/products/3-in-1-bundle\n\n[Autopromotion]",
+  "effects_detected": [
+    {
+      "term": "CC Light Sweep",
+      "count": 1
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 13.04,
+      "text": "being said, we're going to get straight into Adobe After Effects to boost up"
+    },
+    {
+      "t": 14.56,
+      "text": "into Adobe After Effects to boost up your skills. All right, guys, we're back"
+    },
+    {
+      "t": 35.92,
+      "text": "what I'm going to be using for this is that particular font. It's pretty cool."
+    },
+    {
+      "t": 37.6,
+      "text": "that particular font. It's pretty cool. I use it a lot for my thumbnails. And"
+    },
+    {
+      "t": 62.0,
+      "text": "enough. Then I'm going to select both key frames, hit F9 in order to easy ease"
+    },
+    {
+      "t": 65.04,
+      "text": "key frames, hit F9 in order to easy ease and go to the graph editor. So here's"
+    },
+    {
+      "t": 67.44,
+      "text": "and go to the graph editor. So here's where the magic happens. Let me just"
+    },
+    {
+      "t": 113.6,
+      "text": "could do right off the bat is just turn on the motion blur to make it more"
+    },
+    {
+      "t": 115.12,
+      "text": "on the motion blur to make it more pleasant for the eye. Okay, perfect. We"
+    },
+    {
+      "t": 207.76,
+      "text": "movement. Just make sure to time it properly whenever you got the audio in"
+    },
+    {
+      "t": 209.2,
+      "text": "properly whenever you got the audio in the background. So, what I'm going to do"
+    },
+    {
+      "t": 465.6,
+      "text": "the rectangle tool and we're going to mask out the upper part of the text."
+    },
+    {
+      "t": 468.72,
+      "text": "mask out the upper part of the text. Okay, pretty much perfect. I'm going to"
+    },
+    {
+      "t": 477.76,
+      "text": "And then as for the text improve, I'm going to apply the effect called CC"
+    },
+    {
+      "t": 479.44,
+      "text": "going to apply the effect called CC light sweep. So here, what you want to"
+    },
+    {
+      "t": 502.96,
+      "text": "going to bump up the sweep intensity. Decrease edge intensity. Then let's make"
+    },
+    {
+      "t": 505.44,
+      "text": "Decrease edge intensity. Then let's make sure to offset the layers like we did"
+    },
+    {
+      "t": 534.88,
+      "text": "It'll be clearer in a second. So now we need to create a null object. And then"
+    },
+    {
+      "t": 537.04,
+      "text": "need to create a null object. And then we're going to put it right above these"
+    },
+    {
+      "t": 570.8,
+      "text": "out. So I'm going to hit F9 and we need to apply the mid graph. So essentially"
+    },
+    {
+      "t": 572.96,
+      "text": "to apply the mid graph. So essentially that's how it's looking. Okay, I can"
+    },
+    {
+      "t": 578.56,
+      "text": "extended. It's all about the tweaks. And then we're going to create another null"
+    },
+    {
+      "t": 579.92,
+      "text": "then we're going to create another null object that will be controlling these"
+    },
+    {
+      "t": 584.0,
+      "text": "three words. So we can right click, go to new, null object, select them three,"
+    },
+    {
+      "t": 587.44,
+      "text": "to new, null object, select them three, and parent to the null. So now I'm going"
+    },
+    {
+      "t": 590.16,
+      "text": "and parent to the null. So now I'm going to create a key frame for position. And"
+    },
+    {
+      "t": 602.56,
+      "text": "that. And we need to basically apply the same graph as before."
+    },
+    {
+      "t": 605.6,
+      "text": "same graph as before. You see like it's making a lot of"
+    },
+    {
+      "t": 618.96,
+      "text": "going to just drop it on the timeline. All right. So here's the final effect."
+    },
+    {
+      "t": 620.32,
+      "text": "All right. So here's the final effect. And I feel like it turned out really,"
+    },
+    {
+      "t": 627.12,
+      "text": "create smooth text animations. The secret lays in the graphs. So, we're"
+    },
+    {
+      "t": 628.88,
+      "text": "secret lays in the graphs. So, we're going to wrap it up here. Hopefully, you"
+    }
+  ],
+  "technical_snippets": [
+    "'m going to select both key frames, hit F9 in order to easy ease key frames, hit F9 in order to easy ease and go to the graph editor. So here's and go to",
+    "turn could do right off the bat is just turn on the motion blur to make it more on the motion blur to make it more pleasant for the eye. Okay, perfect. W",
+    "create a key you want to do is just create a key frame for opacity. So in order to do so frame for opacity. So in order to do so just hit D on the keyboard,",
+    "ct them all, hit T, and I'm going to create a key frame for opacity. So, now create a key frame for opacity. So, now we want to fade it away. So, I'm going w",
+    "One of the things I want to do right now is just delete the opacity key frames is just delete the opacity key frames that are ending the animation. And here",
+    "w what we could do is just hit T for that layer. Grab these opacity key for that layer. Grab these opacity key frames. Then select these three and frames. Th",
+    "going to hold shift click S and we're going to bump up the scale. Okay. Something like bump up the scale. Okay. Something like that should do. Then I'm go",
+    "ance going to be turned into performance and we're going to scale it down a bit and we're going to scale it down a bit so it's in the size of these two tex",
+    "nt. Just make sure to time it properly whenever you got the audio in properly whenever you got the audio in the background. So, what I'm going to do the ba"
+  ],
+  "reference_frames": [
+    "references/qoihLiG8LXI_ref1_3s.png",
+    "references/qoihLiG8LXI_ref2_11s.png"
+  ],
+  "transcript_segment_count": 318
+}

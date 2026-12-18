@@ -1,0 +1,199 @@
+{
+  "video_id": "2uqByzETpYU",
+  "url": "https://www.youtube.com/watch?v=2uqByzETpYU",
+  "channel": "Bart_VFX",
+  "title": "I Edited 3D GPS Map and showed you how | After Effects Tutorial",
+  "duration_sec": 967,
+  "view_count": 6685,
+  "chapters": [],
+  "description_excerpt": "My Editing Shop:\n\nhttps://editingshift.com/products/3-in-1-bundle\n\nImage for the tutorial:\n\nhttps://www.freepik.com/free-psd/realistic-car-illustration_137971040.htm\n\n[Autopromotion]",
+  "effects_detected": [
+    {
+      "term": "Fill",
+      "count": 2
+    },
+    {
+      "term": "Tint",
+      "count": 2
+    },
+    {
+      "term": "Transform",
+      "count": 6
+    },
+    {
+      "term": "Repeater",
+      "count": 6
+    },
+    {
+      "term": "wiggle",
+      "count": 2
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 29.84,
+      "text": "And then we're going to go ahead and add tint effect to this. So now I'm going to"
+    },
+    {
+      "t": 32.32,
+      "text": "tint effect to this. So now I'm going to right click, go to pre-ompose, and we're"
+    },
+    {
+      "t": 49.44,
+      "text": "beginning. So in order to add that bounce over here, we need to make sure"
+    },
+    {
+      "t": 51.12,
+      "text": "bounce over here, we need to make sure to hold alt and click on the stopwatch."
+    },
+    {
+      "t": 53.2,
+      "text": "to hold alt and click on the stopwatch. Here you need to paste the expression"
+    },
+    {
+      "t": 55.04,
+      "text": "Here you need to paste the expression which I left for you in the comment"
+    },
+    {
+      "t": 117.52,
+      "text": "So, it's going to get that revealing effect. Okay, pretty cool. All we need"
+    },
+    {
+      "t": 120.24,
+      "text": "effect. Okay, pretty cool. All we need to do is just select them all, hit F9 in"
+    },
+    {
+      "t": 122.48,
+      "text": "to do is just select them all, hit F9 in order to ease, and we're going to go to"
+    },
+    {
+      "t": 124.16,
+      "text": "order to ease, and we're going to go to the graph editor. And here, what you"
+    },
+    {
+      "t": 125.76,
+      "text": "the graph editor. And here, what you want to do is just create a peak on the"
+    },
+    {
+      "t": 141.44,
+      "text": "Okay, pretty good. Also, if you want to adjust that bouncing effect, you can"
+    },
+    {
+      "t": 143.2,
+      "text": "adjust that bouncing effect, you can always just extend the key frames. It's"
+    },
+    {
+      "t": 164.24,
+      "text": "to make sure to disable the fill color. And we're going to turn on the stroke"
+    },
+    {
+      "t": 165.92,
+      "text": "And we're going to turn on the stroke here. We're going to go to the stroke"
+    },
+    {
+      "t": 167.6,
+      "text": "here. We're going to go to the stroke color and I'm going to change it to that"
+    },
+    {
+      "t": 171.12,
+      "text": "hex code. So click okay. And I'm going to rename it to vertical road. Okay."
+    },
+    {
+      "t": 172.96,
+      "text": "to rename it to vertical road. Okay. Then we're going to put it below the"
+    },
+    {
+      "t": 177.2,
+      "text": "car. Okay. So now go to the mode and do the same for the vertical road. So we're"
+    },
+    {
+      "t": 179.44,
+      "text": "the same for the vertical road. So we're just going to set it to carpg. So that"
+    },
+    {
+      "t": 218.96,
+      "text": "road over here because we're going to be using repeater effect. So let's open up"
+    },
+    {
+      "t": 221.12,
+      "text": "using repeater effect. So let's open up properties here. Go to add repeater."
+    },
+    {
+      "t": 244.24,
+      "text": "roads and drop it below our vertical road. And"
+    },
+    {
+      "t": 246.88,
+      "text": "and drop it below our vertical road. And also one more thing, we need to change"
+    },
+    {
+      "t": 299.2,
+      "text": "0%. Okay, so we're going to get that effect, but it's kind of boring. So what"
+    },
+    {
+      "t": 302.0,
+      "text": "effect, but it's kind of boring. So what we need to do in order to make it more"
+    },
+    {
+      "t": 330.48,
+      "text": "Okay. So that way we're going to get that effect. And we want to bump up the"
+    },
+    {
+      "t": 332.16,
+      "text": "that effect. And we want to bump up the stroke width to make it more impactful."
+    },
+    {
+      "t": 335.36,
+      "text": "stroke width to make it more impactful. Let's see. Now I can already tell that"
+    },
+    {
+      "t": 342.24,
+      "text": "zero. And then we can just for the safety"
+    },
+    {
+      "t": 344.4,
+      "text": "And then we can just for the safety measures bump it up a bit more. Then"
+    },
+    {
+      "t": 385.04,
+      "text": "going to start playing around with the camera. So, for this I'm going to right"
+    },
+    {
+      "t": 386.56,
+      "text": "camera. So, for this I'm going to right click, go to new camera. And here you"
+    },
+    {
+      "t": 388.8,
+      "text": "click, go to new camera. And here you want to pick a 35 mm preset. Also, the"
+    },
+    {
+      "t": 391.12,
+      "text": "want to pick a 35 mm preset. Also, the type to node camera. And I'm going to"
+    }
+  ],
+  "technical_snippets": [
+    "hit F9 in to do is just select them all, hit F9 in order to ease, and we're going to go to order to ease, and we're going to go to the graph editor. And h",
+    "turn on the motion going to make sure to turn on the motion blur. Let's go to the car here. You need blur. Let's go to the car here. You need to make sure",
+    "ion. And then I'm going to hit altshift r. That way all the rotation altshift r. That way all the rotation values were key framed. I'm just going values were",
+    "nd I'm recenter the whole thing. Hit R and I'm going to set rotation to minus 90. We're going to set rotation to minus 90. We're going to scale it down and pu",
+    "Z position, then with Y around with Z position, then with Y rotation, then with X. rotation, then with X. And we need to make sure that that text And we need",
+    "them both, hit alt shift t, and that way we just create the opacity key that way we just create the opacity key frames, then move back and change it to frame",
+    "these key frames for I'm going to take these key frames for opacity copy them paste them and then opacity copy them paste them and then hit alt R. So that wa",
+    "sure to key this moment, we need to make sure to key frame opacity in our bright background. frame opacity in our bright background. So let's hit alt shift",
+    "ads there. It's not an ad. All right. So, I'm just going to scale it right. So, I'm just going to scale it down probably to something like that. down proba",
+    "g to start with the right. So we're going to start with the scale. So I'm going to hit S, and I'm scale. So I'm going to hit S, and I'm going to create a k",
+    "ey frame for scale. going to create a key frame for scale. Move it forward couple frames. And then Move it forward couple frames. And then I'm goin",
+    "nto that car and just to probably go into that car and just scale it down a bit. I feel like it scale it down a bit. I feel like it should be smaller. Okay",
+    "90. We're going to set rotation to minus 90. We're going to scale it down and put it right going to scale it down and put it right on the left side of the",
+    "nter the whole Okay. I'm going to recenter the whole thing. Scale it down. thing. Scale it down. And again, we're going to apply a And again, we're going t",
+    "alt and click on the stopwatch. Here you need to paste the expression Here you need to paste the expression which I left for you in the comment which I left fo",
+    "e stopwatch for point of interest, and I'm going to type in wiggle 1, 12. Let's I'm going to type in wiggle 1, 12. Let's click away. click away. And this is",
+    "So in order to add that beginning. So in order to add that bounce over here, we need to make sure bounce over here, we need to make sure to hold alt and cl",
+    "ive us that camera And this is going to give us that camera shake. shake. We're going to probably notice it the We're going to probably notice it the most"
+  ],
+  "reference_frames": [
+    "references/2uqByzETpYU_ref1_3s.png",
+    "references/2uqByzETpYU_ref2_11s.png"
+  ],
+  "transcript_segment_count": 468
+}

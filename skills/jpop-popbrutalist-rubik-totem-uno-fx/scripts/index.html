@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Optimum Pop-Brutalist Clone (1080x1080 @ 23.976fps)</title>
+  <style>
+    @font-face {
+      font-family: 'ArchivoVar';
+      src: url('./Archivo-var.ttf') format('truetype');
+      font-weight: 100 900;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'GenShinBold';
+      src: url('./GenShinGothic-Bold.ttf') format('truetype');
+      font-weight: 700;
+      font-style: normal;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px;
+      height: 1080px;
+      overflow: hidden;
+      background: #000;
+    }
+    #stage {
+      display: block;
+      width: 1080px;
+      height: 1080px;
+      image-rendering: auto;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="stage" width="1080" height="1080"></canvas>
+  <script type="module" src="./engine.js"></script>
+</body>
+</html>

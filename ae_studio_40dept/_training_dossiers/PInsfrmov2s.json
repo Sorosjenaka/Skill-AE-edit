@@ -1,0 +1,217 @@
+{
+  "video_id": "PInsfrmov2s",
+  "url": "https://www.youtube.com/watch?v=PInsfrmov2s",
+  "channel": "Bart_VFX",
+  "title": "Steal that Interactive UI Animation!",
+  "duration_sec": 1382,
+  "view_count": 6802,
+  "chapters": [],
+  "description_excerpt": "My editing shop: \n\nhttps://editingshift.com/\n\n\n[Autopromotion]",
+  "effects_detected": [
+    {
+      "term": "CC Light Sweep",
+      "count": 2
+    },
+    {
+      "term": "Gradient Ramp",
+      "count": 2
+    },
+    {
+      "term": "Deep Glow",
+      "count": 2
+    },
+    {
+      "term": "Glow",
+      "count": 4
+    },
+    {
+      "term": "Drop Shadow",
+      "count": 4
+    },
+    {
+      "term": "Fill",
+      "count": 8
+    },
+    {
+      "term": "Transform",
+      "count": 4
+    },
+    {
+      "term": "Glow",
+      "count": 4
+    },
+    {
+      "term": "wiggle",
+      "count": 4
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 15.44,
+      "text": "actually work. And on top of that, we're going to apply camera movement, which is"
+    },
+    {
+      "t": 16.88,
+      "text": "going to apply camera movement, which is going to spice up the entire edit."
+    },
+    {
+      "t": 19.6,
+      "text": "going to spice up the entire edit. But before we begin, I just released an"
+    },
+    {
+      "t": 21.28,
+      "text": "But before we begin, I just released an update of Motion Essence. I sincerely"
+    },
+    {
+      "t": 45.52,
+      "text": "let's get straight into Adobe After Effects. All right, so we're back in the"
+    },
+    {
+      "t": 47.2,
+      "text": "Effects. All right, so we're back in the software. Let me just show you the com"
+    },
+    {
+      "t": 154.24,
+      "text": "need to do is head over to the comment and copy the expression I left for you."
+    },
+    {
+      "t": 156.72,
+      "text": "and copy the expression I left for you. So, I'm going to alt click the stopwatch"
+    },
+    {
+      "t": 160.08,
+      "text": "for position, and I'm going to paste the expression from the comment. And that"
+    },
+    {
+      "t": 161.52,
+      "text": "expression from the comment. And that way, it's going to get bouncy. Pretty"
+    },
+    {
+      "t": 176.56,
+      "text": "key the stopwatch here and I'm going to paste the exact same expression."
+    },
+    {
+      "t": 179.04,
+      "text": "paste the exact same expression. All right, that starts to look pretty"
+    },
+    {
+      "t": 187.36,
+      "text": "to open up properties. I'm going to go to contents rectangle one rectangle path"
+    },
+    {
+      "t": 189.84,
+      "text": "to contents rectangle one rectangle path one and we're going to key frame size."
+    },
+    {
+      "t": 200.48,
+      "text": "squeeze it in. And here again, we're going to enter the same expression."
+    },
+    {
+      "t": 204.24,
+      "text": "going to enter the same expression. It seems a bit too fast. So, we're just"
+    },
+    {
+      "t": 256.32,
+      "text": "All right. And now we need to enter the same expression into the rotation over"
+    },
+    {
+      "t": 258.0,
+      "text": "same expression into the rotation over here."
+    },
+    {
+      "t": 304.88,
+      "text": "again. And I'm going to open up polyar one. And here in the polystar path one,"
+    },
+    {
+      "t": 307.2,
+      "text": "one. And here in the polystar path one, I'm going to right click. Now let's"
+    },
+    {
+      "t": 308.88,
+      "text": "I'm going to right click. Now let's convert to bezier path. And let's click"
+    },
+    {
+      "t": 311.52,
+      "text": "convert to bezier path. And let's click on the path one. We don't really need"
+    },
+    {
+      "t": 313.28,
+      "text": "on the path one. We don't really need these two points. So, I'm going to"
+    },
+    {
+      "t": 353.36,
+      "text": "Let's hit okay. And then what we need to do is definitely decrease the stroke"
+    },
+    {
+      "t": 354.96,
+      "text": "do is definitely decrease the stroke width. And we're going to change the"
+    },
+    {
+      "t": 356.56,
+      "text": "width. And we're going to change the stroke color to let's say almost black."
+    },
+    {
+      "t": 360.16,
+      "text": "stroke color to let's say almost black. Let's hit okay. All right. Once"
+    },
+    {
+      "t": 392.0,
+      "text": "looks pretty dope. The thing is that we need to apply easy ease effect to this."
+    },
+    {
+      "t": 394.48,
+      "text": "need to apply easy ease effect to this. So make sure to select all four key"
+    },
+    {
+      "t": 398.96,
+      "text": "done, we're going to head over to the graph editor. I'm going to fit the"
+    },
+    {
+      "t": 400.72,
+      "text": "graph editor. I'm going to fit the graph, and I'm going to drag it to the"
+    },
+    {
+      "t": 403.44,
+      "text": "graph, and I'm going to drag it to the left."
+    },
+    {
+      "t": 418.56,
+      "text": "then two frames forward, we're going to decrease the value. I'm going to move"
+    },
+    {
+      "t": 420.48,
+      "text": "decrease the value. I'm going to move forward again, and I'm going to change"
+    },
+    {
+      "t": 437.04,
+      "text": "parent it here. You see now the whole thing has that push effect. Now what we"
+    }
+  ],
+  "technical_snippets": [
+    "looks pretty dope. The thing is that we need to apply easy ease effect to this. need to apply easy ease effect to this. So make sure to select all four k",
+    ". We need to select these four. And I'm going to apply easy ease. Let's And I'm going to apply easy ease. Let's go ahead and click on the graph editor. go",
+    "initely we need to apply the midgraph. So I'm going to easy ease go midgraph. So I'm going to easy ease go to the graph editor and I'm going to do to the",
+    "these four select these four and we're going to apply easy ease and we're going to apply easy ease effect. effect. We're going to squeeze it to the middl",
+    "d, And then also to the pointer. We could, for example, add bevel alpha. So we take for example, add bevel alpha. So we take a look at it. But first, let m",
+    "turning on of the best parts which is turning on the motion blur. the motion blur. Let's see how it looks. All right. One thing I would like to add here i",
+    "All right. One thing I would like to add here is basically glow or deep glow for here is basically glow or deep glow for the plus. So I'm going to go ahe",
+    "ate a key frame for and I'm going to create a key frame for rotation. I'm going to move it forward rotation. I'm going to move it forward and I'm going to cha",
+    "o add a little bit of extra spice, we're going to key frame rotation spice, we're going to key frame rotation in our controller. So let's hit R and in our con",
+    "ight. And now we need to enter the same expression into the rotation over same expression into the rotation over here. And this starts to look pretty cool. I'",
+    "asically change the now our goal is to basically change the rotation to 180. We can recenter it rotation to 180. We can recenter it again. And I'm going to op",
+    "middle over here. But also, we're going to play around with rotation a going to play around with rotation a bit. Okay. Something like that should bit. Okay. S",
+    "ck P, and we're going to create key frames for position and rotation. frames for position and rotation. All right, let's move it somewhere here. All right, le",
+    "nning. Let's drag it lower. And also, we're going to change rotation. also, we're going to change rotation. Maybe something like that. Okay, so this Maybe som",
+    "ame for position and to create a key frame for position and rotation in our pointer. The goal with rotation in our pointer. The goal with the pointer is to dr",
+    "we're going to just like so. And then we're going to change rotation. change rotation. Let's see. We need to select these four. Let's see. We need to select t",
+    "frame for So, I'm going to set a key frame for position and rotation. I'm going to move position and rotation. I'm going to move forward and then I'm going to",
+    "change forward and then I'm going to change rotation to something like that. Let's rotation to something like that. Let's move here with the X",
+    "te a movement now we're going to create a movement with the rotation and also with with the rotation and also with position, but we're going to stay with posi",
+    "re going to drag it upwards. And then we're going to change rotation. going to change rotation. Let's go to the grab editor. And we need Let's go to the grab"
+  ],
+  "reference_frames": [
+    "references/PInsfrmov2s_ref1_3s.png",
+    "references/PInsfrmov2s_ref2_11s.png"
+  ],
+  "transcript_segment_count": 651
+}

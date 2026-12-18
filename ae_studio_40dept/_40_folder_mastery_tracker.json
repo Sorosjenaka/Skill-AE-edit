@@ -1,0 +1,1124 @@
+{
+  "schema_version": "4.0.0",
+  "studio_name": "AE_STUDIO_40DEPT_PRO",
+  "created_at": "2026-12-15T20:05:00+07:00",
+  "mode": "LOCAL_STUDY_ONLY_ZERO_AE_COMP_EXECUTION",
+  "unlock_passphrase": "EKSEKUSI TES 40",
+  "total_folders": 40,
+  "channels": [
+    "jayd3nfx",
+    "Bart_VFX",
+    "SonduckFilm",
+    "Bricks",
+    "STUDIOX"
+  ],
+  "catalog_video_count": 327,
+  "folders": [
+    {
+      "id": "00",
+      "division": "A",
+      "folder": "00-core-sdk-and-linter",
+      "status": "COMPLETED",
+      "existing_from_10dept": true,
+      "videos": [
+        {
+          "video_id": "XLOwAihsftE",
+          "channel": "jayd3nfx",
+          "title": "Mastering The Mograph Edit Style (Easy)"
+        },
+        {
+          "video_id": "n0g4HXxx03s",
+          "channel": "Bricks",
+          "title": "How to Animate Like Apple in After Effects (Liquid Glass UI Animation)"
+        }
+      ],
+      "jsx_files": [
+        "ae_studio_sdk.jsx",
+        "auto_polish_qa.jsx"
+      ],
+      "png_ref_count": 0
+    },
+    {
+      "id": "01",
+      "division": "A",
+      "folder": "01-director-pacing-story",
+      "status": "COMPLETED",
+      "existing_from_10dept": true,
+      "videos": [
+        {
+          "video_id": "PbBBClzQDUE",
+          "channel": "Bart_VFX",
+          "title": "How to actually edit in Documentary Style"
+        },
+        {
+          "video_id": "Br_BS5I4E9Y",
+          "channel": "SonduckFilm",
+          "title": "Make Documentary Style Motion Graphic Stories in After Effects"
+        },
+        {
+          "video_id": "hr5DR3LClrM",
+          "channel": "Bricks",
+          "title": "Edit Like Iman Gadzhi in After Effects 2025"
+        }
+      ],
+      "jsx_files": [
+        "director_pacing.jsx"
+      ],
+      "png_ref_count": 4
+    },
+    {
+      "id": "02",
+      "division": "B",
+      "folder": "02-camera-rig-transitions",
+      "alias": "02-camera-rig-larping-flow",
+      "status": "COMPLETED",
+      "existing_from_10dept": true,
+      "videos": [
+        {
+          "video_id": "fdGzWXM_UPY",
+          "channel": "jayd3nfx",
+          "title": "Professional 3D CAMERA Movement (larping method)"
+        },
+        {
+          "video_id": "PdHYC0gqIPA",
+          "channel": "Bricks",
+          "title": "Smooth Camera Movement in After Effects"
+        },
+        {
+          "video_id": "psfFQX9HIFk",
+          "channel": "Bart_VFX",
+          "title": "Master 3D Camera Under 15 Minutes"
+        }
+      ],
+      "jsx_files": [
+        "camera_rig_transitions.jsx"
+      ],
+      "png_ref_count": 14
+    },
+    {
+      "id": "03",
+      "division": "C",
+      "folder": "03-typography-kinetic-text",
+      "alias": "03-typography-kinetic-animator",
+      "status": "COMPLETED",
+      "existing_from_10dept": true,
+      "videos": [
+        {
+          "video_id": "-R5cvp8NBsY",
+          "channel": "jayd3nfx",
+          "title": "Mastering The Basics of Typography"
+        },
+        {
+          "video_id": "MpaGgpw9Qys",
+          "channel": "Bricks",
+          "title": "How to Animate Text in After Effects (Free Presets)"
+        },
+        {
+          "video_id": "8re2JUCv_dA",
+          "channel": "STUDIOX",
+          "title": "EPIC Glow Text Reveal in After Effects"
+        }
+      ],
+      "jsx_files": [
+        "typography_kinetic_text.jsx"
+      ],
+      "png_ref_count": 9
+    },
+    {
+      "id": "04",
+      "division": "E",
+      "folder": "04-liquid-glass-ui-cards",
+      "status": "COMPLETED",
+      "existing_from_10dept": true,
+      "videos": [
+        {
+          "video_id": "n0g4HXxx03s",
+          "channel": "Bricks",
+          "title": "How to Animate Like Apple in After Effects (Liquid Glass UI Animation)"
+        },
+        {
+          "video_id": "71_onM_Fgfs",
+          "channel": "STUDIOX",
+          "title": "Create this EPIC Saas style | liquid glass animation"
+        },
+        {
+          "video_id": "XJIr419bY9E",
+          "channel": "Bricks",
+          "title": "How To Shape Morph Like Apple in After Effects"
+        }
+      ],
+      "jsx_files": [
+        "liquid_glass_ui_cards.jsx"
+      ],
+      "png_ref_count": 7
+    },
+    {
+      "id": "05",
+      "division": "E",
+      "folder": "05-3d-spatial-compositing",
+      "status": "COMPLETED",
+      "existing_from_10dept": true,
+      "videos": [
+        {
+          "video_id": "I5_TTAhPrxI",
+          "channel": "Bart_VFX",
+          "title": "How to actually make eye-catching 3D Scenes"
+        },
+        {
+          "video_id": "nLrhFft-lS8",
+          "channel": "Bart_VFX",
+          "title": "Stop Making Flat Edits"
+        },
+        {
+          "video_id": "fzyCIXpdScU",
+          "channel": "STUDIOX",
+          "title": "Crazy 3D Camera Text Animation in After Effects"
+        }
+      ],
+      "jsx_files": [
+        "spatial_compositing_3d.jsx"
+      ],
+      "png_ref_count": 10
+    },
+    {
+      "id": "06",
+      "division": "E",
+      "folder": "06-data-charts-infographics",
+      "status": "COMPLETED",
+      "existing_from_10dept": true,
+      "videos": [
+        {
+          "video_id": "qe8_xGizSF0",
+          "channel": "SonduckFilm",
+          "title": "5 Trendy SaaS Motion Graphics You Should Know"
+        },
+        {
+          "video_id": "Br_BS5I4E9Y",
+          "channel": "SonduckFilm",
+          "title": "Make Documentary Style Motion Graphic Stories"
+        }
+      ],
+      "jsx_files": [
+        "data_charts_infographics.jsx"
+      ],
+      "png_ref_count": 3
+    },
+    {
+      "id": "07",
+      "division": "F",
+      "folder": "07-backgrounds-textures-lighting",
+      "alias": "07-backgrounds-grids-surfaces",
+      "status": "COMPLETED",
+      "existing_from_10dept": true,
+      "videos": [
+        {
+          "video_id": "zmADBEcBbgA",
+          "channel": "STUDIOX",
+          "title": "Create High-End Interactive Backgrounds & 3D Glass Cursors"
+        },
+        {
+          "video_id": "2xXl_vFoRcM",
+          "channel": "SonduckFilm",
+          "title": "Make Cinematic Motion Graphics With Light"
+        }
+      ],
+      "jsx_files": [
+        "backgrounds_textures_lighting.jsx"
+      ],
+      "png_ref_count": 7
+    },
+    {
+      "id": "08",
+      "division": "F",
+      "folder": "08-color-grade-finishing-vfx",
+      "alias": "08-color-grade-finishing-stack",
+      "status": "COMPLETED",
+      "existing_from_10dept": true,
+      "videos": [
+        {
+          "video_id": "8oVLS0ZlKC4",
+          "channel": "SonduckFilm",
+          "title": "5 Hyper-Cinematic Effects You Should Know"
+        },
+        {
+          "video_id": "DJAR4m4l_PY",
+          "channel": "SonduckFilm",
+          "title": "How Apple Makes Motion Graphics Look So Good"
+        }
+      ],
+      "jsx_files": [
+        "color_grade_finishing.jsx"
+      ],
+      "png_ref_count": 7
+    },
+    {
+      "id": "09",
+      "division": "F",
+      "folder": "09-audio-sync-sfx-design",
+      "alias": "09-audio-sync-sfx-mastery",
+      "status": "COMPLETED",
+      "existing_from_10dept": true,
+      "videos": [
+        {
+          "video_id": "hHrHLDZt5aE",
+          "channel": "Bart_VFX",
+          "title": "How to Create Expensive Looking Transitions"
+        },
+        {
+          "video_id": "Z9OMtdIO3PY",
+          "channel": "jayd3nfx",
+          "title": "Flow HYPERSLIDE Transition"
+        }
+      ],
+      "jsx_files": [
+        "audio_sync_sfx.jsx"
+      ],
+      "png_ref_count": 3
+    },
+    {
+      "id": "10",
+      "division": "B",
+      "folder": "10-3d-rotation-orbit-gimbal",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "sebd9Y_g3g4",
+          "channel": "Bart_VFX",
+          "title": "Master 3D Editing Under 20 Minutes | After Effects"
+        },
+        {
+          "video_id": "mR06jj5yH8s",
+          "channel": "jayd3nfx",
+          "title": "3D Split Flip Transition Tutorial + PJF | After Effects"
+        },
+        {
+          "video_id": "4A91LROnEVQ",
+          "channel": "STUDIOX",
+          "title": "3D Carousel UI Animation in After Effects | No Plugins"
+        }
+      ],
+      "jsx_files": [
+        "scripts/rotation_orbit_gimbal.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "11",
+      "division": "B",
+      "folder": "11-camera-flythrough-portals",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "QiZX4yIWCW0",
+          "channel": "STUDIOX",
+          "title": "Create a 3D Fly Through Text Effect in After Effects"
+        },
+        {
+          "video_id": "vcLa0U63l3s",
+          "channel": "jayd3nfx",
+          "title": "3D Eye Tunnel Transition Tutorial + PJF | After Effects"
+        },
+        {
+          "video_id": "gHbSaVMf7QA",
+          "channel": "SonduckFilm",
+          "title": "Master Infinite Camera Movement With Motion Graphics"
+        }
+      ],
+      "jsx_files": [
+        "scripts/camera_flythrough_portals.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "12",
+      "division": "B",
+      "folder": "12-transitions-whip-zoom-spin",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "gyo7An-3XrM",
+          "channel": "Bart_VFX",
+          "title": "How to actually make Banger Transitions | After Effects"
+        },
+        {
+          "video_id": "N0n4nfphISE",
+          "channel": "jayd3nfx",
+          "title": "Mastering Mograph: Transition Tutorial | After Effects"
+        },
+        {
+          "video_id": "e8JKTDPBMqY",
+          "channel": "STUDIOX",
+          "title": "Create This INSANE Locked On Zoom Effect in After Effects"
+        }
+      ],
+      "jsx_files": [
+        "scripts/transitions_whip_zoom_spin.jsx"
+      ],
+      "png_ref_count": 4
+    },
+    {
+      "id": "13",
+      "division": "B",
+      "folder": "13-transitions-morph-mask-luma",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "NmH5zDFti7Q",
+          "channel": "STUDIOX",
+          "title": "This Masking Transition Looks INSANE! | After Effects Tutorial"
+        },
+        {
+          "video_id": "V3kmfAcidbg",
+          "channel": "Bart_VFX",
+          "title": "How to actually Morph Shapes for UI Animations"
+        },
+        {
+          "video_id": "0iNg_ukWqmo",
+          "channel": "jayd3nfx",
+          "title": "5 Beginner Apple-Style UI Transitions | After Effects Tutorial"
+        }
+      ],
+      "jsx_files": [
+        "scripts/transitions_morph_mask_luma.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "14",
+      "division": "B",
+      "folder": "14-velocity-speedramp-timeremap",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "26_0KahdQ2k",
+          "channel": "STUDIOX",
+          "title": "This Speed Ramp Effect Makes Your Videos Look INSANE"
+        },
+        {
+          "video_id": "RTNz9jjf17Y",
+          "channel": "jayd3nfx",
+          "title": "Time Remap w/ Reverse Edit Tutorial | After Effects"
+        },
+        {
+          "video_id": "QgO0KZxEW5o",
+          "channel": "jayd3nfx",
+          "title": "TikTok Style Velocity Edit Tutorial | After Effects"
+        }
+      ],
+      "jsx_files": [
+        "scripts/velocity_speedramp_timeremap.jsx"
+      ],
+      "png_ref_count": 4
+    },
+    {
+      "id": "15",
+      "division": "C",
+      "folder": "15-font-styling-editorial-pairing",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "oveMo0zgiqI",
+          "channel": "Bart_VFX",
+          "title": "5 Text Ideas You Should Try | After Effects"
+        },
+        {
+          "video_id": "_-ICKROJbwk",
+          "channel": "STUDIOX",
+          "title": "5 Next-Level Text Animations for Modern SaaS Videos"
+        },
+        {
+          "video_id": "RdsmHq1VdAc",
+          "channel": "Bricks",
+          "title": "How To Edit Like Iman Gadzhi in After Effects (Title Sequence)"
+        }
+      ],
+      "jsx_files": [
+        "scripts/font_styling_editorial.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "16",
+      "division": "C",
+      "folder": "16-3d-extruded-text-titles",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "eoBEBx1PbS4",
+          "channel": "SonduckFilm",
+          "title": "Create Ultra 3D Typography in the NEW After Effects Update"
+        },
+        {
+          "video_id": "rTI7nu1bUMA",
+          "channel": "STUDIOX",
+          "title": "AFTER EFFECTS JUST CHANGED 3D TEXT FOREVER! Apply ANY Material!"
+        },
+        {
+          "video_id": "Z8uFxVDFsAY",
+          "channel": "SonduckFilm",
+          "title": "Make The Best 3D Text Designs in After Effects"
+        }
+      ],
+      "jsx_files": [
+        "scripts/extruded_3d_titles.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "17",
+      "division": "C",
+      "folder": "17-text-liquid-blur-stretch",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "J-kjK87Yh_w",
+          "channel": "jayd3nfx",
+          "title": "Text Morph Animation Tutorial (Easy) | After Effects"
+        },
+        {
+          "video_id": "JHiag0C2a0k",
+          "channel": "jayd3nfx",
+          "title": "Liquid Chrome Text Animation Tutorial | After Effects"
+        },
+        {
+          "video_id": "qQdC-zaBsNs",
+          "channel": "STUDIOX",
+          "title": "Instagram's Viral Pixel Stretch Effect | After Effects Tutorial"
+        }
+      ],
+      "jsx_files": [
+        "scripts/text_liquid_blur_stretch.jsx"
+      ],
+      "png_ref_count": 5
+    },
+    {
+      "id": "18",
+      "division": "C",
+      "folder": "18-text-mask-matte-callout",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "i9alo2Yr_Rk",
+          "channel": "STUDIOX",
+          "title": "Modern Split Typography Effect in After Effects"
+        },
+        {
+          "video_id": "Fe_ZNd_ADB8",
+          "channel": "STUDIOX",
+          "title": "How to Create Rolling Text Animation in After Effects"
+        },
+        {
+          "video_id": "0PCAJPppHDs",
+          "channel": "Bricks",
+          "title": "How to Edit Like Iman Gadzhi (Lower Thirds)"
+        }
+      ],
+      "jsx_files": [
+        "scripts/text_mask_matte_callout.jsx"
+      ],
+      "png_ref_count": 4
+    },
+    {
+      "id": "33",
+      "division": "C",
+      "folder": "33-dynamic-spoken-captions",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "qoihLiG8LXI",
+          "channel": "Bart_VFX",
+          "title": "Eye-Catching Text Animations for Instagram Reels"
+        },
+        {
+          "video_id": "qiFP9SC5zZ8",
+          "channel": "STUDIOX",
+          "title": "Modern Color Fade Text Animation in After Effects"
+        },
+        {
+          "video_id": "rdBJa35FwHw",
+          "channel": "STUDIOX",
+          "title": "3 Modern & Cinematic Text Animations in After Effects 2026"
+        }
+      ],
+      "jsx_files": [
+        "scripts/dynamic_spoken_captions.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "19",
+      "division": "D",
+      "folder": "19-logo-stroke-draw-reveal",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "wpaVWRdhJbE",
+          "channel": "STUDIOX",
+          "title": "Sleek Modern Stroke Animation in After Effects"
+        },
+        {
+          "video_id": "tZ0T2ClXfN8",
+          "channel": "jayd3nfx",
+          "title": "2D & 3D Trim Paths Tutorial | After Effects"
+        },
+        {
+          "video_id": "Y2Pb15oR8Nw",
+          "channel": "SonduckFilm",
+          "title": "5 Pro Ways To Animate Your Logo in After Effects"
+        }
+      ],
+      "jsx_files": [
+        "scripts/logo_stroke_draw.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "20",
+      "division": "D",
+      "folder": "20-logo-2d-to-3d-extrusion",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "VWFCF_XR-5M",
+          "channel": "STUDIOX",
+          "title": "How to Create an Apple-Style Glass Logo for SAAS videos"
+        },
+        {
+          "video_id": "MXPUsi-EZoo",
+          "channel": "SonduckFilm",
+          "title": "Create Hyper-Cinematic Logo Animations in After Effects"
+        },
+        {
+          "video_id": "K6LuM95MtJw",
+          "channel": "STUDIOX",
+          "title": "How to Turn ANY Shape, Text & Logo Into 3D in After Effects"
+        }
+      ],
+      "jsx_files": [
+        "scripts/logo_2d_to_3d_extrusion.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "21",
+      "division": "D",
+      "folder": "21-logo-morph-glow-energy",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "xvCTlEIvC8U",
+          "channel": "SonduckFilm",
+          "title": "Morph Logos & Objects Into Anything in After Effects"
+        },
+        {
+          "video_id": "JypwcMtvCFU",
+          "channel": "STUDIOX",
+          "title": "Create an EPIC Saber Logo Reveal in After Effects (2026)"
+        },
+        {
+          "video_id": "ClZRzQj1kX8",
+          "channel": "STUDIOX",
+          "title": "Create Premium and Modern Logo Animations in After Effects 2026"
+        }
+      ],
+      "jsx_files": [
+        "scripts/logo_morph_glow_energy.jsx"
+      ],
+      "png_ref_count": 4
+    },
+    {
+      "id": "22",
+      "division": "D",
+      "folder": "22-2d-to-3d-ui-perspective",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "jczP2euorYc",
+          "channel": "Bart_VFX",
+          "title": "Creating UI Animation that feels 3D"
+        },
+        {
+          "video_id": "g7C3XTSHI8c",
+          "channel": "STUDIOX",
+          "title": "This Is NOT Blender… It's After Effects! Easy 3d pop up Animation"
+        },
+        {
+          "video_id": "o0-xy2pb_G8",
+          "channel": "SonduckFilm",
+          "title": "Make Any Motion Graphic Hyper-3D in After Effects"
+        }
+      ],
+      "jsx_files": [
+        "scripts/ui_2d_to_3d_perspective.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "23",
+      "division": "D",
+      "folder": "23-2d-to-3d-parallax-faux3d",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "bj28UpR_5Wc",
+          "channel": "SonduckFilm",
+          "title": "Make Apple-Style Carousel Motion Graphics in After Effects"
+        },
+        {
+          "video_id": "TWoTymvwM4Q",
+          "channel": "Bart_VFX",
+          "title": "The Secret to Insane 3D Edits | After Effects"
+        },
+        {
+          "video_id": "2bi5YcnOGkA",
+          "channel": "SonduckFilm",
+          "title": "Create the Best 3D Motion Graphics in After Effects 2026"
+        }
+      ],
+      "jsx_files": [
+        "scripts/parallax_faux3d.jsx"
+      ],
+      "png_ref_count": 4
+    },
+    {
+      "id": "24",
+      "division": "E",
+      "folder": "24-ui-hud-bento-interactions",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "7F6U7hACnO4",
+          "channel": "STUDIOX",
+          "title": "How to Make a Realistic 3D Glass Toggle Button in After Effects"
+        },
+        {
+          "video_id": "HDgtlmVBut0",
+          "channel": "Bart_VFX",
+          "title": "That Search Bar needs to be in your Project Panel"
+        },
+        {
+          "video_id": "PInsfrmov2s",
+          "channel": "Bart_VFX",
+          "title": "Steal that Interactive UI Animation!"
+        }
+      ],
+      "jsx_files": [
+        "scripts/ui_hud_bento_interactions.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "25",
+      "division": "E",
+      "folder": "25-documentary-collage-map-vfx",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "2uqByzETpYU",
+          "channel": "Bart_VFX",
+          "title": "I Edited 3D GPS Map and showed you how"
+        },
+        {
+          "video_id": "hkuX84lHDa8",
+          "channel": "Bart_VFX",
+          "title": "I recreated Vox Editing Style | After Effects"
+        },
+        {
+          "video_id": "pLYMa77h97w",
+          "channel": "SonduckFilm",
+          "title": "The Best Trending Collage Motion Graphics in After Effects"
+        }
+      ],
+      "jsx_files": [
+        "scripts/documentary_collage_map.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "31",
+      "division": "E",
+      "folder": "31-3d-device-browser-mockups",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "BVfJAGPIvG0",
+          "channel": "Bart_VFX",
+          "title": "How to Animate iPhone Calendar"
+        },
+        {
+          "video_id": "b3DKPJ8WlM4",
+          "channel": "STUDIOX",
+          "title": "Create High-End SaaS Animations in After Effects from scratch"
+        },
+        {
+          "video_id": "gr-znnBnhpk",
+          "channel": "Bart_VFX",
+          "title": "How to make iMessage Text Bubble Animation in After Effects"
+        }
+      ],
+      "jsx_files": [
+        "scripts/device_browser_mockups.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "32",
+      "division": "E",
+      "folder": "32-talking-head-framing-splitscreen",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "ACz18GHdbjI",
+          "channel": "Bart_VFX",
+          "title": "Documentary Editing + 3D is Insane! | After Effects Tutorial"
+        },
+        {
+          "video_id": "feVFs8OMfmg",
+          "channel": "Bart_VFX",
+          "title": "How to Make Documentary Editing Style | After Effects Tutorial"
+        },
+        {
+          "video_id": "I4ZJRV88jZ8",
+          "channel": "SonduckFilm",
+          "title": "Create Hollywood Documentary Motion Graphics in After Effects"
+        }
+      ],
+      "jsx_files": [
+        "scripts/talking_head_splitscreen.jsx"
+      ],
+      "png_ref_count": 4
+    },
+    {
+      "id": "35",
+      "division": "E",
+      "folder": "35-glowing-node-circuit-flows",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "WTzsFUHdDa0",
+          "channel": "SonduckFilm",
+          "title": "Make Hyper-Real SaaS Motion Graphics in After Effects"
+        },
+        {
+          "video_id": "3Uk99zkf9iM",
+          "channel": "SonduckFilm",
+          "title": "5 Trendy Line Motion Graphics To Know In After Effects"
+        },
+        {
+          "video_id": "OTmYE-9kDNI",
+          "channel": "STUDIOX",
+          "title": "Easily Master SaaS Animation in After Effects Complete Tutorial"
+        }
+      ],
+      "jsx_files": [
+        "scripts/glowing_node_circuits.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "26",
+      "division": "F",
+      "folder": "26-vfx-lighting-godrays-flares",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "pQ5I_JCK_b4",
+          "channel": "STUDIOX",
+          "title": "Create Stunning Light Effects for SaaS Videos"
+        },
+        {
+          "video_id": "sjsYJDMXM9M",
+          "channel": "SonduckFilm",
+          "title": "Create Visual Motion Graphic Stories With Light"
+        },
+        {
+          "video_id": "q7QuuXNBIzg",
+          "channel": "SonduckFilm",
+          "title": "Create Cinematic Motion Graphics with Gradients"
+        }
+      ],
+      "jsx_files": [
+        "scripts/vfx_lighting_godrays.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "27",
+      "division": "F",
+      "folder": "27-vfx-particles-atmosphere",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "cX3Mnao6JJY",
+          "channel": "jayd3nfx",
+          "title": "3D Cuboid Transition + Animated Particles Tutorial"
+        },
+        {
+          "video_id": "3qtxzm-INHI",
+          "channel": "SonduckFilm",
+          "title": "Create Visual Motion Graphics With Light & Physics"
+        },
+        {
+          "video_id": "kNXOtMNYcM4",
+          "channel": "SonduckFilm",
+          "title": "Create Next-Gen Motion Graphics with 3D Physics"
+        }
+      ],
+      "jsx_files": [
+        "scripts/vfx_particles_atmosphere.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "28",
+      "division": "F",
+      "folder": "28-vfx-optics-chromatic-distortion",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "qRYWElNNQfc",
+          "channel": "Bart_VFX",
+          "title": "That Shake Effect is the Sauce for Transitions"
+        },
+        {
+          "video_id": "G9FtfI_XM-A",
+          "channel": "jayd3nfx",
+          "title": "How to Make Shakes Tutorial | After Effects"
+        },
+        {
+          "video_id": "Nig7YUIACtc",
+          "channel": "STUDIOX",
+          "title": "Tilt-Shift Effect in After Effects | Make Anything Look Tiny!"
+        }
+      ],
+      "jsx_files": [
+        "scripts/vfx_optics_chromatic.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "29",
+      "division": "F",
+      "folder": "29-sfx-layering-acoustic-transitions",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "IuGziUqdHtI",
+          "channel": "STUDIOX",
+          "title": "3 Modern Music Transitions in After Effects | 2026"
+        },
+        {
+          "video_id": "loRa7Q02kxI",
+          "channel": "jayd3nfx",
+          "title": "Why Your Edits Don't FEEL Good Enough"
+        },
+        {
+          "video_id": "5BUKcZuUNP4",
+          "channel": "Bart_VFX",
+          "title": "This Transition Makes Your Edits 10x Better"
+        }
+      ],
+      "jsx_files": [
+        "scripts/sfx_layering_acoustic.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "34",
+      "division": "F",
+      "folder": "34-ae-expressions-physics-engine",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "JgQrFKR6LGk",
+          "channel": "Bart_VFX",
+          "title": "Every Editor Uses that Bounce Effect - You Should Too"
+        },
+        {
+          "video_id": "Zg4QAyt-izY",
+          "channel": "Bart_VFX",
+          "title": "Smooth Movement + Bounce = Insane Edits"
+        },
+        {
+          "video_id": "DZ8wARtYT1A",
+          "channel": "Bart_VFX",
+          "title": "Your animations don't feel smooth? Watch This."
+        }
+      ],
+      "jsx_files": [
+        "scripts/ae_expressions_physics.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "36",
+      "division": "F",
+      "folder": "36-cyber-glitch-hud-displacement",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "7XEi5eG33aY",
+          "channel": "jayd3nfx",
+          "title": "Viral Glitch Transitions & Effects Tutorial | After Effects"
+        },
+        {
+          "video_id": "Nm1TgUxa_MI",
+          "channel": "STUDIOX",
+          "title": "Pixel Scan Effect/Transition in After Effects"
+        },
+        {
+          "video_id": "dSXU3P-m-2k",
+          "channel": "SonduckFilm",
+          "title": "10 Cyberpunk Sci-fi After Effects Motion Graphic Techniques"
+        }
+      ],
+      "jsx_files": [
+        "scripts/cyber_glitch_hud.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "37",
+      "division": "F",
+      "folder": "37-liquid-wave-turbulent-morphs",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "V7_qKJ9onM0",
+          "channel": "STUDIOX",
+          "title": "2027 Modern Gradient Backgrounds for SaaS Animations"
+        },
+        {
+          "video_id": "pwLOUTf503o",
+          "channel": "STUDIOX",
+          "title": "Create This Viral Paper Transition in After Effects"
+        },
+        {
+          "video_id": "VUbcW_Y2dKM",
+          "channel": "Bart_VFX",
+          "title": "You need this Premium Effect from Apple | After Effects"
+        }
+      ],
+      "jsx_files": [
+        "scripts/liquid_wave_turbulent.jsx"
+      ],
+      "png_ref_count": 4
+    },
+    {
+      "id": "30",
+      "division": "G",
+      "folder": "30-vertical-shorts-reels-9x16",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "blCH-34Y6yo",
+          "channel": "Bart_VFX",
+          "title": "How to Actually Create Viral Instagram Edits | After Effects"
+        },
+        {
+          "video_id": "3E9IqnLcy9Q",
+          "channel": "Bart_VFX",
+          "title": "This Editing Method Makes Any Reel Look Premium"
+        },
+        {
+          "video_id": "WD1fG3W21Ps",
+          "channel": "Bart_VFX",
+          "title": "These Minimalistic Animations Take Over Instagram!"
+        }
+      ],
+      "jsx_files": [
+        "scripts/vertical_9x16_engine.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "38",
+      "division": "G",
+      "folder": "38-viral-hooks-cta-endscreens",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "mxWgO1tg54w",
+          "channel": "Bart_VFX",
+          "title": "How to Create a Viral Hook for Instagram Reels"
+        },
+        {
+          "video_id": "levu6s1YWS4",
+          "channel": "Bart_VFX",
+          "title": "How to edit a Banger Hook for Instagram"
+        },
+        {
+          "video_id": "tHhk8QhImQA",
+          "channel": "Bart_VFX",
+          "title": "3 Editing Tricks to Hook Viewers"
+        }
+      ],
+      "jsx_files": [
+        "scripts/viral_hooks_cta.jsx"
+      ],
+      "png_ref_count": 6
+    },
+    {
+      "id": "39",
+      "division": "G",
+      "folder": "39-style-autopsy-cloner-engine",
+      "status": "COMPLETED",
+      "existing_from_10dept": false,
+      "videos": [
+        {
+          "video_id": "F-G2HFDimgY",
+          "channel": "jayd3nfx",
+          "title": "How 2: REMAKE Any TRANSITION Edit | After Effects"
+        },
+        {
+          "video_id": "ERzbAhSttC4",
+          "channel": "Bart_VFX",
+          "title": "This animation opens Iman Gadzhi's most popular video"
+        },
+        {
+          "video_id": "6NzEuOXCS10",
+          "channel": "Bart_VFX",
+          "title": "Your Edits Look CHEAP? Watch This | After Effects"
+        }
+      ],
+      "jsx_files": [
+        "scripts/style_autopsy_cloner.jsx"
+      ],
+      "png_ref_count": 4
+    }
+  ],
+  "completed_count": 40,
+  "sdk_registered_modules": 40,
+  "total_jsx_modules": 41,
+  "total_jsx_lines": 10532,
+  "total_png_references": 227
+}

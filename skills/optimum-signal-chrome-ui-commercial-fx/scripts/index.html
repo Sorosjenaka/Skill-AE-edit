@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Optimum Signal — 1080p 30fps Motion Engine</title>
+<style>
+  @font-face {
+    font-family: 'Archivo';
+    src: url('./Archivo-var.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    background: #FFFFFF;
+    font-family: 'Archivo', 'Segoe UI', system-ui, sans-serif;
+  }
+  #stage {
+    position: relative;
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+  }
+  #glCanvas, #mainCanvas {
+    position: absolute;
+    inset: 0;
+    width: 1920px;
+    height: 1080px;
+    display: block;
+  }
+  #glCanvas { z-index: 1; }
+  #mainCanvas { z-index: 2; }
+</style>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="glCanvas" width="1920" height="1080"></canvas>
+    <canvas id="mainCanvas" width="1920" height="1080"></canvas>
+  </div>
+  <script type="module" src="./engine.js"></script>
+</body>
+</html>

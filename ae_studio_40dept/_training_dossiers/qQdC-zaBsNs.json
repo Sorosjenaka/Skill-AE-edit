@@ -1,0 +1,211 @@
+{
+  "video_id": "qQdC-zaBsNs",
+  "url": "https://www.youtube.com/watch?v=qQdC-zaBsNs",
+  "channel": "STUDIOX",
+  "title": "instagram’s Viral Pixel Stretch Effect | After Effects Tutorial",
+  "duration_sec": 372,
+  "view_count": 412,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Introduction"
+    },
+    {
+      "t": 15,
+      "title": "Car masking and rotoscoping"
+    },
+    {
+      "t": 93,
+      "title": "Applying effects to car"
+    },
+    {
+      "t": 226,
+      "title": "Repeating process for bike"
+    }
+  ],
+  "description_excerpt": "Learn how to create Instagram’s viral Pixel Stretch Effect in After Effects 🔥 A quick, easy tutorial to create this trendy effect for Reels, Shorts, and motion graphics.\n\nLike, Subscribe & Follow for more After Effects tutorials!\n\n#AfterEffects #PixelStretch #AfterEffectsTutorial #MotionGraphics #VideoEditing\n\nNeed a Video Editor?\n📩 Hire me: malikaliraza423@gmail.com\nwhatsapp : +92 300 5370770",
+  "effects_detected": [
+    {
+      "term": "Linear Wipe",
+      "count": 6
+    },
+    {
+      "term": "Glow",
+      "count": 22
+    },
+    {
+      "term": "Drop Shadow",
+      "count": 12
+    },
+    {
+      "term": "Glow",
+      "count": 22
+    },
+    {
+      "term": "Track Matte",
+      "count": 1
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 0.32,
+      "text": "Guys, you might have seen this effect"
+    },
+    {
+      "t": 5.52,
+      "text": "viral. This is called pixel stretch effect and let me show you how you can"
+    },
+    {
+      "t": 7.24,
+      "text": "effect and let me show you how you can make this in After Effects in just a few"
+    },
+    {
+      "t": 9.08,
+      "text": "make this in After Effects in just a few minutes."
+    },
+    {
+      "t": 25.72,
+      "text": "into the center. All right, so this is a car and now I need to mask out this car."
+    },
+    {
+      "t": 27.84,
+      "text": "car and now I need to mask out this car. So, let's first trim this video and make"
+    },
+    {
+      "t": 30.6,
+      "text": "So, let's first trim this video and make it short. This is around 2 to 3 seconds"
+    },
+    {
+      "t": 35.08,
+      "text": "of video. All right, so this is my trimmed video and let's make a duplicate"
+    },
+    {
+      "t": 36.84,
+      "text": "trimmed video and let's make a duplicate by pressing Ctrl D of this video. Now,"
+    },
+    {
+      "t": 50.08,
+      "text": "complete car like this and make sure you mask this car in detail because these"
+    },
+    {
+      "t": 52.84,
+      "text": "mask this car in detail because these are the colors that will be reflected."
+    },
+    {
+      "t": 66.8,
+      "text": "&gt;&gt; Guys, try to do the masking like this in"
+    },
+    {
+      "t": 106.08,
+      "text": "Now, on this second layer we need to add effect which is called scale wipe. So,"
+    },
+    {
+      "t": 108.16,
+      "text": "effect which is called scale wipe. So, I'll search for scale wipe."
+    },
+    {
+      "t": 112.6,
+      "text": "And let's drag and drop this onto our second video. And now you can increase"
+    },
+    {
+      "t": 114.84,
+      "text": "second video. And now you can increase the stretch value and also this angle."
+    },
+    {
+      "t": 124.2,
+      "text": "All right. So, now I want to add a drop shadow behind this car and this complete"
+    },
+    {
+      "t": 126.4,
+      "text": "shadow behind this car and this complete layer. So, I'll search for drop shadow"
+    },
+    {
+      "t": 128.76,
+      "text": "layer. So, I'll search for drop shadow and I will apply this drop shadow on the"
+    },
+    {
+      "t": 130.56,
+      "text": "and I will apply this drop shadow on the top layer which is the car. So, it will"
+    },
+    {
+      "t": 132.8,
+      "text": "top layer which is the car. So, it will make the drop shadow of this car and"
+    },
+    {
+      "t": 134.92,
+      "text": "make the drop shadow of this car and let's play with its settings. So, I'll"
+    },
+    {
+      "t": 136.92,
+      "text": "let's play with its settings. So, I'll make increase its distance and then it's"
+    },
+    {
+      "t": 140.0,
+      "text": "make increase its distance and then it's uh"
+    },
+    {
+      "t": 143.96,
+      "text": "to the top and let's make it a little soft. You also increase or decrease the"
+    },
+    {
+      "t": 146.16,
+      "text": "soft. You also increase or decrease the opacity. So, I'll keep it around 60."
+    },
+    {
+      "t": 148.92,
+      "text": "opacity. So, I'll keep it around 60. Now, I want this shadow to appear on"
+    },
+    {
+      "t": 150.68,
+      "text": "Now, I want this shadow to appear on these lines only, not the background of"
+    },
+    {
+      "t": 157.68,
+      "text": "layer track mat to the second layer. Now, as you can see this shadow is going"
+    },
+    {
+      "t": 159.72,
+      "text": "Now, as you can see this shadow is going behind the borders of this these lines."
+    },
+    {
+      "t": 168.12,
+      "text": "layer and when you turn on this layer, the shadow will appear on only these"
+    },
+    {
+      "t": 170.08,
+      "text": "the shadow will appear on only these lines. Now guys, if you want to give"
+    },
+    {
+      "t": 173.76,
+      "text": "some animation to these lines, you can simply go to this uh effects and presets"
+    },
+    {
+      "t": 176.56,
+      "text": "simply go to this uh effects and presets and search for linear wipe."
+    },
+    {
+      "t": 194.52,
+      "text": "now I'll make it 100 and I'll put a keyframe and then after a"
+    }
+  ],
+  "technical_snippets": [
+    "ht now I'll make it 100 now I'll make it 100 and I'll put a keyframe and then after a and I'll put a keyframe and then after a few frames, I'll make it zero.",
+    "ow I'll just add a linear wipe. So, for now I'll just add a glow effect on this layer. So, I'll glow effect on this layer. So, I'll search for glow. searc",
+    "h for glow. Now, simply just drag and drop this glow Now, simply just drag and drop this glow onto your this second layer and as you onto your",
+    "given this a can see it's it has given this a beautiful uh glow. Now, you can play beautiful uh glow. Now, you can play with the settings of glow. So, yo",
+    "u can with the settings of glow. So, you can simply just go to uh increase the glow simply just go to uh increase the glo",
+    "adius to something like this and you can also play with the glow threshold can also play with the glow threshold like this. Now guys, I'll repeat this lik",
+    "ce, so now let's add this is looking nice, so now let's add glow effect to this middle layer, so glow effect to this middle layer, so I'll search for glow",
+    ". I'll search for glow. And now, in the glow settings, I'll And now, in the glow settings, I'll increase the radius, and I'll decrease",
+    "make these all lines the threshold to make these all lines glow like this. And now if you want to glow like this. And now if you want to give some animat",
+    "ase or decrease the soft. You also increase or decrease the opacity. So, I'll keep it around 60. opacity. So, I'll keep it around 60. Now, I want this shadow",
+    "let's increase its softness to like this, and increase the opacity to this, and increase the opacity to something like this. something like this. Now guys,",
+    "on this second layer we need to add effect which is called scale wipe. So, effect which is called scale wipe. So, I'll search for scale wipe. I'll search",
+    "for scale wipe. And let's drag and drop this onto our And let's drag and drop this onto our second",
+    "can change any direction. You can play with these settings, scale wipe and play with these settings, scale wipe and linear wipe. So, for now I'll just add",
+    "econd layer, as we did before, we need to add effect called scale wipe. Apply this effect to the middle layer like this, and then you can increase the like",
+    "nk this layer via track Now guys, link this layer via track matte to the middle layer like this, and matte to the middle layer like this, and then click on"
+  ],
+  "reference_frames": [],
+  "transcript_segment_count": 172
+}

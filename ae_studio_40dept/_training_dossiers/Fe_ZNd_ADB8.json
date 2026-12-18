@@ -1,0 +1,93 @@
+{
+  "video_id": "Fe_ZNd_ADB8",
+  "url": "https://www.youtube.com/watch?v=Fe_ZNd_ADB8",
+  "channel": "STUDIOX",
+  "title": "How to Create Rolling Text Animation in After Effects | Easy Tutorial",
+  "duration_sec": 178,
+  "view_count": 669,
+  "chapters": [],
+  "description_excerpt": "Learn how to create a smooth rolling text animation in Adobe After Effects step by step. In this tutorial, we’ll create a clean and modern rolling text effect that you can use for YouTube videos, reels, intros, titles, and motion graphics.\n\nPerfect for beginners and anyone looking to add more dynamic text animations to their projects.\n\nSoftware: Adobe After Effects\nEffect: Rolling Text Animation\n\n#AfterEffects #TextAnimation #MotionGraphics #AfterEffectsTutorial #AnimationTutorial",
+  "effects_detected": [],
+  "key_transcript_segments": [
+    {
+      "t": 53.76,
+      "text": "in the center. Now, guys, after adding your text, go to effects and presets and"
+    },
+    {
+      "t": 55.92,
+      "text": "your text, go to effects and presets and search for CC Reptile or Reptile,"
+    },
+    {
+      "t": 58.24,
+      "text": "search for CC Reptile or Reptile, whatever. Now, drag and drop this effect"
+    },
+    {
+      "t": 60.24,
+      "text": "whatever. Now, drag and drop this effect onto your this text layer. And now,"
+    },
+    {
+      "t": 62.04,
+      "text": "onto your this text layer. And now, guys, if you move to this effect"
+    },
+    {
+      "t": 63.4,
+      "text": "guys, if you move to this effect controls panel, you will see multiple"
+    },
+    {
+      "t": 76.48,
+      "text": "zero. All right. So, now we need to add a mask on this top text. So, I will go"
+    },
+    {
+      "t": 78.32,
+      "text": "a mask on this top text. So, I will go to my this shape layer and make sure you"
+    },
+    {
+      "t": 82.52,
+      "text": "haven't selected this text layer. Let's create a mask on this top text layer."
+    },
+    {
+      "t": 84.8,
+      "text": "create a mask on this top text layer. So, guys, after adding this shape layer,"
+    },
+    {
+      "t": 116.64,
+      "text": "position. And right now, I'll put a keyframe at this point and let's make it"
+    },
+    {
+      "t": 118.64,
+      "text": "keyframe at this point and let's make it to the start. And now move a few frames"
+    },
+    {
+      "t": 144.8,
+      "text": "I'll press F9. And now let's move to this graph and make this animation a"
+    },
+    {
+      "t": 146.72,
+      "text": "this graph and make this animation a little more smoother like this. Let's"
+    },
+    {
+      "t": 149.84,
+      "text": "little more smoother like this. Let's decrease the speed of this scrolling a"
+    },
+    {
+      "t": 151.24,
+      "text": "decrease the speed of this scrolling a little so I'll go to this text layer"
+    },
+    {
+      "t": 168.44,
+      "text": "right now. If you find this video useful, please like, share and subscribe"
+    },
+    {
+      "t": 170.16,
+      "text": "useful, please like, share and subscribe to my channel and I'll see you in the"
+    }
+  ],
+  "technical_snippets": [
+    "d right now, I'll put a position. And right now, I'll put a keyframe at this point and let's make it keyframe at this point and let's make it to the start. An"
+  ],
+  "reference_frames": [
+    "references/Fe_ZNd_ADB8_ref1_3s.png",
+    "references/Fe_ZNd_ADB8_ref2_11s.png"
+  ],
+  "transcript_segment_count": 82
+}

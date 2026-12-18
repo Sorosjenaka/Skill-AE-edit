@@ -1,0 +1,193 @@
+{
+  "video_id": "ERzbAhSttC4",
+  "url": "https://www.youtube.com/watch?v=ERzbAhSttC4",
+  "channel": "Bart_VFX",
+  "title": "This animation opens Iman Gadzhi’s most popular video",
+  "duration_sec": 577,
+  "view_count": 9743,
+  "chapters": [],
+  "description_excerpt": "Sign up for 30 lessons in 30 days to elevate your editing career:\n\nhttps://bartvfx.carrd.co/\n\nMy editing store: \n\nhttps://editingshift.com/\n\n[Autopromotion]",
+  "effects_detected": [
+    {
+      "term": "Deep Glow",
+      "count": 4
+    },
+    {
+      "term": "Glow",
+      "count": 4
+    },
+    {
+      "term": "Drop Shadow",
+      "count": 1
+    },
+    {
+      "term": "Fill",
+      "count": 2
+    },
+    {
+      "term": "Glow",
+      "count": 4
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 24.24,
+      "text": "without further Ado I'm going to take you straight to Adobe After Effects so"
+    },
+    {
+      "t": 26.08,
+      "text": "you straight to Adobe After Effects so we're back in the software I already"
+    },
+    {
+      "t": 63.24,
+      "text": "pixels just like so so that's what we have and then we need to add the effect"
+    },
+    {
+      "t": 64.8,
+      "text": "have and then we need to add the effect called turbul in this place here we need"
+    },
+    {
+      "t": 122.8,
+      "text": "also pick something darker let's hit okay and we need to add the effect light"
+    },
+    {
+      "t": 127.0,
+      "text": "okay and we need to add the effect light sweep let's adjust some settings I'm"
+    },
+    {
+      "t": 132.8,
+      "text": "thickness let's set it to 1.5 we're going to decrease the sweep intensity to"
+    },
+    {
+      "t": 134.84,
+      "text": "going to decrease the sweep intensity to zero bump up the width and we're going"
+    },
+    {
+      "t": 217.88,
+      "text": "that recenter again put it somewhere here actually decrease the scale and as"
+    },
+    {
+      "t": 220.36,
+      "text": "here actually decrease the scale and as for the second part of the sentence I'm"
+    },
+    {
+      "t": 222.2,
+      "text": "for the second part of the sentence I'm just going to change the font style so"
+    },
+    {
+      "t": 224.24,
+      "text": "just going to change the font style so from this position we're just going to"
+    },
+    {
+      "t": 228.64,
+      "text": "change it to semi Boldt all right pretty cool also we're going to add the effect"
+    },
+    {
+      "t": 230.32,
+      "text": "cool also we're going to add the effect called"
+    },
+    {
+      "t": 259.48,
+      "text": "far it already looks pretty sick I'm going to right click go to new camera"
+    },
+    {
+      "t": 261.28,
+      "text": "going to right click go to new camera and I'm going to pick a preset of 35 mm"
+    },
+    {
+      "t": 266.56,
+      "text": "underneath and we're going to create a new null object I'm going to rename the"
+    },
+    {
+      "t": 268.56,
+      "text": "new null object I'm going to rename the N to cam control control I'm going to"
+    },
+    {
+      "t": 271.24,
+      "text": "N to cam control control I'm going to par the camera to the n and I'm going to"
+    },
+    {
+      "t": 273.08,
+      "text": "par the camera to the n and I'm going to drag that background below the camera"
+    },
+    {
+      "t": 275.16,
+      "text": "drag that background below the camera next step is turning on the 3D on these"
+    },
+    {
+      "t": 277.0,
+      "text": "next step is turning on the 3D on these two and also we could change the color"
+    },
+    {
+      "t": 324.64,
+      "text": "just going to grab it and put it below the camera then all we need to do is"
+    },
+    {
+      "t": 326.36,
+      "text": "the camera then all we need to do is just rotate it since it's for vertical"
+    },
+    {
+      "t": 328.6,
+      "text": "just rotate it since it's for vertical Ratio or looks pretty cool but I don't"
+    },
+    {
+      "t": 332.44,
+      "text": "really want it to be that intense so we're just going to decrease the opacity"
+    },
+    {
+      "t": 334.04,
+      "text": "we're just going to decrease the opacity to 20% and also I want it to be revealed"
+    },
+    {
+      "t": 348.16,
+      "text": "cover so right now it's just going to be revealed together with that effect as"
+    },
+    {
+      "t": 350.16,
+      "text": "revealed together with that effect as for the Google I'm also going to turn on"
+    },
+    {
+      "t": 351.68,
+      "text": "for the Google I'm also going to turn on the 3D I'm going to open up the second"
+    },
+    {
+      "t": 353.56,
+      "text": "the 3D I'm going to open up the second View and it's in perfect position the"
+    },
+    {
+      "t": 359.28,
+      "text": "slightly put it behind the search bar then I'm going to trim it somewhere here"
+    },
+    {
+      "t": 360.76,
+      "text": "then I'm going to trim it somewhere here and I'm going to add the animation from"
+    },
+    {
+      "t": 399.52,
+      "text": "around with wire rotation I'm going to select them all easy ease and let me"
+    },
+    {
+      "t": 402.04,
+      "text": "select them all easy ease and let me just create some sort of a graph here"
+    }
+  ],
+  "technical_snippets": [
+    "around with wire rotation I'm going to select them all easy ease and let me select them all easy ease and let me just create some sort of a graph here jus",
+    "going to be called another one which is going to be called blur let's add cion blur I'm going to blur let's add cion blur I'm going to bump it up to 25 a",
+    "all right so now what I'm going to do is turn on the motion blur on to do is turn on the motion blur on everything and then I'm going to create everything",
+    "e background so before and after then I'm going to add deep glow to the Google I'm going to add deep glow to the Google let me just change the source opac",
+    "o I'm over to the search bar and also I'm going to add deep glow to our Lop let's going to add deep glow to our Lop let's just bump up the radius and it's",
+    "y closer and also we're just going to play around with wire rotation I'm going to around with wire rotation I'm going to select them all easy ease and let me",
+    "t it to be that intense so we're just going to decrease the opacity we're just going to decrease the opacity to 20% and also I want it to be revealed to 20%",
+    "going to shadow to the search bar I'm going to bump up the opacity change distance to bump up the opacity change distance to zero and softness to one 50 the",
+    "o add deep glow to the Google let me just change the source opacity to let me just change the source opacity to 50 and maybe we're going to bump up the 50 an",
+    "m going to change the to open it up I'm going to change the opacity to 30 and I'm going to change opacity to 30 and I'm going to change the angle to minus 90",
+    "ust going to scale it up I'm going to probably decrease the opacity it's very probably decrease the opacity it's very bright and then I'm going to grab our b",
+    "going to bump up Anchor Point and I'm going to bump up the scale probably went overboard a bit the scale probably went overboard a bit I'm going to change",
+    "recenter again put it somewhere here actually decrease the scale and as here actually decrease the scale and as for the second part of the sentence I'm fo",
+    "I'm combo all right we got more Dynamics I'm just going to scale it up a bit and this just going to scale it up a bit and this should be should be fine I",
+    "ency grid let's pretend it's a footage so I'm just going to scale it up I'm going to just going to scale it up I'm going to probably decrease the opacity i"
+  ],
+  "reference_frames": [],
+  "transcript_segment_count": 287
+}

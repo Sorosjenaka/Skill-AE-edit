@@ -1,0 +1,1613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Lumora — 27s Dual-Polarity Glass Hardware Showcase V2</title>
+<style>
+  @font-face {
+    font-family: 'Poppins';
+    src: url('file:///D:/Video%20Experiment/Video%20Meme%20Contest/lumora_banger/deliverables/_fonts/Poppins-Medium.ttf') format('truetype');
+    font-weight: 500;
+  }
+  @font-face {
+    font-family: 'Poppins';
+    src: url('file:///D:/Video%20Experiment/Video%20Meme%20Contest/lumora_banger/deliverables/_fonts/Poppins-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+  }
+  @font-face {
+    font-family: 'Poppins';
+    src: url('file:///D:/Video%20Experiment/Video%20Meme%20Contest/lumora_banger/deliverables/_fonts/Poppins-Bold.ttf') format('truetype');
+    font-weight: 700;
+  }
+  @font-face {
+    font-family: 'EditorialSerif';
+    src: url('file:///C:/Windows/Fonts/georgia.ttf') format('truetype');
+    font-weight: 400;
+  }
+  @font-face {
+    font-family: 'EditorialSerif';
+    src: url('file:///C:/Windows/Fonts/georgiab.ttf') format('truetype');
+    font-weight: 700;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: geometricPrecision;
+  }
+
+  html, body {
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    background: #F9F6F0;
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    user-select: none;
+  }
+
+  #stage {
+    position: relative;
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    background: #F9F6F0;
+    perspective: 1800px;
+  }
+
+  #bg-light {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 50% 45%, #FFFDF9 0%, #F9F6F0 58%, #EFE9DF 100%);
+  }
+
+  #bg-dark {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 46%, #232429 0%, #151518 54%, #0B0B0D 100%);
+    opacity: 0;
+  }
+
+  /* Real fine photographic surface micro-texture (pre-baked 256x256 PNG -> 100x faster!) */
+  #grain-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 50;
+    pointer-events: none;
+    opacity: 0.048;
+    mix-blend-mode: overlay;
+    background: url('file:///D:/Video%20Experiment/Video%20Meme%20Contest/lumora_dual_27s/assets/grain_256.png') repeat;
+  }
+
+  .scene {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    will-change: transform, opacity, filter;
+  }
+
+  /* Reusable Sculpted 3D Obsidian-Glass Lumora Official App Icon */
+  .lumora-glass-icon {
+    position: relative;
+    background: radial-gradient(circle at 32% 24%, #1C2344 0%, #0D1126 56%, #070915 100%);
+    border: 1px solid rgba(255, 255, 255, 0.20);
+    box-shadow:
+      0 14px 32px rgba(5, 8, 22, 0.45),
+      0 0 24px rgba(110, 255, 214, 0.16),
+      inset 0 1.5px 1px rgba(255, 255, 255, 0.34),
+      inset 0 -4px 10px rgba(0, 0, 0, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .lumora-glass-icon::before {
+    content: '';
+    position: absolute;
+    top: -32%;
+    left: -18%;
+    width: 136%;
+    height: 70%;
+    border-radius: 50%;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.24) 0%, rgba(255, 255, 255, 0.02) 100%);
+    pointer-events: none;
+  }
+
+  /* Reusable Realistic Diagonal Screen Glass Glare */
+  .glass-glare {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      122deg,
+      rgba(255, 255, 255, 0.13) 0%,
+      rgba(255, 255, 255, 0.04) 24%,
+      rgba(255, 255, 255, 0.0) 42%,
+      rgba(255, 255, 255, 0.0) 76%,
+      rgba(255, 255, 255, 0.05) 100%
+    );
+    pointer-events: none;
+    z-index: 12;
+  }
+
+  /* ===================== SHOT 1: Anodized Matte Ceramic Squircle ===================== */
+  .s1-squircle {
+    width: 348px;
+    height: 348px;
+    border-radius: 78px;
+    background:
+      radial-gradient(circle at 25% 18%, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0) 52%),
+      linear-gradient(155deg, #27272B 0%, #19191D 56%, #111114 100%);
+    box-shadow:
+      0 46px 96px rgba(18, 18, 22, 0.24),
+      0 14px 30px rgba(18, 18, 22, 0.14),
+      inset 0 1.5px 1px rgba(255, 255, 255, 0.18),
+      inset 0 -2px 4px rgba(0, 0, 0, 0.52);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 36px 34px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+  }
+
+  .s1-top { display: flex; justify-content: space-between; align-items: flex-start; }
+  .s1-title { font-size: 46px; font-weight: 600; line-height: 1.06; letter-spacing: -0.03em; color: #F8F8FA; }
+  .s1-mini-badge { width: 44px; height: 44px; border-radius: 14px; }
+  .s1-meta-row { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 12px; }
+  .s1-sub { font-size: 16px; font-weight: 500; color: rgba(255, 255, 255, 0.56); line-height: 1.22; }
+  .s1-pct { font-size: 18px; font-weight: 600; color: #E9EBEF; font-variant-numeric: tabular-nums; }
+  .s1-bar-row { display: flex; align-items: center; gap: 12px; }
+  .s1-track {
+    flex: 1; height: 46px; border-radius: 23px;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 4px; position: relative; overflow: hidden;
+    box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.42);
+  }
+  .s1-fill {
+    height: 100%; width: 0%; border-radius: 19px;
+    background: linear-gradient(90deg, #6EFFD6 0%, #60BEFF 65%, #966EFF 100%);
+    box-shadow: 0 0 20px rgba(110, 255, 214, 0.42), inset 0 1px 1px rgba(255, 255, 255, 0.55);
+    position: relative;
+  }
+  .s1-fill::after {
+    content: ''; position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
+    width: 3px; height: 16px; border-radius: 2px; background: rgba(255, 255, 255, 0.88);
+  }
+  .s1-dotgrid {
+    width: 46px; height: 46px; border-radius: 23px;
+    background: rgba(255, 255, 255, 0.11);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    display: grid; grid-template-columns: repeat(3, 4px); grid-template-rows: repeat(3, 4px);
+    gap: 4px; place-content: center;
+  }
+  .s1-dotgrid span { width: 4px; height: 4px; border-radius: 50%; background: rgba(255, 255, 255, 0.72); }
+
+  /* ===================== SHOT 2: 3 Tactile Ceramic Pastel Schedule Cards ===================== */
+  .s2-stack { display: flex; flex-direction: column; gap: 22px; width: 570px; }
+  .s2-card {
+    height: 164px; border-radius: 28px; padding: 26px 32px;
+    display: flex; align-items: center; justify-content: space-between;
+    box-shadow:
+      0 24px 52px rgba(18, 18, 22, 0.065),
+      0 3px 8px rgba(18, 18, 22, 0.035),
+      inset 0 1.5px 0 rgba(255, 255, 255, 0.92);
+    border: 1px solid rgba(18, 18, 22, 0.055);
+    will-change: transform, opacity;
+  }
+  .s2-c1 { background: linear-gradient(135deg, #F2F7FE 0%, #E7F0FB 100%); }
+  .s2-c2 { background: linear-gradient(135deg, #EEFBF6 0%, #E2F5ED 100%); }
+  .s2-c3 { background: linear-gradient(135deg, #F6F2FE 0%, #ECE5FB 100%); }
+  .s2-left { display: flex; flex-direction: column; gap: 4px; }
+  .s2-kicker { font-size: 14px; font-weight: 600; letter-spacing: 0.08em; color: #545660; text-transform: uppercase; }
+  .s2-subdate { font-size: 13px; font-weight: 500; color: #8B8E98; margin-bottom: 6px; }
+  .s2-val-row { display: flex; align-items: center; gap: 14px; }
+  .s2-time { font-size: 42px; font-weight: 600; letter-spacing: -0.03em; color: #16171B; line-height: 1; font-variant-numeric: tabular-nums; }
+  .s2-pill { padding: 5px 13px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+  .s2-pill-sky    { background: #DCEBFC; color: #2463A8; }
+  .s2-pill-mint   { background: #D2F3E6; color: #0F6F52; }
+  .s2-pill-violet { background: #E5DDFB; color: #5935A8; }
+  .s2-ring-wrap { position: relative; width: 102px; height: 102px; display: flex; align-items: center; justify-content: center; }
+  .s2-ring-label { position: absolute; font-size: 18px; font-weight: 600; color: #1A1B20; font-variant-numeric: tabular-nums; }
+
+  /* ===================== SHOT 3: Matte Anodized Wallet Pocket + Tactile Cards ===================== */
+  .s3-wrap { position: relative; width: 440px; height: 420px; display: flex; align-items: flex-end; justify-content: center; }
+  .s3-backframe {
+    position: absolute; bottom: 0; width: 416px; height: 404px; border-radius: 54px;
+    background: linear-gradient(160deg, #1E1E22 0%, #121215 100%);
+    box-shadow: 0 46px 96px rgba(16, 16, 20, 0.25), 0 14px 32px rgba(16, 16, 20, 0.14);
+  }
+  .s3-card {
+    position: absolute; width: 380px; height: 222px; border-radius: 36px; padding: 22px 28px;
+    display: flex; justify-content: space-between; align-items: flex-start;
+    border-top: 1.5px solid rgba(255, 255, 255, 0.45);
+    will-change: transform;
+  }
+  .s3-card-mint {
+    bottom: 158px;
+    background: linear-gradient(135deg, #74FFE0 0%, #4BE2C0 100%);
+    color: #0D2921; box-shadow: 0 -4px 22px rgba(0, 0, 0, 0.18);
+  }
+  .s3-card-violet {
+    bottom: 94px;
+    background: linear-gradient(135deg, #9873FF 0%, #6B4AE6 100%);
+    color: #FFFFFF; box-shadow: 0 -6px 26px rgba(0, 0, 0, 0.25);
+  }
+  .s3-card-chip { font-size: 16px; font-weight: 600; letter-spacing: 0.08em; display: flex; align-items: center; gap: 10px; }
+  .s3-card-tag { font-size: 14px; font-weight: 600; letter-spacing: 0.06em; opacity: 0.80; }
+  .s3-pocket {
+    position: relative; z-index: 4; width: 416px; height: 242px;
+    border-radius: 44px 44px 54px 54px;
+    background:
+      radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0) 60%),
+      linear-gradient(180deg, #212126 0%, #141417 100%);
+    border-top: 1.5px solid rgba(255, 255, 255, 0.18);
+    padding: 34px 36px; display: flex; flex-direction: column; justify-content: space-between;
+    box-shadow: 0 -14px 36px rgba(0, 0, 0, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.10);
+  }
+  .s3-p-top { display: flex; justify-content: space-between; align-items: center; }
+  .s3-p-label { display: flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 500; color: rgba(255, 255, 255, 0.78); }
+  .s3-plus {
+    width: 40px; height: 40px; border-radius: 50%; background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.12); color: #FFFFFF;
+    display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 500;
+  }
+  .s3-counter { font-size: 56px; font-weight: 600; letter-spacing: -0.03em; color: #FFFFFF; line-height: 1.04; font-variant-numeric: tabular-nums; }
+  .s3-p-sub { font-size: 16px; font-weight: 500; color: rgba(255, 255, 255, 0.46); margin-top: 4px; }
+
+  /* ===================== SHOT 4: TRUE FLUID LAYOUT MORPH (ZERO OVERLAP!) ===================== */
+  #scene4-cam {
+    position: relative; width: 1920px; height: 1080px;
+    display: flex; align-items: center; justify-content: center;
+    transform-origin: 1110px 604px;
+    will-change: transform;
+  }
+  .s4-halo {
+    position: absolute; width: 460px; height: 140px; border-radius: 70px;
+    background: linear-gradient(90deg, rgba(110, 255, 214, 0.42), rgba(96, 190, 255, 0.34));
+    filter: blur(44px); opacity: 0;
+  }
+  /* Single unified morphing container: expands cleanly from Mint Pill -> Pure White Lumora Today Card! */
+  #s4-morph {
+    position: relative;
+    width: 392px; height: 86px; border-radius: 26px;
+    background: linear-gradient(135deg, #D5FAEE 0%, #C8F3EA 100%);
+    border: 1.5px solid rgba(255, 255, 255, 0.92);
+    box-shadow: 0 28px 66px rgba(18, 22, 26, 0.12), 0 6px 16px rgba(18, 22, 26, 0.06);
+    overflow: hidden;
+    z-index: 5;
+  }
+  #s4-pill-inner {
+    position: absolute; inset: 0;
+    padding: 0 14px 0 18px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .s4-pill-left { display: flex; align-items: center; gap: 16px; }
+  .s4-pill-icon { width: 52px; height: 52px; border-radius: 16px; }
+  .s4-pill-txt { font-size: 24px; font-weight: 600; color: #0E231D; letter-spacing: -0.02em; white-space: nowrap; }
+  #s4-pill-plus {
+    width: 54px; height: 54px; border-radius: 18px; background: #0F2B23; color: #6EFFD6;
+    display: flex; align-items: center; justify-content: center; font-size: 28px; font-weight: 500;
+    transform-origin: center;
+  }
+  #s4-card-inner {
+    position: absolute; inset: 0;
+    padding: 36px 40px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .s4-card-top { display: flex; align-items: center; gap: 26px; }
+  .s4-icon-large { width: 112px; height: 112px; border-radius: 28px; flex-shrink: 0; }
+  .s4-c-title { font-size: 32px; font-weight: 600; color: #16171B; letter-spacing: -0.025em; }
+  .s4-c-sub { font-size: 18px; font-weight: 500; color: #848792; margin-top: 2px; }
+  .s4-c-stat { font-size: 24px; font-weight: 600; color: #16171B; margin-top: 10px; }
+  .s4-c-stat span { font-size: 16px; font-weight: 500; color: #0E8F6B; margin-left: 10px; }
+  .s4-card-bot { display: flex; align-items: center; justify-content: space-between; }
+  .s4-bot-lbl { font-size: 15px; font-weight: 500; color: #9396A0; }
+  .s4-bot-val { font-size: 26px; font-weight: 600; color: #16171B; }
+  .s4-cta-row { display: flex; align-items: center; gap: 14px; }
+  .s4-cta {
+    width: 244px; height: 70px; border-radius: 35px; background: #151518; color: #FFFFFF;
+    font-size: 22px; font-weight: 600; letter-spacing: -0.01em;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 14px 30px rgba(21, 21, 24, 0.24);
+  }
+  .s4-shield-btn {
+    width: 70px; height: 70px; border-radius: 50%; background: #151518;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 14px 30px rgba(21, 21, 24, 0.20);
+  }
+  #s4-cursor {
+    position: absolute; width: 44px; height: 44px; z-index: 15; pointer-events: none;
+    filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.28)); opacity: 0;
+  }
+
+  /* ===================== SHOT 5A: REAL 3D TITANIUM iPHONE 16 PRO + DOLOMITES + LIQUID-GLASS DOCK ===================== */
+  .s5a-wrap {
+    position: relative; width: 1360px; height: 860px;
+    display: flex; align-items: flex-end; justify-content: center;
+    transform-style: preserve-3d;
+  }
+  .s5a-phone {
+    width: 1120px; height: 790px;
+    border-radius: 132px 132px 0 0;
+    /* Realistic Brushed Natural Titanium Chassis */
+    background: linear-gradient(125deg, #56585F 0%, #2C2D33 20%, #1A1B1F 55%, #3B3D44 82%, #24252A 100%);
+    padding: 12px 12px 0;
+    box-shadow:
+      0 -30px 100px rgba(0, 0, 0, 0.85),
+      0 0 0 1.5px rgba(255, 255, 255, 0.28),
+      inset 0 2px 2px rgba(255, 255, 255, 0.42);
+    position: relative;
+  }
+  /* Physical Titanium Side Buttons */
+  .s5a-btn-l { position: absolute; left: -6px; top: 240px; width: 6px; height: 84px; border-radius: 4px 0 0 4px; background: linear-gradient(180deg, #686A72, #2B2C31); }
+  .s5a-btn-r { position: absolute; right: -6px; top: 290px; width: 6px; height: 118px; border-radius: 0 4px 4px 0; background: linear-gradient(180deg, #686A72, #2B2C31); }
+
+  .s5a-oled-bezel {
+    width: 100%; height: 100%; border-radius: 120px 120px 0 0;
+    background: #050507; padding: 14px 14px 0;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.10);
+  }
+  .s5a-screen {
+    width: 100%; height: 100%; border-radius: 106px 106px 0 0;
+    /* Real 2K CC0 Italian Dolomites alpine sunlit mountain photography! */
+    background:
+      linear-gradient(180deg, rgba(10, 18, 32, 0.16) 0%, rgba(10, 14, 22, 0.18) 55%, rgba(8, 10, 16, 0.56) 100%),
+      url('file:///D:/Video%20Experiment/Video%20Meme%20Contest/lumora_dual_27s/assets/dolomites_wallpaper.jpg') center 18% / cover no-repeat;
+    position: relative; overflow: hidden;
+    display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
+    padding-bottom: 66px;
+  }
+  /* True Optical Liquid-Glass iOS Dock */
+  .s5a-dock {
+    position: relative; z-index: 6;
+    width: 816px; height: 196px; border-radius: 58px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.22) 0%, rgba(28, 32, 44, 0.44) 100%);
+    backdrop-filter: blur(28px) saturate(190%);
+    -webkit-backdrop-filter: blur(28px) saturate(190%);
+    border: 1.5px solid rgba(255, 255, 255, 0.34);
+    box-shadow:
+      0 28px 70px rgba(0, 0, 0, 0.55),
+      inset 0 2px 1px rgba(255, 255, 255, 0.42),
+      inset 0 -2px 8px rgba(0, 0, 0, 0.22);
+    display: flex; align-items: center; justify-content: space-evenly; padding: 0 22px;
+  }
+
+  /* Sculpted 3D Apple iOS App Icons (ZERO cheap wireframe boxes!) */
+  .ios-app {
+    width: 132px; height: 132px; border-radius: 34px;
+    position: relative; overflow: hidden;
+    box-shadow:
+      0 14px 30px rgba(0, 0, 0, 0.36),
+      inset 0 1.5px 1px rgba(255, 255, 255, 0.48);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+  }
+  .ios-cal { background: linear-gradient(180deg, #FFFFFF 0%, #ECEEF2 100%); }
+  .ios-cal-hdr {
+    position: absolute; top: 0; left: 0; right: 0; height: 38px;
+    background: linear-gradient(180deg, #FF4D42 0%, #D92B21 100%);
+    color: #FFFFFF; font-size: 16px; font-weight: 700; letter-spacing: 0.08em;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .ios-cal-day { margin-top: 32px; font-size: 62px; font-weight: 600; color: #16171A; line-height: 1; }
+
+  .ios-clock { background: linear-gradient(155deg, #25272E 0%, #111216 100%); border: 1px solid rgba(255,255,255,0.16); }
+  .ios-focus { background: linear-gradient(145deg, #5E5CE6 0%, #3634A3 100%); border: 1px solid rgba(255,255,255,0.28); }
+
+  .s5a-app-lumora { width: 136px; height: 136px; border-radius: 35px; }
+  .s5a-tap-ring {
+    position: absolute; width: 146px; height: 146px; border-radius: 50%;
+    border: 2.5px solid rgba(110, 255, 214, 0.9); opacity: 0; pointer-events: none; z-index: 8;
+  }
+  .s5a-homebar { position: absolute; bottom: 22px; width: 324px; height: 10px; border-radius: 5px; background: rgba(255, 255, 255, 0.72); z-index: 6; }
+
+  /* ===================== SHOT 5B: REAL 3D MACBOOK PRO / iPAD PRO GLASS DISPLAY ===================== */
+  .s5b-wrap {
+    position: relative; width: 1520px; height: 880px;
+    display: flex; align-items: center; justify-content: center;
+    transform-style: preserve-3d;
+  }
+  .s5b-chassis {
+    width: 1360px; height: 800px; border-radius: 44px;
+    background: linear-gradient(135deg, #5A5C64 0%, #27282D 28%, #16171B 68%, #3B3D45 100%);
+    padding: 10px;
+    box-shadow:
+      0 52px 130px rgba(0, 0, 0, 0.80),
+      0 0 0 1px rgba(255, 255, 255, 0.24),
+      inset 0 2px 2px rgba(255, 255, 255, 0.36);
+  }
+  .s5b-inner-bezel {
+    width: 100%; height: 100%; border-radius: 34px;
+    background: #060608; padding: 12px; position: relative;
+  }
+  .s5b-display {
+    width: 100%; height: 100%; border-radius: 24px;
+    /* Real sunlit Italian Dolomites photograph! */
+    background:
+      linear-gradient(180deg, rgba(12, 20, 34, 0.14) 0%, rgba(10, 14, 24, 0.22) 100%),
+      url('file:///D:/Video%20Experiment/Video%20Meme%20Contest/lumora_dual_27s/assets/dolomites_wallpaper.jpg') center 16% / cover no-repeat;
+    position: relative; overflow: hidden;
+  }
+  .s5b-menubar {
+    height: 46px; width: 100%;
+    background: rgba(14, 18, 28, 0.44);
+    backdrop-filter: blur(22px) saturate(180%);
+    -webkit-backdrop-filter: blur(22px) saturate(180%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    padding: 0 28px; display: flex; align-items: center; justify-content: space-between;
+    color: rgba(255, 255, 255, 0.94); font-size: 15px; font-weight: 500;
+    position: relative; z-index: 5;
+  }
+  .s5b-mb-left { display: flex; align-items: center; gap: 22px; }
+  .s5b-mb-right { display: flex; align-items: center; gap: 16px; font-variant-numeric: tabular-nums; }
+
+  /* True Optical Liquid-Glass Floating Notification Pill */
+  .s5b-notif {
+    position: absolute; top: 215px; left: 50%; width: 700px; height: 172px; margin-left: -350px;
+    border-radius: 46px;
+    background: linear-gradient(160deg, rgba(22, 24, 32, 0.72) 0%, rgba(14, 16, 22, 0.82) 100%);
+    backdrop-filter: blur(34px) saturate(200%);
+    -webkit-backdrop-filter: blur(34px) saturate(200%);
+    border: 1.5px solid rgba(255, 255, 255, 0.26);
+    box-shadow:
+      0 38px 90px rgba(0, 0, 0, 0.62),
+      inset 0 2px 1px rgba(255, 255, 255, 0.34),
+      inset 0 -2px 10px rgba(0, 0, 0, 0.35);
+    padding: 0 38px; display: flex; align-items: center; justify-content: space-between;
+    z-index: 6;
+  }
+  .s5b-n-brand { font-size: 27px; font-weight: 600; color: #FFFFFF; letter-spacing: -0.02em; }
+  .s5b-n-sub { font-size: 17px; font-weight: 500; color: rgba(255, 255, 255, 0.62); }
+  .s5b-n-center { width: 102px; height: 102px; border-radius: 28px; }
+  .s5b-n-badge {
+    display: inline-block; padding: 10px 20px; border-radius: 999px;
+    background: rgba(110, 255, 214, 0.14);
+    border: 1px solid rgba(110, 255, 214, 0.36);
+    color: #7BFFE0; font-size: 16px; font-weight: 600;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  }
+
+  /* ===================== SHOT 6: REAL 3D TITANIUM iPHONE 16 PRO EDITORIAL SERIF + SHIMMER ===================== */
+  .s6-stage {
+    position: relative; width: 1920px; height: 1080px;
+    display: flex; align-items: center; justify-content: center;
+    transform-style: preserve-3d;
+  }
+  .s6-phone {
+    width: 504px; height: 952px; border-radius: 74px;
+    background: linear-gradient(140deg, #585A62 0%, #26272C 26%, #141418 58%, #3A3C44 86%, #202126 100%);
+    padding: 8px;
+    box-shadow:
+      0 52px 120px rgba(0, 0, 0, 0.78),
+      0 0 0 1px rgba(255, 255, 255, 0.22),
+      inset 0 2px 2px rgba(255, 255, 255, 0.36);
+    position: relative;
+  }
+  .s6-btn-vol1 { position: absolute; left: -4px; top: 190px; width: 4px; height: 52px; border-radius: 3px 0 0 3px; background: #54565E; }
+  .s6-btn-vol2 { position: absolute; left: -4px; top: 256px; width: 4px; height: 52px; border-radius: 3px 0 0 3px; background: #54565E; }
+  .s6-btn-pwr  { position: absolute; right: -4px; top: 224px; width: 4px; height: 84px; border-radius: 0 3px 3px 0; background: #54565E; }
+
+  .s6-oled-bezel {
+    width: 100%; height: 100%; border-radius: 66px; background: #050507; padding: 10px;
+  }
+  .s6-screen {
+    width: 100%; height: 100%; border-radius: 56px;
+    background: radial-gradient(ellipse at 50% 0%, #1C1E26 0%, #121215 46%, #0E0E11 100%);
+    position: relative; overflow: hidden; padding: 22px 34px 28px;
+    display: flex; flex-direction: column;
+  }
+  .s6-island {
+    width: 132px; height: 34px; border-radius: 17px; background: #030304;
+    margin: 0 auto 30px; position: relative;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+  }
+  .s6-island::after {
+    content: ''; position: absolute; right: 12px; top: 9px; width: 15px; height: 15px; border-radius: 50%;
+    background: radial-gradient(circle at 38% 35%, #2B4268 0%, #0A1020 55%, #040508 100%);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+  }
+  .s6-serif-title {
+    font-family: 'EditorialSerif', Georgia, serif;
+    font-size: 52px; font-weight: 400; line-height: 1.08; letter-spacing: -0.02em;
+    color: #F4F5F7; margin-bottom: 18px;
+  }
+  .s6-meta-pills { display: flex; gap: 10px; margin-bottom: 28px; }
+  .s6-mpill {
+    padding: 7px 14px; border-radius: 999px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    color: rgba(255, 255, 255, 0.78); font-size: 13px; font-weight: 500;
+    display: flex; align-items: center; gap: 7px;
+  }
+  .s6-body-area { position: relative; flex: 1; overflow: hidden; }
+  .s6-raw-notes {
+    position: absolute; inset: 0; display: flex; flex-direction: column; gap: 16px;
+    font-size: 18px; font-weight: 400; color: rgba(255, 255, 255, 0.56); line-height: 1.48;
+  }
+  .s6-structured {
+    position: absolute; inset: 0; display: flex; flex-direction: column; gap: 24px;
+    clip-path: inset(0 0 100% 0);
+  }
+  .s6-block-h { font-size: 17px; font-weight: 600; color: #F4F5F7; display: flex; align-items: center; gap: 9px; margin-bottom: 6px; }
+  .s6-hash { color: #6EFFD6; font-weight: 700; }
+  .s6-bullet { font-size: 15px; font-weight: 400; color: rgba(255, 255, 255, 0.70); padding-left: 18px; line-height: 1.5; position: relative; }
+  .s6-bullet::before { content: ''; position: absolute; left: 4px; top: 9px; width: 5px; height: 5px; border-radius: 50%; background: rgba(110, 255, 214, 0.72); }
+  #s6-shimmer-bar {
+    position: absolute; left: -24px; right: -24px; height: 84px; top: -90px;
+    background: linear-gradient(180deg, rgba(110, 255, 214, 0) 0%, rgba(110, 255, 214, 0.24) 44%, rgba(255, 255, 255, 0.50) 50%, rgba(96, 190, 255, 0.20) 56%, rgba(96, 190, 255, 0) 100%);
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, black 14%, black 86%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, black 14%, black 86%, transparent 100%);
+    filter: blur(8px); opacity: 0; pointer-events: none; z-index: 6;
+  }
+  .s6-toggle-wrap {
+    margin: 0 auto 14px; width: 286px; height: 52px; border-radius: 26px;
+    background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(255, 255, 255, 0.11);
+    padding: 5px; display: flex; position: relative; z-index: 4;
+  }
+  .s6-toggle-thumb {
+    position: absolute; top: 5px; left: 5px; width: 136px; height: 40px; border-radius: 20px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.12));
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+  .s6-toggle-opt { flex: 1; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 500; color: rgba(255, 255, 255, 0.56); position: relative; z-index: 2; }
+  .s6-toggle-opt.active { color: #FFFFFF; }
+  .s6-ask-card {
+    position: absolute; left: 22px; right: 22px; bottom: 24px; border-radius: 28px;
+    background: rgba(26, 28, 36, 0.88);
+    backdrop-filter: blur(24px) saturate(180%);
+    -webkit-backdrop-filter: blur(24px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    padding: 18px 18px 16px 22px; box-shadow: 0 24px 50px rgba(0, 0, 0, 0.65);
+    display: flex; flex-direction: column; gap: 14px; z-index: 8; opacity: 0;
+  }
+  .s6-ask-chip { display: flex; align-items: center; gap: 12px; font-size: 15px; font-weight: 500; color: #EAEBEF; }
+  .s6-ask-badge { width: 32px; height: 32px; border-radius: 10px; }
+  .s6-ask-input {
+    display: flex; align-items: center; justify-content: space-between; padding-top: 6px;
+    border-top: 1px solid rgba(255, 255, 255, 0.10); font-size: 15px; color: rgba(255, 255, 255, 0.45);
+  }
+  .s6-send-btn {
+    width: 36px; height: 36px; border-radius: 50%;
+    background: linear-gradient(135deg, #6EFFD6 0%, #60BEFF 100%);
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 0 18px rgba(110, 255, 214, 0.42);
+  }
+
+  /* ===================== SHOT 7: CURVED OPTICAL LIQUID-GLASS MICRO-LED CAPSULE ===================== */
+  .s7-capsule {
+    width: 572px; height: 258px; border-radius: 129px;
+    background:
+      radial-gradient(ellipse at 50% 8%, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0) 56%),
+      linear-gradient(165deg, rgba(40, 44, 54, 0.78) 0%, rgba(20, 22, 28, 0.92) 100%);
+    border: 1.5px solid rgba(255, 255, 255, 0.24);
+    box-shadow:
+      0 42px 100px rgba(0, 0, 0, 0.70),
+      0 0 60px rgba(110, 255, 214, 0.08),
+      inset 0 2px 2px rgba(255, 255, 255, 0.34),
+      inset 0 -3px 12px rgba(0, 0, 0, 0.45);
+    display: flex; align-items: center; justify-content: space-evenly; padding: 0 40px; position: relative;
+  }
+  .s7-leds { display: flex; align-items: center; gap: 12px; width: 146px; height: 76px; justify-content: center; position: relative; }
+  .s7-led-glow {
+    position: absolute; width: 160px; height: 76px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(110, 255, 214, 0.48) 0%, rgba(110, 255, 214, 0) 70%);
+    filter: blur(16px);
+  }
+  .s7-bar { width: 12px; height: 12px; border-radius: 6px; background: #85FFE4; box-shadow: 0 0 16px rgba(110, 255, 214, 0.90), 0 0 4px #FFFFFF; position: relative; z-index: 2; }
+  .s7-stop {
+    width: 58px; height: 58px; border-radius: 16px;
+    background: linear-gradient(155deg, rgba(255, 255, 255, 0.88) 0%, rgba(210, 214, 224, 0.74) 100%);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35), inset 0 1px 1px #FFFFFF;
+  }
+
+  /* ===================== SHOT 8: REAL 3D iPAD PRO TITANIUM GLASS TABLET + 6 FROSTED GLASS WIDGETS ===================== */
+  #s8-cam {
+    position: relative; width: 1920px; height: 1080px;
+    display: flex; align-items: center; justify-content: center;
+    transform-origin: 960px 792px;
+    transform-style: preserve-3d;
+  }
+  .s8-tablet-chassis {
+    width: 1220px; height: 796px; border-radius: 52px;
+    background: linear-gradient(135deg, #5C5E67 0%, #27282E 28%, #16171C 68%, #3E4049 100%);
+    padding: 10px;
+    box-shadow:
+      0 56px 140px rgba(0, 0, 0, 0.82),
+      0 0 0 1px rgba(255, 255, 255, 0.22),
+      inset 0 2px 2px rgba(255, 255, 255, 0.36);
+    position: relative;
+  }
+  .s8-tablet-bezel {
+    width: 100%; height: 100%; border-radius: 42px; background: #050608; padding: 14px; position: relative;
+  }
+  /* Subtle FaceTime glass lens on top bezel */
+  .s8-tablet-bezel::before {
+    content: ''; position: absolute; top: 4px; left: 50%; margin-left: -4px;
+    width: 7px; height: 7px; border-radius: 50%;
+    background: radial-gradient(circle, #355485 0%, #0C1220 70%);
+  }
+  .s8-screen {
+    width: 100%; height: 100%; border-radius: 30px; position: relative; overflow: hidden;
+    background:
+      linear-gradient(160deg, rgba(14, 18, 28, 0.72) 0%, rgba(12, 14, 20, 0.84) 100%),
+      url('file:///D:/Video%20Experiment/Video%20Meme%20Contest/lumora_dual_27s/assets/dark_glass_bg.jpg') center / cover no-repeat;
+    padding: 28px 30px 24px; display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .s8-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr);
+    gap: 18px; flex: 1; margin-bottom: 22px; position: relative; z-index: 4;
+  }
+  .s8-tile {
+    border-radius: 26px;
+    background: linear-gradient(155deg, rgba(38, 42, 54, 0.56) 0%, rgba(20, 22, 30, 0.72) 100%);
+    backdrop-filter: blur(26px) saturate(180%);
+    -webkit-backdrop-filter: blur(26px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.30), inset 0 1.5px 0 rgba(255, 255, 255, 0.18);
+    padding: 22px 24px; display: flex; flex-direction: column; justify-content: space-between;
+    position: relative; overflow: hidden;
+  }
+  .s8-tile-active {
+    border: 1.5px solid rgba(110, 255, 214, 0.58);
+    background: linear-gradient(155deg, rgba(110, 255, 214, 0.14) 0%, rgba(20, 28, 34, 0.74) 100%);
+    box-shadow: 0 0 42px rgba(110, 255, 214, 0.14), inset 0 1.5px 0 rgba(110, 255, 214, 0.42);
+  }
+  .s8-t-top { display: flex; justify-content: space-between; align-items: center; }
+  .s8-t-tag { font-size: 12px; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase; color: rgba(255, 255, 255, 0.54); }
+  .s8-t-dot { width: 9px; height: 9px; border-radius: 50%; }
+  .s8-t-big { font-size: 40px; font-weight: 600; letter-spacing: -0.03em; color: #F7F8FA; line-height: 1.04; }
+  .s8-t-name { font-size: 17px; font-weight: 500; color: rgba(255, 255, 255, 0.78); margin-top: 5px; }
+  .s8-mini-bar { height: 5px; border-radius: 3px; background: rgba(255, 255, 255, 0.10); overflow: hidden; margin-top: 8px; }
+  .s8-mini-fill { height: 100%; border-radius: 3px; }
+  .s8-t-sub { font-size: 13px; font-weight: 500; color: rgba(255, 255, 255, 0.48); margin-top: 6px; }
+
+  .s8-controls {
+    display: flex; align-items: center; justify-content: center; gap: 18px; height: 74px;
+    position: relative; z-index: 5;
+  }
+  .s8-cbtn {
+    width: 84px; height: 62px; border-radius: 31px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0.08) 100%);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.30);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .s8-cbtn-lumora { width: 108px; height: 62px; border-radius: 31px; }
+
+  /* Optical Liquid-Glass Vertical Pill Collapse */
+  #s8-vpill {
+    position: absolute; width: 152px; height: 312px; border-radius: 76px;
+    background:
+      radial-gradient(ellipse at 50% 10%, rgba(255, 255, 255, 0.20) 0%, rgba(255, 255, 255, 0) 55%),
+      linear-gradient(180deg, rgba(40, 44, 56, 0.85) 0%, rgba(18, 20, 26, 0.94) 100%);
+    border: 1.5px solid rgba(255, 255, 255, 0.26);
+    box-shadow: 0 32px 86px rgba(0, 0, 0, 0.78), 0 0 64px rgba(110, 255, 214, 0.16), inset 0 2px 2px rgba(255, 255, 255, 0.34);
+    display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+    padding: 36px 0 42px; opacity: 0;
+  }
+  .s8-vpill-dots { display: flex; gap: 8px; }
+  .s8-vpill-dots span { width: 8px; height: 8px; border-radius: 50%; background: #6EFFD6; box-shadow: 0 0 12px rgba(110, 255, 214, 0.9); }
+
+  /* ===================== SHOT 9: OFFICIAL LUMORA LOGO ANIMATION + USER SCREENSHOT WHITE BLOOM WORDMARK ===================== */
+  .s9-wrap { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px; position: relative; }
+  .s9-ambient-bloom {
+    position: absolute; width: 760px; height: 240px; border-radius: 50%;
+    background: radial-gradient(ellipse, rgba(255, 255, 255, 0.12) 0%, rgba(110, 255, 214, 0.045) 45%, rgba(20, 20, 24, 0) 75%);
+    filter: blur(38px); pointer-events: none;
+  }
+  .s9-lockup { display: flex; align-items: center; justify-content: center; gap: 30px; position: relative; z-index: 2; }
+  .s9-logo-svg {
+    width: 112px; height: 112px; overflow: visible; transform: translateY(5px);
+    filter: drop-shadow(0 0 14px rgba(110, 255, 214, 0.45)) drop-shadow(0 0 34px rgba(96, 190, 255, 0.25));
+  }
+  .s9-wordmark {
+    font-family: 'Poppins', -apple-system, sans-serif;
+    font-size: 116px; font-weight: 600; letter-spacing: -0.03em; line-height: 1; color: #FFFFFF;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.76), 0 0 28px rgba(255, 255, 255, 0.42), 0 0 62px rgba(255, 255, 255, 0.20);
+  }
+  .s9-url {
+    font-family: 'Poppins', -apple-system, sans-serif;
+    font-size: 20px; font-weight: 500; letter-spacing: 0.16em;
+    color: rgba(255, 255, 255, 0.58); text-shadow: 0 0 16px rgba(255, 255, 255, 0.24); opacity: 0;
+  }
+</style>
+</head>
+<body>
+
+<div id="stage">
+  <div id="bg-light"></div>
+  <div id="bg-dark"></div>
+
+  <!-- Tactile Photographic Micro-Grain Texture Overlay -->
+  <div id="grain-overlay"></div>
+
+  <!-- Shared Official Lumora Gradient & Directional Shimmer Filter -->
+  <svg width="0" height="0" style="position:absolute">
+    <defs>
+      <linearGradient id="lg-main" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#6effd6"/>
+        <stop offset="50%" stop-color="#60beff"/>
+        <stop offset="100%" stop-color="#966eff"/>
+      </linearGradient>
+      <filter id="h-shimmer" x="-20%" y="-10%" width="140%" height="120%">
+        <feGaussianBlur id="h-shimmer-blur" in="SourceGraphic" stdDeviation="0 0" />
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- ==================== SHOT 1 (0.00 - 3.24s) ==================== -->
+  <div id="scene1" class="scene">
+    <div id="s1-card" class="s1-squircle">
+      <div class="s1-top">
+        <div class="s1-title">Day<br>planned</div>
+        <div class="lumora-glass-icon s1-mini-badge">
+          <svg width="24" height="24" viewBox="0 0 40 40">
+            <path d="M33 26a14 14 0 1 1 0-12" fill="none" stroke="url(#lg-main)" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="20" cy="20" r="4" fill="#6effd6"/>
+            <circle cx="35" cy="20" r="2.6" fill="#ffffff"/>
+          </svg>
+        </div>
+      </div>
+      <div>
+        <div class="s1-meta-row">
+          <div class="s1-sub">Today's<br>blocks</div>
+          <div id="s1-pct" class="s1-pct">0%</div>
+        </div>
+        <div class="s1-bar-row">
+          <div class="s1-track"><div id="s1-fill" class="s1-fill"></div></div>
+          <div class="s1-dotgrid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SHOT 2 (3.24 - 6.77s) ==================== -->
+  <div id="scene2" class="scene">
+    <div id="s2-stack" class="s2-stack">
+      <div id="s2-c1" class="s2-card s2-c1">
+        <div class="s2-left">
+          <div class="s2-kicker">Design review</div>
+          <div class="s2-subdate">Today · Lumora AI</div>
+          <div class="s2-val-row"><div class="s2-time">09:00</div><div class="s2-pill s2-pill-sky">On track</div></div>
+        </div>
+        <div class="s2-ring-wrap">
+          <svg width="102" height="102" viewBox="0 0 102 102">
+            <circle cx="51" cy="51" r="42" fill="none" stroke="rgba(22,23,27,0.09)" stroke-width="4.5"/>
+            <circle id="s2-r1" cx="51" cy="51" r="42" fill="none" stroke="#3B82D6" stroke-width="4.5" stroke-linecap="round" transform="rotate(-90 51 51)" stroke-dasharray="263.89" stroke-dashoffset="263.89"/>
+          </svg>
+          <div id="s2-p1" class="s2-ring-label">0.0%</div>
+        </div>
+      </div>
+
+      <div id="s2-c2" class="s2-card s2-c2">
+        <div class="s2-left">
+          <div class="s2-kicker">Deep work</div>
+          <div class="s2-subdate">Today · 90m protected</div>
+          <div class="s2-val-row"><div class="s2-time">10:30</div><div class="s2-pill s2-pill-mint">Locked</div></div>
+        </div>
+        <div class="s2-ring-wrap">
+          <svg width="102" height="102" viewBox="0 0 102 102">
+            <circle cx="51" cy="51" r="42" fill="none" stroke="rgba(22,23,27,0.09)" stroke-width="4.5"/>
+            <circle id="s2-r2" cx="51" cy="51" r="42" fill="none" stroke="#169D76" stroke-width="4.5" stroke-linecap="round" transform="rotate(-90 51 51)" stroke-dasharray="263.89" stroke-dashoffset="263.89"/>
+          </svg>
+          <div id="s2-p2" class="s2-ring-label">0.0%</div>
+        </div>
+      </div>
+
+      <div id="s2-c3" class="s2-card s2-c3">
+        <div class="s2-left">
+          <div class="s2-kicker">Lunch walk</div>
+          <div class="s2-subdate">Today · Focus reset</div>
+          <div class="s2-val-row"><div class="s2-time">12:30</div><div class="s2-pill s2-pill-violet">Scheduled</div></div>
+        </div>
+        <div class="s2-ring-wrap">
+          <svg width="102" height="102" viewBox="0 0 102 102">
+            <circle cx="51" cy="51" r="42" fill="none" stroke="rgba(22,23,27,0.09)" stroke-width="4.5"/>
+            <circle id="s2-r3" cx="51" cy="51" r="42" fill="none" stroke="#7651D9" stroke-width="4.5" stroke-linecap="round" transform="rotate(-90 51 51)" stroke-dasharray="263.89" stroke-dashoffset="263.89"/>
+          </svg>
+          <div id="s2-p3" class="s2-ring-label">0.0%</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SHOT 3 (6.77 - 9.59s) ==================== -->
+  <div id="scene3" class="scene">
+    <div id="s3-wrap" class="s3-wrap">
+      <div class="s3-backframe"></div>
+      <div id="s3-card-mint" class="s3-card s3-card-mint">
+        <div class="s3-card-chip">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="3"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          LHVP ···· BASE
+        </div>
+        <div class="s3-card-tag">ERC-721</div>
+      </div>
+      <div id="s3-card-violet" class="s3-card s3-card-violet">
+        <div class="s3-card-chip">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
+          DEEP FOCUS ···· 2.0s
+        </div>
+        <div class="s3-card-tag">LUMORA</div>
+      </div>
+      <div class="s3-pocket">
+        <div class="s3-p-top">
+          <div class="s3-p-label">
+            <svg width="22" height="22" viewBox="0 0 40 40">
+              <path d="M33 26a14 14 0 1 1 0-12" fill="none" stroke="url(#lg-main)" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="20" cy="20" r="4" fill="#6effd6"/>
+              <circle cx="35" cy="20" r="2.6" fill="#ffffff"/>
+            </svg>
+            Your focus
+          </div>
+          <div class="s3-plus">+</div>
+        </div>
+        <div>
+          <div id="s3-counter" class="s3-counter">0 pings</div>
+          <div class="s3-p-sub">Muted automatically today</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SHOT 4 (9.59 - 13.00s): FLUID LAYOUT MORPH ==================== -->
+  <div id="scene4" class="scene">
+    <div id="scene4-cam">
+      <div id="s4-halo" class="s4-halo"></div>
+      <div id="s4-morph">
+        <div id="s4-pill-inner">
+          <div class="s4-pill-left">
+            <div class="lumora-glass-icon s4-pill-icon">
+              <svg width="28" height="28" viewBox="0 0 40 40">
+                <path d="M33 26a14 14 0 1 1 0-12" fill="none" stroke="url(#lg-main)" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="20" cy="20" r="4" fill="#6effd6"/>
+                <circle cx="35" cy="20" r="2.6" fill="#ffffff"/>
+              </svg>
+            </div>
+            <div class="s4-pill-txt">Deep work</div>
+          </div>
+          <div id="s4-pill-plus">+</div>
+        </div>
+
+        <div id="s4-card-inner">
+          <div class="s4-card-top">
+            <div class="lumora-glass-icon s4-icon-large">
+              <svg width="58" height="58" viewBox="0 0 40 40">
+                <path d="M33 26a14 14 0 1 1 0-12" fill="none" stroke="url(#lg-main)" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="20" cy="20" r="4" fill="#6effd6"/>
+                <circle cx="35" cy="20" r="2.6" fill="#ffffff"/>
+              </svg>
+            </div>
+            <div>
+              <div class="s4-c-title">Lumora Today</div>
+              <div class="s4-c-sub">Auto-planned · 2.0s</div>
+              <div class="s4-c-stat">3 blocks<span>0 overlaps</span></div>
+            </div>
+          </div>
+          <div class="s4-card-bot">
+            <div>
+              <div class="s4-bot-lbl">Protected focus</div>
+              <div class="s4-bot-val">90 min</div>
+            </div>
+            <div class="s4-cta-row">
+              <div id="s4-cta" class="s4-cta">Start Focus</div>
+              <div class="s4-shield-btn">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#6EFFD6" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <polyline points="9 12 11 14 15 10"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="s4-cursor">
+        <svg width="42" height="42" viewBox="0 0 36 36">
+          <path d="M6 3 L6 28 L12.8 21.8 L17.6 31.5 L21.4 29.7 L16.7 20.1 L25.8 20.1 Z" fill="#111214" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SHOT 5A (13.00 - 14.18s): 3D TITANIUM iPHONE 16 PRO + DOLOMITES + LIQUID-GLASS DOCK ==================== -->
+  <div id="scene5a" class="scene">
+    <div id="s5a-wrap" class="s5a-wrap">
+      <div class="s5a-phone">
+        <div class="s5a-btn-l"></div>
+        <div class="s5a-btn-r"></div>
+        <div class="s5a-oled-bezel">
+          <div class="s5a-screen">
+            <div class="glass-glare"></div>
+            <div class="s5a-dock">
+              <!-- Sculpted Apple Calendar App -->
+              <div class="ios-app ios-cal">
+                <div class="ios-cal-hdr">THU</div>
+                <div class="ios-cal-day">7</div>
+              </div>
+              <!-- Hero Sculpted 3D Obsidian-Glass Official Lumora App Icon -->
+              <div id="s5a-lumora-btn" class="lumora-glass-icon s5a-app-lumora">
+                <div id="s5a-tap-ring" class="s5a-tap-ring"></div>
+                <svg width="72" height="72" viewBox="0 0 40 40" style="position:relative;z-index:2;filter:drop-shadow(0 0 10px rgba(110,255,214,0.4))">
+                  <path d="M33 26a14 14 0 1 1 0-12" fill="none" stroke="url(#lg-main)" stroke-width="4" stroke-linecap="round"/>
+                  <circle cx="20" cy="20" r="4" fill="#6effd6"/>
+                  <circle cx="35" cy="20" r="2.6" fill="#ffffff"/>
+                </svg>
+              </div>
+              <!-- Sculpted Apple Clock App -->
+              <div class="ios-app ios-clock">
+                <svg width="96" height="96" viewBox="0 0 100 100">
+                  <circle cx="50" cy="50" r="42" fill="#F8F9FB"/>
+                  <circle cx="50" cy="16" r="2" fill="#1C1D22"/><circle cx="50" cy="84" r="2" fill="#1C1D22"/>
+                  <circle cx="16" cy="50" r="2" fill="#1C1D22"/><circle cx="84" cy="50" r="2" fill="#1C1D22"/>
+                  <line x1="50" y1="50" x2="34" y2="34" stroke="#16171C" stroke-width="4.5" stroke-linecap="round"/>
+                  <line x1="50" y1="50" x2="72" y2="38" stroke="#16171C" stroke-width="3.5" stroke-linecap="round"/>
+                  <line x1="50" y1="56" x2="50" y2="20" stroke="#FF9500" stroke-width="1.8" stroke-linecap="round"/>
+                  <circle cx="50" cy="50" r="3.5" fill="#FF9500"/>
+                </svg>
+              </div>
+              <!-- Sculpted iOS Focus Crescent App -->
+              <div class="ios-app ios-focus">
+                <svg width="58" height="58" viewBox="0 0 24 24" fill="#FFFFFF" style="filter:drop-shadow(0 4px 10px rgba(0,0,0,0.28))">
+                  <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                </svg>
+              </div>
+            </div>
+            <div class="s5a-homebar"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SHOT 5B (14.18 - 15.40s): 3D MACBOOK PRO GLASS DISPLAY + DOLOMITES + LIQUID-GLASS NOTIF ==================== -->
+  <div id="scene5b" class="scene">
+    <div id="s5b-wrap" class="s5b-wrap">
+      <div class="s5b-chassis">
+        <div class="s5b-inner-bezel">
+          <div class="s5b-display">
+            <div class="glass-glare"></div>
+            <div class="s5b-menubar">
+              <div class="s5b-mb-left">
+                <svg width="18" height="18" viewBox="0 0 40 40">
+                  <path d="M33 26a14 14 0 1 1 0-12" fill="none" stroke="url(#lg-main)" stroke-width="4.5" stroke-linecap="round"/>
+                  <circle cx="20" cy="20" r="4" fill="#6effd6"/>
+                </svg>
+                <strong>Lumora</strong>
+                <span style="opacity:0.78">Today</span>
+                <span style="opacity:0.78">Focus</span>
+                <span style="opacity:0.78">Insights</span>
+              </div>
+              <div class="s5b-mb-right">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+                <svg width="24" height="14" viewBox="0 0 28 14"><rect x="1" y="1" width="23" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="3.5" y="3.5" width="16" height="7" rx="1.2" fill="#6EFFD6"/><rect x="25.5" y="4.5" width="2" height="5" rx="1" fill="currentColor"/></svg>
+                <span>Thu 09:00</span>
+              </div>
+            </div>
+
+            <div id="s5b-notif" class="s5b-notif">
+              <div>
+                <div class="s5b-n-brand">Lumora</div>
+                <div class="s5b-n-sub">Today's plan</div>
+              </div>
+              <div class="lumora-glass-icon s5b-n-center">
+                <svg width="56" height="56" viewBox="0 0 40 40" style="position:relative;z-index:2;filter:drop-shadow(0 0 10px rgba(110,255,214,0.45))">
+                  <path d="M33 26a14 14 0 1 1 0-12" fill="none" stroke="url(#lg-main)" stroke-width="4" stroke-linecap="round"/>
+                  <circle cx="20" cy="20" r="4" fill="#6effd6"/>
+                  <circle cx="35" cy="20" r="2.6" fill="#ffffff"/>
+                </svg>
+              </div>
+              <div class="s5b-n-badge">Planned in 2.0s</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SHOT 6 (15.40 - 18.45s): 3D TITANIUM iPHONE 16 PRO + EDITORIAL SERIF + SHIMMER ==================== -->
+  <div id="scene6" class="scene">
+    <div id="s6-stage" class="s6-stage">
+      <div id="s6-phone" class="s6-phone">
+        <div class="s6-btn-vol1"></div>
+        <div class="s6-btn-vol2"></div>
+        <div class="s6-btn-pwr"></div>
+        <div class="s6-oled-bezel">
+          <div class="s6-screen">
+            <div class="glass-glare"></div>
+            <div class="s6-island"></div>
+            <div class="s6-serif-title">Today's plan,<br>by Lumora</div>
+            <div class="s6-meta-pills">
+              <div class="s6-mpill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="3"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                Today, 09:00
+              </div>
+              <div class="s6-mpill">
+                <svg width="14" height="14" viewBox="0 0 40 40">
+                  <path d="M33 26a14 14 0 1 1 0-12" fill="none" stroke="url(#lg-main)" stroke-width="5" stroke-linecap="round"/>
+                  <circle cx="20" cy="20" r="4.5" fill="#6effd6"/>
+                </svg>
+                Lumora AI
+              </div>
+            </div>
+
+            <div class="s6-body-area">
+              <div id="s6-raw" class="s6-raw-notes" style="filter: url(#h-shimmer)">
+                <div>43 tasks scattered across inbox</div>
+                <div>"quick 15m sync" at 09:00</div>
+                <div>412 Slack pings unread since 8am</div>
+                <div>zero time left for deep work</div>
+                <div>remember lunch walk before 1pm</div>
+                <div>check Base LHVP pass status</div>
+              </div>
+
+              <div id="s6-struct" class="s6-structured">
+                <div>
+                  <div class="s6-block-h"><span class="s6-hash">#</span> 09:00 Design review</div>
+                  <div class="s6-bullet">Agenda locked · zero overlap</div>
+                  <div class="s6-bullet">Key prototypes queued first</div>
+                </div>
+                <div>
+                  <div class="s6-block-h"><span class="s6-hash">#</span> 10:30 Deep work</div>
+                  <div class="s6-bullet">90m protected · 412 pings muted</div>
+                  <div class="s6-bullet">Friction-free single-task window</div>
+                </div>
+                <div>
+                  <div class="s6-block-h"><span class="s6-hash">#</span> 12:30 Lunch walk</div>
+                  <div class="s6-bullet">Step away · keep habit streak</div>
+                </div>
+              </div>
+              <div id="s6-shimmer-bar"></div>
+            </div>
+
+            <div id="s6-toggle-wrap" class="s6-toggle-wrap">
+              <div id="s6-toggle-thumb" class="s6-toggle-thumb"></div>
+              <div id="s6-opt-raw" class="s6-toggle-opt active">Raw notes</div>
+              <div id="s6-opt-ai" class="s6-toggle-opt">Lumora AI</div>
+            </div>
+
+            <div id="s6-ask-card" class="s6-ask-card">
+              <div class="s6-ask-chip">
+                <div class="lumora-glass-icon s6-ask-badge">
+                  <svg width="18" height="18" viewBox="0 0 40 40">
+                    <path d="M33 26a14 14 0 1 1 0-12" fill="none" stroke="url(#lg-main)" stroke-width="5" stroke-linecap="round"/>
+                    <circle cx="20" cy="20" r="4.5" fill="#6effd6"/>
+                  </svg>
+                </div>
+                Protect afternoon deep work
+              </div>
+              <div class="s6-ask-input">
+                <span>Ask Lumora</span>
+                <div class="s6-send-btn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B131E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SHOT 7 (18.45 - 20.15s): OPTICAL LIQUID-GLASS MICRO-LED CAPSULE ==================== -->
+  <div id="scene7" class="scene">
+    <div id="s7-capsule" class="s7-capsule">
+      <div class="s7-leds">
+        <div class="s7-led-glow"></div>
+        <div id="s7-b1" class="s7-bar"></div>
+        <div id="s7-b2" class="s7-bar"></div>
+        <div id="s7-b3" class="s7-bar"></div>
+        <div id="s7-b4" class="s7-bar"></div>
+        <div id="s7-b5" class="s7-bar"></div>
+      </div>
+      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.78)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="6 15 12 9 18 15"/>
+      </svg>
+      <div class="s7-stop"></div>
+    </div>
+  </div>
+
+  <!-- ==================== SHOT 8 (20.15 - 24.20s): 3D TITANIUM iPAD PRO GLASS TABLET + 6 FROSTED GLASS WIDGETS ==================== -->
+  <div id="scene8" class="scene">
+    <div id="s8-cam">
+      <div id="s8-window" class="s8-tablet-chassis">
+        <div class="s8-tablet-bezel">
+          <div class="s8-screen">
+            <div class="glass-glare"></div>
+            <div class="s8-grid">
+              <div class="s8-tile">
+                <div class="s8-t-top"><span class="s8-t-tag">Block 01</span><span class="s8-t-dot" style="background:#60BEFF"></span></div>
+                <div>
+                  <div class="s8-t-big">09:00</div>
+                  <div class="s8-t-name">Design review</div>
+                  <div class="s8-mini-bar"><div class="s8-mini-fill" style="width:94%;background:#60BEFF"></div></div>
+                </div>
+                <div class="s8-t-sub">Agenda locked · 60m</div>
+              </div>
+
+              <div class="s8-tile s8-tile-active">
+                <div class="s8-t-top"><span class="s8-t-tag" style="color:#6EFFD6">Focus Active</span><span id="s8-live-dot" class="s8-t-dot" style="background:#6EFFD6;box-shadow:0 0 14px #6EFFD6"></span></div>
+                <div>
+                  <div class="s8-t-big">10:30</div>
+                  <div class="s8-t-name">Deep work</div>
+                  <div class="s8-mini-bar"><div class="s8-mini-fill" style="width:76%;background:linear-gradient(90deg,#6EFFD6,#60BEFF)"></div></div>
+                </div>
+                <div class="s8-t-sub">90m protected · Zero noise</div>
+              </div>
+
+              <div class="s8-tile">
+                <div class="s8-t-top"><span class="s8-t-tag">Block 03</span><span class="s8-t-dot" style="background:#966EFF"></span></div>
+                <div>
+                  <div class="s8-t-big">12:30</div>
+                  <div class="s8-t-name">Lunch walk</div>
+                  <div class="s8-mini-bar"><div class="s8-mini-fill" style="width:82%;background:#966EFF"></div></div>
+                </div>
+                <div class="s8-t-sub">Protected · Habit streak</div>
+              </div>
+
+              <div class="s8-tile">
+                <div class="s8-t-top"><span class="s8-t-tag">Quiet Mode</span><span class="s8-t-dot" style="background:rgba(255,255,255,0.5)"></span></div>
+                <div>
+                  <div class="s8-t-big">412</div>
+                  <div class="s8-t-name">Pings muted</div>
+                </div>
+                <div class="s8-t-sub">Friction-free in 1 tap</div>
+              </div>
+
+              <div class="s8-tile">
+                <div class="s8-t-top"><span class="s8-t-tag">AI Planner</span><span class="s8-t-dot" style="background:#60BEFF"></span></div>
+                <div>
+                  <div class="s8-t-big">2.0s</div>
+                  <div class="s8-t-name">Auto-planned</div>
+                </div>
+                <div class="s8-t-sub">Zero calendar overlaps</div>
+              </div>
+
+              <div class="s8-tile">
+                <div class="s8-t-top"><span class="s8-t-tag">Base Mainnet</span><span class="s8-t-dot" style="background:#6EFFD6"></span></div>
+                <div>
+                  <div class="s8-t-big">LHVP</div>
+                  <div class="s8-t-name">Human verified</div>
+                </div>
+                <div class="s8-t-sub">ERC-721 · 1 pass / wallet</div>
+              </div>
+            </div>
+
+            <div class="s8-controls">
+              <div class="s8-cbtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.9)" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+              </div>
+              <div class="s8-cbtn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.9)" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 16 14"/></svg>
+              </div>
+              <!-- True Official Lumora Obsidian-Glass Pill Button (NEVER flat inverted cyan!) -->
+              <div class="lumora-glass-icon s8-cbtn-lumora">
+                <svg width="32" height="32" viewBox="0 0 40 40" style="position:relative;z-index:2;filter:drop-shadow(0 0 8px rgba(110,255,214,0.45))">
+                  <path d="M33 26a14 14 0 1 1 0-12" fill="none" stroke="url(#lg-main)" stroke-width="4" stroke-linecap="round"/>
+                  <circle cx="20" cy="20" r="4" fill="#6effd6"/>
+                  <circle cx="35" cy="20" r="2.6" fill="#ffffff"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="s8-vpill">
+        <div class="lumora-glass-icon" style="width:78px;height:78px;border-radius:24px;">
+          <svg width="46" height="46" viewBox="0 0 40 40" style="position:relative;z-index:2;filter:drop-shadow(0 0 12px rgba(110,255,214,0.45))">
+            <path d="M33 26a14 14 0 1 1 0-12" fill="none" stroke="url(#lg-main)" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="20" cy="20" r="4" fill="#6effd6"/>
+            <circle cx="35" cy="20" r="2.6" fill="#ffffff"/>
+          </svg>
+        </div>
+        <div class="s8-vpill-dots"><span></span><span></span><span></span><span></span><span></span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SHOT 9 (24.20 - 27.00s): LUMORA OFFICIAL LOGO ANIMATION + USER SS WHITE BLOOM WORDMARK ==================== -->
+  <div id="scene9" class="scene">
+    <div id="s9-wrap" class="s9-wrap">
+      <div id="s9-bloom" class="s9-ambient-bloom"></div>
+      <div id="s9-lockup" class="s9-lockup">
+        <svg id="s9-logo" class="s9-logo-svg" viewBox="0 0 40 40">
+          <path id="s9-arc" d="M33 26a14 14 0 1 1 0-12" fill="none" stroke="url(#lg-main)" stroke-width="4" stroke-linecap="round" stroke-dasharray="76" stroke-dashoffset="76"/>
+          <circle id="s9-dot-mint" cx="20" cy="20" r="4" fill="#6effd6" style="transform-origin:20px 20px; transform:scale(0)"/>
+          <circle id="s9-dot-white" cx="35" cy="20" r="2.6" fill="#ffffff" style="transform-origin:35px 20px; transform:scale(0)"/>
+        </svg>
+        <div id="s9-wordmark" class="s9-wordmark">lumora</div>
+      </div>
+      <div id="s9-url" class="s9-url">trylumora.space</div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+  const lerp = (a, b, u) => a + (b - a) * u;
+  const invLerp = (a, b, v) => clamp((v - a) / (b - a), 0, 1);
+  const easeOutCubic = u => 1 - Math.pow(1 - clamp(u), 3);
+  const easeInOutCubic = u => { u = clamp(u); return u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2; };
+  const easeInExpo = u => (u <= 0 ? 0 : Math.pow(2, 10 * clamp(u) - 10));
+  const easeOutExpo = u => (u >= 1 ? 1 : 1 - Math.pow(2, -10 * clamp(u)));
+
+  function spring(dt, zeta = 0.62, omega = 13.5) {
+    if (dt <= 0) return 0;
+    const wd = omega * Math.sqrt(1 - zeta * zeta);
+    const e = Math.exp(-zeta * omega * dt);
+    return 1 - e * (Math.cos(wd * dt) + (zeta * omega / wd) * Math.sin(wd * dt));
+  }
+
+  const $ = id => document.getElementById(id);
+  const els = {
+    bgLight: $('bg-light'), bgDark: $('bg-dark'),
+    s1: $('scene1'), s1Card: $('s1-card'), s1Fill: $('s1-fill'), s1Pct: $('s1-pct'),
+    s2: $('scene2'), s2Stack: $('s2-stack'),
+    s2c1: $('s2-c1'), s2c2: $('s2-c2'), s2c3: $('s2-c3'),
+    s2r1: $('s2-r1'), s2r2: $('s2-r2'), s2r3: $('s2-r3'),
+    s2p1: $('s2-p1'), s2p2: $('s2-p2'), s2p3: $('s2-p3'),
+    s3: $('scene3'), s3Wrap: $('s3-wrap'), s3Mint: $('s3-card-mint'), s3Violet: $('s3-card-violet'), s3Counter: $('s3-counter'),
+    s4: $('scene4'), s4Cam: $('scene4-cam'), s4Halo: $('s4-halo'),
+    s4Morph: $('s4-morph'), s4PillIn: $('s4-pill-inner'), s4PillPlus: $('s4-pill-plus'), s4CardIn: $('s4-card-inner'),
+    s4Cta: $('s4-cta'), s4Cursor: $('s4-cursor'),
+    s5a: $('scene5a'), s5aWrap: $('s5a-wrap'), s5aBtn: $('s5a-lumora-btn'), s5aRing: $('s5a-tap-ring'),
+    s5b: $('scene5b'), s5bWrap: $('s5b-wrap'), s5bNotif: $('s5b-notif'),
+    s6: $('scene6'), s6Phone: $('s6-phone'), s6Raw: $('s6-raw'), s6Struct: $('s6-struct'),
+    s6Shimmer: $('s6-shimmer-bar'), hBlur: $('h-shimmer-blur'),
+    s6Thumb: $('s6-toggle-thumb'), s6OptRaw: $('s6-opt-raw'), s6OptAi: $('s6-opt-ai'),
+    s6ToggleWrap: $('s6-toggle-wrap'), s6Ask: $('s6-ask-card'),
+    s7: $('scene7'), s7Cap: $('s7-capsule'),
+    s7Bars: [$('s7-b1'), $('s7-b2'), $('s7-b3'), $('s7-b4'), $('s7-b5')],
+    s8: $('scene8'), s8Cam: $('s8-cam'), s8Win: $('s8-window'), s8Vpill: $('s8-vpill'), s8LiveDot: $('s8-live-dot'),
+    s9: $('scene9'), s9Bloom: $('s9-bloom'), s9Lockup: $('s9-lockup'),
+    s9Arc: $('s9-arc'), s9DotMint: $('s9-dot-mint'), s9DotWhite: $('s9-dot-white'),
+    s9Wordmark: $('s9-wordmark'), s9Url: $('s9-url'),
+  };
+
+  const RING_C = 2 * Math.PI * 42;
+  const ARC_LEN = els.s9Arc.getTotalLength();
+  els.s9Arc.setAttribute('stroke-dasharray', ARC_LEN.toFixed(2));
+
+  function showOnly(activeList) {
+    const all = [els.s1, els.s2, els.s3, els.s4, els.s5a, els.s5b, els.s6, els.s7, els.s8, els.s9];
+    for (const el of all) {
+      if (activeList.includes(el)) el.style.visibility = 'visible';
+      else { el.style.visibility = 'hidden'; el.style.opacity = '0'; }
+    }
+  }
+
+  window.__renderAt = function(t) {
+    // Living photographic studio light drift (guarantees zero banding & zero freeze)
+    const lx = 50 + 14 * Math.sin(t * 0.78);
+    const ly = 44 + 10 * Math.cos(t * 0.65);
+    els.bgLight.style.background = `radial-gradient(circle at ${lx.toFixed(1)}% ${ly.toFixed(1)}%, #FFFDF9 0%, #F9F6F0 58%, #EFE9DF 100%)`;
+    els.bgDark.style.background = `radial-gradient(ellipse at ${lx.toFixed(1)}% ${ly.toFixed(1)}%, #25262C 0%, #151518 52%, #0B0B0D 100%)`;
+    els.bgDark.style.opacity = t >= 12.90 ? '1' : '0';
+
+    // ==================== SHOT 1: 0.00 - 3.24s ====================
+    if (t < 3.24) {
+      showOnly([els.s1]);
+      const spIn = spring(t - 0.05, 0.58, 12.5);
+      const outEase = easeInOutCubic(invLerp(2.96, 3.24, t));
+      const sc = lerp(0.76, 1.0, spIn) * lerp(1.0, 0.86, outEase) * (1 + 0.018 * Math.sin(t * 2.2));
+      const rot = lerp(-7, 0, spIn) + Math.sin(t * 1.5) * 0.8;
+      const ty = lerp(42, 0, spIn) + lerp(0, -28, outEase) - t * 2.2;
+
+      els.s1.style.opacity = String(clamp(invLerp(0.0, 0.16, t)) * (1 - outEase));
+      els.s1Card.style.transform = `translateY(${ty.toFixed(2)}px) scale(${sc.toFixed(4)}) rotate(${rot.toFixed(2)}deg)`;
+      els.s1Card.style.filter = outEase > 0.01 ? `blur(${(outEase * 12).toFixed(2)}px)` : 'none';
+
+      const fillU = easeOutCubic(invLerp(0.38, 2.50, t));
+      els.s1Fill.style.width = `${(fillU * 94).toFixed(2)}%`;
+      els.s1Pct.textContent = `${Math.round(fillU * 94)}%`;
+      return;
+    }
+
+    // ==================== SHOT 2: 3.24 - 6.77s ====================
+    if (t < 6.77) {
+      showOnly([els.s2]);
+      const outU = easeInOutCubic(invLerp(6.50, 6.77, t));
+      const driftY = (t - 3.24) * -6.0;
+      els.s2.style.opacity = String(1 - outU);
+      els.s2Stack.style.transform = `translateY(${(driftY - outU * 38).toFixed(2)}px) scale(${(1 + (t - 3.24) * 0.009 - outU * 0.06).toFixed(4)})`;
+      els.s2Stack.style.filter = outU > 0.01 ? `blur(${(outU * 14).toFixed(2)}px)` : 'none';
+
+      const specs = [
+        { el: els.s2c1, ring: els.s2r1, lbl: els.s2p1, t0: 3.24, target: 94.0 },
+        { el: els.s2c2, ring: els.s2r2, lbl: els.s2p2, t0: 3.94, target: 98.2 },
+        { el: els.s2c3, ring: els.s2r3, lbl: els.s2p3, t0: 4.64, target: 82.5 },
+      ];
+      for (const s of specs) {
+        const dt = t - s.t0;
+        const sp = spring(dt, 0.62, 13.0);
+        s.el.style.opacity = clamp(invLerp(0, 0.22, dt)).toFixed(3);
+        s.el.style.transform = `translateY(${lerp(68, 0, sp).toFixed(2)}px) scale(${lerp(0.92, 1.0, sp).toFixed(4)})`;
+        const val = s.target * easeOutCubic(invLerp(0.10, 1.45, dt));
+        s.ring.setAttribute('stroke-dashoffset', (RING_C * (1 - val / 100)).toFixed(2));
+        s.lbl.textContent = `${val.toFixed(1)}%`;
+      }
+      return;
+    }
+
+    // ==================== SHOT 3: 6.77 - 9.59s ====================
+    if (t < 9.59) {
+      showOnly([els.s3]);
+      const dt = t - 6.77;
+      const spPocket = spring(dt, 0.56, 13.5);
+      const outU = easeInOutCubic(invLerp(9.34, 9.59, t));
+      const sc = lerp(0.80, 1.0, spPocket) * lerp(1.0, 0.85, outU) * (1 + 0.016 * Math.sin(dt * 2.3) + dt * 0.010);
+      const ty = lerp(64, 0, spPocket) + outU * 34 - dt * 3.5;
+
+      els.s3.style.opacity = String(clamp(invLerp(0, 0.14, dt)) * (1 - outU));
+      els.s3Wrap.style.transform = `translateY(${ty.toFixed(2)}px) scale(${sc.toFixed(4)})`;
+      els.s3Wrap.style.filter = outU > 0.01 ? `blur(${(outU * 14).toFixed(2)}px)` : 'none';
+
+      const fan1 = spring(dt - 0.16, 0.54, 11.5);
+      const fan2 = spring(dt - 0.28, 0.54, 11.5);
+      const breathe = Math.sin(dt * 2.6) * 5.0;
+      els.s3Mint.style.transform = `translateY(${(lerp(95, -8, fan1) + breathe).toFixed(2)}px) scale(${lerp(0.94, 1.0, fan1).toFixed(4)})`;
+      els.s3Violet.style.transform = `translateY(${(lerp(82, -2, fan2) + breathe * 0.65).toFixed(2)}px) scale(${lerp(0.96, 1.0, fan2).toFixed(4)})`;
+
+      const cnt = Math.round(easeOutExpo(invLerp(0.06, 1.35, dt)) * 412);
+      els.s3Counter.textContent = `${cnt} pings`;
+      return;
+    }
+
+    // ==================== SHOT 4: 9.59 - 13.00s (CLEAN FLUID LAYOUT MORPH -> POLARITY PORTAL!) ====================
+    if (t < 13.00) {
+      showOnly([els.s4]);
+      const dt = t - 9.59; // 0.00 .. 3.41s
+      els.s4.style.opacity = '1';
+
+      // 0.00..0.70s: Floating mint pill pops in cleanly; cursor glides onto '+' button (+158, +6)
+      const spIn = spring(dt, 0.58, 13.0);
+      // 0.70s (t=10.29s EXACT BEAT!): Cursor clicks '+' button -> fluid spring morph into pure white Lumora Today card!
+      const morphSp = spring(dt - 0.72, 0.66, 11.5);
+      const mU = clamp(morphSp, 0, 1.04);
+      const mColor = clamp(invLerp(0.72, 1.02, dt));
+
+      const w = lerp(392, 720, mU);
+      const h = lerp(86, 296, mU);
+      const br = lerp(26, 36, clamp(mU));
+      const enterSc = lerp(0.78, 1.0, spIn);
+
+      els.s4Morph.style.width = `${w.toFixed(1)}px`;
+      els.s4Morph.style.height = `${h.toFixed(1)}px`;
+      els.s4Morph.style.borderRadius = `${br.toFixed(1)}px`;
+      els.s4Morph.style.transform = `scale(${enterSc.toFixed(4)})`;
+      els.s4Morph.style.opacity = clamp(invLerp(0, 0.14, dt)).toFixed(3);
+
+      // Smoothly transition background from mint pill -> pure ceramic white card
+      const rBg = Math.round(lerp(208, 255, mColor));
+      const gBg = Math.round(lerp(247, 255, mColor));
+      const bBg = Math.round(lerp(236, 255, mColor));
+      els.s4Morph.style.background = `rgb(${rBg}, ${gBg}, ${bBg})`;
+
+      // Seamless cross-morph: pill text fades out fast as box widens, card content reveals cleanly right at dt=0.80 (zero blank frame & zero text overlap!)
+      els.s4PillIn.style.opacity = String(1 - clamp(invLerp(0.71, 0.83, dt)));
+      const cardReveal = clamp(invLerp(0.80, 1.04, dt));
+      els.s4CardIn.style.opacity = cardReveal.toFixed(3);
+      els.s4CardIn.style.transform = `translateY(${lerp(10, 0, easeOutCubic(cardReveal)).toFixed(2)}px) scale(${lerp(0.96, 1.0, easeOutCubic(cardReveal)).toFixed(4)})`;
+
+      // '+' button press at dt=0.70
+      const plusDip = 1 - 0.14 * Math.exp(-Math.pow((dt - 0.70) / 0.05, 2));
+      els.s4PillPlus.style.transform = `scale(${plusDip.toFixed(3)})`;
+
+      // Soft mint halo fades as card turns ceramic white
+      els.s4Halo.style.opacity = String(0.85 * clamp(invLerp(0.05, 0.30, dt)) * (1 - mColor));
+      els.s4Halo.style.transform = `scale(${(0.95 + 0.08 * Math.sin(dt * 3)).toFixed(3)})`;
+
+      // Cursor: glides onto '+' (+158, +6) -> clicks at 10.29s -> glides to Start Focus (+146, +88) -> clicks at 11.71s!
+      const cAppear = clamp(invLerp(0.18, 0.34, dt)) * (1 - clamp(invLerp(2.38, 2.55, dt)));
+      let cx = 250, cy = 180;
+      if (dt < 0.78) {
+        const u = easeInOutCubic(invLerp(0.20, 0.68, dt));
+        cx = lerp(250, 158, u);
+        cy = lerp(180, 6, u);
+      } else {
+        const u = easeInOutCubic(invLerp(1.25, 2.02, dt));
+        cx = lerp(158, 150, u);
+        cy = lerp(6, 86, u);
+      }
+      const click1 = Math.exp(-Math.pow((dt - 0.70) / 0.045, 2));
+      const click2 = Math.exp(-Math.pow((dt - 2.12) / 0.05, 2)); // t = 11.71s EXACT BEAT!
+      els.s4Cursor.style.opacity = cAppear.toFixed(3);
+      els.s4Cursor.style.transform = `translate(${cx.toFixed(2)}px, ${cy.toFixed(2)}px) scale(${(1 - 0.14 * (click1 + click2)).toFixed(3)})`;
+
+      const ctaPress = 1 - 0.07 * Math.exp(-Math.pow((dt - 2.12) / 0.06, 2));
+      els.s4Cta.style.transform = `scale(${ctaPress.toFixed(4)})`;
+
+      // Macro exponential zoom straight into Start Focus black portal (11.95 - 12.90s -> dt = 2.36..3.31)
+      const zU = invLerp(2.36, 3.31, dt);
+      const camZoom = (1 + dt * 0.015) + 30.0 * easeInExpo(zU);
+      els.s4Cam.style.transform = `scale(${camZoom.toFixed(4)})`;
+      els.s4Cta.style.color = zU > 0.36 ? `rgba(255,255,255,${clamp(1 - (zU - 0.36) * 3.8).toFixed(3)})` : '#FFFFFF';
+      return;
+    }
+
+    // ==================== SHOT 5A: 13.00 - 14.18s (3D TITANIUM iPHONE 16 PRO + DOLOMITES) ====================
+    if (t < 14.18) {
+      showOnly([els.s5a]);
+      const dt = t - 13.00;
+      const inU = easeOutCubic(invLerp(0, 0.22, dt));
+      const outU = easeInOutCubic(invLerp(1.02, 1.18, dt));
+      els.s5a.style.opacity = String(inU * (1 - outU));
+
+      const u = easeOutCubic(dt / 1.18);
+      const sc = lerp(1.30, 1.12, u);
+      const tx = lerp(-46, 8, u);
+      const ty = lerp(74, 10, u);
+      const rx = lerp(12, 5, u);
+      const ry = lerp(-5, 2, u);
+      els.s5aWrap.style.transform = `translate(${tx.toFixed(2)}px, ${ty.toFixed(2)}px) scale(${sc.toFixed(4)}) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+
+      const tapDip = 1 - 0.11 * Math.exp(-Math.pow((dt - 0.48) / 0.065, 2));
+      els.s5aBtn.style.transform = `scale(${tapDip.toFixed(4)})`;
+      const ringU = invLerp(0.46, 0.92, dt);
+      els.s5aRing.style.opacity = ringU > 0 ? String((1 - ringU) * 0.88) : '0';
+      els.s5aRing.style.transform = `scale(${lerp(0.85, 1.78, easeOutCubic(ringU)).toFixed(3)})`;
+      return;
+    }
+
+    // ==================== SHOT 5B: 14.18 - 15.40s (3D MACBOOK PRO GLASS DISPLAY + DOLOMITES) ====================
+    if (t < 15.40) {
+      showOnly([els.s5b]);
+      const dt = t - 14.18;
+      const inU = easeOutCubic(invLerp(0, 0.16, dt));
+      const outU = easeInOutCubic(invLerp(1.04, 1.22, dt));
+      els.s5b.style.opacity = String(inU * (1 - outU));
+
+      const u = easeOutCubic(dt / 1.22);
+      const sc = lerp(1.20, 1.02, u);
+      const tx = lerp(34, -8, u);
+      const ty = lerp(42, 0, u);
+      const rx = lerp(8, 2.5, u);
+      const ry = lerp(5, -2, u);
+      els.s5bWrap.style.transform = `translate(${tx.toFixed(2)}px, ${ty.toFixed(2)}px) scale(${sc.toFixed(4)}) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+
+      const spN = spring(dt - 0.08, 0.56, 14.0);
+      els.s5bNotif.style.opacity = String(clamp(invLerp(0.06, 0.20, dt)));
+      els.s5bNotif.style.transform = `translateY(${lerp(-58, 0, spN).toFixed(2)}px) scale(${lerp(0.84, 1.0, spN).toFixed(4)})`;
+      return;
+    }
+
+    // ==================== SHOT 6: 15.40 - 18.45s (3D TITANIUM iPHONE + EDITORIAL SERIF + SHIMMER) ====================
+    if (t < 18.45) {
+      showOnly([els.s6]);
+      const dt = t - 15.40;
+      const inU = easeOutCubic(invLerp(0, 0.24, dt));
+      const outU = easeInOutCubic(invLerp(2.80, 3.05, dt));
+      els.s6.style.opacity = String(inU * (1 - outU));
+
+      const u = easeInOutCubic(dt / 3.05);
+      const phScale = lerp(1.10, 1.00, easeOutCubic(dt / 2.8)) * lerp(1.0, 0.94, outU);
+      const phY = lerp(48, -22, u);
+      const phRY = lerp(-6, 4, u);
+      const phRX = lerp(4, 1, u);
+      els.s6Phone.style.transform = `translateY(${phY.toFixed(2)}px) scale(${phScale.toFixed(4)}) rotateX(${phRX.toFixed(2)}deg) rotateY(${phRY.toFixed(2)}deg)`;
+
+      // Toggle slides to Lumora AI at t=16.20s (dt=0.80)
+      const togU = easeOutCubic(invLerp(0.78, 1.08, dt));
+      els.s6Thumb.style.transform = `translateX(${(togU * 138).toFixed(2)}px)`;
+      if (togU > 0.5) { els.s6OptRaw.classList.remove('active'); els.s6OptAi.classList.add('active'); }
+      else { els.s6OptRaw.classList.add('active'); els.s6OptAi.classList.remove('active'); }
+
+      // Horizontal Motion-Blur Shimmer wave sweeps top -> bottom (dt = 0.86 .. 2.15s)
+      const shU = easeInOutCubic(invLerp(0.86, 2.15, dt));
+      const shActive = (dt >= 0.86 && dt <= 2.20) ? Math.sin(clamp(invLerp(0.86, 2.18, dt)) * Math.PI) : 0;
+      els.hBlur.setAttribute('stdDeviation', `${(shActive * 24.0).toFixed(2)} 0`);
+
+      const cutPct = shU * 100;
+      els.s6Struct.style.clipPath = `inset(0 0 ${(100 - cutPct).toFixed(2)}% 0)`;
+      els.s6Raw.style.clipPath = `inset(${cutPct.toFixed(2)}% 0 0 0)`;
+      els.s6Raw.style.opacity = String(1 - shU * 0.45);
+      els.s6Shimmer.style.opacity = (shActive * 0.96).toFixed(3);
+      els.s6Shimmer.style.top = `${lerp(-50, 440, shU).toFixed(1)}px`;
+
+      // Ask Lumora frosted glass card slides up (dt = 2.18 .. 2.85)
+      const askSp = spring(dt - 2.18, 0.62, 13.0);
+      const askOp = clamp(invLerp(2.18, 2.38, dt));
+      els.s6Ask.style.opacity = askOp.toFixed(3);
+      els.s6Ask.style.transform = `translateY(${lerp(68, 0, askSp).toFixed(2)}px)`;
+      els.s6ToggleWrap.style.opacity = String(1 - askOp * 0.85);
+      return;
+    }
+
+    // ==================== SHOT 7: 18.45 - 20.15s (OPTICAL LIQUID-GLASS MICRO-LED CAPSULE) ====================
+    if (t < 20.15) {
+      showOnly([els.s7]);
+      const dt = t - 18.45;
+      const spIn = spring(dt, 0.60, 12.5);
+      const outU = easeInOutCubic(invLerp(1.52, 1.70, dt));
+      els.s7.style.opacity = String(clamp(invLerp(0, 0.16, dt)) * (1 - outU));
+
+      const sc = lerp(0.84, 1.0, spIn) * lerp(1.0, 1.12, dt / 1.70) * lerp(1.0, 0.90, outU);
+      els.s7Cap.style.transform = `translateY(${(-dt * 6.5).toFixed(2)}px) scale(${sc.toFixed(4)})`;
+
+      const phases = [0.0, 1.1, 2.2, 3.3, 4.4];
+      const amps = [0.55, 0.90, 1.0, 0.82, 0.50];
+      for (let i = 0; i < 5; i++) {
+        const h = 12 + (0.5 + 0.5 * Math.sin(dt * 9.2 + phases[i])) * 42 * amps[i];
+        els.s7Bars[i].style.height = `${h.toFixed(1)}px`;
+      }
+      return;
+    }
+
+    // ==================== SHOT 8: 20.15 - 24.20s (3D iPAD PRO GLASS TABLET + 6 FROSTED WIDGETS) ====================
+    if (t < 24.20) {
+      showOnly([els.s8]);
+      const dt = t - 20.15;
+      els.s8.style.opacity = String(clamp(invLerp(0, 0.14, dt)));
+
+      const pullU = easeOutCubic(invLerp(0.04, 1.38, dt));
+      const colU = easeInOutCubic(invLerp(2.92, 3.55, dt));
+
+      const camSc = lerp(2.65, 0.98, pullU) * lerp(1.0, 0.95, clamp(invLerp(1.38, 2.92, dt)));
+      const rx = lerp(9, 2.5, pullU) * (1 - colU);
+      const ry = lerp(-4, 2, easeInOutCubic(clamp(dt / 3.0))) * (1 - colU);
+      els.s8Cam.style.transform = `scale(${camSc.toFixed(4)}) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+
+      const winScX = lerp(1.0, 0.13, colU);
+      const winScY = lerp(1.0, 0.42, colU);
+      els.s8Win.style.transform = `scale(${winScX.toFixed(4)}, ${winScY.toFixed(4)})`;
+      els.s8Win.style.opacity = String(1 - clamp(invLerp(3.22, 3.50, dt)));
+      els.s8Win.style.filter = colU > 0.1 ? `blur(${(colU * 10).toFixed(1)}px)` : 'none';
+
+      els.s8LiveDot.style.opacity = (0.65 + 0.35 * Math.sin(dt * 7.5)).toFixed(3);
+
+      const vpIn = spring(dt - 3.30, 0.58, 15.0);
+      const vpOp = clamp(invLerp(3.25, 3.44, dt)) * (1 - clamp(invLerp(3.96, 4.05, dt)));
+      els.s8Vpill.style.opacity = vpOp.toFixed(3);
+      els.s8Vpill.style.transform = `scale(${lerp(0.68, 1.04, vpIn).toFixed(4)})`;
+      return;
+    }
+
+    // ==================== SHOT 9: 24.20 - 27.00s (OFFICIAL LUMORA LOGO ANIMATION + USER SS WHITE BLOOM WORDMARK) ====================
+    {
+      showOnly([els.s9]);
+      const dt = t - 24.20;
+      els.s9.style.opacity = '1';
+
+      const arcU = easeOutCubic(invLerp(0.02, 0.72, dt));
+      els.s9Arc.setAttribute('stroke-dashoffset', (ARC_LEN * (1 - arcU)).toFixed(2));
+      els.s9DotMint.style.transform = `scale(${Math.max(0, spring(dt - 0.32, 0.54, 15.0)).toFixed(4)})`;
+      els.s9DotWhite.style.transform = `scale(${Math.max(0, spring(dt - 0.52, 0.52, 16.0)).toFixed(4)})`;
+
+      const wmSp = spring(dt - 0.06, 0.66, 11.5);
+      const wmOp = clamp(invLerp(0.04, 0.40, dt));
+      const wmBlur = (1 - easeOutCubic(invLerp(0.04, 0.60, dt))) * 10.0;
+      const breath = 1 + 0.008 * Math.sin(dt * 1.9);
+
+      els.s9Wordmark.style.opacity = wmOp.toFixed(3);
+      els.s9Wordmark.style.transform = `translateX(${lerp(24, 0, wmSp).toFixed(2)}px) scale(${(lerp(0.92, 1.0, wmSp) * breath).toFixed(4)})`;
+      els.s9Wordmark.style.filter = wmBlur > 0.05 ? `blur(${wmBlur.toFixed(2)}px)` : 'none';
+
+      const glowMult = 0.92 + 0.14 * Math.sin(dt * 2.3);
+      els.s9Wordmark.style.textShadow =
+        `0 0 ${(11 * glowMult).toFixed(1)}px rgba(255,255,255,0.78), ` +
+        `0 0 ${(28 * glowMult).toFixed(1)}px rgba(255,255,255,0.42), ` +
+        `0 0 ${(64 * glowMult).toFixed(1)}px rgba(255,255,255,0.20)`;
+
+      els.s9Bloom.style.opacity = (wmOp * (0.85 + 0.15 * Math.sin(dt * 2.1))).toFixed(3);
+      els.s9Bloom.style.transform = `scale(${(0.96 + 0.05 * Math.sin(dt * 1.8)).toFixed(4)})`;
+
+      const urlU = easeOutCubic(invLerp(0.90, 1.45, dt));
+      els.s9Url.style.opacity = urlU.toFixed(3);
+      els.s9Url.style.transform = `translateY(${lerp(12, 0, urlU).toFixed(2)}px)`;
+      els.s9Lockup.style.transform = `translateY(${(-dt * 3.8).toFixed(2)}px) scale(${(1 + dt * 0.014).toFixed(4)})`;
+    }
+  };
+
+  window.__renderAt(0);
+</script>
+</body>
+</html>

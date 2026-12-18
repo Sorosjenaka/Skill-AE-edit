@@ -1,0 +1,226 @@
+{
+  "video_id": "Z8uFxVDFsAY",
+  "url": "https://www.youtube.com/watch?v=Z8uFxVDFsAY",
+  "channel": "SonduckFilm",
+  "title": "Make The Best 3D Text Designs in After Effects",
+  "duration_sec": 198,
+  "view_count": 10750,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Setting up 3D text"
+    },
+    {
+      "t": 55,
+      "title": "Coloring the 3D text"
+    },
+    {
+      "t": 77,
+      "title": "Adding styling and outlines"
+    },
+    {
+      "t": 109,
+      "title": "Channel update and resources"
+    },
+    {
+      "t": 122,
+      "title": "Animating the text scale"
+    },
+    {
+      "t": 164,
+      "title": "Animating 3D rotation"
+    }
+  ],
+  "description_excerpt": "45,000+ Templates: https://www.sonduckfilm.com/ - Unlock the secrets to creating stunning 3D text in After Effects! In this tutorial, you’ll learn simple techniques to design professional, eye-catching titles that bring your projects to life.\n► 7,500+ Animation & Typography Presets for After Effects:\nhttps://bit.ly/AnimationPresetPack\n\n► 1000+ Transitions for After Effects & Premiere Pro:\nhttps://www.sonduckfilm.com/product/dragdroptransitions/\n\n► Free 100 Template Pack for After Effects & Premiere Pro:\nhttps://bit.ly/Free100Templates\n\n► Get This Tutorial's Project:\nhttps://www.sonduckfilm.com/tutorials/3d-text-design/\n\n\nCreate Powerful 3D Text Style in After Effects\n\nWant to make your text designs stand out? In this step-by-step tutorial, you’ll learn how to create the best 3D text in After Effects using powerful tools and simple techniques. Whether you’re a beginner or an experienced m",
+  "effects_detected": [
+    {
+      "term": "Advanced 3D",
+      "count": 2
+    },
+    {
+      "term": "Cinema 4D",
+      "count": 4
+    },
+    {
+      "term": "Extrusion Depth",
+      "count": 2
+    },
+    {
+      "term": "Bevel Depth",
+      "count": 7
+    },
+    {
+      "term": "Speed Graph",
+      "count": 1
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 1.6,
+      "text": "creating the best 3D textiles in After"
+    },
+    {
+      "t": 4.08,
+      "text": "creating the best 3D textiles in After Effects. Here's how it's done. Okay, so"
+    },
+    {
+      "t": 6.16,
+      "text": "Effects. Here's how it's done. Okay, so here we have our basic title that we're"
+    },
+    {
+      "t": 7.68,
+      "text": "here we have our basic title that we're going to be making 3D. And the first"
+    },
+    {
+      "t": 9.28,
+      "text": "going to be making 3D. And the first step toward doing that is enabling it as"
+    },
+    {
+      "t": 11.36,
+      "text": "step toward doing that is enabling it as a 3D layer like this. Before we"
+    },
+    {
+      "t": 13.84,
+      "text": "a 3D layer like this. Before we continue, make sure to set your 3D"
+    },
+    {
+      "t": 15.52,
+      "text": "continue, make sure to set your 3D renderer to Cinema 4D. Advanced 3D is"
+    },
+    {
+      "t": 18.4,
+      "text": "renderer to Cinema 4D. Advanced 3D is good if you like lighting a scene by"
+    },
+    {
+      "t": 24.56,
+      "text": "will look better with no changes needed. Now that our title is 3D, open the title"
+    },
+    {
+      "t": 27.12,
+      "text": "Now that our title is 3D, open the title layer. Go to geometry options. Set the"
+    },
+    {
+      "t": 29.6,
+      "text": "layer. Go to geometry options. Set the bevel style to convex, bevel depth to"
+    },
+    {
+      "t": 32.48,
+      "text": "bevel style to convex, bevel depth to around 15, and extrusion depth to around"
+    },
+    {
+      "t": 39.2,
+      "text": "options depending on what you want your 3D title to look like. But the most"
+    },
+    {
+      "t": 41.12,
+      "text": "3D title to look like. But the most important part is making sure you have a"
+    },
+    {
+      "t": 42.72,
+      "text": "important part is making sure you have a big enough bevel depth. And I'll explain"
+    },
+    {
+      "t": 44.56,
+      "text": "big enough bevel depth. And I'll explain why a little bit later. You can see now"
+    },
+    {
+      "t": 47.12,
+      "text": "why a little bit later. You can see now when I rotate the camera around that"
+    },
+    {
+      "t": 49.04,
+      "text": "when I rotate the camera around that title is now 3D and it has a good amount"
+    },
+    {
+      "t": 51.04,
+      "text": "title is now 3D and it has a good amount of depth to it. But it's hard to see"
+    },
+    {
+      "t": 57.28,
+      "text": "color. To fix that, we can go to animate bevel color RGB and animate side color"
+    },
+    {
+      "t": 62.4,
+      "text": "bevel color RGB and animate side color RGB. This gives us control for changing"
+    },
+    {
+      "t": 64.88,
+      "text": "RGB. This gives us control for changing the color of both the bevel and sides of"
+    },
+    {
+      "t": 67.04,
+      "text": "the color of both the bevel and sides of our 3D text. I'm going to set both of"
+    },
+    {
+      "t": 69.2,
+      "text": "our 3D text. I'm going to set both of these to be black like this. But now you"
+    },
+    {
+      "t": 79.2,
+      "text": "next step. Right click the title, select pre-ompose. We'll name it 3D title,"
+    },
+    {
+      "t": 82.08,
+      "text": "pre-ompose. We'll name it 3D title, enable move all attributes, and then"
+    },
+    {
+      "t": 87.12,
+      "text": "Then we can highlight the pre-MP we just made. Go to layer, layer styles, stroke."
+    },
+    {
+      "t": 90.88,
+      "text": "made. Go to layer, layer styles, stroke. Open up that stroke. I'll set the color"
+    },
+    {
+      "t": 92.88,
+      "text": "Open up that stroke. I'll set the color to be white. And now you can see we have"
+    },
+    {
+      "t": 94.56,
+      "text": "to be white. And now you can see we have this nice stroke going around our 3D"
+    },
+    {
+      "t": 96.64,
+      "text": "this nice stroke going around our 3D title. Earlier when I said it was"
+    },
+    {
+      "t": 98.72,
+      "text": "title. Earlier when I said it was important to have a good amount of bevel"
+    },
+    {
+      "t": 100.16,
+      "text": "important to have a good amount of bevel depth. That's because this space here"
+    },
+    {
+      "t": 104.0,
+      "text": "between the title and the outline is that bevel depth that we added. Without"
+    }
+  ],
+  "technical_snippets": [
+    "aph editor and edit the speed the graph editor and edit the speed graph pulling the right side of the graph pulling the right side of the curve inward so that th",
+    "to make them the key frames and press F9 to make them easy ease key frames. Then I'll open up easy ease key frames. Then I'll open up the graph editor an",
+    "f positive 25 now. And then make all of the key frames easy ease. Now when we go the key frames easy ease. Now when we go back to our main composition, yo",
+    "up your 3D layers, working with lights and shadows, adding depth and realism, and finishing with clean rendering settings to make your text look polished",
+    "o to geometry options. Set the bevel style to convex, bevel depth to bevel style to convex, bevel depth to around 15, and extrusion depth to around around",
+    "15, and extrusion depth to around 330. 330. Feel free to play around with these Feel free to play around with the",
+    "a important part is making sure you have a big enough bevel depth. And I'll explain big enough bevel depth. And I'll explain why a little bit later. You ca",
+    "s a good amount title is now 3D and it has a good amount of depth to it. But it's hard to see of depth to it. But it's hard to see since the entire thing i",
+    "od amount of bevel important to have a good amount of bevel depth. That's because this space here depth. That's because this space here between the title a",
+    "outline is between the title and the outline is that bevel depth that we added. Without that bevel depth that we added. Without it, the outline wouldn't h",
+    "pth to bevel style to convex, bevel depth to around 15, and extrusion depth to around around 15, and extrusion depth to around 330. 330. Feel free to play arou",
+    "try options. Set the layer. Go to geometry options. Set the bevel style to convex, bevel depth to bevel style to convex, bevel depth to around 15, and extr",
+    "have a important part is making sure you have a big enough bevel depth. And I'll explain big enough bevel depth. And I'll explain why a little bit later.",
+    "can go to animate color. To fix that, we can go to animate bevel color RGB and animate side color bevel color RGB and animate side color RGB. This gives u",
+    "B. This gives us control for changing the color of both the bevel and sides of the color of both the bevel and sides of our 3D text. I'm going to set both",
+    "rlier when I said it was important to have a good amount of bevel important to have a good amount of bevel depth. That's because this space here depth. Tha",
+    "nd the outline is between the title and the outline is that bevel depth that we added. Without that bevel depth that we added. Without it, the outline woul",
+    "to do is animated and what we're going to do is animate the rotation of all of our text animate the rotation of all of our text at once. Highlight the text an",
+    "d press R at once. Highlight the text and press R for rotation. We'll set the X rotation for rotation. We'll set the X rotation to be -15 so that it ang",
+    "s up a bit. to be -15 so that it angles up a bit. Set the Y rotation to - 255. Set a key Set the Y rotation to - 255. Set a key frame for Y rotation. Move for"
+  ],
+  "reference_frames": [
+    "references/Z8uFxVDFsAY_ref1_3s.png",
+    "references/Z8uFxVDFsAY_ref2_11s.png"
+  ],
+  "transcript_segment_count": 93
+}

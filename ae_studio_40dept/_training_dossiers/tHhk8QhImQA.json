@@ -1,0 +1,179 @@
+{
+  "video_id": "tHhk8QhImQA",
+  "url": "https://www.youtube.com/watch?v=tHhk8QhImQA",
+  "channel": "Bart_VFX",
+  "title": "3 Editing Tricks to Hook Viewers",
+  "duration_sec": 437,
+  "view_count": 7255,
+  "chapters": [],
+  "description_excerpt": "My Editing Shop:\n\nhttps://editingshift.com/\n\n[Autopromotion]",
+  "effects_detected": [
+    {
+      "term": "Echo",
+      "count": 8
+    },
+    {
+      "term": "Fill",
+      "count": 2
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 19.76,
+      "text": "the text and then stretching it out with the help of echo effect. First, we need"
+    },
+    {
+      "t": 21.6,
+      "text": "the help of echo effect. First, we need the text. I'm just going to grab the"
+    },
+    {
+      "t": 43.84,
+      "text": "select both key frames, hit F9, go to the graph editor and here what you want"
+    },
+    {
+      "t": 45.84,
+      "text": "the graph editor and here what you want to do is basically create a peak on the"
+    },
+    {
+      "t": 69.28,
+      "text": "And now we need to turn on the motion blur and we're ready to add the effect."
+    },
+    {
+      "t": 71.28,
+      "text": "blur and we're ready to add the effect. So, I'm going to select the layer, add"
+    },
+    {
+      "t": 73.04,
+      "text": "So, I'm going to select the layer, add echo."
+    },
+    {
+      "t": 74.8,
+      "text": "echo. And here we need to change some"
+    },
+    {
+      "t": 77.76,
+      "text": "settings. So, what you need to do with echo time, you need to add one zero in"
+    },
+    {
+      "t": 79.84,
+      "text": "echo time, you need to add one zero in front of the three and then change three"
+    },
+    {
+      "t": 94.96,
+      "text": "Then we need to change one more value which is the number of echoes. So I'm"
+    },
+    {
+      "t": 96.4,
+      "text": "which is the number of echoes. So I'm just going to change it to 10 and just"
+    },
+    {
+      "t": 158.48,
+      "text": "frames as well. Let's see. Bro, this is such a good effect, especially when you"
+    },
+    {
+      "t": 160.24,
+      "text": "such a good effect, especially when you add the zoom out effect on top or"
+    },
+    {
+      "t": 161.6,
+      "text": "add the zoom out effect on top or something like that. Let me just show"
+    },
+    {
+      "t": 168.64,
+      "text": "here we got the same word. I just deleted all the values, all the effects,"
+    },
+    {
+      "t": 170.4,
+      "text": "deleted all the values, all the effects, and yeah, we're starting from scratch."
+    },
+    {
+      "t": 184.72,
+      "text": "to select both key frames, hit F9, go to the graph editor, and use pretty much"
+    },
+    {
+      "t": 186.64,
+      "text": "the graph editor, and use pretty much the same graph as before."
+    },
+    {
+      "t": 190.24,
+      "text": "the same graph as before. Okay, we kind of want to make it more"
+    },
+    {
+      "t": 267.68,
+      "text": "you offset the layers by two frames, this going to have a nice effect. And"
+    },
+    {
+      "t": 270.0,
+      "text": "this going to have a nice effect. And this is looking fire. And especially if"
+    },
+    {
+      "t": 303.2,
+      "text": "that. And you don't really want to add any graphs here. We're going to leave it"
+    },
+    {
+      "t": 304.72,
+      "text": "any graphs here. We're going to leave it like that. So, now if you go to the"
+    },
+    {
+      "t": 307.6,
+      "text": "comment below, you're going to find the expression. So, all you need to do is"
+    },
+    {
+      "t": 309.28,
+      "text": "expression. So, all you need to do is just copy this. And if you go back to"
+    },
+    {
+      "t": 310.96,
+      "text": "just copy this. And if you go back to After Effects, you alt click the"
+    },
+    {
+      "t": 312.56,
+      "text": "After Effects, you alt click the stopwatch and paste that expression over"
+    },
+    {
+      "t": 314.8,
+      "text": "stopwatch and paste that expression over here. Now, let's click away. And this is"
+    },
+    {
+      "t": 318.96,
+      "text": "going to give us that nice bouncy look. So, let's add the motion blur right of"
+    },
+    {
+      "t": 320.64,
+      "text": "So, let's add the motion blur right of the butt. And now, we're actually ready"
+    },
+    {
+      "t": 383.68,
+      "text": "So, this is already looking really good. And let's just add that zoom out effect."
+    },
+    {
+      "t": 386.0,
+      "text": "And let's just add that zoom out effect. All right. So, that's how it's looking."
+    },
+    {
+      "t": 400.8,
+      "text": "motion boost on my store, which is basically a combination of shakes and"
+    },
+    {
+      "t": 402.56,
+      "text": "basically a combination of shakes and text animations, and they are ready. So,"
+    }
+  ],
+  "technical_snippets": [
+    "to turn on the motion And now we need to turn on the motion blur and we're ready to add the effect. blur and we're ready to add the effect. So, I'm going",
+    "to give us that nice bouncy look. So, let's add the motion blur right of So, let's add the motion blur right of the butt. And now, we're actually ready t",
+    "ll create a key frame for T and I'll create a key frame for opacity and I'll go back and change it opacity and I'll go back and change it to 0%. To make it e",
+    "make it a bit faster. faster. So now I'm also going to add opacity key So now I'm also going to add opacity key frame, go to the beginning, change it to fra",
+    "oing to select all the layers and I'll hit altshift t. Now, opacity and I'll hit altshift t. Now, opacity key frames popped up. So, I'm just going key frames",
+    "play around what we need to do is just play around with the scale. We kind of want to fit with the scale. We kind of want to fit in towards below our maste",
+    "bly just bump All right. We could probably just bump up the scale a bit. Then I'm going to up the scale a bit. Then I'm going to adjust the position again.",
+    "it turned out a little bit too big. So, we're just going to scale it down So, we're just going to scale it down like that. And let's see after that like th",
+    "e going to find the comment below, you're going to find the expression. So, all you need to do is expression. So, all you need to do is just copy this. And if y",
+    "e After Effects, you alt click the stopwatch and paste that expression over stopwatch and paste that expression over here. Now, let's click away. And this is he"
+  ],
+  "reference_frames": [
+    "references/tHhk8QhImQA_ref1_3s.png",
+    "references/tHhk8QhImQA_ref2_11s.png"
+  ],
+  "transcript_segment_count": 226
+}

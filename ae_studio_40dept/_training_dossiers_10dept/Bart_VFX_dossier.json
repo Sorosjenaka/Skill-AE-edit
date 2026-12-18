@@ -1,0 +1,470 @@
+{
+  "schema_version": "2.0.0",
+  "channel": "Bart_VFX",
+  "channel_url": "https://www.youtube.com/@Bart_VFX/videos",
+  "studied_at": "2026-12-12T20:01:00+07:00",
+  "study_mode": "LOCAL_VIDEO_STUDY_ZERO_AE_MCP",
+  "videos_studied": 5,
+  "gpu_cuda_audit": {
+    "fractal_noise_occurrences": 0,
+    "status": "100%_CUDA_SAFE_ZERO_FRACTAL_NOISE",
+    "third_party_plugins_flagged": [
+      {
+        "plugin": "Quick Chromatic Aberration 3 (free)",
+        "seen_in": ["I5_TTAhPrxI"],
+        "native_ae2026_replacement": "ADBE VR Chromatic Aberrations (Red/Blue offset +-3px on Inverted Ellipse Mask)"
+      },
+      {
+        "plugin": "Shadow Studio 3 (paid)",
+        "seen_in": ["nLrhFft-lS8"],
+        "native_ae2026_replacement": "Dual-Stack ADBE Drop Shadow (Pass 1 tight contact: Dist 10, Soft 12, Op 190/255; Pass 2 diffuse ambient: Dist 28, Soft 44, Op 115/255, Color #08090E)"
+      },
+      {
+        "plugin": "Flow (paid easing extension)",
+        "seen_in": ["I5_TTAhPrxI", "PbBBClzQDUE"],
+        "observed_bezier_presets": ["0.78, 0.00, 0.28, 1.00", "0.74, 0.00, 0.18, 1.00"],
+        "native_ae2026_replacement": "AEStudio.applyStudioEase() using explicit KeyframeEase(0, inInf) / KeyframeEase(0, outInf)"
+      },
+      {
+        "plugin": "Motion Essence / Pro Edit Pack (paid preset/overlay pack)",
+        "seen_in": ["nLrhFft-lS8", "PbBBClzQDUE"],
+        "native_ae2026_replacement": "Native AE Text Animators (Typewriter / Per-Word Range Selector), native Shape Play Pill, procedural 15fps scratch/dust via CC Particle World + ADBE Noise2"
+      }
+    ]
+  },
+  "signature_graph_editor_curves_60fps": {
+    "bart_left_peak": {
+      "description": "Fast launch acceleration peaking at ~18-22% of move, followed by long silky deceleration tail. Used for 3D camera pushes/pans, documentary slice slides, and scale punches.",
+      "key1_out": { "speed": 0, "influence_pct": 32 },
+      "key2_in": { "speed": 0, "influence_pct": 88 },
+      "typical_duration_frames_60fps": { "camera_move": [72, 150], "ui_or_slice": [24, 38] },
+      "ae_sdk_call": "AEStudio.applyStudioEase(prop, 88, 32)"
+    },
+    "bart_mid_whip": {
+      "description": "Aggressive symmetric S-curve matching Bart's Flow panel presets (0.74-0.78, 0.00, 0.18-0.28, 1.00). Used for mask curtain reveals, overlapping Null #2 handoffs, and logo corner transitions.",
+      "key1_out": { "speed": 0, "influence_pct": 76 },
+      "key2_in": { "speed": 0, "influence_pct": 82 },
+      "typical_duration_frames_60fps": { "mask_or_handoff": [32, 54] },
+      "ae_sdk_call": "AEStudio.applyStudioEase(prop, 82, 76)"
+    },
+    "bart_loop_pingpong": {
+      "description": "Gentle symmetric ease paired with loopOut('pingpong') for ambient parallax drift, wind-swaying foliage, train motion, and CC Light Sweep shimmer.",
+      "key1_out": { "speed": 0, "influence_pct": 45 },
+      "key2_in": { "speed": 0, "influence_pct": 45 },
+      "expression": "loopOut(\"pingpong\");",
+      "typical_duration_frames_60fps": [90, 240]
+    },
+    "overlapping_null_handoff_law": {
+      "rule": "Never keyframe two consecutive directional moves on the same camera null (causes dead stop at shared keyframe). Duplicate/parent Null_N -> Null_N+1 and begin Null_N+1 at 60%-70% through Null_N's deceleration tail to preserve continuous momentum."
+    }
+  },
+  "canonical_z_space_blueprint": {
+    "camera_type": "Two-Node 35mm (chosen specifically so Point of Interest exists for organic wiggle(0.5..1.0, 8))",
+    "focal_zoom_1080p_px": 1777.7778,
+    "scale_compensation_formula": "scalePct = baseScalePct * ((focalZoom + zPos) / focalZoom)",
+    "planes": [
+      { "name": "far_sky_backdrop", "z_range": [1400, 2000], "scale_multiplier": [1.79, 2.12], "selective_blur_px": 0.0, "note": "Keep sky crisp; blur only lower horizon via masked mid-stack adjustment layer." },
+      { "name": "mid_back_architecture_and_text", "z_range": [600, 950], "scale_multiplier": [1.34, 1.53], "selective_blur_px": 0.5, "note": "Hero 3D display text tucked behind midground horizon/subject for instant spatial occlusion." },
+      { "name": "mid_back_horizon_or_foliage", "z_range": [250, 480], "scale_multiplier": [1.14, 1.27], "selective_blur_px": 2.0, "note": "Place horizon Blur Adjustment Layer directly above this layer." },
+      { "name": "focal_hero_subject", "z_range": [0, 0], "scale_multiplier": [1.0, 1.0], "selective_blur_px": 0.0, "note": "1 focal point per shot; razor sharp." },
+      { "name": "near_foreground_accents", "z_range": [-160, -280], "scale_multiplier": [0.84, 0.91], "selective_blur_px": 1.7, "note": "Floating UI/icon rows or foreground ground plane." },
+      { "name": "extreme_foreground_frame_and_texture", "z_range": [-350, -520], "scale_multiplier": [0.71, 0.80], "selective_blur_px": 5.0, "note": "Asymmetric corner foliage, passing car edge, or 3D stop-motion grunge texture (Overlay 30%)." }
+    ]
+  },
+  "videos": [
+    {
+      "video_id": "I5_TTAhPrxI",
+      "url": "https://www.youtube.com/watch?v=I5_TTAhPrxI",
+      "title": "How to actually make eye-catching 3D Scenes | After Effects",
+      "duration_sec": 898,
+      "views": 330129,
+      "primary_depts": ["05-3d-spatial-compositing", "02-camera-rig-transitions", "07-backgrounds-textures-lighting"],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\05-3d-spatial-compositing\\references\\bartvfx_I5_TTAhPrxI_t00m09s.png",
+          "timestamp_sec": 9.2,
+          "shows": "Final multi-plane 3D 'MOTION DESIGN' Greek statue diorama with occluded 3D display text, foreground tree corners, 12 distributed 3D icons, edge radial blur + chromatic aberration, and blue-shadow Lumetri grade"
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\07-backgrounds-textures-lighting\\references\\bartvfx_I5_TTAhPrxI_t00m19s.png",
+          "timestamp_sec": 18.8,
+          "shows": "Before vs After comparison demonstrating asset quality, vibrant sky/meadow lighting separation, horizon blending, and edge optical polish"
+        }
+      ],
+      "comp_settings": { "width": 1920, "height": 1080, "fps": 30, "duration_sec": 10 },
+      "layer_hierarchy_top_to_bottom": [
+        "Color (2D Adjustment Layer: ADBE Lumetri — Shadows Color Wheel toward Blue/Cyan, subtle S-Curve)",
+        "Effects (2D Adjustment Layer, Inverted Ellipse Mask Feather 151-260px: ADBE Radial Blur Spin Amount 2.0 + Chromatic Aberration offset 3-5)",
+        "Icons 1..12 (12x 3D PNG layers distributed evenly along X via AE 2026 Ctrl+Alt+Drag, placed in near-foreground in front of Figure)",
+        "Tree_R & Tree_L (2x 3D foreground foliage framing corners at asymmetric Z depths for depth parallax)",
+        "Figure (3D Hero Statue at Z=0 focal plane)",
+        "Blur (2D Adjustment Layer placed directly ABOVE Meadow: ADBE Box Blur2 Radius 4.0, Iterations 3, Horizontal Rectangle Mask Feather 200px — selective horizon blend while keeping text & icons crisp!)",
+        "Meadow (3D mid-back ground plane, lowered slightly so text rises behind hills)",
+        "MOTION DESIGN (3D Left-aligned Text layer placed BETWEEN Meadow and Sky, scaled up to compensate Z-distance)",
+        "Sky (3D far background plane, scaled up to fill viewport during camera pullback)",
+        "Cam Control 2 (3D Null, Cyan — Move 2: overlapping Z pullback + subtle Y drop)",
+        "Cam Control 1 (3D Null, Cyan, parented to Cam Control 2 — Move 1: vertical Y reveal pan)",
+        "Camera 1 (Two-Node 35mm Camera, Cyan, parented to Cam Control 1, DOF OFF, POI expression: wiggle(1, 8))"
+      ],
+      "exact_effects_and_params": [
+        { "effect": "Lumetri Color", "matchName": "ADBE Lumetri", "params": { "color_wheels_shadows": "shifted toward blue/cyan to unify mismatched assets", "curves": "subtle S-curve" } },
+        { "effect": "Radial Blur", "matchName": "ADBE Radial Blur", "params": { "ADBE Radial Blur-0001_amount": 2.0, "ADBE Radial Blur-0002_center": [960, 540], "ADBE Radial Blur-0003_type": "1 (Spin)", "mask": "Inverted Ellipse Mask, Feather 151-260px" } },
+        { "effect": "Quick Chromatic Aberration 3 (3rd-party free) -> Native VR Chromatic Aberrations", "matchName": "ADBE VR Chromatic Aberrations", "params": { "tutorial_position": "3 to 5", "native_replacement": "Red +3px / Green 0 / Blue -3px on same Inverted Ellipse Mask" } },
+        { "effect": "Fast Box Blur", "matchName": "ADBE Box Blur2", "params": { "ADBE Box Blur2-0001_radius": 4.0, "ADBE Box Blur2-0002_iterations": 3, "ADBE Box Blur2-0003_dimensions": "1 (Horizontal & Vertical)", "ADBE Box Blur2-0004_repeatEdge": 0, "mask": "Center Horizon Rectangle Mask, Feather 200px" } }
+      ],
+      "expressions": [
+        { "target": "Camera 1 -> Transform -> Point of Interest", "code": "wiggle(1, 8);" }
+      ],
+      "colors_hex": ["#38BDF8", "#10B981", "#F4F6FA", "#0B293E", "#1A4D2E"],
+      "pacing_and_moodreel": {
+        "rea_cpm": 30.0,
+        "avg_shot_sec": 1.82,
+        "bpm": 132.5,
+        "moodreel_notes": "Demo clip shows high 3D perspective signal (7%-34%), strong pull-out zoom surges (3.2x-33.1x median velocity peaks), and bright highlight bloom (0.45-0.72). Camera Move 1 lasts ~2.0-2.5s with asymmetric fast-launch left-peak Speed Graph; Move 2 overlaps on Cam Control 2 before Move 1 finishes."
+      }
+    },
+    {
+      "video_id": "psfFQX9HIFk",
+      "url": "https://www.youtube.com/watch?v=psfFQX9HIFk",
+      "title": "Master 3D Camera Under 15 Minutes | After Effects",
+      "duration_sec": 869,
+      "views": 39898,
+      "primary_depts": ["02-camera-rig-transitions", "05-3d-spatial-compositing"],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\05-3d-spatial-compositing\\references\\bartvfx_psfFQX9HIFk_t00m02s.png",
+          "timestamp_sec": 2.0,
+          "shows": "Full-bleed 16:9 GTA VI multi-plane 3D parallax diorama showcasing per-plane graduated Fast Box Blur (Car 5.0, Horizon 4.0, Palm 2.0, Road 1.7, Bridge 0.5, Jason 0.0) and localized CC Radial Fast Blur sunset rays"
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\02-camera-rig-transitions\\references\\bartvfx_psfFQX9HIFk_t00m15s.png",
+          "timestamp_sec": 15.0,
+          "shows": "Finished looping 3D camera showcase with 3D 'GRAND THEFT AUTO' typography embedded in front of the bridge, 8fps stop-motion grunge texture overlay, and Lumetri Exposure +0.5 + Blue Shadows grade"
+        }
+      ],
+      "comp_settings": { "width": 1920, "height": 1080, "fps": 30, "duration_sec": 10 },
+      "layer_hierarchy_top_to_bottom": [
+        "Lumetri Color (2D Adjustment Layer: Exposure +0.5, subtle S-Curve, Shadows Color Wheel toward Blues)",
+        "Grand Theft Auto (3D Text layer placed just in front of Bridge plane)",
+        "TextureLabs_Grunge_349.jpg (3D layer placed IN FRONT of Car so entire scene receives texture; Blending Mode Overlay, Opacity 30%, Position expression: posterizeTime(8); wiggle(10, 100);)",
+        "Car.png (3D extreme foreground right corner: ADBE Box Blur2 Radius 5.0)",
+        "Jason.png (3D hero focal plane Z=0: Blur 0.0 razor sharp)",
+        "Road.png (3D near-midground directly behind Jason: ADBE Box Blur2 Radius 1.7)",
+        "Palm.png (3D mid-back between Bridge and Road: CC Bend It -2..+2 with loopOut('pingpong') + ADBE Box Blur2 Radius 2.0)",
+        "Bridge + Trains (3D Precomp with 2 trains sliding opposite X with F9 + loopOut('pingpong'): ADBE Box Blur2 Radius 0.5, Repeat Edge Pixels ON)",
+        "Bridge + Trains + Radial (3D duplicate beneath Bridge: CC Radial Fast Blur Zoom=Brightest, Center at sun, Fast Box Blur deleted, feathered Ellipse Mask isolating sun gap)",
+        "Fast Box Blur Mask (2D Adjustment Layer above Background: ADBE Box Blur2 Radius 4.0, Rectangle Mask over lower city/water horizon + large Feather so sky remains sharp)",
+        "Background.png (3D far sunset/city backdrop pushed farthest back in Z, heavily scaled up for parallax margin)",
+        "Cam Control 1 (3D Null, Cyan: X pan ~1000px + F9 Easy Ease + loopOut('pingpong'))",
+        "Camera 1 (Two-Node 35mm Camera, Cyan, parented to Cam Control 1, DOF OFF, POI expression: wiggle(0.5, 8))"
+      ],
+      "exact_effects_and_params": [
+        { "effect": "Fast Box Blur (Graduated Per-Layer Depth Map)", "matchName": "ADBE Box Blur2", "params": { "Car_FG": 5.0, "Horizon_Mask_Adj": 4.0, "Palm_MidBG": 2.0, "Road_NearMG": 1.7, "Bridge_MidBG": 0.5, "Jason_Hero": 0.0 } },
+        { "effect": "CC Bend It", "matchName": "CC Bend It", "params": { "start_pin": "trunk base", "end_pin": "above crown", "bend_keyframes": "-2 to +2 with F9 + loopOut('pingpong')" } },
+        { "effect": "CC Radial Fast Blur", "matchName": "CC Radial Fast Blur", "params": { "CC Radial Fast Blur-0001_center": "sun position behind bridge", "CC Radial Fast Blur-0002_amount": 80, "CC Radial Fast Blur-0003_zoom": "2 (Brightest)", "mask": "feathered Ellipse Mask" } },
+        { "effect": "Lumetri Color", "matchName": "ADBE Lumetri", "params": { "basic_exposure": 0.5, "curves": "slight S-curve", "color_wheels_shadows": "shifted toward blue" } }
+      ],
+      "expressions": [
+        { "target": "Camera 1 -> Point of Interest", "code": "wiggle(0.5, 8);" },
+        { "target": "Cam Control 1 -> Position", "code": "loopOut(\"pingpong\");" },
+        { "target": "Palm -> CC Bend It -> Bend", "code": "loopOut(\"pingpong\");" },
+        { "target": "Trains -> Position", "code": "loopOut(\"pingpong\");" },
+        { "target": "TextureLabs_Grunge_349 -> Position", "code": "posterizeTime(8);\nwiggle(10, 100);" }
+      ],
+      "colors_hex": ["#E84C9B", "#F59E0B", "#38BDF8", "#161B38", "#F4F6FA"],
+      "pacing_and_moodreel": {
+        "rea_cpm": 21.0,
+        "avg_shot_sec": 2.5,
+        "bpm": 87.6,
+        "moodreel_notes": "Smooth continuous looping parallax (pull-out 6.5%-8.9%/s, surge peaks 4.6x-17.3x on intro transitions, subtle chromatic fringe 0.30-0.42px, high highlight bloom 0.55-0.83)."
+      }
+    },
+    {
+      "video_id": "nLrhFft-lS8",
+      "url": "https://www.youtube.com/watch?v=nLrhFft-lS8",
+      "title": "Stop Making Flat Edits | After Effects",
+      "duration_sec": 683,
+      "views": 14481,
+      "primary_depts": ["05-3d-spatial-compositing", "07-backgrounds-textures-lighting", "08-color-grade-finishing-vfx"],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\08-color-grade-finishing-vfx\\references\\bartvfx_nLrhFft-lS8_t00m29s.png",
+          "timestamp_sec": 29.0,
+          "shows": "Full-screen anti-flat 'Creative Design' textured kinetic typography with woven grunge grain, edge glow, smooth directional shadow, and soft studio vignette"
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\07-backgrounds-textures-lighting\\references\\bartvfx_nLrhFft-lS8_t10m50s.png",
+          "timestamp_sec": 650.0,
+          "shows": "Complete AE 2026 Effect Controls and Timeline stack for the 'Creative' anti-flat tactile surface (Light Sweep, Drop Shadow, Shadow Studio 3 comparison, Track Matte grunge texture, CC Vignette backdrop)"
+        }
+      ],
+      "comp_settings": { "width": 1920, "height": 1080, "fps": 30, "duration_sec": 10 },
+      "layer_hierarchy_top_to_bottom": [
+        "Optional LED_Matrix_Finish (Top Adjustment Layer for micro-dot LED sharpness)",
+        "TextureLabs_Grunge_340.jpg (Alpha Track Matte to Hero Text Layer; Blending Mode Overlay 100% OR Hard Light 20%; Position expression: posterizeTime(5); wiggle(3, 20);)",
+        "Hero Text / Graphic Layer ('Textures' / 'Creative', Articulat CF Heavy 280px, Tracking -40, 7-Effect Anti-Flat Stack + Slider Control + Wiggly Text Animator)",
+        "Studio BG Solid (Off-White #F4F6FA or Rich Obsidian #08090E + CC/CS Vignette)"
+      ],
+      "exact_effects_and_params": [
+        { "effect": "1. Mosaic", "matchName": "ADBE Mosaic", "params": { "ADBE Mosaic-0001_hBlocks": 250, "ADBE Mosaic-0002_vBlocks": "expr: effect(\"Mosaic\")(\"Horizontal Blocks\")", "ADBE Mosaic-0003_sharpColors": 0 } },
+        { "effect": "2. Fast Box Blur", "matchName": "ADBE Box Blur2", "params": { "ADBE Box Blur2-0001_radius": 1.0, "ADBE Box Blur2-0002_iterations": 3, "ADBE Box Blur2-0004_repeatEdge": 1 } },
+        { "effect": "3. Glow", "matchName": "ADBE Glo2", "params": { "ADBE Glo2-0001_basedOn": "1 (Color Channels)", "ADBE Glo2-0002_threshold": "60% (153 on 0..255)", "ADBE Glo2-0003_radius": 40.0, "ADBE Glo2-0004_intensity": 0.6, "ADBE Glo2-0005_composite": "1 (Behind)", "ADBE Glo2-0006_operation": "1 (Add; use 2 Screen in 16-bit dark Studio)" } },
+        { "effect": "4. CC Light Sweep", "matchName": "CC Light Sweep", "params": { "CC Light Sweep-0002_direction": -30.0, "CC Light Sweep-0003_shape": "3 (Smooth)", "CC Light Sweep-0004_width": 200.0, "CC Light Sweep-0005_sweepIntensity": 60.0, "CC Light Sweep-0006_edgeIntensity": 50.0, "CC Light Sweep-0007_edgeThickness": 4.0, "CC Light Sweep-0001_center": "keyframed left->right over 1.5s + loopOut('pingpong')" } },
+        { "effect": "5. Drop Shadow (or paid Shadow Studio 3)", "matchName": "ADBE Drop Shadow", "params": { "ADBE Drop Shadow-0002_opacity": "255 (100%)", "ADBE Drop Shadow-0003_direction": 135.0, "ADBE Drop Shadow-0004_distance": 17.0, "ADBE Drop Shadow-0005_softness": 0.0, "paid_alt_shadow_studio_3": "Directional 135deg, Softness 20%, Length 200, Opacity 100->0 -> replace natively with 2-stack ADBE Drop Shadow" } },
+        { "effect": "6. Noise", "matchName": "ADBE Noise2", "params": { "ADBE Noise2-0001_amount": 10.0, "ADBE Noise2-0002_useColorNoise": 0, "ADBE Noise2-0003_clipResult": 1 } },
+        { "effect": "7. Displacement Map", "matchName": "ADBE Displacement Map", "params": { "ADBE Displacement Map-0001_layer": "TextureLabs_Grunge_340.jpg (Source)", "ADBE Displacement Map-0003_maxH": "base 0 + expr linked to Slider (default 3.0; 5-8 intense)", "ADBE Displacement Map-0005_maxV": "base 0 + expr linked to Slider (default 3.0)" } },
+        { "effect": "8. Slider Control", "matchName": "ADBE Slider Control", "params": { "ADBE Slider Control-0001_slider": 3.0 } },
+        { "effect": "9. Text Animator Wiggly Selector", "matchName": "ADBE Text Wiggly Selector", "params": { "position_offset": [0, 5], "rotation_deg": 3.0, "effect": "per-character living organic jitter" } },
+        { "effect": "10. Vignette on BG", "matchName": "CS Vignette", "params": { "CS Vignette-0001_amount": 22, "CS Vignette-0005_pinHighlights": 100 } }
+      ],
+      "expressions": [
+        { "target": "Mosaic -> Vertical Blocks", "code": "effect(\"Mosaic\")(\"Horizontal Blocks\");" },
+        { "target": "CC Light Sweep -> Center", "code": "loopOut(\"pingpong\");" },
+        { "target": "Grunge Texture -> Position", "code": "posterizeTime(5);\nwiggle(3, 20);" },
+        { "target": "Displacement Map -> Max H & V Displacement", "code": "posterizeTime(10);\nwiggle(5, effect(\"Slider Control\")(\"Slider\"));" }
+      ],
+      "colors_hex": ["#10B981", "#EF4444", "#F4F6FA", "#08090E", "#9AFF33 (tutorial raw -> sanitize via safeColor)"],
+      "pacing_and_moodreel": {
+        "rea_cpm": 30.0,
+        "avg_shot_sec": 1.58,
+        "bpm": 112.3,
+        "moodreel_notes": "High surge peaks (13.2x-13.7x median) on kinetic text reveal intros and strong bloom (0.63-0.83). Light sweep ping-pong cycle is 1.50s (90f @ 60fps); texture boils at 5fps (12f hold @ 60fps) while displacement boils at 10fps (6f hold @ 60fps)."
+      }
+    },
+    {
+      "video_id": "hHrHLDZt5aE",
+      "url": "https://www.youtube.com/watch?v=hHrHLDZt5aE",
+      "title": "How to Create Expensive Looking Transitions | After Effects",
+      "duration_sec": 637,
+      "views": 35974,
+      "primary_depts": ["02-camera-rig-transitions", "09-audio-sync-sfx-design"],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\02-camera-rig-transitions\\references\\bartvfx_hHrHLDZt5aE_t00m19s.png",
+          "timestamp_sec": 18.8,
+          "shows": "Full-bleed 16:9 peak frame of Transition 1: 50/50 Vertical Split-Invert + Monochrome Tint traveling left-to-right flash right on the edit cut"
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\02-camera-rig-transitions\\references\\bartvfx_hHrHLDZt5aE_t09m52s.png",
+          "timestamp_sec": 592.0,
+          "shows": "Transition 3 AE stack & peak frame: Wave Warp (Noise 30) + Venetian Blinds (25% op) + Horizontal Turbulent Displace (0->75, Comp 10) + Curves S-Curve Adjustment Layer in ADD blending mode"
+        }
+      ],
+      "comp_settings": { "width": 3840, "height": 2160, "fps": 30, "note_60fps_scaling": "Multiply all 30fps frame spans by 2x when authoring in 60fps AE Studio comps so physical millisecond duration stays exact (1f@30fps = 2f@60fps = 33.3ms)." },
+      "transitions_extracted": [
+        {
+          "id": "T1_SplitInvertZoom",
+          "total_span_30fps_frames": 3,
+          "total_span_60fps_frames": 6,
+          "layers": [
+            { "name": "ZoomWarp_Adj", "offset_30fps": [-1, 0], "offset_60fps": [-2, 0], "effects": ["ADBE Geometry2 (Scale 115%)", "ADBE Wave Warp (Type Sine, Dir 0deg)"] },
+            { "name": "SplitInvert_L_Adj", "offset_30fps": [0, 1], "offset_60fps": [0, 2], "mask": "Left 50% Rect [0..W/2]", "effects": ["ADBE Invert (RGB)", "ADBE Tint (Monochrome)"] },
+            { "name": "SplitInvert_R_Adj", "offset_30fps": [1, 2], "offset_60fps": [2, 4], "mask": "Right 50% Rect [W/2..W]", "effects": ["ADBE Invert (RGB)", "ADBE Tint (Monochrome)"] }
+          ]
+        },
+        {
+          "id": "T2_GridScanlineDirBlurInvert",
+          "total_span_30fps_frames": 7,
+          "total_span_60fps_frames": 14,
+          "layers": [
+            { "name": "Grid_Flash_Solid", "mode": "Overlay", "offset_30fps": [-5, -4], "offset_60fps": [-10, -8], "effects": ["ADBE Grid (Width Slider, Width 16, Border 7, Invert ON)"] },
+            { "name": "Noise_Build_Adj", "offset_30fps": [-4, -2], "offset_60fps": [-8, -4], "effects": ["ADBE Noise2 (Amount 75%, Mono)"] },
+            { "name": "TV_Scanlines_Solid", "mode": "Overlay", "offset_30fps": [-2, 0], "offset_60fps": [-4, 0], "effects": ["ADBE Grid (W&H Sliders, Width maxed/Anchor X offscreen, Height 22, Border 7, Invert ON)", "ADBE Noise2 (Amount 80%)"] },
+            { "name": "Blur_Shake_Adj", "offset_30fps": [-1, 1], "offset_60fps": [-2, 2], "effects": ["ADBE Geometry2 (Scale 117%)", "ADBE Motion Blur (Length 155, Direction keyframed 90deg -> 0deg)"] },
+            { "name": "SplitInvert_Top_Adj", "offset_30fps": [0, 1], "offset_60fps": [0, 2], "mask": "Top 50% Rect [0..H/2]", "effects": ["ADBE Invert (RGB)", "ADBE Tint"] },
+            { "name": "SplitInvert_Bot_Adj", "offset_30fps": [1, 2], "offset_60fps": [2, 4], "mask": "Bottom 50% Rect [H/2..H]", "effects": ["ADBE Invert (RGB)", "ADBE Tint"] }
+          ]
+        },
+        {
+          "id": "T3_BlindsTurbulentAddCurves",
+          "total_span_30fps_frames": 5,
+          "total_span_60fps_frames": 10,
+          "layers": [
+            { "name": "Warp_Adj", "offset_30fps": [-3, -2], "offset_60fps": [-6, -4], "effects": ["ADBE Geometry2 (Scale 110%)", "ADBE Wave Warp (Wave Type Noise, Wave Height 30, Direction 0deg)"] },
+            { "name": "Blinds_Adj", "opacity_pct": 25, "offset_30fps": [-2, 0], "offset_60fps": [-4, 0], "effects": ["ADBE Venetian Blinds (Dir 90deg, Width 90, Feather 17, Transition Completion 18% -> 65%)"] },
+            { "name": "Turb_Adj", "offset_30fps": [-2, 1], "offset_60fps": [-4, 2], "effects": ["ADBE Turbulent Displace (Displacement Horizontal, Complexity 10, Amount 0 -> 75; CUDA-SAFE!)"] },
+            { "name": "Curves_Flash_Adj", "mode": "Add", "offset_30fps": [0, 2], "offset_60fps": [0, 4], "effects": ["ADBE CurvesCustom (deep S-curve shadows down / highlights up in ADD blend mode!)"] }
+          ]
+        }
+      ],
+      "colors_hex": ["#121A1D", "#2C3D3E", "#E2ECEB", "#F4F6FA", "#08090E"],
+      "pacing_and_moodreel": {
+        "rea_cpm": 39.0,
+        "avg_shot_sec": 1.43,
+        "bpm": 105.5,
+        "cuts_on_beat_pct": 31,
+        "sfx_sync_notes": "Pre-cut texture/grid/blinds buildup initiates 6-10 frames before cut at 60fps (align with Riser tail / glitch static burst); Split-Invert / ADD Curves exposure peak lands dead-on frame 0 of cut (align with Whoosh peak + Sub-Hit transient)."
+      }
+    },
+    {
+      "video_id": "PbBBClzQDUE",
+      "url": "https://www.youtube.com/watch?v=PbBBClzQDUE",
+      "title": "How to actually edit in Documentary Style | After Effects Tutorial",
+      "duration_sec": 919,
+      "views": 34067,
+      "primary_depts": ["01-director-pacing-story", "05-3d-spatial-compositing", "06-data-charts-infographics"],
+      "reference_frames": [
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\05-3d-spatial-compositing\\references\\bartvfx_PbBBClzQDUE_t00m16s.png",
+          "timestamp_sec": 16.5,
+          "shows": "Full-screen 3D angled documentary portrait slices with extreme shallow rack-focus DOF, visible 3x3 Dual Venetian Blinds CRT mesh on focal subject, and defocused crimson '5' backdrop"
+        },
+        {
+          "path": "c:\\Users\\Refalia\\Downloads\\Video Motion\\ae_studio_10dept\\01-director-pacing-story\\references\\bartvfx_PbBBClzQDUE_t15m10s.png",
+          "timestamp_sec": 910.0,
+          "shows": "Final 15fps zero-motion-blur documentary composition: 5 staggered masked portrait slices over flickering Exposure -4.5 backdrop, 3x3 CRT blinds mesh, and desaturated Teal-Amber archival Lumetri grade"
+        }
+      ],
+      "comp_settings": { "width": 1920, "height": 1080, "fps": 15, "duration_sec": 10, "motion_blur": false, "documentary_law": "15fps choppy frame rate + Motion Blur OFF gives sharp editorial archival impact; in 60fps studio master, isolate inside 15fps nested precomp or apply ADBE Posterize Time = 15." },
+      "layer_hierarchy_top_to_bottom": [
+        "Color (2D Adjustment Layer: ADBE Lumetri — Temperature +60, Saturation 60, S-Curve, Shadows Color Wheel toward Blues)",
+        "Blinds (2D Adjustment Layer: Dual orthogonal ADBE Venetian Blinds — Pass 1 Dir 0deg, Completion 10%, Width 3, Feather 0; Pass 2 Dir 90deg, Completion 10%, Width 3, Feather 0)",
+        "Jitter_Scratches (Overlay footage/procedural dust placed BELOW Blinds & Color so grade applies; Blending Mode Screen, Opacity 50%)",
+        "Controller 2 (Null #2 — overlapping momentum handoff: zooms & pans down-right to Evidence Date Card while Controller 1 is still settling)",
+        "Controller (Null #1, parented to Controller 2 — Scale 75%->100% left-peak punch, time-reversed pullback; Position expression: wiggle(1, 8);)",
+        "Simple Note Evidence Card (parented to Controller: dark rounded archival card 'STRANGER THINGS / #SEASON5 / November 3rd, 1987' with native AE Typewriter Text Animator)",
+        "Play Button (parented to Controller: Polygon Triangle / Pill scale press 100%->86%->100% triggering slice reveal + quick opacity fade-out)",
+        "Poster Slices 1..5 (5x duplicated poster @ Scale 33%, individual vertical rectangular Masks, staggered stepped mask heights animated via mid-peak graph, opposing odd-up / even-down Y-slides via left-peak graph, 2f@15fps = 8f@60fps domino stagger exit)",
+        "Logo.png (Background key-art: ADBE Exposure2 = -4.5 + expression wiggle(10, 1) flicker; shrinks & repositions to upper-right corner on mid-peak graph)",
+        "BG Solid (Dark obsidian safety solid matched to poster edge)"
+      ],
+      "exact_effects_and_params": [
+        { "effect": "Exposure", "matchName": "ADBE Exposure2", "params": { "ADBE Exposure2-0003_exposure": -4.5, "expression": "wiggle(10, 1);" } },
+        { "effect": "Dual Venetian Blinds (CRT Micro-Mesh)", "matchName": "ADBE Venetian Blinds", "params": { "pass1": { "completion": 10, "direction": 0, "width": 3, "feather": 0 }, "pass2": { "completion": 10, "direction": 90, "width": 3, "feather": 0 } } },
+        { "effect": "Lumetri Color (Archival Teal-Amber Split)", "matchName": "ADBE Lumetri", "params": { "temperature": 60.0, "saturation": 60.0, "curves": "S-curve (lift highlights, crush shadows)", "color_wheels_shadows": "shifted toward blue/teal" } },
+        { "effect": "Typewriter Text Animator", "matchName": "ADBE Text Animator", "params": { "property": "ADBE Text Opacity = 0", "selector": "Range Selector Start 0->100%, Smoothness 0%" } }
+      ],
+      "expressions": [
+        { "target": "Logo -> Exposure -> Exposure", "code": "wiggle(10, 1);" },
+        { "target": "Controller -> Position", "code": "wiggle(1, 8);" }
+      ],
+      "colors_hex": ["#08090E", "#0E1A2B", "#7F1D1D", "#D6C3A5", "#F4F6FA"],
+      "pacing_and_moodreel": {
+        "rea_cpm": 24.0,
+        "avg_shot_sec": 2.22,
+        "bpm": 166.7,
+        "cuts_on_beat_pct": 50,
+        "stagger_frames": "2f @ 15fps = 8f @ 60fps (0.133s) per evidence slice",
+        "moodreel_notes": "Asymmetric documentary pacing: 1.2s opening hook -> 4.8s multi-panel evidence build -> 3.2s angled 3D roll/pull-out (roll -23.4 deg/s, pull-out -12.3%/s) -> 1.0s sharp whip to typewriter data note -> 2.3s 3D portrait rack focus."
+      }
+    }
+  ],
+  "proposed_new_jsx_functions_by_department": {
+    "01-director-pacing-story": [
+      {
+        "namespace": "AEStudio.Director.applyDocumentaryPosterize",
+        "signature": "applyDocumentaryPosterize(comp, opts)",
+        "source_video": "PbBBClzQDUE",
+        "spec": "Applies stylized documentary cadence (15fps via ADBE Posterize Time on master adjustment layer or nested precomp, sets motionBlur=false on sharp slice layers per Bart's Documentary Law, logs exception to Law #8 QA validator)."
+      }
+    ],
+    "02-camera-rig-transitions": [
+      {
+        "namespace": "AEStudio.Camera.addOverlappingMomentumNull",
+        "signature": "addOverlappingMomentumNull(rig, tOverlapStart, tEnd, deltaOpts)",
+        "source_video": "I5_TTAhPrxI, PbBBClzQDUE",
+        "spec": "Spawns a stacked parent null above the active motion null (Null_N -> Null_N+1) starting at 60%-70% of the prior move's deceleration tail, easing with bart_left_peak (88/32) or bart_mid_whip (82/76) so consecutive camera moves preserve 100% continuous momentum with zero shared-keyframe stop."
+      },
+      {
+        "namespace": "AEStudio.Camera.applyTwoNodePOIWiggle",
+        "signature": "applyTwoNodePOIWiggle(rig, freqHz, ampPx)",
+        "source_video": "I5_TTAhPrxI, psfFQX9HIFk",
+        "spec": "Ensures camera is Two-Node and writes wiggle(freqHz||0.65, ampPx||8) strictly onto transform.pointOfInterest for subtle handheld documentary/cinematic breathing."
+      },
+      {
+        "namespace": "AEStudio.Camera.addBart2026Transition",
+        "signature": "addBart2026Transition(comp, preset, tCut, opts)",
+        "source_video": "hHrHLDZt5aE",
+        "spec": "Creates exact fps-scaled 2026 Bart_VFX multi-layer adjustment stacks across tCut: preset='split_invert_zoom' (T1: 6f@60fps), 'grid_scanline_dirblur_invert' (T2: 14f@60fps), or 'blinds_turbulent_addcurves' (T3: 10f@60fps). 100% native AE 2026, CUDA-safe (ZERO Fractal Noise)."
+      }
+    ],
+    "05-3d-spatial-compositing": [
+      {
+        "namespace": "AEStudio.Spatial3D.distributeZPlanes",
+        "signature": "distributeZPlanes(layers, zNear, zFar, opts)",
+        "source_video": "I5_TTAhPrxI, psfFQX9HIFk",
+        "spec": "Programmatic AE 2026 Ctrl+Alt+Drag proportional 3D Z-axis (or X-axis) layer distributor with automatic perspective scale compensation ratio=(focalZoom+z)/focalZoom."
+      },
+      {
+        "namespace": "AEStudio.Spatial3D.applyGraduatedDepthBlurMap",
+        "signature": "applyGraduatedDepthBlurMap(planeSpecs)",
+        "source_video": "psfFQX9HIFk",
+        "spec": "Applies Bart's selective per-layer ADBE Box Blur2 depth map (default FG=5.0, MidBG=2.0, NearMG=1.7, Arch=0.5, Hero=0.0, Repeat Edge Pixels=1) when global Camera DOF would blur hero text/icons."
+      },
+      {
+        "namespace": "AEStudio.Spatial3D.addHorizonMaskedBlur",
+        "signature": "addHorizonMaskedBlur(comp, targetBelowLayer, opts)",
+        "source_video": "I5_TTAhPrxI, psfFQX9HIFk",
+        "spec": "Inserts a 2D Adjustment Layer directly above a horizon/meadow/city plane with ADBE Box Blur2 (Radius 4.0, Iterations 3) + horizontal Rectangle Mask (Feather 200px) to blend horizons while leaving sky and hero crisp."
+      },
+      {
+        "namespace": "AEStudio.Spatial3D.createDocumentarySlicePanels",
+        "signature": "createDocumentarySlicePanels(comp, sourceLayer, sliceCount, opts)",
+        "source_video": "PbBBClzQDUE",
+        "spec": "Duplicates a source editorial visual into N vertical rectangular masked slices (default 5), animates stepped mask-path heights (bart_mid_whip), alternating odd-up/even-down Y-slides (bart_left_peak), and 0.133s (8f@60fps) domino stagger."
+      }
+    ],
+    "06-data-charts-infographics": [
+      {
+        "namespace": "AEStudio.DataViz.createDocumentaryEvidenceCard",
+        "signature": "createDocumentaryEvidenceCard(comp, opts)",
+        "source_video": "PbBBClzQDUE",
+        "spec": "Creates a dark obsidian archival note card (header, #tag eyebrow, primary date/metric revealed via native AE Typewriter Text Animator Range Selector Smoothness=0%) plus optional interactive Play Button scale-press cue (100->86->100%)."
+      }
+    ],
+    "07-backgrounds-textures-lighting": [
+      {
+        "namespace": "AEStudio.Backdrop.addBacklitGodRays",
+        "signature": "addBacklitGodRays(comp, silhouetteLayer, sunXY, opts)",
+        "source_video": "psfFQX9HIFk",
+        "spec": "Duplicates silhouette/architecture layer underneath, adds CC Radial Fast Blur (Zoom=2 Brightest, Amount=80, Center=sunXY), removes layer blur, and constrains light spill via feathered Ellipse Mask."
+      },
+      {
+        "namespace": "AEStudio.Backdrop.applyStopMotionTextureOverlay",
+        "signature": "applyStopMotionTextureOverlay(comp, textureLayer, opts)",
+        "source_video": "psfFQX9HIFk, nLrhFft-lS8",
+        "spec": "Configures grunge/grain texture as 3D foreground plane (Overlay 30%, posterizeTime(8); wiggle(10,100);) or Alpha Track-Matted hero surface (Overlay 100% / Hard Light 20%, posterizeTime(5); wiggle(3,20);)."
+      },
+      {
+        "namespace": "AEStudio.Backdrop.applyFlickeringArchivalBackdrop",
+        "signature": "applyFlickeringArchivalBackdrop(layer, opts)",
+        "source_video": "PbBBClzQDUE",
+        "spec": "Applies ADBE Exposure2 (-4.5 stops) with expression wiggle(10, 1) to create a dark flickering neon/projector documentary backdrop behind foreground subjects."
+      },
+      {
+        "namespace": "AEStudio.Backdrop.applyWindSwayBendIt",
+        "signature": "applyWindSwayBendIt(layer, opts)",
+        "source_video": "psfFQX9HIFk",
+        "spec": "Adds CC Bend It anchored base-to-crown with gentle -2..+2 Bend keyframes, Easy Ease, and loopOut('pingpong') for living foreground/midground foliage."
+      }
+    ],
+    "08-color-grade-finishing-vfx": [
+      {
+        "namespace": "AEStudio.Finishing.applyPeripheralOpticalEdgeFX",
+        "signature": "applyPeripheralOpticalEdgeFX(comp, opts)",
+        "source_video": "I5_TTAhPrxI",
+        "spec": "Adds 2D Adjustment Layer with Inverted Ellipse Mask (Feather 151-260px), ADBE Radial Blur (Spin, Amount 2.0), and native 16-bit ADBE VR Chromatic Aberrations (+-3px edge RGB split replacing QCA3)."
+      },
+      {
+        "namespace": "AEStudio.Finishing.applyAntiFlatTactileStack",
+        "signature": "applyAntiFlatTactileStack(layer, textureLayer, opts)",
+        "source_video": "nLrhFft-lS8",
+        "spec": "Applies Bart's 7-effect anti-flat tactile recipe (ADBE Mosaic 250 linked H/V + ADBE Box Blur2 1.0 + ADBE Glo2 R40/I0.6 + CC Light Sweep W200/I60 Smooth pingpong + 2-stack native ADBE Drop Shadow replacing Shadow Studio 3 + ADBE Noise2 10% mono + ADBE Displacement Map driven by Slider Control=3 & posterizeTime(10);wiggle(5,slider)) + optional Text Animator Wiggly Selector ([0,5] Y, 3deg Rot)."
+      },
+      {
+        "namespace": "AEStudio.Finishing.applyArchivalDocumentaryGrade",
+        "signature": "applyArchivalDocumentaryGrade(comp, opts)",
+        "source_video": "I5_TTAhPrxI, psfFQX9HIFk, PbBBClzQDUE",
+        "spec": "Applies Bart's unifying ADBE Lumetri grade (Blue/Cyan Shadow Color Wheel unification + S-Curve + optional documentary Temp +60 / Sat 60) and optional Dual 90deg Orthogonal ADBE Venetian Blinds (10%, Width 3, Dir 0deg & 90deg) CRT micro-mesh."
+      }
+    ],
+    "09-audio-sync-sfx-design": [
+      {
+        "namespace": "AEStudio.AudioSFX.syncMicroTransitionSFX",
+        "signature": "syncMicroTransitionSFX(comp, tCut, preset, sfxMap)",
+        "source_video": "hHrHLDZt5aE, PbBBClzQDUE",
+        "spec": "Synchronizes pre-cut glitch/static buildup (-10f..-6f @ 60fps), peak whoosh/flash transient (0f cut), and tactile mechanical UI click (Play Button scale-dip nadir) directly onto Bart_VFX transition and documentary timestamps."
+      }
+    ]
+  }
+}

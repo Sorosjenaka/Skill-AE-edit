@@ -1,0 +1,172 @@
+{
+  "video_id": "IuGziUqdHtI",
+  "url": "https://www.youtube.com/watch?v=IuGziUqdHtI",
+  "channel": "STUDIOX",
+  "title": "3 Modern Music Transitions in After Effects | 2026",
+  "duration_sec": 309,
+  "view_count": 128,
+  "chapters": [],
+  "description_excerpt": "Learn how to create smooth music transitions in Adobe After Effects with this easy step-by-step tutorial. 🎵🔥\n\nIn this video, I’ll show you how to create dynamic music/beat transitions, motion effects, and smooth visual transitions that you can use in your edits.\n\nPerfect for music videos, Instagram Reels, YouTube videos, and cinematic edits.\n\nSoftware: Adobe After Effects\n\n#AfterEffects #AfterEffectsTutorial #MusicTransitions #VideoEditing #MotionGraphics",
+  "effects_detected": [
+    {
+      "term": "Directional Blur",
+      "count": 4
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 6.48,
+      "text": "you can create these modern 2026 music transition inside After Effects in less"
+    },
+    {
+      "t": 8.4,
+      "text": "transition inside After Effects in less than 5 minutes."
+    },
+    {
+      "t": 12.96,
+      "text": "All right, so let's start with the first effect which is called smooth whip"
+    },
+    {
+      "t": 14.68,
+      "text": "effect which is called smooth whip effect. So we will start by importing"
+    },
+    {
+      "t": 16.68,
+      "text": "effect. So we will start by importing our footage into our project like this"
+    },
+    {
+      "t": 25.08,
+      "text": "so this is our video clip on which we will be adding effects. So we need to"
+    },
+    {
+      "t": 26.64,
+      "text": "will be adding effects. So we need to trim out this selected portion. Now"
+    },
+    {
+      "t": 28.96,
+      "text": "trim out this selected portion. Now guys, let's say I want to add these"
+    },
+    {
+      "t": 30.32,
+      "text": "guys, let's say I want to add these effects from 2 seconds to around 4"
+    },
+    {
+      "t": 32.24,
+      "text": "effects from 2 seconds to around 4 seconds. So I will go to 2 seconds and"
+    },
+    {
+      "t": 42.12,
+      "text": "middle clip on which we will be adding all the effects. So I will select this"
+    },
+    {
+      "t": 43.68,
+      "text": "all the effects. So I will select this and I'll go to this quick selection tool"
+    },
+    {
+      "t": 71.04,
+      "text": "right, guys. So now my complete object is masked and now I need to press space"
+    },
+    {
+      "t": 73.64,
+      "text": "is masked and now I need to press space to render it."
+    },
+    {
+      "t": 81.92,
+      "text": "right, so my rotoscoping is done and After Effects has done a great job in"
+    },
+    {
+      "t": 84.04,
+      "text": "After Effects has done a great job in this rotoscoping. Now simply just click"
+    },
+    {
+      "t": 93.12,
+      "text": "composition. And now as you can see this guy has been masked out, but we still"
+    },
+    {
+      "t": 94.84,
+      "text": "guy has been masked out, but we still need the background. So I will close"
+    },
+    {
+      "t": 106.08,
+      "text": "on this bottom layer we need to add effect which is called offset. So I will"
+    },
+    {
+      "t": 108.0,
+      "text": "effect which is called offset. So I will go to effects and presets and search for"
+    },
+    {
+      "t": 109.84,
+      "text": "go to effects and presets and search for offset. And now guys, we need to play"
+    },
+    {
+      "t": 115.6,
+      "text": "will go to the very first frame and now I will add a keyframe at this point, and"
+    },
+    {
+      "t": 117.52,
+      "text": "I will add a keyframe at this point, and then after a few seconds, I will change"
+    },
+    {
+      "t": 135.04,
+      "text": "select these both key frames, and I'll press F9 for easy ease. Let's move this"
+    },
+    {
+      "t": 137.88,
+      "text": "press F9 for easy ease. Let's move this a little away, and if I go to this"
+    },
+    {
+      "t": 149.8,
+      "text": "it's looking right now, and now we need to add effect on this layer, which is"
+    },
+    {
+      "t": 151.64,
+      "text": "to add effect on this layer, which is called directional blur. So, I will go"
+    },
+    {
+      "t": 153.64,
+      "text": "called directional blur. So, I will go to this effects and presets, and I will"
+    },
+    {
+      "t": 155.4,
+      "text": "to this effects and presets, and I will search for directional blur. All right,"
+    },
+    {
+      "t": 157.44,
+      "text": "search for directional blur. All right, so let's drag and drop this on this"
+    },
+    {
+      "t": 159.12,
+      "text": "so let's drag and drop this on this bottom layer, and let's change its blur"
+    },
+    {
+      "t": 161.36,
+      "text": "bottom layer, and let's change its blur length to around, let's say, 30 or 30"
+    },
+    {
+      "t": 168.96,
+      "text": "All right, guys, so this is your smooth vapor slide effect, and now let's move"
+    },
+    {
+      "t": 170.76,
+      "text": "vapor slide effect, and now let's move to the next effect. So, the next effect"
+    },
+    {
+      "t": 172.68,
+      "text": "to the next effect. So, the next effect is called slow shutter effect, and for"
+    }
+  ],
+  "technical_snippets": [
+    "nd now will go to the very first frame and now I will add a keyframe at this point, and I will add a keyframe at this point, and then after a few seconds, I w",
+    "ll select these both key frames, and I'll press F9 for easy ease. Let's move this press F9 for easy ease. Let's move this a little away, and if I go to th",
+    "ll press F9 all these key frames and I'll press F9 for easy ease. All right, guys. So, this for easy ease. All right, guys. So, this is our slow shutter e",
+    "is to add effect on this layer, which is called directional blur. So, I will go called directional blur. So, I will go to this effects and presets, and I",
+    "this effects and presets, and I will search for directional blur. All right, search for directional blur. All right, so let's drag and drop this on this s",
+    "ag and drop this on this bottom layer, and let's change its blur bottom layer, and let's change its blur length to around, let's say, 30 or 30 length to a",
+    "ayer and press S can select this blue layer and press S for scale, and let's put a key frame at for scale, and let's put a key frame at this point, and the"
+  ],
+  "reference_frames": [
+    "references/IuGziUqdHtI_ref1_3s.png",
+    "references/IuGziUqdHtI_ref2_11s.png"
+  ],
+  "transcript_segment_count": 150
+}

@@ -1,0 +1,785 @@
+{
+  "channel": "jayd3nfx",
+  "channel_url": "https://www.youtube.com/@jayd3nfx/videos",
+  "study_date": "2026-12-12",
+  "mode": "LOCAL_VIDEO_STUDY_ZERO_AE_MCP",
+  "target_departments": [
+    "01-director-pacing-story",
+    "02-camera-rig-transitions",
+    "03-typography-kinetic-text",
+    "05-3d-spatial-compositing",
+    "08-color-grade-finishing-vfx",
+    "09-audio-sync-sfx-design"
+  ],
+  "signature_channel_dna": {
+    "core_philosophy": [
+      "Zero Dead Frames via Overlapping Chained 3D Nulls: start Null N+1 keyframes at the EXACT midpoint (~50%) of Null N's Speed Graph curve so velocities blend seamlessly without stopping.",
+      "Anti-Stiff-Frame Rule: if any segment feels static, add continuous linear/drift motion on top of existing eased curves (maps directly to AEStudio Null_Continuous_Drift).",
+      "Peak-on-Cue Speed Graph Alignment: pull asymmetric Speed Graph peak (outInf ~33-40%, inInf ~81-92%) directly onto the playhead frame where the hero word reveals or peaks in motion blur.",
+      "Ultra-Wide Low-F-Stop 3D Optical DOF: 20-22mm equivalent lens (84-95 deg FOV) with f/0.3-f/0.4 shallow aperture (Blur Level 100-142%) so foreground/background depth reads instantaneously.",
+      "Selective Depth Blur Fallback: even without a 3D Camera, stack 3D cutouts across Z (-485 to +905) and apply native Gaussian Blur (Repeat Edge Pixels ON) to far/near planes + soft 14%-opacity Drop Shadow.",
+      "Mixed-Contrast Kinetic Typography: pair filled condensed sans + outlined hollow sans + 90-deg vertical connector words + script/offset twins riding Trim-Paths diagonal rails or curved Mask Paths.",
+      "Flow Hyperslide Shutter Smear: Motion Tile (Width 400 / 200) + Separate Dimensions X-Position exponential whip + Minimax (Maximum, Just Horizontal) + Directional Blur 90 deg + black-threshold hotspot isolation."
+    ],
+    "third_party_plugins_flagged": [
+      {
+        "plugin": "S_Hotspots (Boris FX Sapphire)",
+        "seen_in": ["Z9OMtdIO3PY"],
+        "purpose": "Crushes low-luminance areas toward black while preserving bright horizontal light streaks during hyperslide bridge (Threshold 0.0 -> 0.30 -> 0.0, Blur Mask 12).",
+        "native_ae2026_16bit_equivalent": "ADBE Levels2 (Input Black animated 0.0 -> 0.28 -> 0.0, Gamma 0.85) + ADBE Glo2 (Threshold pctTo255(68), Radius 28, Intensity 0.65, Screen blend)."
+      },
+      {
+        "plugin": "Deep Glow (Plugin Everything)",
+        "seen_in": ["-R5cvp8NBsY", "XLOwAihsftE"],
+        "purpose": "Silky exponential bloom around cyan 3D text rings and white/pink hero headlines.",
+        "native_ae2026_16bit_equivalent": "AEStudio.applyStudioGlow() -> 3-Stack Exponential ADBE Glo2 (Radius 18/75/220, Screen blend, pctTo255 thresholds, 16-bit depth)."
+      },
+      {
+        "plugin": "PrimeTools Script Panel (@NaughtyyJuan)",
+        "seen_in": ["fdGzWXM_UPY", "dQhMNN2Ku0Q", "-R5cvp8NBsY", "XLOwAihsftE"],
+        "purpose": "1-click UI macro panel for Center Anchor, Null, Camera, Solid, Drop Shadow, Blur, Fill, Tint, Adjustment Layer.",
+        "native_ae2026_16bit_equivalent": "100% natively replicated by AEStudio SDK (centerAnchorToRect, addNull, addCamera, addEffect, safeColor)."
+      }
+    ],
+    "gpu_cuda_safety": {
+      "uses_fractal_noise": false,
+      "notes": "Zero ADBE Fractal Noise across all 5 tutorials. Safe for Windows CUDA GPU rendering in AE 2026."
+    },
+    "anti_slop_palette_mapping": {
+      "creator_light_mode_defaults": ["#FFFFFF", "#000000"],
+      "studio_obsidian_remap": {
+        "pure_black_text_or_bg": "#08090E (obsidianDeep) / #0C0E14 (obsidianSurface)",
+        "pure_white_bg_or_text": "#F4F6FA (offWhite)",
+        "curated_single_accents": {
+          "cobalt_ribbon": "#3B62E6",
+          "signal_amber": "#F5B700",
+          "crimson_star": "#D11D47",
+          "electric_cyan": "#1E9CE6",
+          "forest_emerald": "#1F6E3D"
+        }
+      }
+    }
+  },
+  "videos": [
+    {
+      "video_id": "fdGzWXM_UPY",
+      "safe_id": "fdGzWXM_UPY",
+      "title": "Professional 3D CAMERA Movement (larping method)",
+      "url": "https://www.youtube.com/watch?v=fdGzWXM_UPY",
+      "duration_sec": 856,
+      "views": 205828,
+      "primary_depts": ["02-camera-rig-transitions", "05-3d-spatial-compositing"],
+      "comp_specs": {
+        "tutorial_comp": "1080x1080 @ 30fps, 32 bpc, Classic 3D",
+        "intro_showcase": "1280x720 (16:9) @ 30fps, 127.6 BPM"
+      },
+      "verified_reference_frames": [
+        {
+          "path": "c:/Users/Refalia/Downloads/Video Motion/ae_studio_10dept/02-camera-rig-transitions/references/jayd3nfx_fdGzWXM_UPY_t00m05s.png",
+          "timestamp_sec": 4.9,
+          "dept": "02-camera-rig-transitions",
+          "visual_proof": "Fullscreen 3D CAMERA MOVEMENT title lockup over wide-angle 3D perspective blue grid with shallow DOF blur and subtle cyan/red chromatic edge fringe."
+        },
+        {
+          "path": "c:/Users/Refalia/Downloads/Video Motion/ae_studio_10dept/05-3d-spatial-compositing/references/jayd3nfx_fdGzWXM_UPY_t00m14s.png",
+          "timestamp_sec": 13.5,
+          "dept": "05-3d-spatial-compositing",
+          "visual_proof": "Tutorial result inside curved cobalt frame showing extreme f/0.3 shallow 3D DOF: foreground orange word blurred, midground 'TO' + red star razor sharp, background 'LARP' and grid floor optically blurred."
+        }
+      ],
+      "ae_layer_hierarchy": [
+        "1. Camera 1 (Two-Node 3D Camera — UNPARENTED at top of stack; creator explicitly warns NOT to parent camera in the World-Pivot Null method)",
+        "2. Null 5 (3D Null — Move 3 controller, Parent: None)",
+        "3. Null 4 (3D Null — Move 2 controller, Parent: 2. Null 5)",
+        "4. Null 3 (3D Null — Move 1 root world pivot, Parent: 3. Null 4)",
+        "5. Text 'i' (3D, Motion Blur ON, Parent: 4. Null 3 — closest Z foreground)",
+        "6. Text 'like' (3D, Motion Blur ON, Parent: 4. Null 3 — mid-near Z, rotated slightly)",
+        "7. Text 'to' (3D, Motion Blur ON, Parent: 4. Null 3 — mid-far Z)",
+        "8. Null 1 (3D helper null for duplicating animated circle shape, Parent: 4. Null 3)",
+        "9-10. Shape Layer 4 & Shape Layer 3 (3D red/accent circles with up/down looping bounce keyframes, Parent: 4. Null 3)",
+        "11. Shape Layer 2 (3D 5-point Star with continuous linear Z-Rotation, Parent: 4. Null 3)",
+        "12. Shape Layer 1 (3D Pen-tool curved dashed path, Stroke 3px, Fill OFF, X-Rotated flat across 3D depth, Trim Paths End 0->100% + Dash Offset negative, Parent: 4. Null 3)",
+        "13. Text 'larp' (3D, Motion Blur ON, Parent: 4. Null 3 — deepest Z background)",
+        "14. Grid Floor Image/Layer (3D, X Rotation -64.0 to -78.0 deg tilted as perspective ground plane, Parent: 4. Null 3)",
+        "15. White Solid 1 (2D locked background, Parent: None — never moves with 3D world)"
+      ],
+      "effects_and_parameters": [
+        {
+          "effect": "Two-Node 3D Camera Options",
+          "matchName": "ADBE Camera Options Group",
+          "params": {
+            "film_size_mm": 48.0,
+            "focal_length_mm": 22.0,
+            "angle_of_view_deg": 94.98,
+            "zoom_mm": 174.63,
+            "zoom_px_1080sq": 495,
+            "zoom_px_1920w_equiv": 880,
+            "depth_of_field": 1,
+            "focus_distance_lock_to_zoom": true,
+            "aperture_mm": 73.33,
+            "f_stop": 0.3,
+            "blur_level_pct": 142.0
+          }
+        },
+        {
+          "effect": "Shape Trim Paths + Dashed Stroke",
+          "matchName": "ADBE Vector Filter - Trim",
+          "params": {
+            "stroke_width_px": 3.0,
+            "fill_enabled": false,
+            "trim_end_pct": "0 -> 100",
+            "dash_offset": "0 -> negative (e.g. -6.5 to -120) so dashes travel forward along End direction"
+          }
+        },
+        {
+          "effect": "3D Collision Occlusion Fade",
+          "matchName": "ADBE Opacity",
+          "params": {
+            "rule": "When camera/world Z-travel flies straight through an intermediate 3D word (e.g. 'like'), keyframe Opacity 100% -> 0% over 6-10f at 60fps right before lens clipping."
+          }
+        }
+      ],
+      "colors_typography_zdepth": {
+        "colors_hex": ["#FFFFFF", "#F59E0B", "#E11D2E", "#243054", "#3B62E6"],
+        "typography": {
+          "display_style": "Chunky rounded display sans (yellow-orange fill, zero stroke, centered anchor via sourceRectAtTime)",
+          "intro_title": "Bold geometric sans uppercase with hard white contour + dark fill + subtle chromatic fringe"
+        },
+        "z_depth_coords": {
+          "floor_x_rot_deg": -64.0,
+          "null3_move1_target": "[540.0, 563.0, -395.0], XRot -18.0 deg, YRot +31.0 deg",
+          "null4_move2_sample": "[472.0, 493.0, -233.9], YRot -25.0 deg; child offset [0.0, -23.0, -299.0]",
+          "shape3_sample_pos": "[-98.0, -4.5, +156.0]",
+          "text_z_cascade": "4 words staggered front-to-back across ~900-1200 px Z depth along the tilted grid floor"
+        }
+      },
+      "graph_editor_curves": {
+        "primary_move_speed_graph": {
+          "observed_in": "f_680.jpg (0:00f -> 01:18f @ 30fps = 48f; 96f @ 60fps, velocity peak ~1700 px/s at 18f)",
+          "shape": "Sharp centered/slightly front-loaded bell-spike Speed Graph (both Easy Ease handles pulled aggressively inward)",
+          "extendscript_60fps": {
+            "key1_out": "new KeyframeEase(0, 86)",
+            "key2_in": "new KeyframeEase(0, 92)",
+            "spacing_frames_60fps": "48-96 frames per move",
+            "overlap_rule": "Null N+1 keyframe 1 starts at 45%-50% elapsed time of Null N's curve (right after Null N's peak velocity) so the camera never pauses."
+          }
+        },
+        "background_ambient_props": {
+          "star_z_rotation": "Linear continuous spin (exempt or expression-driven `time * 45` to satisfy AEStudio anti-linear keyframe QA!)",
+          "bouncing_dots": "Easy Ease 65% symmetrical up-down bounce looped across comp"
+        }
+      },
+      "pacing_and_sfx": {
+        "intro_bpm": 127.6,
+        "intro_cuts_per_min": 21.0,
+        "avg_shot_sec": 2.5,
+        "moodreel_surge_ratio": "3.42x - 18.91x median speed (moves start/land on vocal/beat events)",
+        "sfx_sync": "6 SFX hits in 20s (4 dings, 1 pop, 1 impact on cut); Riser -14f before camera zoom-in, Whoosh centered on peak 1700px/s frame."
+      },
+      "proposed_jsx_functions": [
+        {
+          "dept": "02-camera-rig-transitions",
+          "namespace": "AEStudio.Camera",
+          "signature": "AEStudio.Camera.addOverlappingNullChain(comp, worldLayers, waypoints, opts)",
+          "description": "Implements jayd3nfx's chained overlapping World-Pivot Null stack (World Layers -> Null_Move_1 -> Null_Move_2 -> ... -> Null_Move_N) keeping Camera & 2D BG unparented, auto-starting each Move N+1 at overlapRatio (default 0.48) of Move N with bell-spike KeyframeEase(0, 86/92) and optional near-plane opacity collision fade."
+        },
+        {
+          "dept": "05-3d-spatial-compositing",
+          "namespace": "AEStudio.Spatial3D",
+          "signature": "AEStudio.Spatial3D.create3DFloorStage(comp, opts)",
+          "description": "Creates a 3D perspective floor plane (X Rotation -64 to -78 deg, native ADBE Grid on Obsidian solid — zero Fractal Noise!) paired with jayd3nfx ultra-wide 22mm f/0.3 shallow DOF camera preset (Blur Level 142%, Focus Lock to Zoom) and optional 3D dashed Trim-Paths guide ribbon."
+        }
+      ]
+    },
+    {
+      "video_id": "dQhMNN2Ku0Q",
+      "safe_id": "dQhMNN2Ku0Q",
+      "title": "3D Camera Typography Tunnel | After Effects Tutorial",
+      "url": "https://www.youtube.com/watch?v=dQhMNN2Ku0Q",
+      "duration_sec": 881,
+      "views": 218512,
+      "primary_depts": ["02-camera-rig-transitions", "03-typography-kinetic-text", "05-3d-spatial-compositing"],
+      "comp_specs": {
+        "tutorial_comp": "1920x1080 @ 30fps, Classic 3D",
+        "intro_showcase": "1280x720 (16:9) @ 30fps, 101.3 BPM, extreme +294% Z push + 71.3 deg/s CW roll"
+      },
+      "verified_reference_frames": [
+        {
+          "path": "c:/Users/Refalia/Downloads/Video Motion/ae_studio_10dept/03-typography-kinetic-text/references/jayd3nfx_dQhMNN2Ku0Q_t00m03s.png",
+          "timestamp_sec": 3.55,
+          "dept": "03-typography-kinetic-text",
+          "visual_proof": "Dual-font 'typography' (script + offset teal serif shadow twin) sitting aligned on a tilted 28px black Trim-Paths rail line with foreground crimson star bokeh and soft cyan geometric accent."
+        },
+        {
+          "path": "c:/Users/Refalia/Downloads/Video Motion/ae_studio_10dept/05-3d-spatial-compositing/references/jayd3nfx_dQhMNN2Ku0Q_t00m05s.png",
+          "timestamp_sec": 5.45,
+          "dept": "05-3d-spatial-compositing",
+          "visual_proof": "Multi-station 3D Z-tunnel depth: crisp 'TUNNEL' + yellow script twin + green rounded square on foreground rail line, while deeper Z=+1039 'TUTORIAL' station + teal triangle sit optically out of focus in background."
+        }
+      ],
+      "ae_layer_hierarchy": [
+        "1. [Null 2] (3D Camera Null Stage 2, Parent: None)",
+        "2. Null (3D Camera Null Stage 1, Parent: 1. [Null 2])",
+        "3. Camera 1 (One-Node 20mm Camera, Parent: 2. Null — animates initial move + Z Roll -140 deg)",
+        "4-6. Station 5 (deepest Z=+1039): TUTORIAL 2 (accent/outline twin), TUTORIAL (primary text), tutorial line (3D Shape Line + Trim Paths)",
+        "7-9. Station 4 (deep Z): tunnel, tunnel 2 (yellow script overlay), tunnel line (3D Shape Line + Trim Paths)",
+        "10-12. Station 3 (mid Z): typography 2 (teal offset twin), typography (brush script), typography line (3D Shape Line + Trim Paths)",
+        "13-15. Station 2 (near-mid Z): 3D 2, 3D, 3d line (3D Shape Line + Trim Paths)",
+        "16-18. Station 1 (closest Z): jayd3nfx (Brunson font, +18 deg), [Medium Red Solid 1] (ADBE Linear Wipe highlight bar behind text, 28%->0%), jayd3nfx line",
+        "19-24. Floating 3D Geometric Accent Shapes (rounded squares, triangles, stars rotated continuously in foreground/midground Z planes)",
+        "25. White Solid 2 (3D pushed far back in Z and scaled up to cover viewport)"
+      ],
+      "effects_and_parameters": [
+        {
+          "effect": "One-Node Ultra-Wide 3D Camera",
+          "matchName": "ADBE Camera Options Group",
+          "params": {
+            "camera_type": "One-Node Camera",
+            "film_size_mm": 42.0,
+            "focal_length_mm": 20.0,
+            "angle_of_view_deg": 92.79,
+            "zoom_px_1920": 1066.67,
+            "focus_distance_mm": 322.54,
+            "lock_to_zoom": true,
+            "depth_of_field": 1,
+            "aperture_mm": 51.0,
+            "f_stop": 0.4,
+            "blur_level_pct": 100.0,
+            "iris_roundness_pct": 0
+          }
+        },
+        {
+          "effect": "Native Text Animator Line-Rise Reveal",
+          "matchName": "ADBE Text Animator",
+          "params": {
+            "ADBE Text Position 3D": "[0.0, +119.0, 0.0] (rises up from below the diagonal rail line)",
+            "ADBE Text Opacity": 0,
+            "ADBE Text Percent Start": "0% -> 100% (Value Graph gentle S-ease)",
+            "motion_blur": true
+          }
+        },
+        {
+          "effect": "Rail Line Trim Paths",
+          "matchName": "ADBE Vector Filter - Trim",
+          "params": {
+            "stroke_width_px": "28 px (foreground rails) stepping down to 15 px (mid/background rails) for forced perspective depth",
+            "trim_end_pct": "0% -> 100% (Easy Ease)",
+            "line_overscan": "Drawn wider than 1920px viewport so rotated lines never show clipped ends during camera Z-roll"
+          }
+        },
+        {
+          "effect": "Highlight Bar Linear Wipe",
+          "matchName": "ADBE Linear Wipe",
+          "params": {
+            "ADBE Linear Wipe-0001": "100% -> 0% behind Station 1 text ('jayd3nfx')"
+          }
+        }
+      ],
+      "colors_typography_zdepth": {
+        "colors_hex": ["#FFFFFF", "#111318", "#E63946", "#F5B700", "#1F6E3D", "#38BDF8"],
+        "typography": {
+          "dual_layer_recipe": "Stack 2 contrasting text layers per station — e.g. Bold Condensed Sans ('Brunson' / Poppins-Bold) + Handwritten Script or Hollow Outline twin offset by (~15px X, ~3px Y) in curated accent color.",
+          "rail_alignment": "Each word's Z-Rotation matches its paired Shape Line angle (e.g. +18.0 deg, -24.0 deg, +65.0 deg) so the camera must roll dynamically (-140 deg to +88 deg) to read each new rail horizontally!"
+        },
+        "z_depth_coords": {
+          "camera1_start_pos": "[181.0, -78.0, -920.7], ZRot -140.0 deg",
+          "null1_target_pos": "[822.0, 508.0, +441.0], ZRot 0.0 deg",
+          "station5_tutorial_pos": "[1503.1, 636.3, +1039.0] and twin [1488.1, 633.3, +1039.0]",
+          "tunnel_z_span_px": "~1960 px total Z travel from Station 1 to Station 5"
+        }
+      },
+      "graph_editor_curves": {
+        "camera_tunnel_flythrough_speed_graph": {
+          "observed_in": "g_518.jpg & g_660.jpg (Camera 1: 0:00f->03:13f; Null 1: 01:15f->04:10f; Null 2: 01:23f->05:06f @ 30fps)",
+          "shape": "Front-loaded asymmetric Speed Graph: peak pulled to the exact playhead timestamp where the destination word animates in (~30-35% into keyframe span), creating an explosive roll-whip into the rail followed by a long buttery reading glide.",
+          "extendscript_60fps": {
+            "key1_out": "new KeyframeEase(0, 38)",
+            "key2_in": "new KeyframeEase(0, 90)",
+            "spacing_frames_60fps": "150-200 frames per overlapping null stage; next null starts at ~45% of prior stage"
+          }
+        },
+        "text_animator_value_graph": {
+          "shape": "Smooth symmetric/slightly soft-landing S-curve on Range Selector Start (0->100%)",
+          "extendscript_60fps": {
+            "key1_out": "new KeyframeEase(0, 62)",
+            "key2_in": "new KeyframeEase(0, 78)",
+            "spacing_frames_60fps": "24-36 frames"
+          }
+        }
+      },
+      "pacing_and_sfx": {
+        "intro_bpm": 101.3,
+        "moodreel_peak_speed": "1105.1 px/s during 2.4-3.9s roll-dive (+110.6%/s zoom, +71.3 deg/s CW roll)",
+        "sfx_sync": "9 SFX hits in 20s (click/whoosh on rail entry @ 1.4s, ding accents on word landings @ 2.1s, 3.9s); sync Whoosh peak to 30% Speed Graph apex."
+      },
+      "proposed_jsx_functions": [
+        {
+          "dept": "03-typography-kinetic-text",
+          "namespace": "AEStudio.Typography",
+          "signature": "AEStudio.Typography.createRailTitleStation(comp, opts)",
+          "description": "Builds a jayd3nfx 3D Typography Tunnel station: overscanned Trim-Paths diagonal rail line (stroke 28->15px tapering with Z), primary bold kinetic headline rising +119px from behind the rail via native Range Selector Start (0->100%), optional contrasting offset twin/outline layer (+15px X, +3px Y), and matching layer Z-rotation."
+        },
+        {
+          "dept": "02-camera-rig-transitions",
+          "namespace": "AEStudio.Camera",
+          "signature": "AEStudio.Camera.addTunnelRollDive(rig, stations, opts)",
+          "description": "Auto-generates chained overlapping Camera Null stages that dive along Z (+400 to +1040 px) while counter-rolling Z-Rotation (-140 deg to +88 deg) to level each tilted rail station with front-loaded peak-on-reveal Speed Graph (outInf 38%, inInf 90%)."
+        }
+      ]
+    },
+    {
+      "video_id": "Z9OMtdIO3PY",
+      "safe_id": "Z9OMtdIO3PY",
+      "title": "Flow HYPERSLIDE Transition | After Effects Tutorial",
+      "url": "https://www.youtube.com/watch?v=Z9OMtdIO3PY",
+      "duration_sec": 531,
+      "views": 50044,
+      "primary_depts": ["02-camera-rig-transitions", "09-audio-sync-sfx-design"],
+      "comp_specs": {
+        "tutorial_comp": "963x576 @ 29.97fps (scale pixel radii 2.0x for 1920x1080!)",
+        "intro_showcase": "1232x720 @ 60fps, rapid Flow edit (48 cuts/min, 1.18s avg shot)"
+      },
+      "verified_reference_frames": [
+        {
+          "path": "c:/Users/Refalia/Downloads/Video Motion/ae_studio_10dept/02-camera-rig-transitions/references/jayd3nfx_Z9OMtdIO3PY_t00m01s.png",
+          "timestamp_sec": 0.48,
+          "dept": "02-camera-rig-transitions",
+          "visual_proof": "Exact Flow Hyperslide shutter-streak transition peak: horizontal Minimax Maximum light-streaks + dark threshold hotspot isolation + 90-deg Directional Blur + Motion Tile wraparound slide."
+        }
+      ],
+      "ae_layer_hierarchy": [
+        "1. clip 2 (Pre-comp incoming clip — Motion Tile Width 200, Separate Dimensions X Position lands from right -> center, Motion Blur ON)",
+        "2. Adjustment Layer 1 (exit duplicate over start of clip 2 — Hotspot threshold fades 0.30 -> 0.00; Minimax & DirBlur removed)",
+        "3. Adjustment Layer 1 (bridge span: 6f @ 30fps / 12f @ 60fps — Minimax Maximum Horizontal + S_Hotspots [replace w/ Levels2+Glo2] + Directional Blur 90 deg)",
+        "4. clip 1 [bridge duplicate] (trimmed to bridge span — Motion Tile Width 400, Position X slides rapidly across full tiled width, Easy Ease + Motion Blur ON)",
+        "5. clip 1 [lead-in split] (last 4f @ 30fps / 8f @ 60fps before bridge — Motion Tile Width 200, Separate Dimensions X Position exponential accelerate left, Motion Blur ON)",
+        "6. clip 1 [main body] (normal unaffected footage before transition)"
+      ],
+      "effects_and_parameters": [
+        {
+          "effect": "Motion Tile (Bridge & Lead/Exit Clips)",
+          "matchName": "ADBE Tile",
+          "params": {
+            "ADBE Tile-0004_bridge": "Output Width = 400.0 (or 300.0 for moderate speed)",
+            "ADBE Tile-0004_lead_exit": "Output Width = 200.0",
+            "ADBE Tile-0005": "Output Height = 100.0",
+            "ADBE Tile-0006": "Mirror Edges = 1 (recommended for clean UI/cards; creator leaves 0 for wrap-tile footage)"
+          }
+        },
+        {
+          "effect": "Minimax (Signature Flow Shutter Streak)",
+          "matchName": "ADBE Minimax",
+          "params": {
+            "ADBE Minimax-0001": "1 (Maximum)",
+            "ADBE Minimax-0002": "40 px on 963w comp -> scale to 72-80 px on 1920x1080!",
+            "ADBE Minimax-0003": "1 (Color)",
+            "ADBE Minimax-0004": "2 (Just Horizontal — use 3 Just Vertical for vertical hyperslide)",
+            "ADBE Minimax-0005": "0 (Don't Shrink Edges OFF)"
+          }
+        },
+        {
+          "effect": "S_Hotspots [3RD-PARTY SAPPHIRE — REPLACED WITH NATIVE 16-BIT EQUIVALENT]",
+          "matchName": "NATIVE_EQUIV: ADBE Levels2 + ADBE Glo2",
+          "original_3rd_party_params": {
+            "plugin": "Sapphire S_Hotspots",
+            "threshold": "0.0000 -> 0.3000 (bridge peak) -> 0.0000 (clip 2 exit)",
+            "blur_mask": 12.0,
+            "add_color": "#000000"
+          },
+          "native_ae2026_params": {
+            "ADBE Levels2-0004_inputBlack": "0.0 -> 0.28 (bridge peak) -> 0.0 (clip 2 exit)",
+            "ADBE Levels2-0006_gamma": "1.0 -> 0.84 -> 1.0",
+            "ADBE Glo2": "Threshold pctTo255(68), Radius 28, Intensity 0.65, Operation Screen (2)"
+          }
+        },
+        {
+          "effect": "Directional Blur",
+          "matchName": "ADBE Motion Blur",
+          "params": {
+            "ADBE Motion Blur-0001": "90.0 deg (horizontal streak)",
+            "ADBE Motion Blur-0002": "22.6 on 963w comp -> scale to 42-48 on 1920x1080!"
+          }
+        }
+      ],
+      "colors_typography_zdepth": {
+        "colors_hex": ["#0A0D14", "#111622", "#E88B2B", "#C82333", "#FFFFFF"],
+        "typography": {
+          "showcase_framing": "Rounded dark card inset on deep obsidian #0A0D14 backdrop with subtle drop shadow"
+        },
+        "z_depth_coords": {
+          "space": "Pure 2D pre-comp + Adjustment Layer transition (Separate Dimensions X Position ONLY; Y Position keyframes deleted!)"
+        }
+      },
+      "graph_editor_curves": {
+        "lead_in_whip_value_graph": {
+          "observed_in": "f_395.jpg (4f @ 30fps = 8f @ 60fps; X Position 481.5 -> 92.5)",
+          "shape": "Exponential launch straight into bridge cut (zero deceleration before cut!)",
+          "extendscript_60fps": {
+            "dimensionsSeparated": true,
+            "key1_out": "new KeyframeEase(0, 82)",
+            "key2_in": "new KeyframeEase(peakVelPxPerSec, 18) — or standard fast-into-cut approximation KeyframeEase(0, 15) on key 2 with high Key1 outInf=85",
+            "spacing_frames_60fps": "8 frames"
+          }
+        },
+        "bridge_slide": {
+          "observed_in": "f_225.jpg (6f @ 30fps = 12f @ 60fps; Motion Tile Width 400)",
+          "extendscript_60fps": {
+            "key1_out": "new KeyframeEase(0, 55)",
+            "key2_in": "new KeyframeEase(0, 55)",
+            "spacing_frames_60fps": "12 frames"
+          }
+        },
+        "exit_land_value_graph": {
+          "observed_in": "f_445.jpg (5-8f @ 30fps = 10-16f @ 60fps; X Position 897.5 -> 481.5)",
+          "shape": "Explosive entry from bridge, ultra-smooth long landing glide into rest",
+          "extendscript_60fps": {
+            "dimensionsSeparated": true,
+            "key1_out": "new KeyframeEase(0, 22)",
+            "key2_in": "new KeyframeEase(0, 88)",
+            "spacing_frames_60fps": "12-18 frames"
+          }
+        }
+      },
+      "pacing_and_sfx": {
+        "intro_cuts_per_min": 48.0,
+        "avg_shot_sec": 1.18,
+        "transition_total_duration_60fps": "30-38 frames (~0.50-0.63s total: 8f lead + 12f Minimax bridge + 14f settle)",
+        "sfx_sync": "Riser starts 14f before lead-in (tCut - 0.37s); heavy low-shutter Whoosh peaks dead-center on the 12f Minimax bridge (tCut); crisp sub-hit/click lands at clip 2 entry frame (tCut + 6f)."
+      },
+      "proposed_jsx_functions": [
+        {
+          "dept": "02-camera-rig-transitions",
+          "namespace": "AEStudio.Camera",
+          "signature": "AEStudio.Camera.addHyperslideTransition(comp, outLayer, inLayer, tCut, opts)",
+          "description": "100% native AE 2026 16-bit Flow Hyperslide transition: applies Motion Tile (Width 200/400, Mirror Edges ON) + Separate Dimensions X-Position exponential lead-in (8f @ 60fps) + 12f Minimax (Maximum, Just Horizontal, Radius 76px) + Levels2 Hotspot Black-Crush (0->0.28->0) + Directional Blur (90 deg, Length 44) bridge Adjustment Layer + 14f fast-out landing settle on inLayer."
+        },
+        {
+          "dept": "09-audio-sync-sfx-design",
+          "namespace": "AEStudio.AudioSFX",
+          "signature": "AEStudio.AudioSFX.syncTransitionBundle(comp, tCut, bundleOpts)",
+          "description": "Automatically drops a 3-layer jayd3nfx Flow transition audio stack centered on tCut: Riser (-14f lead), Shutter-Whoosh (peak aligned to Minimax bridge center), and Landing Click/Sub-Hit (+6f on incoming clip lock)."
+        }
+      ]
+    },
+    {
+      "video_id": "-R5cvp8NBsY",
+      "safe_id": "R5cvp8NBsY",
+      "title": "Mastering The Basics of Typography | After Effects Tutorial",
+      "url": "https://www.youtube.com/watch?v=-R5cvp8NBsY",
+      "duration_sec": 554,
+      "views": 52040,
+      "primary_depts": ["03-typography-kinetic-text"],
+      "comp_specs": {
+        "tutorial_comp": "1920x1080 @ 30fps, Classic 3D",
+        "intro_showcase": "1280x720 (16:9) @ 30fps, 99.4 BPM, 45 cuts/min, 1.25s avg shot"
+      },
+      "verified_reference_frames": [
+        {
+          "path": "c:/Users/Refalia/Downloads/Video Motion/ae_studio_10dept/03-typography-kinetic-text/references/jayd3nfx_R5cvp8NBsY_t00m05s.png",
+          "timestamp_sec": 5.05,
+          "dept": "03-typography-kinetic-text",
+          "visual_proof": "Curved wave text riding Mask 1 Path Options over a cobalt ribbon backed by 5 cascading tonal-blue hard-edge Drop Shadows (Direction 135 deg, Softness 0, stepped Distance)."
+        },
+        {
+          "path": "c:/Users/Refalia/Downloads/Video Motion/ae_studio_10dept/03-typography-kinetic-text/references/jayd3nfx_R5cvp8NBsY_t00m07s.png",
+          "timestamp_sec": 7.35,
+          "dept": "03-typography-kinetic-text",
+          "visual_proof": "3D Per-Character circular orbiting text ring ('J3FX' on Ellipse Mask, Per-Char XRot +90 deg, Layer XRot -98 deg, spinning ZRot) trailed by CC Wide Time (Backward Steps 6) + Cyan Tint + exponential glow."
+        }
+      ],
+      "ae_layer_hierarchy": [
+        "Technique A (Curved Path Ribbon + Stacked Drop Shadows): 1. Text Layer (Path Options -> Mask 1, First Margin 3-key pause-in-middle, Motion Blur ON) -> 2. Curved Shape Layer (Pen tool wave, thick cobalt stroke, stacked ADBE Drop Shadow effects with descending blues & increasing Distance 59px+) -> 3. Background Solid",
+        "Technique B (Chromatic Echo Handwritten Reveal): Pre-comp containing Text Layer + Pen Mask tracing letterforms + ADBE Stroke (Reveal Original Image, End 0->100%) -> Main Comp duplicates Pre-comp 3x staggered 2-4 frames apart with ADBE Fill accent colors on trailing copies",
+        "Technique C (3D Circular Orbiting Text Ring + Wide Time Ghost): Pre-comp containing Text Layer (repeated 1-5x) + Circular Ellipse Mask 1 -> Path Options Mask 1 -> Enable Per-Character 3D -> Animator Tracking + Animator X Rotation +90 deg -> Layer X Rotation -98.0 deg + Z Rotation continuous spin -> Main Comp duplicates Pre-comp: Top copy crisp black/white, Bottom copy has CC Wide Time (Fwd 0, Bwd 6, Native MB ON) + ADBE Tint (Map Black -> Cyan/Blue) + Glow"
+      ],
+      "effects_and_parameters": [
+        {
+          "effect": "Linear Wipe (Box/Bar Text Reveal)",
+          "matchName": "ADBE Linear Wipe",
+          "params": {
+            "ADBE Linear Wipe-0001": "100% -> 0% on masked highlight solid under text"
+          }
+        },
+        {
+          "effect": "Text Path Options + First Margin",
+          "matchName": "ADBE Text Path Options",
+          "params": {
+            "ADBE Text Path": "Mask 1 (Bezier wave or circular Ellipse mask)",
+            "ADBE Text Reverse Path": 0,
+            "ADBE Text Perpendicular To Path": 1,
+            "ADBE Text Force Align Path": 0,
+            "ADBE Text First Margin": "Key1 offscreen left -> Key2 centered quick pause -> Key3 offscreen right"
+          }
+        },
+        {
+          "effect": "Stacked Hard-Edge Ribbon Drop Shadows",
+          "matchName": "ADBE Drop Shadow",
+          "params": {
+            "ADBE Drop Shadow-0002": "pctTo255(50) to pctTo255(100) (verified 0..255 scale!)",
+            "ADBE Drop Shadow-0003": "135.0 deg",
+            "ADBE Drop Shadow-0004": "59.0 px (incremented per stacked duplicate: 59, 118, 177, 236)",
+            "ADBE Drop Shadow-0005": "0.0 (crisp vector-ribbon hard edge!)"
+          }
+        },
+        {
+          "effect": "Stroke (Handwritten Ink Reveal)",
+          "matchName": "ADBE Stroke",
+          "params": {
+            "ADBE Stroke-0001": "Mask 1",
+            "ADBE Stroke-0004_brushSize": "46.5 px",
+            "ADBE Stroke-0005_brushHardness": "74% (crisp) or 0% (soft misty fade)",
+            "ADBE Stroke-0006_opacity": "100%",
+            "ADBE Stroke-0007_start": "0.0%",
+            "ADBE Stroke-0008_end": "0.0% -> 100.0%",
+            "ADBE Stroke-0009_spacing": "17.0%",
+            "ADBE Stroke-0010_paintStyle": "3 (Reveal Original Image)"
+          }
+        },
+        {
+          "effect": "Fill (Chromatic Stagger Echoes)",
+          "matchName": "ADBE Fill",
+          "params": {
+            "stagger_frames_60fps": "4-6 frames between pre-comp copies",
+            "ADBE Fill-0002": "Curated accent color on trailing pre-comp layers"
+          }
+        },
+        {
+          "effect": "Per-Character 3D Circular Ring + CC Wide Time + Tint + Glow",
+          "matchName": "CC Wide Time + ADBE Tint + ADBE Glo2",
+          "params": {
+            "layer_threeDPerChar": true,
+            "animator_tracking": "Spread words cleanly around 360 deg ellipse",
+            "animator_xRotation_deg": 90.0,
+            "layer_xRotation_deg": -98.0,
+            "layer_zRotation": "Keyframed continuous spin (or expression `time * 90`)",
+            "CC Wide Time-0001_forwardSteps": 0,
+            "CC Wide Time-0002_backwardSteps": 6,
+            "CC Wide Time-0003_nativeMotionBlur": 1,
+            "ADBE Tint-0001_mapBlackTo": "#1E9CE6 (electric cyan/blue trail)",
+            "glow_replacement": "Creator uses 3rd-party Deep Glow -> MUST use AEStudio.applyStudioGlow() 3-Stack ADBE Glo2 Screen in AE 2026!"
+          }
+        },
+        {
+          "effect": "Native Text Animators Overview (All Transform + Wiggly + Char Offset)",
+          "matchName": "ADBE Text Animator / ADBE Text Wiggly Selector",
+          "params": {
+            "taught_animators": ["Anchor Point", "Position", "Scale", "Skew", "Skew Axis", "Rotation", "Tracking", "Fill Color", "Stroke Width", "Character Offset (glitch text)", "Character Value"],
+            "taught_selectors": ["Range Selector", "Wiggly Selector (organic per-char jitter/color)", "Expression Selector"]
+          }
+        }
+      ],
+      "colors_typography_zdepth": {
+        "colors_hex": ["#FFFFFF", "#155EEF", "#0B4F6C", "#4A90E2", "#1E9CE6", "#0D1117"],
+        "typography": {
+          "fonts_shown": ["Great Rebellion (brush display)", "CCPhatBoi (rounded handwritten, 100px / leading 120px)", "Coolvetica Regular Italic (100px / leading 120px for 3D ring)"],
+          "studio_font_substitution": "Poppins-Bold / Poppins-ExtraBold + SegoeUIVariable-SemiboldText (Law #10: max 2 verified installed font families)"
+        },
+        "z_depth_coords": {
+          "ring_3d_orientation": "Per-Character X Rotation +90 deg stands characters upright perpendicular to circular mask; Layer X Rotation -98 deg tilts ring cleanly into camera view at Z=0."
+        }
+      },
+      "graph_editor_curves": {
+        "text_reveal_and_path_first_margin": {
+          "observed_in": "tutorial_overview_4x3.jpg Tile 4 (01:15f -> 04:15f @ 30fps, sharp inverted V-spike peaking at 02:23f)",
+          "shape": "Ultra-sharp centered Speed Graph spike into and out of center pause keyframe",
+          "extendscript_60fps": {
+            "enter_to_pause": "Key1 out=KeyframeEase(0, 88), Key2 in=KeyframeEase(0, 90)",
+            "pause_to_exit": "Key2 out=KeyframeEase(0, 90), Key3 in=KeyframeEase(0, 88)",
+            "spacing_frames_60fps": "45-60 frames per half-travel"
+          }
+        }
+      },
+      "pacing_and_sfx": {
+        "intro_bpm": 99.4,
+        "intro_cuts_per_min": 45.0,
+        "avg_shot_sec": 1.25,
+        "sfx_sync": "8 SFX hits in 20s (5 land directly on cuts: pop @ 1.4s, whoosh @ 2.8s/8.3s/11.8s, click @ 17.3s); 3-5 frame chromatic echo stagger matches crisp percussive hits."
+      },
+      "proposed_jsx_functions": [
+        {
+          "dept": "03-typography-kinetic-text",
+          "namespace": "AEStudio.Typography",
+          "signature": "AEStudio.Typography.create3DCircularOrbitRing(comp, opts)",
+          "description": "Builds jayd3nfx's 3D Per-Character orbiting text halo: circular Ellipse Mask 1 -> Path Options -> threeDPerChar=true -> Animator XRot +90 deg + Tracking auto-fit -> Layer XRot -98 deg + ZRot spin -> duplicated ghost trail with CC Wide Time (Fwd 0, Bwd 6, Native MB ON) + ADBE Tint + AEStudio.applyStudioGlow() (zero Deep Glow required!)."
+        },
+        {
+          "dept": "03-typography-kinetic-text",
+          "namespace": "AEStudio.Typography",
+          "signature": "AEStudio.Typography.createWavePathRibbonTitle(comp, opts)",
+          "description": "Creates a curved Bezier wave ribbon (Shape Layer + stepped multi-tone hard-edge ADBE Drop Shadow Distance 59px/Softness 0) with kinetic text traveling along matching Mask 1 via First Margin (3-key center-pause whip ease) and Motion Blur ON."
+        },
+        {
+          "dept": "03-typography-kinetic-text",
+          "namespace": "AEStudio.Typography",
+          "signature": "AEStudio.Typography.createWigglyGlitchReveal(comp, opts)",
+          "description": "Adds native AE Text Animator with ADBE Text Character Offset + ADBE Text Wiggly Selector (subtle organic kinetic energy or cipher-decode reveal) without violating anti-linear laws."
+        }
+      ]
+    },
+    {
+      "video_id": "XLOwAihsftE",
+      "safe_id": "XLOwAihsftE",
+      "title": "Mastering The Mograph Edit Style (Easy) | After Effects Tutorial",
+      "url": "https://www.youtube.com/watch?v=XLOwAihsftE",
+      "duration_sec": 492,
+      "views": 809790,
+      "primary_depts": [
+        "01-director-pacing-story",
+        "02-camera-rig-transitions",
+        "03-typography-kinetic-text",
+        "08-color-grade-finishing-vfx",
+        "09-audio-sync-sfx-design"
+      ],
+      "comp_specs": {
+        "tutorial_comp": "1080x1080 @ 30fps, Classic 3D",
+        "intro_showcase": "1280x720 (16:9) @ 30fps, 101.3 BPM, 33 cuts/min, 1.67s avg shot"
+      },
+      "verified_reference_frames": [
+        {
+          "path": "c:/Users/Refalia/Downloads/Video Motion/ae_studio_10dept/01-director-pacing-story/references/jayd3nfx_XLOwAihsftE_t00m06s.png",
+          "timestamp_sec": 6.05,
+          "dept": "01-director-pacing-story",
+          "visual_proof": "3D spatial floating-panel mograph gallery fly-through with glowing centered 'mograph tutorial' headline and 1.2-1.7s asymmetric beat cadence."
+        },
+        {
+          "path": "c:/Users/Refalia/Downloads/Video Motion/ae_studio_10dept/08-color-grade-finishing-vfx/references/jayd3nfx_XLOwAihsftE_t00m08s.png",
+          "timestamp_sec": 8.4,
+          "dept": "08-color-grade-finishing-vfx",
+          "visual_proof": "Finished 'TIME TO TRAVEL' mograph composition demonstrating cohesive 3-color palette, hollow outline + 90-deg vertical typography contrast, opacity-flicker settle, Trim-Paths accent waves, selective Gaussian depth blur on far blue suitcase, and 14%-opacity soft drop shadows."
+        }
+      ],
+      "ae_layer_hierarchy": [
+        "1. Null 1 (3D Master World Push/Pull Null — Position [435, 540, -485] -> [435, 540, +905], Parent: None)",
+        "2. Null 2 (3D Text Group Null — Parent: 1. Null 1, allows independent text drift/framing on top of world zoom)",
+        "3. Text 'TIME' (3D, bold filled sans, Parent: 2. Null 2 — Opacity flicker synced to peak motion blur)",
+        "4. Text 'TO' (3D, rotated -90 deg vertical lockup beside TRAVEL, Parent: 2. Null 2)",
+        "5. Text 'TRAVEL' (3D, Fill OFF, Stroke ON hollow outline contrast, Parent: 2. Null 2)",
+        "6. Shape Layer (wavy Trim Paths accent lines in Yellow #F5B700 & Sky #8CD3EE, Parent: 1. Null 1)",
+        "7. Cutout Foreground Object (Yellow suitcase, closest Z, Soft Drop Shadow, Parent: 1. Null 1)",
+        "8. Shape Layer Star (Crimson #D11D47 5-point star with continuous Z rotation, placed behind foreground, Parent: 1. Null 1)",
+        "9. Cutout Midground Object (Red suitcase, mid Z, Drop Shadow Opacity 14% / Distance 48 / Softness 12, Parent: 1. Null 1)",
+        "10. Cutout Background Object (Blue suitcase, far Z=-408, Drop Shadow + ADBE Gaussian Blur 2 with Repeat Edge Pixels ON for camera-less optical DOF, Parent: 1. Null 1)",
+        "11. Solid Layer (2D locked clean background, Parent: None)"
+      ],
+      "effects_and_parameters": [
+        {
+          "effect": "Airy Studio Drop Shadow",
+          "matchName": "ADBE Drop Shadow",
+          "params": {
+            "ADBE Drop Shadow-0001": "Rich Obsidian / Black",
+            "ADBE Drop Shadow-0002": "pctTo255(14) final airy shadow (starts at 50% default, dropped to 14-22% for clean modern mograph depth!)",
+            "ADBE Drop Shadow-0003": "135.0 deg",
+            "ADBE Drop Shadow-0004": "22.0 to 48.0 px (scaled with Z elevation off background!)",
+            "ADBE Drop Shadow-0005": "12.0 px (soft studio shadow)",
+            "ADBE Drop Shadow-0006": "0 (Shadow Only OFF)"
+          }
+        },
+        {
+          "effect": "Selective Layer Depth Blur (Camera-Less DOF)",
+          "matchName": "ADBE Gaussian Blur 2",
+          "params": {
+            "ADBE Gaussian Blur 2-0001": "8.0 - 22.0 px on far/near Z cutouts (0.0 on hero midground focal plane)",
+            "ADBE Gaussian Blur 2-0002": "1 (Horizontal and Vertical)",
+            "ADBE Gaussian Blur 2-0003": "1 (Repeat Edge Pixels ON — mandatory to prevent dark alpha halo!)"
+          }
+        },
+        {
+          "effect": "Hold-Keyframe Opacity Flicker Reveal",
+          "matchName": "ADBE Opacity (or Text Animator Opacity)",
+          "params": {
+            "pattern": "4-6 rapid alternating 0% / 100% hold/step keyframes spaced 2-3 frames apart (@30fps -> 4-5f @60fps), manually pruned to stop clean right on the hero motion-blur deceleration frame."
+          }
+        },
+        {
+          "effect": "Hollow Outline Typography Contrast",
+          "matchName": "ADBE Text Document",
+          "params": {
+            "applyFill": false,
+            "applyStroke": true,
+            "strokeWidth": "3-5 px (paired directly against filled bold hero word + -90 deg vertical preposition)"
+          }
+        }
+      ],
+      "colors_typography_zdepth": {
+        "colors_hex": ["#FFFFFF", "#D11D47", "#58B2DC", "#F5B700", "#111318"],
+        "typography": {
+          "editorial_lockup_formula": "3-part kinetic lockup: Line 1 Filled Bold ('TIME') + Vertical -90 deg connector ('TO') + Line 2 Hollow Stroke-Only ('TRAVEL'). All grouped under secondary Null 2 parented to Master World Null 1."
+        },
+        "z_depth_coords": {
+          "master_null1_z_travel": "-485.0 -> +905.0 (1390 px Z pull-out!)",
+          "cutout_z_staging": "3 layers staggered in Left/Top view across Z (foreground near, midground 0, background -408 / far back)",
+          "secondary_text_null": "Parented to Null 1 so text inherits master Z push while keeping independent micro-drift"
+        }
+      },
+      "graph_editor_curves": {
+        "master_null_speed_graph_exact_tooltip": {
+          "observed_in": "f_240.jpg (EXACT AE TOOLTIP CAPTURED ON SCREEN!)",
+          "tooltip_readout": "Speed: 0.00 px/sec | Influence: 81.36%",
+          "keyframe_span": "00:00f -> 02:02f @ 30fps (62f -> 124f @ 60fps); peak speed >1000 px/sec at 00:15f (~24% into move)",
+          "shape": "Textbook jayd3nfx Front-Loaded Mograph Glide: fast whip launch peaking at 24% of duration, then ultra-long 81.36% deceleration tail!",
+          "extendscript_60fps": {
+            "key1_out": "new KeyframeEase(0, 33)",
+            "key2_in": "new KeyframeEase(0, 81.36)",
+            "spacing_frames_60fps": "90-124 frames (1.5-2.0s mograph beat)"
+          }
+        },
+        "text_flicker_sync": {
+          "rule": "Align text entry & opacity flicker directly onto the peak motion-blur window (20%-35% of master null curve) so text materializes out of velocity!"
+        }
+      },
+      "pacing_and_sfx": {
+        "intro_bpm": 101.3,
+        "intro_cuts_per_min": 33.0,
+        "avg_shot_sec": 1.67,
+        "asymmetric_beat_structure": "Hook title 1.2s -> 3D card fly-through 1.1s-1.2s -> Hero 'TIME TO TRAVEL' showcase hold 2.6s -> Brand sign-off 1.4s (never uniform metronomic beats!)",
+        "sfx_sync": "6 SFX hits in 20s (2 on cuts, 1 whoosh @ 12.8s on UI zoom, subtle ding/pop accents on graphic entrances); Riser -14f before Z-pull, Whoosh peak @ 24% Speed Graph apex."
+      },
+      "proposed_jsx_functions": [
+        {
+          "dept": "01-director-pacing-story",
+          "namespace": "AEStudio.Director",
+          "signature": "AEStudio.Director.buildMographBeatTemplate(comp, stylePreset, opts)",
+          "description": "Generates jayd3nfx's verified asymmetric mograph beat cadence (fast 1.0-1.25s hook/cards -> 1.6-2.6s hero focal reveal -> 1.2-1.4s sign-off) with automatic 24%-apex motion-blur sync markers for text/SFX triggers."
+        },
+        {
+          "dept": "03-typography-kinetic-text",
+          "namespace": "AEStudio.Typography",
+          "signature": "AEStudio.Typography.createMixedEditorialLockup(comp, opts)",
+          "description": "Creates jayd3nfx's 3-part mograph lockup (Filled Hero Word + -90 deg Vertical Connector + Hollow Stroke-Only Second Line) grouped under a secondary 3D Text Null with optional pruned 3-pulse Opacity Flicker synced to peak motion-blur frame."
+        },
+        {
+          "dept": "08-color-grade-finishing-vfx",
+          "namespace": "AEStudio.Finishing",
+          "signature": "AEStudio.Finishing.applySelectiveDepthPolish(layer, zDistancePx, opts)",
+          "description": "Applies jayd3nfx's camera-less depth finishing to individual 3D cutout/UI layers: airy ADBE Drop Shadow (Opacity 14-22% via pctTo255, Direction 135 deg, Distance proportional to elevation 22-48px, Softness 12px) + ADBE Gaussian Blur 2 (Repeat Edge Pixels ON, Blurriness proportional to |zDistancePx| from focal plane)."
+        }
+      ]
+    }
+  ],
+  "department_upgrade_matrix": {
+    "01-director-pacing-story": [
+      "AEStudio.Director.buildMographBeatTemplate(comp, stylePreset, opts) — Asymmetric jayd3nfx beat cadence (1.1s-1.25s rapid hook/cards -> 2.0s-2.6s hero focal settle) + 24%-apex motion-blur cue markers."
+    ],
+    "02-camera-rig-transitions": [
+      "AEStudio.Camera.addOverlappingNullChain(comp, worldLayers, waypoints, opts) — LARPing method chained overlapping 3D Nulls (Move N+1 starts at 48% of Move N; bell-spike KeyframeEase(0, 86/92); zero dead frames).",
+      "AEStudio.Camera.addTunnelRollDive(rig, stations, opts) — Chained 3D Z-dive + counter-Z-roll (-140 to +88 deg) with front-loaded peak-on-reveal Speed Graph (outInf 38%, inInf 90%).",
+      "AEStudio.Camera.addHyperslideTransition(comp, outLayer, inLayer, tCut, opts) — 100% native 16-bit Flow Hyperslide (Motion Tile 200/400 + Separate Dimensions X-Pos + 12f Minimax Maximum Horizontal + Levels2 Hotspot Black-Crush + Directional Blur 90 deg)."
+    ],
+    "03-typography-kinetic-text": [
+      "AEStudio.Typography.createRailTitleStation(comp, opts) — Trim-Paths diagonal rail (28->15px) + native Range Selector +119px rise-from-line + contrasting dual-font offset twin.",
+      "AEStudio.Typography.create3DCircularOrbitRing(comp, opts) — Circular Mask 1 + threeDPerChar=true + Animator XRot +90 deg + Layer XRot -98 deg + CC Wide Time (Bwd 6) + Tint + 3-Stack Exponential ADBE Glo2.",
+      "AEStudio.Typography.createWavePathRibbonTitle(comp, opts) — Curved wave ribbon with stacked hard-edge Drop Shadows (Dist 59px, Soft 0) + First Margin 3-key center-pause whip travel.",
+      "AEStudio.Typography.createMixedEditorialLockup(comp, opts) — Filled Hero + -90 deg Vertical Connector + Hollow Stroke-Only line + pruned 3-pulse Opacity Flicker synced to peak motion blur.",
+      "AEStudio.Typography.createWigglyGlitchReveal(comp, opts) — Native Character Offset + Wiggly Selector kinetic texture."
+    ],
+    "05-3d-spatial-compositing": [
+      "AEStudio.Spatial3D.create3DFloorStage(comp, opts) — 3D tilted perspective floor (-64 to -78 deg, GPU-safe ADBE Grid) + ultra-wide 20-22mm f/0.3-0.4 shallow DOF camera preset (Blur Level 100-142%) + 3D dashed Trim-Paths guide."
+    ],
+    "08-color-grade-finishing-vfx": [
+      "AEStudio.Finishing.applySelectiveDepthPolish(layer, zDistancePx, opts) — Airy 14%-opacity Drop Shadow (135 deg, Dist 22-48, Soft 12) + ADBE Gaussian Blur 2 (Repeat Edge Pixels ON) proportional to Z distance; zero Fractal Noise, zero Deep Glow / Sapphire."
+    ],
+    "09-audio-sync-sfx-design": [
+      "AEStudio.AudioSFX.syncTransitionBundle(comp, tCut, bundleOpts) — 3-layer Flow transition audio stack: Riser (-14f lead), Shutter-Whoosh (peak locked to Minimax bridge / 24% Speed Graph apex), and Landing Click/Sub-Hit (+6f)."
+    ]
+  }
+}

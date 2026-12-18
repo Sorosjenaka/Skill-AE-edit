@@ -1,0 +1,228 @@
+{
+  "video_id": "sjsYJDMXM9M",
+  "url": "https://www.youtube.com/watch?v=sjsYJDMXM9M",
+  "channel": "SonduckFilm",
+  "title": "Create Visual Motion Graphic Stories With Light in After Effects",
+  "duration_sec": 525,
+  "view_count": 32108,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Hello there!"
+    },
+    {
+      "t": 18,
+      "title": "Visual Light for 2D Motion Graphics"
+    },
+    {
+      "t": 230,
+      "title": "Visual Light for 2.5D Motion Graphics"
+    },
+    {
+      "t": 441,
+      "title": "Visual Light for 3D Motion Graphics"
+    }
+  ],
+  "description_excerpt": "50,000+ Templates: https://www.sonduckfilm.com/ - Creating those dramatic story-drive motion visuals all comes down to the power of light and shadow. And Lighting is the most powerful tool in your After Effects arsenal to produce craziest motion graphics.\n► 7,500+ Animation & Typography Presets for After Effects:\nhttps://bit.ly/AnimationPresetPack\n\n► 1000+ Transitions for After Effects & Premiere Pro:\nhttps://www.sonduckfilm.com/product/dragdroptransitions/\n\n► Free 100 Template Pack for After Effects & Premiere Pro:\nhttps://bit.ly/Free100Templates\n\n► Get This Tutorial's Project:\nhttps://www.sonduckfilm.com/tutorials/motion-light/\n\n#SonduckFilm #AfterEffects #motiongraphics \n\nTimecode:\n0:00 Hello there!\n0:18 Visual Light for 2D Motion Graphics\n3:50 Visual Light for 2.5D Motion Graphics\n7:21 Visual Light for 3D Motion Graphics",
+  "effects_detected": [
+    {
+      "term": "Radial Fast Blur",
+      "count": 2
+    },
+    {
+      "term": "CC Radial Fast Blur",
+      "count": 2
+    },
+    {
+      "term": "Glow",
+      "count": 16
+    },
+    {
+      "term": "Fill",
+      "count": 2
+    },
+    {
+      "term": "Curves",
+      "count": 4
+    },
+    {
+      "term": "Glow",
+      "count": 16
+    },
+    {
+      "term": "Depth of Field",
+      "count": 2
+    },
+    {
+      "term": "wiggle",
+      "count": 2
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 4.0,
+      "text": "motion visuals all comes down to [music] the power of light and shadow."
+    },
+    {
+      "t": 12.72,
+      "text": "powerful tool in your After [music] Effects arsenal to produce the craziest"
+    },
+    {
+      "t": 15.28,
+      "text": "Effects arsenal to produce the craziest motion graphics. So, let's become the"
+    },
+    {
+      "t": 17.0,
+      "text": "motion graphics. So, let's become the masters of light and get started. All"
+    },
+    {
+      "t": 25.12,
+      "text": "examples from 2D motion all the way down to real 3D. Now, with any good dramatic"
+    },
+    {
+      "t": 28.12,
+      "text": "to real 3D. Now, with any good dramatic visual, even though I want to approach"
+    },
+    {
+      "t": 44.96,
+      "text": "look is going to completely change now when we make both these layers 3D and"
+    },
+    {
+      "t": 47.0,
+      "text": "when we make both these layers 3D and then we go to layer, new light, and"
+    },
+    {
+      "t": 54.48,
+      "text": "falloff. Then, just move the light under the sphere and center it to create a"
+    },
+    {
+      "t": 56.4,
+      "text": "the sphere and center it to create a subtle separation. Kind of like, you"
+    },
+    {
+      "t": 65.2,
+      "text": "Now, depending on the situation, it may be worth adding a bevel and emboss layer"
+    },
+    {
+      "t": 67.52,
+      "text": "be worth adding a bevel and emboss layer style. All that is needed is to adjust"
+    },
+    {
+      "t": 73.92,
+      "text": "altitude to match the light direction. And also, we should increase the soften"
+    },
+    {
+      "t": 75.88,
+      "text": "And also, we should increase the soften and adjust the size to create a very"
+    },
+    {
+      "t": 89.52,
+      "text": "straight line hanging out the end with stroke only enabled to kind of [music]"
+    },
+    {
+      "t": 91.12,
+      "text": "stroke only enabled to kind of [music] create this comment. With lines, we can"
+    },
+    {
+      "t": 97.56,
+      "text": "really sell that tail. But if we make this a 3D layer, it will go dark and we"
+    },
+    {
+      "t": 99.84,
+      "text": "this a 3D layer, it will go dark and we can't see it. So, under material"
+    },
+    {
+      "t": 107.48,
+      "text": "affected by that point light and this will retain those 3D capabilities. Now,"
+    },
+    {
+      "t": 109.96,
+      "text": "will retain those 3D capabilities. Now, to really sell that dramatic lighting"
+    },
+    {
+      "t": 116.44,
+      "text": "it, create an adjustment layer and throw down the add grain effect. Now, we're"
+    },
+    {
+      "t": 119.4,
+      "text": "down the add grain effect. Now, we're going to set this to final output so we"
+    },
+    {
+      "t": 130.36,
+      "text": "Excellent. Now, let's pull the light out with the glow effect. Now, depending on"
+    },
+    {
+      "t": 133.32,
+      "text": "with the glow effect. Now, depending on your scene, the settings might vary, but"
+    },
+    {
+      "t": 135.64,
+      "text": "your scene, the settings might vary, but I like to push the glow radius to around"
+    },
+    {
+      "t": 137.52,
+      "text": "I like to push the glow radius to around 200-ish and duplicate the effect and"
+    },
+    {
+      "t": 139.92,
+      "text": "200-ish and duplicate the effect and increase the radius even further. Now,"
+    },
+    {
+      "t": 142.32,
+      "text": "increase the radius even further. Now, on the first glow, you might [music]"
+    },
+    {
+      "t": 143.68,
+      "text": "on the first glow, you might [music] need to max out the glow threshold."
+    },
+    {
+      "t": 145.36,
+      "text": "need to max out the glow threshold. Again, it just depends on your scene."
+    },
+    {
+      "t": 149.16,
+      "text": "And I love the idea of all clicking the stopwatch for the second glow radius and"
+    },
+    {
+      "t": 151.24,
+      "text": "stopwatch for the second glow radius and adding the wiggle {two comma 100}"
+    },
+    {
+      "t": 153.52,
+      "text": "adding the wiggle {two comma 100} expression to add a little flickering"
+    },
+    {
+      "t": 155.32,
+      "text": "expression to add a little flickering effect. For some extra style, I also"
+    },
+    {
+      "t": 157.84,
+      "text": "effect. For some extra style, I also love the posterize effect and dialing in"
+    }
+  ],
+  "technical_snippets": [
+    "Z position space by, you know, 2,000 points to create some depth. We 2,000 points to create some depth. We can then come over here to two views and can th",
+    "sider for some camera movement and consider turning on your depth of field options turning on your depth of field options and dialing in the focus as you n",
+    "y Now, depending on the situation, it may be worth adding a bevel and emboss layer be worth adding a bevel and emboss layer style. All that is needed is to",
+    "simply with an adjustment layer and with the CC radial fast blur effect. Just the CC radial fast blur effect. Just move the center to the top and increase",
+    "light out Excellent. Now, let's pull the light out with the glow effect. Now, depending on with the glow effect. Now, depending on your scene, the setting",
+    "your scene, the settings might vary, but I like to push the glow radius to around I like to push the glow radius to around 200-ish and duplicate the effec",
+    "r. Now, increase the radius even further. Now, on the first glow, you might [music] on the first glow, you might [music] need to max out the glow threshol",
+    "d. need to max out the glow threshold. Again, it just depends on your scene. Again, it just depends on your scene. An",
+    "love the idea of all clicking the stopwatch for the second glow radius and stopwatch for the second glow radius and adding the wiggle {two comma 100} add",
+    "ld consider using white objects, I would consider using the glow effect on those layers and the glow effect on those layers and varying the settings and d",
+    "he scene gritty immediately. But I'll go ahead and hide the glow effect for go ahead and hide the glow effect for right now cuz that's just way too much r",
+    "ity to make this a little bit more dramatic and enable that glow effect dramatic and enable that glow effect back on. Now, if you need some extra back on.",
+    "set the solid's X these layers 3D. Then, set the solid's X rotation to 90° and lower it down rotation to 90° and lower it down because this is going to be us",
+    "objects and parenting the light to it to easily control the rotation and the easily control the rotation and the position of the spotlight to have the positio",
+    "se, you can position or Now, of course, you can position or scale animate anything however you need, scale animate anything however you need, but since thi",
+    "an then come over here to two views and use the top view to scale up the floor use the top view to scale up the floor to ensure that these two layers touch",
+    "he wiggle {two comma 100} adding the wiggle {two comma 100} expression to add a little flickering expression to add a little flickering effect. For some extra s",
+    "ius and stopwatch for the second glow radius and adding the wiggle {two comma 100} adding the wiggle {two comma 100} expression to add a little flickering e"
+  ],
+  "reference_frames": [
+    "references/sjsYJDMXM9M_ref1_3s.png",
+    "references/sjsYJDMXM9M_ref2_11s.png"
+  ],
+  "transcript_segment_count": 254
+}

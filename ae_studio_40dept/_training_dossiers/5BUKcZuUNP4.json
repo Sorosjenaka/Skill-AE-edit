@@ -1,0 +1,201 @@
+{
+  "video_id": "5BUKcZuUNP4",
+  "url": "https://www.youtube.com/watch?v=5BUKcZuUNP4",
+  "channel": "Bart_VFX",
+  "title": "This Transition Makes Your Edits 10x Better | After Effects",
+  "duration_sec": 1001,
+  "view_count": 18534,
+  "chapters": [],
+  "description_excerpt": "[Autopromotion] Last 2 days to get Motion Essence before the price goes up:\n\nhttps://editingshift.com/products/motion-essence-pack\n\nAssets for tutorial:\nhttps://drive.google.com/drive/folders/1IVTeHGIA4DUU7b5FsXhfGn_PueXczJJ_?usp=sharing",
+  "effects_detected": [
+    {
+      "term": "Drop Shadow",
+      "count": 2
+    },
+    {
+      "term": "Fill",
+      "count": 2
+    },
+    {
+      "term": "Curves",
+      "count": 2
+    },
+    {
+      "term": "Lumetri",
+      "count": 4
+    },
+    {
+      "term": "Depth of Field",
+      "count": 4
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 43.24,
+      "text": "inside the software. So, we are back in Adobe After Effects, and remember guys,"
+    },
+    {
+      "t": 44.92,
+      "text": "Adobe After Effects, and remember guys, you got all the necessary assets for"
+    },
+    {
+      "t": 66.44,
+      "text": "timeline. And then also, we're going to take the logo. So, before we get into"
+    },
+    {
+      "t": 68.28,
+      "text": "take the logo. So, before we get into the 3D, we're going to fix some"
+    },
+    {
+      "t": 69.52,
+      "text": "the 3D, we're going to fix some properties. So, I'm going to go over to"
+    },
+    {
+      "t": 71.28,
+      "text": "properties. So, I'm going to go over to the logo, and I'm going to hit S. Then"
+    },
+    {
+      "t": 73.0,
+      "text": "the logo, and I'm going to hit S. Then I'm going to decrease the scale, and I'm"
+    },
+    {
+      "t": 74.84,
+      "text": "I'm going to decrease the scale, and I'm going to probably place it somewhere"
+    },
+    {
+      "t": 79.56,
+      "text": "here. Then LeBron can go over here, and we can create our 3D camera. So, for"
+    },
+    {
+      "t": 81.44,
+      "text": "we can create our 3D camera. So, for this, what you want to do is head over"
+    },
+    {
+      "t": 84.72,
+      "text": "to the layer, then go to new, and pick the camera. We're going to use 35 mm"
+    },
+    {
+      "t": 86.72,
+      "text": "the camera. We're going to use 35 mm preset to null camera, and make sure to"
+    },
+    {
+      "t": 88.72,
+      "text": "preset to null camera, and make sure to uncheck enable depth of field. Then hit"
+    },
+    {
+      "t": 90.88,
+      "text": "uncheck enable depth of field. Then hit okay. We're going to place our camera"
+    },
+    {
+      "t": 92.6,
+      "text": "okay. We're going to place our camera below all the layers, and then we're"
+    },
+    {
+      "t": 94.28,
+      "text": "below all the layers, and then we're going to create a new null object. So,"
+    },
+    {
+      "t": 95.96,
+      "text": "going to create a new null object. So, for this, we're going to go again to the"
+    },
+    {
+      "t": 97.32,
+      "text": "for this, we're going to go again to the layer, new, null object, and we can"
+    },
+    {
+      "t": 100.36,
+      "text": "layer, new, null object, and we can rename it to cam control 1. Then I'm"
+    },
+    {
+      "t": 107.32,
+      "text": "color to cyan. And also, we're going to need to turn on the 3D for all the"
+    },
+    {
+      "t": 108.76,
+      "text": "need to turn on the 3D for all the layers. So, let's go ahead and turn on"
+    },
+    {
+      "t": 116.68,
+      "text": "little bit of separation between the logo and LeBron. So, for this I'm going"
+    },
+    {
+      "t": 118.68,
+      "text": "logo and LeBron. So, for this I'm going to go over here to the custom view one."
+    },
+    {
+      "t": 127.52,
+      "text": "going to do with this is make sure to select the logo. So, I'm going to click"
+    },
+    {
+      "t": 128.8,
+      "text": "select the logo. So, I'm going to click over here and with the Z position, I'm"
+    },
+    {
+      "t": 138.32,
+      "text": "And then I'm going to go back to our active camera. Now I'm going to adjust"
+    },
+    {
+      "t": 140.0,
+      "text": "active camera. Now I'm going to adjust the position a little bit, so we kind of"
+    },
+    {
+      "t": 141.48,
+      "text": "the position a little bit, so we kind of want to place the logo over here and"
+    },
+    {
+      "t": 143.44,
+      "text": "want to place the logo over here and then LeBron should be more in the"
+    },
+    {
+      "t": 144.76,
+      "text": "then LeBron should be more in the middle. Maybe we could even decrease the"
+    },
+    {
+      "t": 146.6,
+      "text": "middle. Maybe we could even decrease the scale a bit. Actually, one little tweak."
+    },
+    {
+      "t": 152.04,
+      "text": "So, now before we create the movement, we need to parent our camera to the null"
+    },
+    {
+      "t": 153.68,
+      "text": "we need to parent our camera to the null object. So, for this go over to the"
+    },
+    {
+      "t": 164.32,
+      "text": "P and we're going to create our first keyframe. I'm going to push that"
+    },
+    {
+      "t": 166.04,
+      "text": "keyframe. I'm going to push that keyframe forward couple of frames and"
+    }
+  ],
+  "technical_snippets": [
+    "g to create our first P and we're going to create our first keyframe. I'm going to push that keyframe. I'm going to push that keyframe forward couple of frame",
+    "s and keyframe forward couple of frames and then I'm going to get closer to LeBron. then I'm going to ge",
+    "right keyframes, then I'm going to right click, go over to keyframe assistant and click, go over to keyframe assistant and we're going to press on easy ease.",
+    "select the see better, then I'm going to select the second keyframe and we're going to drag second keyframe and we're going to drag the yellow dot to the mid",
+    "ng to hit U on the keyboard. We're going to delete the last keyframe We're going to delete the last keyframe and then we're going to parent one to and then we",
+    "hit you, before. Then I'm going to hit you, delete the last keyframe, and we're delete the last keyframe, and we're going to parent two to three. going to par",
+    "o hit control D, then I'm going to hit you, delete the last keyframe, to hit you, delete the last keyframe, and we're going to parent three to four. and we're",
+    "you, delete the last I'm going to hit you, delete the last keyframe, and we're going to parent four keyframe, and we're going to parent four to five. to five",
+    "ing to duplicate cam control five, hit you, delete the last keyframe, and we're you, delete the last keyframe, and we're going to parent five to six. Then wha",
+    "going to create a even more and then I'm going to create a keyframe for position. Let's push it keyframe for position. Let's push it somewhere here somewhere",
+    "over to keyframe assistant and we're going to press on easy ease. we're going to press on easy ease. Once you've done that, go over to the Once you've don",
+    "se two keyframes, then I'm going to hit F9 in order to easy ease. going to hit F9 in order to easy ease. I'm going to go over to the graph I'm going to go",
+    "Then I'm going to select both keyframes, hit F9 in order to ease ease, keyframes, hit F9 in order to ease ease, go over to the graph editor, and here go o",
+    "going to take these two keyframes, hit F9 in order to easy ease, keyframes, hit F9 in order to easy ease, go over to the graph editor, and again go over",
+    "e to preset to null camera, and make sure to uncheck enable depth of field. Then hit uncheck enable depth of field. Then hit okay. We're going to place our",
+    "ot a little bit of distance, which is going to give us nice depth of field. going to give us nice depth of field. And then I'm going to go back to our And",
+    "but first it would be good to actually have a little bit of depth to actually have a little bit of depth here. So for this I'm going to go over here. So fo",
+    "don't have motion And remember, guys, we don't have motion blur on, but once we turn it on, it's blur on, but once we turn it on, it's going to look way",
+    "actually have that peak at this time, so we got more motion blur on the time, so we got more motion blur on the first LeBron. So I'm going to go back to f",
+    "new adjustment layer. And now we're going to call it radial blur. we're going to call it radial blur. Let's apply the same effect. Let's apply the same ef"
+  ],
+  "reference_frames": [
+    "references/5BUKcZuUNP4_ref1_3s.png",
+    "references/5BUKcZuUNP4_ref2_11s.png"
+  ],
+  "transcript_segment_count": 516
+}

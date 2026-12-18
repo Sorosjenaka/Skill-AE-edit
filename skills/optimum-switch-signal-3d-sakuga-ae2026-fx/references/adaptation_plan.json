@@ -1,0 +1,45 @@
+{
+  "project": "Optimum_SwitchSignal_Sakuga_OpsiC_AE2026",
+  "source_reference": "C:/Users/Refalia/.gemini/antigravity/brain/a26bbedd-66df-4043-ac9b-0bb631529cf0/.user_uploaded/media_1797370193454_a4ed530f.mp4",
+  "comp_spec": {
+    "width": 1620,
+    "height": 1080,
+    "aspect": "3:2",
+    "fps": 30,
+    "bitsPerChannel": 16,
+    "duration_sec": 19.1333,
+    "frames": 574,
+    "audio": "assets/ref_audio_48k.wav"
+  },
+  "palette": {
+    "obsidian": "#08090E",
+    "crimson_bg": "#B8000A",
+    "crimson_deep": "#4A0004",
+    "cobalt_bg": "#1E3FD6",
+    "cobalt_electric": "#2563EB",
+    "cyan_neon": "#38BDF8",
+    "rose_3d": "#D9466E",
+    "purple_burst": "#9333EA",
+    "paper_white": "#F4F6FA"
+  },
+  "cast_opsi_c": ["Optimum Leader", "Sunday", "Soros", "Flash", "Jultoshi"],
+  "forbidden_cast": ["Dikzy", "Baster"],
+  "departments": ["00", "02", "08", "10", "11", "12", "14", "16", "19", "26", "28", "34", "36"],
+  "shots": [
+    {"id": 1, "t0": 0.000, "t1": 0.833, "title": "Neon Cobalt Optimum Sigil Intro", "asset": "vfx_01_neon_sigil_intro.mp4", "modules": ["26", "08"]},
+    {"id": 2, "t0": 0.833, "t1": 1.944, "title": "Loop 1 Rooftop Blade Sprint (Optimum Leader)", "cast": "Optimum Leader", "asset": "cut_01_optimum_sprint.png", "modules": ["02", "12", "28"]},
+    {"id": 3, "t0": 1.944, "t1": 2.889, "title": "Loop 1 Crimson Square Tunnel -> Bullseye -> Silhouette", "cast": "Optimum Leader", "asset": "vfx_03_crimson_tunnel.mp4 + cut_01_optimum_sprint.png", "modules": ["11", "10"]},
+    {"id": 4, "t0": 2.889, "t1": 4.056, "title": "Loop 1 Ink Vortex -> Sunday Glowing Eyes Macro", "cast": "Sunday", "asset": "vfx_02_ink_vortex_impact.mp4 + plate_01_sunday_eyes_macro.jpg", "modules": ["12", "28", "34"]},
+    {"id": 5, "t0": 4.056, "t1": 5.889, "title": "Loop 1 Crimson Grid -> White Lunge -> SWITCH SIGNAL Arrows (Sunday)", "cast": "Sunday", "asset": "plate_06_sunday_white_lunge.jpg + cut_02_sunday_switch_pose.png", "modules": ["19", "02", "34"]},
+    {"id": 6, "t0": 5.889, "t1": 7.056, "title": "Loop 1 Cobalt X-Slash -> Upside-Down Drop -> 99.86% FIRST Eye Macro (Soros)", "cast": "Soros", "asset": "vfx_04_cobalt_xslash.mp4 + cut_03_soros_upsidedown_leap.png + plate_02_soros_eye_macro.jpg", "modules": ["19", "26", "12"]},
+    {"id": 7, "t0": 7.056, "t1": 8.056, "title": "Loop 1 Cobalt Sky Leap Over 3D Extruded 2026 + Starbursts (Soros)", "cast": "Soros", "asset": "cut_03_soros_upsidedown_leap.png + PreComp 3D 2026", "modules": ["16", "10", "34"]},
+    {"id": 8, "t0": 8.056, "t1": 9.056, "title": "Loop 1 Overhead Dive into White Battle Crowd (Soros)", "cast": "Soros", "asset": "plate_03_soros_crowd_dive.jpg", "modules": ["12", "28", "14"]},
+    {"id": 9, "t0": 9.056, "t1": 10.056, "title": "Loop 2 Rooftop Blade Sprint (Flash)", "cast": "Flash", "asset": "cut_04_flash_sprint.png", "modules": ["02", "12", "28"]},
+    {"id": 10, "t0": 10.056, "t1": 11.000, "title": "Loop 2 Crimson Square Tunnel -> Bullseye -> Silhouette (Flash)", "cast": "Flash", "asset": "vfx_03_crimson_tunnel.mp4 + cut_04_flash_sprint.png", "modules": ["11", "10"]},
+    {"id": 11, "t0": 11.000, "t1": 12.056, "title": "Loop 2 Ink Vortex -> Jultoshi Glowing Mask Eyes Macro", "cast": "Jultoshi", "asset": "vfx_02_ink_vortex_impact.mp4 + plate_04_jultoshi_eyes_macro.jpg", "modules": ["12", "28", "34"]},
+    {"id": 12, "t0": 12.056, "t1": 14.000, "title": "Loop 2 Crimson Grid -> White Lunge -> SWITCH SPEED Arrows (Jultoshi)", "cast": "Jultoshi", "asset": "plate_07_jultoshi_white_lunge.jpg + cut_05_jultoshi_switch_pose.png", "modules": ["19", "02", "34"]},
+    {"id": 13, "t0": 14.000, "t1": 15.167, "title": "Loop 2 Cobalt X-Slash -> Upside-Down Drop -> 4 NODES Visor Macro (Optimum Leader)", "cast": "Optimum Leader", "asset": "vfx_04_cobalt_xslash.mp4 + cut_06_optimum_2026_leap.png + plate_05_optimum_visor_macro.jpg", "modules": ["19", "26", "12"]},
+    {"id": 14, "t0": 15.167, "t1": 16.111, "title": "Loop 2 Final Cobalt Sky Leap Over 3D 2026 -> Plunge to Black (Optimum Leader)", "cast": "Optimum Leader", "asset": "cut_06_optimum_2026_leap.png + PreComp 3D 2026", "modules": ["16", "10", "34"]},
+    {"id": 15, "t0": 16.111, "t1": 19.133, "title": "Pitch-Black Official Optimum Emblem Morph -> RGB Split Wordmark Finale", "asset": "official_optimum_logo_3d.png + official_optimum_wordmark_white.png", "modules": ["36", "26", "08"]}
+  ]
+}

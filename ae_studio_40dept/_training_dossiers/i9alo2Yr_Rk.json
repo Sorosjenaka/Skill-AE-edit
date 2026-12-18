@@ -1,0 +1,194 @@
+{
+  "video_id": "i9alo2Yr_Rk",
+  "url": "https://www.youtube.com/watch?v=i9alo2Yr_Rk",
+  "channel": "STUDIOX",
+  "title": "Modern Split Typography Effect in After Effects | Step-by-Step Tutorial",
+  "duration_sec": 350,
+  "view_count": 551,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Setting up the project"
+    },
+    {
+      "t": 26,
+      "title": "Animating the typography"
+    },
+    {
+      "t": 93,
+      "title": "Splitting the first text"
+    },
+    {
+      "t": 171,
+      "title": "Adding more split layers"
+    },
+    {
+      "t": 260,
+      "title": "Finalizing text composition"
+    },
+    {
+      "t": 296,
+      "title": "Applying finishing touches"
+    }
+  ],
+  "description_excerpt": "Learn how to create a modern Split Typography Animation in Adobe After Effects from scratch! In this step-by-step tutorial, you'll create a clean, professional split text effect that's perfect for intros, lower thirds, motion graphics, and social media videos. No plugins required—just simple techniques you can use in your own projects.\n\n👍 If you found this tutorial helpful, don't forget to Like, Subscribe, and leave a comment with what you'd like to learn next!\n\n Link to Projext file\nhttps://drive.google.com/drive/folders/1caqmwzWMscPgNSwBL5anN_ZqrI00iNCN?usp=sharing\n\n\n#AfterEffects #Typography #MotionGraphics #TextAnimation #SplitTypography #AdobeAfterEffects #AnimationTutorial #MotionDesign",
+  "effects_detected": [
+    {
+      "term": "Transform",
+      "count": 4
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 1.64,
+      "text": "modern split typography effect that's"
+    },
+    {
+      "t": 3.44,
+      "text": "modern split typography effect that's perfect for lower thirds, intros,"
+    },
+    {
+      "t": 5.48,
+      "text": "perfect for lower thirds, intros, titles, and motion graphics. So, let's"
+    },
+    {
+      "t": 7.36,
+      "text": "titles, and motion graphics. So, let's jump into After Effects."
+    },
+    {
+      "t": 9.82,
+      "text": "jump into After Effects. &gt;&gt; [music]"
+    },
+    {
+      "t": 56.96,
+      "text": "Now guys, expand your this range selector and put a keyframe on this"
+    },
+    {
+      "t": 58.68,
+      "text": "selector and put a keyframe on this start and then moves a few frames away"
+    },
+    {
+      "t": 65.44,
+      "text": "So, this is our text animation. And now select these keyframes and press F9 to"
+    },
+    {
+      "t": 67.56,
+      "text": "select these keyframes and press F9 to easy ease. And by moving these"
+    },
+    {
+      "t": 69.44,
+      "text": "easy ease. And by moving these keyframes, sorry, by moving this one"
+    },
+    {
+      "t": 71.48,
+      "text": "keyframes, sorry, by moving this one keyframe, you can choose the speed of"
+    },
+    {
+      "t": 73.16,
+      "text": "keyframe, you can choose the speed of this animation. And to make this"
+    },
+    {
+      "t": 76.84,
+      "text": "animation a little more smoother, I will click the on this graph and then I'll"
+    },
+    {
+      "t": 78.72,
+      "text": "click the on this graph and then I'll click on this"
+    },
+    {
+      "t": 91.76,
+      "text": "close this text layer and let's change the font. Now guys, after finalizing"
+    },
+    {
+      "t": 94.44,
+      "text": "the font. Now guys, after finalizing your text animation, we need to add a"
+    },
+    {
+      "t": 107.32,
+      "text": "precompose and I'll rename it to text one. So guys, the next step is to split"
+    },
+    {
+      "t": 109.72,
+      "text": "one. So guys, the next step is to split this text into two and to do it more"
+    },
+    {
+      "t": 113.92,
+      "text": "professionally, I'll click on this and I'll click on this title action safe."
+    },
+    {
+      "t": 116.04,
+      "text": "I'll click on this title action safe. And let's pick this rectangle tool and"
+    },
+    {
+      "t": 117.88,
+      "text": "And let's pick this rectangle tool and draw a mask to make the half of this"
+    },
+    {
+      "t": 120.2,
+      "text": "draw a mask to make the half of this split. And guys, make sure you select"
+    },
+    {
+      "t": 122.24,
+      "text": "split. And guys, make sure you select the exact half of this text. So, and now"
+    },
+    {
+      "t": 140.36,
+      "text": "So, now let's move to the position where we want to split this text. So, my"
+    },
+    {
+      "t": 142.4,
+      "text": "we want to split this text. So, my animation ends at this point. So, I'll"
+    },
+    {
+      "t": 165.68,
+      "text": "the positioning right now. We will adjust that later. So, let's decrease"
+    },
+    {
+      "t": 168.16,
+      "text": "adjust that later. So, let's decrease the distance between these two. So,"
+    },
+    {
+      "t": 208.8,
+      "text": "is how our animation is looking. And still we need to add another mask on"
+    },
+    {
+      "t": 210.68,
+      "text": "still we need to add another mask on this text. So, I'll"
+    },
+    {
+      "t": 303.72,
+      "text": "And guys, on this adjustment layer, we need to add another effect which is"
+    },
+    {
+      "t": 305.2,
+      "text": "need to add another effect which is called transform."
+    },
+    {
+      "t": 316.12,
+      "text": "So, this is what our effect is looking,"
+    },
+    {
+      "t": 325.44,
+      "text": "So guys, this speed is looking"
+    },
+    {
+      "t": 340.16,
+      "text": "any color you want. All right, guys. So, if you find this video useful, please"
+    },
+    {
+      "t": 341.68,
+      "text": "if you find this video useful, please subscribe to my channel and if you want"
+    }
+  ],
+  "technical_snippets": [
+    "s range Now guys, expand your this range selector and put a keyframe on this selector and put a keyframe on this start and then moves a few frames away start",
+    "ry, by moving this one keyframes, sorry, by moving this one keyframe, you can choose the speed of keyframe, you can choose the speed of this animation. And to",
+    "and press F9 to select these keyframes and press F9 to easy ease. And by moving these easy ease. And by moving these keyframes, sorry, by moving this one",
+    "properties, which is I'll add two more properties, which is opacity and then position. opacity and then position. So guys, we have added three properties So",
+    "guys, we have added three properties to this, position, opacity, and to this, position, opacity, and tracking. Now guys, in this Y axis, tracking. Now gu",
+    "ge its value to 60 change its value to 60 and then make the opacity to zero and and then make the opacity to zero and also the tracking amount to minus 150.",
+    "lly, I'll click on this and I'll click on this title action safe. I'll click on this title action safe. And let's pick this rectangle tool and And let's p"
+  ],
+  "reference_frames": [],
+  "transcript_segment_count": 172
+}

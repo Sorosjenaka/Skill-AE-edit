@@ -1,0 +1,187 @@
+{
+  "video_id": "Nig7YUIACtc",
+  "url": "https://www.youtube.com/watch?v=Nig7YUIACtc",
+  "channel": "STUDIOX",
+  "title": "Tilt-Shift Effect in After Effects | Make Anything Look Tiny!",
+  "duration_sec": 231,
+  "view_count": 594,
+  "chapters": [],
+  "description_excerpt": "Learn how to create the Tilt-Shift (Miniature) Effect in Adobe After Effects and transform real-world footage into a scene that looks like a tiny model or toy city. In this step-by-step tutorial, you'll learn how to use blur, focus, color enhancement, and simple animation techniques to achieve the realistic miniature look.\n\nWhether you're editing drone footage, cityscapes, or street videos, this effect will instantly make your videos more cinematic and eye-catching.\n\n🎬 In this tutorial you'll learn:\n• Create a realistic tilt-shift miniature effect\n• Use blur and focus for depth\n• Enhance colors for a toy-like look\n• Animate the effect for a realistic result\n• Tips for getting the best miniature look\n\nIf you enjoyed this tutorial, don't forget to Like, Subscribe, and turn on notifications for more Adobe After Effects tutorials every week!\n\n#AfterEffects #TiltShift #MiniatureEffect #AdobeA",
+  "effects_detected": [
+    {
+      "term": "Gradient Ramp",
+      "count": 9
+    },
+    {
+      "term": "Transform",
+      "count": 1
+    },
+    {
+      "term": "Camera Lens Blur",
+      "count": 4
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 2.04,
+      "text": "called tilt shift effect and this effect"
+    },
+    {
+      "t": 3.92,
+      "text": "called tilt shift effect and this effect makes real cities look like tiny models."
+    },
+    {
+      "t": 7.8,
+      "text": "Let me show you how you can create this viral tilt shift or miniature effect"
+    },
+    {
+      "t": 9.6,
+      "text": "viral tilt shift or miniature effect inside After Effects. So, let's open"
+    },
+    {
+      "t": 11.36,
+      "text": "inside After Effects. So, let's open After Effects."
+    },
+    {
+      "t": 20.96,
+      "text": "So, I have imported these two footages and I will be applying effect to both of"
+    },
+    {
+      "t": 22.76,
+      "text": "and I will be applying effect to both of these so you get the idea. So, first"
+    },
+    {
+      "t": 26.32,
+      "text": "I'll import this footage into my new composition. Let's trim this footage and"
+    },
+    {
+      "t": 28.64,
+      "text": "composition. Let's trim this footage and start from somewhere here."
+    },
+    {
+      "t": 31.16,
+      "text": "start from somewhere here. And let's trim the end to around 10"
+    },
+    {
+      "t": 32.96,
+      "text": "And let's trim the end to around 10 seconds. Okay, so this is the 10 seconds"
+    },
+    {
+      "t": 38.48,
+      "text": "selecting this footage I'll search for camera lens blur"
+    },
+    {
+      "t": 40.48,
+      "text": "camera lens blur and I will double click on this effect"
+    },
+    {
+      "t": 42.04,
+      "text": "and I will double click on this effect so it will get applied to this layer."
+    },
+    {
+      "t": 43.84,
+      "text": "so it will get applied to this layer. Now, if you increase this blur radius"
+    },
+    {
+      "t": 45.36,
+      "text": "Now, if you increase this blur radius you can see it's working. So, I'll make"
+    },
+    {
+      "t": 50.08,
+      "text": "it around 25. And now I need to create a blur map and link to this layer so I'll"
+    },
+    {
+      "t": 52.0,
+      "text": "blur map and link to this layer so I'll create a new solid."
+    },
+    {
+      "t": 55.84,
+      "text": "And now on this solid we need to add a effect which is called gradient ramp so"
+    },
+    {
+      "t": 57.6,
+      "text": "effect which is called gradient ramp so I'll search for gradient ramp. I'll"
+    },
+    {
+      "t": 59.72,
+      "text": "I'll search for gradient ramp. I'll click and drag this onto my solid. Now"
+    },
+    {
+      "t": 63.96,
+      "text": "guys, you need to adjust the position of this ramp because this will act as a"
+    },
+    {
+      "t": 65.72,
+      "text": "this ramp because this will act as a depth map so I will make it something"
+    },
+    {
+      "t": 67.96,
+      "text": "depth map so I will make it something like this."
+    },
+    {
+      "t": 75.4,
+      "text": "make it like this. Let's rename this to map. Now, we need to see what's in the"
+    },
+    {
+      "t": 77.36,
+      "text": "map. Now, we need to see what's in the background so I'll press T on this map"
+    },
+    {
+      "t": 79.88,
+      "text": "background so I'll press T on this map and I'll change its opacity to around"
+    },
+    {
+      "t": 86.92,
+      "text": "to your this video layer and choose from this layer none to map and just source"
+    },
+    {
+      "t": 89.08,
+      "text": "this layer none to map and just source to effect and masks."
+    },
+    {
+      "t": 91.0,
+      "text": "to effect and masks. Let's move this map layer under this"
+    },
+    {
+      "t": 92.56,
+      "text": "Let's move this map layer under this video layer and now you can see this"
+    },
+    {
+      "t": 94.32,
+      "text": "video layer and now you can see this area is blur and now we need to play"
+    },
+    {
+      "t": 96.36,
+      "text": "area is blur and now we need to play with the start of ramp and end of ramp"
+    },
+    {
+      "t": 98.72,
+      "text": "with the start of ramp and end of ramp position. Now, select your gradient ramp"
+    },
+    {
+      "t": 101.56,
+      "text": "position. Now, select your gradient ramp and go to this point and make it on the"
+    }
+  ],
+  "technical_snippets": [
+    "• Use blur and focus for depth",
+    "use this will act as a this ramp because this will act as a depth map so I will make it something depth map so I will make it something like this. like thi",
+    "ity. In this step-by-step tutorial, you'll learn how to use blur, focus, color enhancement, and simple animation techniques to achieve the realistic minia",
+    "arch for selecting this footage I'll search for camera lens blur camera lens blur and I will double click on this effect and I will double click on this e",
+    "t will get applied to this layer. Now, if you increase this blur radius Now, if you increase this blur radius you can see it's working. So, I'll make you",
+    "I need to create a it around 25. And now I need to create a blur map and link to this layer so I'll blur map and link to this layer so I'll create a new s",
+    "u can see this video layer and now you can see this area is blur and now we need to play area is blur and now we need to play with the start of ramp and e",
+    "ore. And radius and make it a little more. And now, in this blur focal distance, you now, in this blur focal distance, you can choose whatever area you wa",
+    "t something like this. So, right now, this above portion is blur, this below portion is blur, and if blur, this below portion is blur, and if you want to",
+    "increase the radius of blur, you want to increase the radius of blur, you can do that. So guys, this is how you can d",
+    "search for and let's click on it and search for camera lens blur. camera lens blur. Now, increase this blur radius to around Now, increase this blur radiu",
+    "back 200 and now select your this text layer and go to this blur your this text layer and go to this blur map select light of light gray. I didn't map sel",
+    "background so I'll press T on this map and I'll change its opacity to around and I'll change its opacity to around something like 80. All right. So, now go",
+    "lower to something like this. All right. Now, decrease the opacity of All right. Now, decrease the opacity of this solid to see what's in the this solid to"
+  ],
+  "reference_frames": [
+    "references/Nig7YUIACtc_ref1_3s.png",
+    "references/Nig7YUIACtc_ref2_11s.png"
+  ],
+  "transcript_segment_count": 106
+}

@@ -1,0 +1,202 @@
+{
+  "video_id": "feVFs8OMfmg",
+  "url": "https://www.youtube.com/watch?v=feVFs8OMfmg",
+  "channel": "Bart_VFX",
+  "title": "How to Make Documentary Editing Style | After Effects Tutorial",
+  "duration_sec": 833,
+  "view_count": 95866,
+  "chapters": [],
+  "description_excerpt": "Black Friday Early Access is Live!\n\nhttps://editingshift.com/\n\nImages for the tutorial:\n\nhttps://drive.google.com/drive/folders/1iWPh4AERgC68ZATh5BTnmp1hxM1YjhZc?usp=sharing\n\n[Autopromotion]",
+  "effects_detected": [
+    {
+      "term": "CC Light Sweep",
+      "count": 2
+    },
+    {
+      "term": "CC Page Turn",
+      "count": 2
+    },
+    {
+      "term": "Drop Shadow",
+      "count": 4
+    },
+    {
+      "term": "Fill",
+      "count": 2
+    },
+    {
+      "term": "Tint",
+      "count": 2
+    },
+    {
+      "term": "Curves",
+      "count": 2
+    },
+    {
+      "term": "wiggle",
+      "count": 2
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 33.12,
+      "text": "let's get straight into Adobe After Effects. All right, so we're back in"
+    },
+    {
+      "t": 34.64,
+      "text": "Effects. All right, so we're back in software here. You got the comp"
+    },
+    {
+      "t": 42.4,
+      "text": "So, we're not going to be using posterized time. We're just going to set"
+    },
+    {
+      "t": 43.6,
+      "text": "posterized time. We're just going to set the comp like that. Let's hit okay. And"
+    },
+    {
+      "t": 57.04,
+      "text": "that should do. And right off the bat, I'm going to add tint effect to this."
+    },
+    {
+      "t": 59.04,
+      "text": "I'm going to add tint effect to this. All right, pretty cool. And then we're"
+    },
+    {
+      "t": 112.4,
+      "text": "pick black and hit okay. So, what I'm going to do next is add exposure effect."
+    },
+    {
+      "t": 114.64,
+      "text": "going to do next is add exposure effect. And I'm going to decrease it a bit. Just"
+    },
+    {
+      "t": 116.88,
+      "text": "And I'm going to decrease it a bit. Just like that. So, Mr. Beast is standing out"
+    },
+    {
+      "t": 122.72,
+      "text": "just duplicate the layer. And we're going to add invert effect to the first"
+    },
+    {
+      "t": 124.4,
+      "text": "going to add invert effect to the first one over here. You can't really see"
+    },
+    {
+      "t": 153.2,
+      "text": "the screen. Let's select both key frames. Hit F9. And now go to the graph"
+    },
+    {
+      "t": 155.76,
+      "text": "frames. Hit F9. And now go to the graph editor here. What you want to do is just"
+    },
+    {
+      "t": 160.08,
+      "text": "create a pig on the left. So we got a nice sliding effect. And also it's"
+    },
+    {
+      "t": 161.92,
+      "text": "nice sliding effect. And also it's already looking fantastic just because"
+    },
+    {
+      "t": 188.8,
+      "text": "sliding in. So, what I'm going to do is just go over to the mask. I'm going to"
+    },
+    {
+      "t": 190.64,
+      "text": "just go over to the mask. I'm going to key frame mask path. I'm going to go"
+    },
+    {
+      "t": 192.64,
+      "text": "key frame mask path. I'm going to go back. Let's double click the mask and"
+    },
+    {
+      "t": 195.04,
+      "text": "back. Let's double click the mask and we're going to just squeeze it in. Then"
+    },
+    {
+      "t": 200.48,
+      "text": "I'm going to drag it lower and we're going to have that effect. So"
+    },
+    {
+      "t": 202.8,
+      "text": "and we're going to have that effect. So now we need to match the movement with"
+    },
+    {
+      "t": 212.8,
+      "text": "you know what? We can actually read the values for that graph and I'm going to"
+    },
+    {
+      "t": 214.72,
+      "text": "values for that graph and I'm going to paste it over here."
+    },
+    {
+      "t": 240.64,
+      "text": "$100 bill. So, what I'm going to do is add CC page turn effect and I'm going to"
+    },
+    {
+      "t": 243.84,
+      "text": "add CC page turn effect and I'm going to make sure to key frame position and we"
+    },
+    {
+      "t": 258.56,
+      "text": "screen like that. Okay. So, we're going to have such an effect. Pretty cool."
+    },
+    {
+      "t": 260.4,
+      "text": "to have such an effect. Pretty cool. Let's see the key frames. We're going to"
+    },
+    {
+      "t": 261.84,
+      "text": "Let's see the key frames. We're going to align it. We might apply the same graph"
+    },
+    {
+      "t": 263.76,
+      "text": "align it. We might apply the same graph as before. Let's unsolo the layer. And"
+    },
+    {
+      "t": 319.6,
+      "text": "they are aligned and then apply the same graph."
+    },
+    {
+      "t": 322.16,
+      "text": "graph. All right, pretty cool. I'm even"
+    },
+    {
+      "t": 373.36,
+      "text": "a bit. And this seems good to me. Okay, so let's fix the graphs. So I'm going to"
+    },
+    {
+      "t": 375.2,
+      "text": "so let's fix the graphs. So I'm going to select all the values over here. Then"
+    },
+    {
+      "t": 380.8,
+      "text": "and I'm going to hit F9. Now I'm going to apply the mid graph. And if you go to"
+    },
+    {
+      "t": 382.48,
+      "text": "to apply the mid graph. And if you go to the graph editor, we just want to create"
+    }
+  ],
+  "technical_snippets": [
+    "g to be called radial And this is going to be called radial blur. blur. I'm going to add radial blur effect to I'm going to add radial blur effect to this",
+    "oesn't absolutely fantastic when it doesn't have any motion blur. But I just kind of have any motion blur. But I just kind of want to check out how it wou",
+    "All right, I figured it out. I'm only going to leave motion blur for the going to leave motion blur for the handle. So, let's turn it on. And then handle.",
+    "t doesn't I kind of like when Mr. Beast doesn't have motion blur. It looks way more have motion blur. It looks way more crispy. crispy. All right, we're g",
+    "us that movie vibe. I'm going to probably just decrease the opacity a probably just decrease the opacity a bit. So, I'm going to go here and change bit. So,",
+    "nitely, I'm onto the timeline. And definitely, I'm going to scale him down. Something like going to scale him down. Something like that should do. And righ",
+    "two gonna drop it in between these two layers and I'm gonna scale it up. I feel layers and I'm gonna scale it up. I feel like the money represents Mr. Beas",
+    "some other values. So, for example, I'm going to key frame scale in example, I'm going to key frame scale in Mr. beast like that. We might also want Mr. b",
+    "also going to key controller, we're also going to key frame scale. And when it comes to the frame scale. And when it comes to the $100 bill and also the bl",
+    "n with the help middle like that. And then with the help of scale, we're going to zoom in. And of scale, we're going to zoom in. And now I'm just going to",
+    "make sure to put it in the right position. So I'm going to scale it down position. So I'm going to scale it down a bit and put it over here. And probably",
+    "then we're going Timing is perfect. And then we're going to scale up Mr. Beast. So I'm going to to scale up Mr. Beast. So I'm going to click on the layer,",
+    "create a key frame for I'm going to create a key frame for scale. I'm going to go here and we're scale. I'm going to go here and we're going to bump it up",
+    "e the color scheme to RGB. And we're going to change the HD scale And we're going to change the HD scale to three. This is a nice extra touch. to three. Th",
+    "watch and I'll type in click the stopwatch and I'll type in wiggle in brackets 1, 8. Let's click wiggle in brackets 1, 8. Let's click away. away. And this i",
+    ", we can add the camera the movement, we can add the camera shake. So I'm going to go to the shake. So I'm going to go to the positioning controller. I'm g"
+  ],
+  "reference_frames": [],
+  "transcript_segment_count": 420
+}

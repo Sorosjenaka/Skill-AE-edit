@@ -1,0 +1,19 @@
+# Temp & Cache
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+.venv/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Secrets & Credentials (NEVER commit)
+.env
+.env.*
+*.lokal
+*.key
+*.pem
+credentials.json
+token.json

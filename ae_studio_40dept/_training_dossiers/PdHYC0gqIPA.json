@@ -1,0 +1,230 @@
+{
+  "video_id": "PdHYC0gqIPA",
+  "url": "https://www.youtube.com/watch?v=PdHYC0gqIPA",
+  "channel": "Bricks",
+  "title": "Smooth Camera Movement in After Effects (Tutorial)",
+  "duration_sec": 1382,
+  "view_count": 1133970,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Introduction"
+    },
+    {
+      "t": 33,
+      "title": "Pre-production and assets"
+    },
+    {
+      "t": 71,
+      "title": "After Effects setup"
+    },
+    {
+      "t": 133,
+      "title": "Animating the UI"
+    },
+    {
+      "t": 328,
+      "title": "Camera movement"
+    },
+    {
+      "t": 476,
+      "title": "Spotlight scene"
+    },
+    {
+      "t": 774,
+      "title": "Transitioning"
+    },
+    {
+      "t": 840,
+      "title": "Video player scene"
+    },
+    {
+      "t": 1036,
+      "title": "Spin transition"
+    },
+    {
+      "t": 1146,
+      "title": "XUI scene"
+    },
+    {
+      "t": 1282,
+      "title": "Final adjustments"
+    }
+  ],
+  "description_excerpt": "Learn How to Create Smooth Camera Movements in After Effects Just Like the Top Brands.\n\nJoin the waitlist for the Editing Launchpad:\nhttps://www.editing-launchpad.com/\n\nDownload project assets from Discord:\nhttps://discord.com/invite/q7mESNyuVA\n\nStay connected with me on X:\nhttps://x.com/bricksdept\n\nLooking for a skilled editor for your next project? Feel free to get in contact.",
+  "effects_detected": [
+    {
+      "term": "Curves",
+      "count": 4
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 12.24,
+      "text": "video, I'll show you how to master the 3D camera in After Effects. And by the"
+    },
+    {
+      "t": 15.44,
+      "text": "3D camera in After Effects. And by the end, you'll be able to create smooth"
+    },
+    {
+      "t": 17.44,
+      "text": "end, you'll be able to create smooth camera movements in seconds. The assets"
+    },
+    {
+      "t": 20.16,
+      "text": "camera movements in seconds. The assets for this project can be found in my"
+    },
+    {
+      "t": 34.56,
+      "text": "here it is. But before we head into After Effects, you need to understand"
+    },
+    {
+      "t": 36.4,
+      "text": "After Effects, you need to understand that creating animations like this takes"
+    },
+    {
+      "t": 71.52,
+      "text": "below. Now, let's head on over to After Effects. Start off by creating a new"
+    },
+    {
+      "t": 73.88,
+      "text": "Effects. Start off by creating a new composition. I'll name it UI animation."
+    },
+    {
+      "t": 136.8,
+      "text": "all of the note app players together. So, I'm going to link them all to a null"
+    },
+    {
+      "t": 138.56,
+      "text": "So, I'm going to link them all to a null object. First, let's start by adding a"
+    },
+    {
+      "t": 141.2,
+      "text": "object. First, let's start by adding a null object to our timeline. Then,"
+    },
+    {
+      "t": 143.28,
+      "text": "null object to our timeline. Then, select all of the no app layers. And by"
+    },
+    {
+      "t": 147.68,
+      "text": "using this whip icon under parent and link, we can drag them onto the null"
+    },
+    {
+      "t": 149.84,
+      "text": "link, we can drag them onto the null object, which will link them together."
+    },
+    {
+      "t": 151.68,
+      "text": "object, which will link them together. This means that if I move this null"
+    },
+    {
+      "t": 153.44,
+      "text": "This means that if I move this null layer, it's also going to move all of"
+    },
+    {
+      "t": 157.84,
+      "text": "the note app layers. We can rename this null to"
+    },
+    {
+      "t": 158.84,
+      "text": "null to notes. And I'll also enable 3D and"
+    },
+    {
+      "t": 161.68,
+      "text": "notes. And I'll also enable 3D and motion blur for all of the layers. Make"
+    },
+    {
+      "t": 163.76,
+      "text": "motion blur for all of the layers. Make sure whenever you're working in 3D that"
+    },
+    {
+      "t": 165.44,
+      "text": "sure whenever you're working in 3D that your null layers also have 3D enabled."
+    },
+    {
+      "t": 168.24,
+      "text": "your null layers also have 3D enabled. All right, before we do any camera work,"
+    },
+    {
+      "t": 170.08,
+      "text": "All right, before we do any camera work, we should first animate our UI. Select"
+    },
+    {
+      "t": 186.32,
+      "text": "previous video to find out how text animation works in After Effects. And"
+    },
+    {
+      "t": 188.88,
+      "text": "animation works in After Effects. And let's just adjust the timing on that a"
+    },
+    {
+      "t": 232.76,
+      "text": "it a bit faster. And let's easy ease these key"
+    },
+    {
+      "t": 236.04,
+      "text": "faster. And let's easy ease these key frames. Open the graph editor and drag"
+    },
+    {
+      "t": 239.68,
+      "text": "frames. Open the graph editor and drag the right point in so that the animation"
+    },
+    {
+      "t": 279.76,
+      "text": "app sweeping in from the bottom. Select the notes null and hit P to open the"
+    },
+    {
+      "t": 282.32,
+      "text": "the notes null and hit P to open the position controls. I'll set a key frame"
+    },
+    {
+      "t": 288.72,
+      "text": "and drag it out about 1 second. And then I can decrease the Y value till it's"
+    },
+    {
+      "t": 291.04,
+      "text": "I can decrease the Y value till it's completely out of frame. This is how it"
+    },
+    {
+      "t": 298.64,
+      "text": "Select your key frames, right click, and apply easy ease. Then go into the graph"
+    },
+    {
+      "t": 301.2,
+      "text": "apply easy ease. Then go into the graph editor and drag in the right point."
+    },
+    {
+      "t": 303.92,
+      "text": "editor and drag in the right point. We're going to be in the graph editor a"
+    }
+  ],
+  "technical_snippets": [
+    "Maybe we can make it a bit it a bit faster. And let's easy ease these key faster. And let's easy ease these key frames. Open the graph editor and drag fr",
+    "ck, and Select your key frames, right click, and apply easy ease. Then go into the graph apply easy ease. Then go into the graph editor and drag in the ri",
+    "ligned to the center. That looks good to me. Now apply easy ease looks good to me. Now apply easy ease and go into the graph editor and drag in and go int",
+    "uld be of our screen. About here should be good. Apply easy ease and drag in both good. Apply easy ease and drag in both points. Let's see how that looks.",
+    "zero. So we now have this layer scaling up. I'll apply easy ease to scaling up. I'll apply easy ease to smoon it out. We can make it a bit longer. There w",
+    "ow change the Y value and move it up. Now we can apply easy ease. I'll have the layers fade in as well so they're not just appearing out well so they're n",
+    "Drag it over and then change the scale value to zero. Easy ease the the scale value to zero. Easy ease the key frames. And in the graph editor, key frame",
+    "ing word directly in the center of the grid. and apply easy ease. Drag the left side in so that we ease. Drag the left side in so that we can ease into th",
+    "e zoom and a bit on the can ease into the zoom and a bit on the right. Now for a bit of adjusting. Definitely too fast. Le",
+    "ord is in the center of our grid. And now we can apply easy ease. Let's just go through this animation a few times and make sure that animation a few time",
+    "t of the frame. And finally, apply easy finally, apply easy ease. Let's just drag that in. And we ease. Let's just drag that in. And we can just move that",
+    "le. out and then move the layer up a little. and apply easy ease to this key frame. and apply easy ease to this key frame. Move the right point all the wa",
+    "nd we Something like that looks good. And we can apply easy ease. So, let me just can apply easy ease. So, let me just adjust these. That's what I'm looki",
+    "ames and apply easy highlight our key frames and apply easy ease. To achieve the best looking spin ease. To achieve the best looking spin transition, we'r",
+    "sly zooming in from the previous scene. And now we can easy ease previous scene. And now we can easy ease these key these key frames. Now remember how we",
+    "en move a few frames down and zoom and zoom out. Apply easy ease and just mess out. Apply easy ease and just mess around with the curves. You should know",
+    "e last word is in the center. center. Now we can apply easy ease. Just a few Now we can apply easy ease. Just a few more adjustments. Perfect. Here's a lo",
+    "lso enable 3D and notes. And I'll also enable 3D and motion blur for all of the layers. Make motion blur for all of the layers. Make sure whenever you're",
+    "p our timeline from looking too messy. Enable 3D and motion blur for all messy. Enable 3D and motion blur for all of the of the layers. Once enabling 3D,",
+    "new null object called video players. Enable 3D and motion blur on all of the layers. All right. Now, we can select layers. All right. Now, we can select"
+  ],
+  "reference_frames": [
+    "references/PdHYC0gqIPA_ref1_3s.png",
+    "references/PdHYC0gqIPA_ref2_11s.png"
+  ],
+  "transcript_segment_count": 591
+}

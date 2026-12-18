@@ -1,0 +1,176 @@
+{
+  "video_id": "HDgtlmVBut0",
+  "url": "https://www.youtube.com/watch?v=HDgtlmVBut0",
+  "channel": "Bart_VFX",
+  "title": "That Search Bar needs to be in your Project Panel | After Effects Tutorial",
+  "duration_sec": 439,
+  "view_count": 6478,
+  "chapters": [],
+  "description_excerpt": "My editing shop: \n\nhttps://editingshift.com/\n\n[Autopromotion]",
+  "effects_detected": [
+    {
+      "term": "CC Light Sweep",
+      "count": 4
+    },
+    {
+      "term": "Fill",
+      "count": 2
+    },
+    {
+      "term": "Transform",
+      "count": 2
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 16.88,
+      "text": "ado, let's get straight into Adobe After Effects. And by the way, if you want to"
+    },
+    {
+      "t": 18.4,
+      "text": "Effects. And by the way, if you want to have ready to use animations like that"
+    },
+    {
+      "t": 44.24,
+      "text": "search bar. I'm going to recenter. Then I'm going to disable the stroke. And"
+    },
+    {
+      "t": 45.84,
+      "text": "I'm going to disable the stroke. And what you want to do is bump up the"
+    },
+    {
+      "t": 79.68,
+      "text": "the layer styles and I'm going to add bevel and emboss to the circle. So, in"
+    },
+    {
+      "t": 81.6,
+      "text": "bevel and emboss to the circle. So, in my opinion, it looks absolutely"
+    },
+    {
+      "t": 84.32,
+      "text": "fantastic already. I'm just going to head over here. I'll probably decrease"
+    },
+    {
+      "t": 86.32,
+      "text": "head over here. I'll probably decrease it to 30%. So, it's not that intense."
+    },
+    {
+      "t": 92.16,
+      "text": "And we're just going to start with creating a magnifying glass. So, I'm"
+    },
+    {
+      "t": 94.56,
+      "text": "creating a magnifying glass. So, I'm going to go to the circle again. Make"
+    },
+    {
+      "t": 101.84,
+      "text": "to disable the fill. And we're going to turn on the stroke. We can decrease the"
+    },
+    {
+      "t": 103.68,
+      "text": "turn on the stroke. We can decrease the stroke width to say four. Maybe even"
+    },
+    {
+      "t": 105.84,
+      "text": "stroke width to say four. Maybe even less, like three. And you can use any"
+    },
+    {
+      "t": 123.68,
+      "text": "point over here. So that way, we got a pretty cool magnifying glass. I'm going"
+    },
+    {
+      "t": 126.32,
+      "text": "pretty cool magnifying glass. I'm going to select these two. And with position"
+    },
+    {
+      "t": 141.44,
+      "text": "And now what we could do is actually add bevel and emboss also to the search bar."
+    },
+    {
+      "t": 143.6,
+      "text": "bevel and emboss also to the search bar. So for this I'm going to head to the"
+    },
+    {
+      "t": 178.4,
+      "text": "what I'm going to do is change the shape to smooth. I'm going to decrease the"
+    },
+    {
+      "t": 180.24,
+      "text": "to smooth. I'm going to decrease the edge thickness to two. And what you want"
+    },
+    {
+      "t": 182.32,
+      "text": "edge thickness to two. And what you want to do is decrease the sweep intensity to"
+    },
+    {
+      "t": 184.64,
+      "text": "to do is decrease the sweep intensity to zero. All right. So, we got already a"
+    },
+    {
+      "t": 206.64,
+      "text": "one more thing which is basically duplicating that light sweep effect. So"
+    },
+    {
+      "t": 208.72,
+      "text": "duplicating that light sweep effect. So I'm going to hit Ctrl + D. And what you"
+    },
+    {
+      "t": 212.72,
+      "text": "want to do is head over here to the effects. I'm going to go to CC light"
+    },
+    {
+      "t": 214.64,
+      "text": "effects. I'm going to go to CC light sweep 2 and we're just going to do very"
+    },
+    {
+      "t": 226.96,
+      "text": "is type in the text, which is going to be editing. Doesn't really matter. All"
+    },
+    {
+      "t": 228.96,
+      "text": "be editing. Doesn't really matter. All right, it looks all good to me. I'm just"
+    },
+    {
+      "t": 233.84,
+      "text": "select these two shapes. And I'm going to probably bump up the stroke width to"
+    },
+    {
+      "t": 235.68,
+      "text": "to probably bump up the stroke width to five. Yeah, a bit better. And I've"
+    },
+    {
+      "t": 260.56,
+      "text": "that. Then I would probably just go to the magnifying glass. And I'm thinking"
+    },
+    {
+      "t": 262.24,
+      "text": "the magnifying glass. And I'm thinking about changing the color over here. So,"
+    },
+    {
+      "t": 264.4,
+      "text": "about changing the color over here. So, we might want to go to the stroke color."
+    },
+    {
+      "t": 266.32,
+      "text": "we might want to go to the stroke color. And we're just going to pick something"
+    },
+    {
+      "t": 274.08,
+      "text": "circle, copy the light sweep, and paste it to the magnifying glass. So, this is"
+    },
+    {
+      "t": 276.88,
+      "text": "it to the magnifying glass. So, this is already a crazy combination, but light"
+    }
+  ],
+  "technical_snippets": [
+    "and I'm going to add the layer styles and I'm going to add bevel and emboss to the circle. So, in bevel and emboss to the circle. So, in my opinion, it lo",
+    "do is actually add And now what we could do is actually add bevel and emboss also to the search bar. bevel and emboss also to the search bar. So for this I",
+    "en we're combine it with transform, then we're going to use scale. Let's hit you. And going to use scale. Let's hit you. And I'm just going to zoom in and"
+  ],
+  "reference_frames": [
+    "references/HDgtlmVBut0_ref1_3s.png",
+    "references/HDgtlmVBut0_ref2_11s.png"
+  ],
+  "transcript_segment_count": 234
+}

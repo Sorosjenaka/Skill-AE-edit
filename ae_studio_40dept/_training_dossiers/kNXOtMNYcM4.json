@@ -1,0 +1,208 @@
+{
+  "video_id": "kNXOtMNYcM4",
+  "url": "https://www.youtube.com/watch?v=kNXOtMNYcM4",
+  "channel": "SonduckFilm",
+  "title": "Create Next-Gen Motion Graphics with 3D Physics in After Effects",
+  "duration_sec": 312,
+  "view_count": 28790,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Hello There!"
+    },
+    {
+      "t": 10,
+      "title": "Guide 1 - Floor Grid"
+    },
+    {
+      "t": 70,
+      "title": "Guide 2 - Easy 3D"
+    },
+    {
+      "t": 123,
+      "title": "Guide 3 - Lighting"
+    },
+    {
+      "t": 172,
+      "title": "Guide 4 - Camera Movement"
+    },
+    {
+      "t": 198,
+      "title": "Guide 5 - Combining 2D Graphics"
+    },
+    {
+      "t": 245,
+      "title": "Guide 6 - Shadows"
+    },
+    {
+      "t": 261,
+      "title": "Guide 7 - Advanced Objects"
+    }
+  ],
+  "description_excerpt": "45,000+ Templates: https://www.sonduckfilm.com/ - Let’s step into the next generation of motion graphics and make beautiful cutting-edge visuals right here in After Effects.\n\n► 7,500+ Animation & Typography Presets for After Effects:\nhttps://bit.ly/AnimationPresetPack\n\n► 1000+ Transitions for After Effects & Premiere Pro:\nhttps://www.sonduckfilm.com/product/dragdroptransitions/\n\n► Free 100 Template Pack for After Effects & Premiere Pro:\nhttps://bit.ly/Free100Templates\n\n► Get This Tutorial's Project:\nhttps://www.sonduckfilm.com/tutorials/next-gen-motion/\n\n#SonduckFilm #AfterEffects #motiongraphics \n\nTimecode:\n0:00 Hello There!\n0:10 Guide 1 - Floor Grid\n1:10 Guide 2 - Easy 3D\n2:03 Guide 3 - Lighting\n2:52 Guide 4 - Camera Movement\n3:18 Guide 5 - Combining 2D Graphics\n4:05 Guide 6 - Shadows\n4:21 Guide 7 - Advanced Objects",
+  "effects_detected": [
+    {
+      "term": "Advanced 3D",
+      "count": 2
+    },
+    {
+      "term": "Extrusion Depth",
+      "count": 2
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 1.92,
+      "text": "motion graphics and make beautiful"
+    },
+    {
+      "t": 3.92,
+      "text": "motion graphics and make beautiful cuttingedge visuals right here in After"
+    },
+    {
+      "t": 6.24,
+      "text": "cuttingedge visuals right here in After Effects. I hope you're doing well today"
+    },
+    {
+      "t": 8.32,
+      "text": "Effects. I hope you're doing well today and let's get started. All right, the"
+    },
+    {
+      "t": 17.36,
+      "text": "but the principles to take away are how to make 3D scenes look beautiful and"
+    },
+    {
+      "t": 20.0,
+      "text": "to make 3D scenes look beautiful and even combined them with 2D graphics. So,"
+    },
+    {
+      "t": 22.64,
+      "text": "even combined them with 2D graphics. So, there's a lot of great stuff here,"
+    },
+    {
+      "t": 41.36,
+      "text": "bad boy. Now, feel free to add in some text or graphic. You just need something"
+    },
+    {
+      "t": 43.36,
+      "text": "text or graphic. You just need something for reference because we should start"
+    },
+    {
+      "t": 44.88,
+      "text": "for reference because we should start creating this floor splitting effect"
+    },
+    {
+      "t": 46.96,
+      "text": "creating this floor splitting effect now. So, with the handy pen tool, draw"
+    },
+    {
+      "t": 57.36,
+      "text": "layer. And while we're here, make all your layers 3D. And what's cool about"
+    },
+    {
+      "t": 59.52,
+      "text": "your layers 3D. And what's cool about this is you can click on draft 3D and"
+    },
+    {
+      "t": 61.84,
+      "text": "this is you can click on draft 3D and then extended viewer to see beyond your"
+    },
+    {
+      "t": 70.72,
+      "text": "can revisit this step at any time. Now, let's start with some simple 3D objects."
+    },
+    {
+      "t": 73.44,
+      "text": "let's start with some simple 3D objects. You can use any of the shape tools to"
+    },
+    {
+      "t": 77.6,
+      "text": "draw out a shape and of course make that layer 3D. For this, you're going to need"
+    },
+    {
+      "t": 80.24,
+      "text": "layer 3D. For this, you're going to need some love from the advanced 3D renderer."
+    },
+    {
+      "t": 83.2,
+      "text": "some love from the advanced 3D renderer. So, make sure that you have it set or if"
+    },
+    {
+      "t": 88.88,
+      "text": "an update, my friend. Now, you can increase the extrusion depth right here,"
+    },
+    {
+      "t": 90.96,
+      "text": "increase the extrusion depth right here, and you just won't see anything because"
+    },
+    {
+      "t": 101.28,
+      "text": "background/floor. Also, for clean 3D, you're going to want"
+    },
+    {
+      "t": 104.16,
+      "text": "Also, for clean 3D, you're going to want to set the bevel style of your shapes to"
+    },
+    {
+      "t": 106.32,
+      "text": "to set the bevel style of your shapes to convex, and you know, that should be"
+    },
+    {
+      "t": 110.48,
+      "text": "good. Feel free to duplicate and create other simple 3D objects for your scenes"
+    },
+    {
+      "t": 112.48,
+      "text": "other simple 3D objects for your scenes ranging from say rectangles to circles."
+    },
+    {
+      "t": 127.04,
+      "text": "doesn't look like much yet. So create an environment light with shadows enabled."
+    },
+    {
+      "t": 129.36,
+      "text": "environment light with shadows enabled. And this should get us into the starter"
+    },
+    {
+      "t": 155.04,
+      "text": "seamless transitions, and customizable motion graphics. All here in our Motion"
+    },
+    {
+      "t": 156.96,
+      "text": "motion graphics. All here in our Motion duck extension, you can add thousands of"
+    },
+    {
+      "t": 175.04,
+      "text": "you're going to want to visualize your scene with camera movement to see how"
+    },
+    {
+      "t": 176.8,
+      "text": "scene with camera movement to see how much of the scene that you actually need"
+    },
+    {
+      "t": 178.24,
+      "text": "much of the scene that you actually need to build, right? So, create a camera and"
+    },
+    {
+      "t": 180.48,
+      "text": "to build, right? So, create a camera and use the orbiting tool here at the top to"
+    },
+    {
+      "t": 182.72,
+      "text": "use the orbiting tool here at the top to help you maneuver your camera a little"
+    }
+  ],
+  "technical_snippets": [
+    "n an update, my friend. Now, you can increase the extrusion depth right here, increase the extrusion depth right here, and you just won't see anything beca",
+    "ou can create more further. Firstly, you can create more in-depth 3D objects when you combine in-depth 3D objects when you combine multiple shapes together",
+    "ow, you can an update, my friend. Now, you can increase the extrusion depth right here, increase the extrusion depth right here, and you just won't see anythin",
+    "to want Also, for clean 3D, you're going to want to set the bevel style of your shapes to to set the bevel style of your shapes to convex, and you know, th",
+    "and use the then parent the camera to it and use the null's rotation to help you rotate null's rotation to help you rotate around the center of your scene. An",
+    "HDR and change the lights out the HDR and change the lights rotation and intensity, we get a whole rotation and intensity, we get a whole another look. Looks"
+  ],
+  "reference_frames": [
+    "references/kNXOtMNYcM4_ref1_3s.png",
+    "references/kNXOtMNYcM4_ref2_11s.png"
+  ],
+  "transcript_segment_count": 144
+}

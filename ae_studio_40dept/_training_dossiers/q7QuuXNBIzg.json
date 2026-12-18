@@ -1,0 +1,246 @@
+{
+  "video_id": "q7QuuXNBIzg",
+  "url": "https://www.youtube.com/watch?v=q7QuuXNBIzg",
+  "channel": "SonduckFilm",
+  "title": "Create Cinematic Motion Graphics with Gradients After Effects",
+  "duration_sec": 406,
+  "view_count": 68603,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Hello There!"
+    },
+    {
+      "t": 11,
+      "title": "Gradient Style 1"
+    },
+    {
+      "t": 119,
+      "title": "Gradient Style 2"
+    },
+    {
+      "t": 163,
+      "title": "Gradient Style 3"
+    },
+    {
+      "t": 286,
+      "title": "Gradient Style 4"
+    }
+  ],
+  "description_excerpt": "50,000+ Templates: https://www.sonduckfilm.com/ - Are you ready to make your motion graphics absolutely beautiful with gradients? With just a few powerful tricks and clever buffoonery, you can make anything in After Effects truly cinematic.\n► 7,500+ Animation & Typography Presets for After Effects:\nhttps://bit.ly/AnimationPresetPack\n\n► 1000+ Transitions for After Effects & Premiere Pro:\nhttps://www.sonduckfilm.com/product/dragdroptransitions/\n\n► Free 100 Template Pack for After Effects & Premiere Pro:\nhttps://bit.ly/Free100Templates\n\n► Get This Tutorial's Project:\nhttps://www.sonduckfilm.com/tutorials/cinematicgradients/\n\n#SonduckFilm #AfterEffects #motiongraphics \n\nTimecode:\n0:00 Hello There!\n0:11 Gradient Style 1\n1:59 Gradient Style 2\n2:43 Gradient Style 3\n4:46 Gradient Style 4\n\nMake Visual Cinematic Gradients in After Effects\nMake the Best Cinematic Gradients in After Effects",
+  "effects_detected": [
+    {
+      "term": "Radial Fast Blur",
+      "count": 9
+    },
+    {
+      "term": "CC Radial Fast Blur",
+      "count": 8
+    },
+    {
+      "term": "Glow",
+      "count": 14
+    },
+    {
+      "term": "Fill",
+      "count": 4
+    },
+    {
+      "term": "Curves",
+      "count": 4
+    },
+    {
+      "term": "Noise",
+      "count": 6
+    },
+    {
+      "term": "Transform",
+      "count": 2
+    },
+    {
+      "term": "Repeater",
+      "count": 4
+    },
+    {
+      "term": "Wiggle Paths",
+      "count": 2
+    },
+    {
+      "term": "Glow",
+      "count": 14
+    },
+    {
+      "term": "wiggle",
+      "count": 8
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 1.6,
+      "text": "graphics absolutely beautiful with"
+    },
+    {
+      "t": 3.6,
+      "text": "graphics absolutely beautiful with gradients with just a few powerful"
+    },
+    {
+      "t": 8.24,
+      "text": "tricks and clever buffoonery? You can make anything in After Effects truly"
+    },
+    {
+      "t": 10.8,
+      "text": "make anything in After Effects truly cinematic. Let's get started. All right,"
+    },
+    {
+      "t": 15.12,
+      "text": "let's kick this off by creating those clean, beautiful graphics first, as"
+    },
+    {
+      "t": 17.2,
+      "text": "clean, beautiful graphics first, as there's so many uses for this. To keep"
+    },
+    {
+      "t": 28.72,
+      "text": "either a linear or radial gradient. It just doesn't matter. Now, with that"
+    },
+    {
+      "t": 30.24,
+      "text": "just doesn't matter. Now, with that ready, move your way to the gradient"
+    },
+    {
+      "t": 43.84,
+      "text": "stress about any [music] poor color choices because that won't matter in a"
+    },
+    {
+      "t": 45.84,
+      "text": "choices because that won't matter in a few moments. I promise, unless you're"
+    },
+    {
+      "t": 59.44,
+      "text": "which is kind of cool. And to prove that bad color choices don't matter, I'll add"
+    },
+    {
+      "t": 61.92,
+      "text": "bad color choices don't matter, I'll add a hot pink stroke to this with a large"
+    },
+    {
+      "t": 64.88,
+      "text": "a hot pink stroke to this with a large width. Okay, I might be drinking and"
+    },
+    {
+      "t": 69.44,
+      "text": "designing and this looks bad, but let's embrace it by using the gajon blur"
+    },
+    {
+      "t": 71.36,
+      "text": "embrace it by using the gajon blur effect and make our vision blurry. I"
+    },
+    {
+      "t": 73.92,
+      "text": "effect and make our vision blurry. I mean, make the graphic blurry officer."
+    },
+    {
+      "t": 76.0,
+      "text": "mean, make the graphic blurry officer. Okay, now add the next culprit, which is"
+    },
+    {
+      "t": 78.96,
+      "text": "Okay, now add the next culprit, which is CC radial fast blur. And then just"
+    },
+    {
+      "t": 81.36,
+      "text": "CC radial fast blur. And then just increase the amount to around, you know,"
+    },
+    {
+      "t": 83.12,
+      "text": "increase the amount to around, you know, 90. And this looks actually kind of"
+    },
+    {
+      "t": 89.28,
+      "text": "clicking the stopwatch here and adding the wiggle 2, 40 expression for a little"
+    },
+    {
+      "t": 92.72,
+      "text": "the wiggle 2, 40 expression for a little flickering animation. Additionally, if"
+    },
+    {
+      "t": 98.8,
+      "text": "your touch, a little quick cheat is to use the curves effect to add a little"
+    },
+    {
+      "t": 100.72,
+      "text": "use the curves effect to add a little bit of a low contrast look without"
+    },
+    {
+      "t": 113.44,
+      "text": "for those clean looks. And to wrap up this gradient, use the noise effect on"
+    },
+    {
+      "t": 115.28,
+      "text": "this gradient, use the noise effect on an adjustment layer to add a cinematic"
+    },
+    {
+      "t": 124.96,
+      "text": "your new powers. You can say use a very large stroke circle that obviously has a"
+    },
+    {
+      "t": 127.44,
+      "text": "large stroke circle that obviously has a linear gradient on it. Then just pump up"
+    },
+    {
+      "t": 129.92,
+      "text": "linear gradient on it. Then just pump up the gaj and blur effect like a maniac."
+    },
+    {
+      "t": 132.4,
+      "text": "the gaj and blur effect like a maniac. And then don't use the CC radial fast"
+    },
+    {
+      "t": 134.4,
+      "text": "And then don't use the CC radial fast blur effect. And boom, we have another"
+    },
+    {
+      "t": 136.56,
+      "text": "blur effect. And boom, we have another awesome design. And I'll show you some"
+    },
+    {
+      "t": 146.96,
+      "text": "templates here for Premiere Pro and After Effects. You can drop in cinematic"
+    },
+    {
+      "t": 148.69,
+      "text": "After Effects. You can drop in cinematic [music] assets like light leaks and"
+    },
+    {
+      "t": 153.84,
+      "text": "transitions and quickly customize highly detailed motion graphics to fit your"
+    }
+  ],
+  "technical_snippets": [
+    "and this looks bad, but let's embrace it by using the gajon blur embrace it by using the gajon blur effect and make our vision blurry. I effect and make o",
+    "is Okay, now add the next culprit, which is CC radial fast blur. And then just CC radial fast blur. And then just increase the amount to around, you know",
+    "ump up linear gradient on it. Then just pump up the gaj and blur effect like a maniac. the gaj and blur effect like a maniac. And then don't use the CC ra",
+    "dial fast And then don't use the CC radial fast blur effect. And boom, we have another blur effect. And boom, we have another awesome design.",
+    "the normal with our original effects of the normal gaj and blur curves if you want to use gaj and blur curves if you want to use that. But most important",
+    "ly, use CC that. But most importantly, use CC radial fast blur and move the center radial fast blur and move the center point to push the blur in any di",
+    "rection point to push the blur in any direction that you like. Awesome. For some that you like. Awesome. For some additi",
+    "big brother CC throw in the original big brother CC radial blur and set it to a centered radial blur and set it to a centered zoom. Then increase the amo",
+    "er as well to get the center point over as well to get that blur going. Also, you can use the that blur going. Also, you can use the father radial blur ef",
+    "fect and set it to father radial blur effect and set it to zoom and increase the amount. I know zoom and increase the amount. I",
+    "s. But most importantly, just be sure to animate any of the blur be sure to animate any of the blur amounts to give your gradient this amounts to give you",
+    "a gradient a hard edge like this, we'll just use CC radial blur as a this, we'll just use CC radial blur as a center zoom and increase the amount and cen",
+    "et this hard edge cut off like this, put the CC radial fast blur effect at put the CC radial fast blur effect at the top and set the amount to zero. the t",
+    "ons for the CC radial compositing options for the CC radial blur effect and click this plus icon to blur effect and click this plus icon to bound the mask",
+    "ust use side of things. Let's say we just use the CC radial blur with a centered zoom the CC radial blur with a centered zoom and a low amount. Then key f",
+    "on like this. I'll move it to the top. Now, use a CC radial blur the top. Now, use a CC radial blur effect with a fading zoom and set the effect with a fa",
+    "to whatever you like. And remember, use the CC radial fast blur remember, use the CC radial fast blur effect to fix that hard edge with your effect to fi",
+    "tation to have this spin. And don't forget to enable motion blur. And don't forget to enable motion blur. Very cinematic. Now, the main takeaway Very cine",
+    "layer that should hopefully have the noise effect. Add the glow have the noise effect. Add the glow effect. Increase the glow radius and effect. Increase",
+    "the glow radius and maybe the threshold by a touch. Then maybe the threshold by a touch. Then dupl"
+  ],
+  "reference_frames": [
+    "references/q7QuuXNBIzg_ref1_3s.png",
+    "references/q7QuuXNBIzg_ref2_11s.png"
+  ],
+  "transcript_segment_count": 191
+}

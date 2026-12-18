@@ -1,0 +1,259 @@
+{
+  "video_id": "I4ZJRV88jZ8",
+  "url": "https://www.youtube.com/watch?v=I4ZJRV88jZ8",
+  "channel": "SonduckFilm",
+  "title": "Create Hollywood Documentary Motion Graphics in After Effects",
+  "duration_sec": 543,
+  "view_count": 60751,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Hello there!"
+    },
+    {
+      "t": 18,
+      "title": "Step 1 - The Backlight"
+    },
+    {
+      "t": 96,
+      "title": "Step 2 - The Top Light"
+    },
+    {
+      "t": 143,
+      "title": "Step 3 - The Hairlight"
+    },
+    {
+      "t": 214,
+      "title": "Large Scene Techniques"
+    },
+    {
+      "t": 308,
+      "title": "Cinematic Camera"
+    },
+    {
+      "t": 359,
+      "title": "Cinematic Effects"
+    },
+    {
+      "t": 470,
+      "title": "Cinematic Adjustments"
+    }
+  ],
+  "description_excerpt": "50,000+ Templates: https://www.sonduckfilm.com/ - Are you ready to make powerful visuals like never before? Using After Effects, we can think like a cinematographer to create Hollywood documentary level visuals in moments. \n► 7,500+ Animation & Typography Presets for After Effects:\nhttps://bit.ly/AnimationPresetPack\n\n► 1000+ Transitions for After Effects & Premiere Pro:\nhttps://www.sonduckfilm.com/product/dragdroptransitions/\n\n► Free 100 Template Pack for After Effects & Premiere Pro:\nhttps://bit.ly/Free100Templates\n\n► Get This Tutorial's Project:\nhttps://www.sonduckfilm.com/tutorials/hollywood-3d-motion/\n\n#SonduckFilm #AfterEffects #motiongraphics \n\nTimecode:\n0:00 Hello there!\n0:18 Step 1 - The Backlight\n1:36 Step 2 - The Top Light\n2:23 Step 3 - The Hairlight\n3:34 Large Scene Techniques\n5:08 Cinematic Camera\n5:59 Cinematic Effects\n7:50 Cinematic Adjustments",
+  "effects_detected": [
+    {
+      "term": "Radial Fast Blur",
+      "count": 2
+    },
+    {
+      "term": "CC Radial Fast Blur",
+      "count": 1
+    },
+    {
+      "term": "CC Ball Action",
+      "count": 2
+    },
+    {
+      "term": "Gradient Ramp",
+      "count": 1
+    },
+    {
+      "term": "Glow",
+      "count": 4
+    },
+    {
+      "term": "Tint",
+      "count": 4
+    },
+    {
+      "term": "Curves",
+      "count": 4
+    },
+    {
+      "term": "Camera Lens Blur",
+      "count": 2
+    },
+    {
+      "term": "Glow",
+      "count": 4
+    },
+    {
+      "term": "Depth of Field",
+      "count": 6
+    },
+    {
+      "term": "Aperture",
+      "count": 2
+    },
+    {
+      "term": "Focus Distance",
+      "count": 4
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 0.0,
+      "text": "Are you ready to combine cinematography"
+    },
+    {
+      "t": 1.96,
+      "text": "and After Effects to make powerful"
+    },
+    {
+      "t": 4.0,
+      "text": "and After Effects to make powerful visuals like never before?"
+    },
+    {
+      "t": 9.8,
+      "text": "Well, just by using After Effects and a"
+    },
+    {
+      "t": 14.04,
+      "text": "few buffoonery techniques, we'll be able to create those Hollywood-level graphics"
+    },
+    {
+      "t": 16.48,
+      "text": "to create those Hollywood-level graphics in due time. So, let's get started. All"
+    },
+    {
+      "t": 34.6,
+      "text": "start with your master [music] 3D model, which will be in the direct"
+    },
+    {
+      "t": 36.76,
+      "text": "3D model, which will be in the direct center of your scene just by default."
+    },
+    {
+      "t": 40.36,
+      "text": "So, don't worry about that. But you can get any free 3D models such as FBX, GLB,"
+    },
+    {
+      "t": 43.44,
+      "text": "get any free 3D models such as FBX, GLB, and OBJs just with a quick search. Now,"
+    },
+    {
+      "t": 81.92,
+      "text": "is essentially facing the back of the model and we can increase the intensity"
+    },
+    {
+      "t": 83.88,
+      "text": "model and we can increase the intensity to kind of see [music] how that light"
+    },
+    {
+      "t": 91.44,
+      "text": "angle and diffusion to help control the light spill and soften up the shadows by"
+    },
+    {
+      "t": 93.64,
+      "text": "light spill and soften up the shadows by a bit. But this is a nice dramatic great"
+    },
+    {
+      "t": 114.2,
+      "text": "dial up the intensity. And if the cone settings and shadow diffusion aren't"
+    },
+    {
+      "t": 116.04,
+      "text": "settings and shadow diffusion aren't enough to control the light spill, we"
+    },
+    {
+      "t": 146.16,
+      "text": "Now, when it comes to it like how dark you want your graphics, just say yes."
+    },
+    {
+      "t": 148.76,
+      "text": "you want your graphics, just say yes. There's two ways to bring back the"
+    },
+    {
+      "t": 150.04,
+      "text": "There's two ways to bring back the shadows and kind of highlight everything"
+    },
+    {
+      "t": 151.6,
+      "text": "shadows and kind of highlight everything here. We could create another spotlight"
+    },
+    {
+      "t": 155.44,
+      "text": "and positioning it over to the side so that, you know, it effectively works as"
+    },
+    {
+      "t": 157.0,
+      "text": "that, you know, it effectively works as like a key light. [music]"
+    },
+    {
+      "t": 189.0,
+      "text": "But overall, this is how to use lighting like a cinematographer. [music]"
+    },
+    {
+      "t": 190.68,
+      "text": "like a cinematographer. [music] Though, to build out your cinematic"
+    },
+    {
+      "t": 194.04,
+      "text": "prowess and build powerful visuals, you can save time with my free After Effects"
+    },
+    {
+      "t": 195.68,
+      "text": "can save time with my free After Effects and Premiere Pro templates,"
+    },
+    {
+      "t": 198.52,
+      "text": "drag-and-drop transitions, animation presets, and cinematic motion graphics"
+    },
+    {
+      "t": 200.32,
+      "text": "presets, and cinematic motion graphics that you can customize with a few"
+    },
+    {
+      "t": 203.52,
+      "text": "clicks. You can access thousands of templates directly here in After Effects"
+    },
+    {
+      "t": 205.0,
+      "text": "templates directly here in After Effects and Premiere Pro where you can edit them"
+    },
+    {
+      "t": 234.16,
+      "text": "plane mesh to create a floor for some actual shadows. So, just rotate this by"
+    },
+    {
+      "t": 236.84,
+      "text": "actual shadows. So, just rotate this by 90° and lower it just under your model"
+    },
+    {
+      "t": 246.0,
+      "text": "go to our compositing options and set accept shadows to only. And this is"
+    },
+    {
+      "t": 248.6,
+      "text": "accept shadows to only. And this is going to make a subtle difference"
+    },
+    {
+      "t": 255.44,
+      "text": "So, I highly suggest using the gradient ramp effect on your background solid"
+    }
+  ],
+  "technical_snippets": [
+    "nd don't forget to depth of field look. And don't forget to keyframe the focus distance from the keyframe the focus distance from the start of the camera move",
+    "inematic when we enable this crazy cinematic when we enable depth of field right inside the camera depth of field right inside the camera layer. We just ne",
+    ", you know, amazing really pull out that, you know, amazing depth of field look. And don't forget to depth of field look. And don't forget to keyframe the",
+    "rtunately, the camera's notice, unfortunately, the camera's depth of field doesn't blur these out. depth of field doesn't blur these out. So, we can just u",
+    "in the layer. We just need to dial in the aperture and the blur level to like aperture and the blur level to like really pull out that, you know, amazing",
+    "notice, unfortunately, the camera's depth of field doesn't blur these out. depth of field doesn't blur these out. So, we can just use the camera lens blu",
+    "r So, we can just use the camera lens blur effect. Maybe set the shape to decagon effect. Maybe set the shape to decagon to really g",
+    "to really get that smooth circle bokeh and then adjust the blur amount. And and then adjust the blur amount. And that's going to give you some great that",
+    "in the CC adjustment layer and throw in the CC Radial Fast Blur effect. Set the amount Radial Fast Blur effect. Set the amount to 95 and place that cente",
+    ", Josefin Sans. And, you know, while I do have some amazing blur know, while I do have some amazing blur text presets, you can use the Evaporate text pres",
+    "matic is checked underneath the color tab. Finally, try the glow the color tab. Finally, try the glow effect and you know, maybe max out the effect and yo",
+    "u know, maybe max out the threshold and punch up the glow radius threshold and punch up the glow radius to kind of bloom out the scene. Though, to",
+    "eed to dial in the intensity and maybe mess around with the rotation of maybe mess around with the rotation of that light to create a, you know, more that lig",
+    "can just use the object and then we can just use the null's rotation to kind of like rotate null's rotation to kind of like rotate around the scene from the c",
+    "just animate the Now, literally, you can just animate the Y rotation of the null and don't forget Y rotation of the null and don't forget about adjusting the",
+    "end mode of this layer to screen and feel free to lower the opacity if and feel free to lower the opacity if these light rays are just, you know, too these l",
+    "ht there. And then so it kind of sits right there. And then scale it up to be really large. Then we scale it up to be really large. Then we go to our compo"
+  ],
+  "reference_frames": [
+    "references/I4ZJRV88jZ8_ref1_3s.png",
+    "references/I4ZJRV88jZ8_ref2_11s.png"
+  ],
+  "transcript_segment_count": 267
+}

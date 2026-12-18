@@ -1,0 +1,184 @@
+{
+  "video_id": "xvCTlEIvC8U",
+  "url": "https://www.youtube.com/watch?v=xvCTlEIvC8U",
+  "channel": "SonduckFilm",
+  "title": "Morph Logos & Objects Into Anything in After Effects",
+  "duration_sec": 248,
+  "view_count": 139274,
+  "chapters": [
+    {
+      "t": 0,
+      "title": "Hello There!"
+    },
+    {
+      "t": 14,
+      "title": "Morph Technique 1"
+    },
+    {
+      "t": 191,
+      "title": "Morph Technique 2"
+    }
+  ],
+  "description_excerpt": "45,000+ Templates: https://www.sonduckfilm.com/ - Learn how to morph logos, text, and objects into anything with smooth, professional transitions in After Effects! This tutorial breaks down the exact techniques you need to create eye-catching morph animations for your projects. Perfect for motion designers of any level.\n► 7,500+ Animation & Typography Presets for After Effects:\nhttps://bit.ly/AnimationPresetPack\n\n► 1000+ Transitions for After Effects & Premiere Pro:\nhttps://www.sonduckfilm.com/product/dragdroptransitions/\n\n► Free 100 Template Pack for After Effects & Premiere Pro:\nhttps://bit.ly/Free100Templates\n\n► Get This Tutorial's Project:\nhttps://www.sonduckfilm.com/tutorials/morph-anything/\n\nIn this After Effects tutorial, you’ll learn how to morph logos, shapes, and objects into anything with seamless animations. Perfect for creating professional logo morphs, text morphs, and moti",
+  "effects_detected": [
+    {
+      "term": "Speed Graph",
+      "count": 3
+    }
+  ],
+  "key_transcript_segments": [
+    {
+      "t": 0.08,
+      "text": "Pulling off the perfect morph can"
+    },
+    {
+      "t": 3.6,
+      "text": "sometimes be complicated depending on your logo or graphic. However, I'll show"
+    },
+    {
+      "t": 5.84,
+      "text": "your logo or graphic. However, I'll show you how to easily morph literally"
+    },
+    {
+      "t": 7.76,
+      "text": "you how to easily morph literally anything in After Effects. Okay, so here"
+    },
+    {
+      "t": 10.24,
+      "text": "anything in After Effects. Okay, so here we are with two different logos. And to"
+    },
+    {
+      "t": 11.92,
+      "text": "we are with two different logos. And to get them to morph into each other, we"
+    },
+    {
+      "t": 13.68,
+      "text": "get them to morph into each other, we first need to convert them into shape"
+    },
+    {
+      "t": 15.36,
+      "text": "first need to convert them into shape layers. If you're using vector graphics,"
+    },
+    {
+      "t": 17.36,
+      "text": "layers. If you're using vector graphics, you can just select the layer, then"
+    },
+    {
+      "t": 44.72,
+      "text": "have. And now we have everything we need to morph one shape into another. If we"
+    },
+    {
+      "t": 47.36,
+      "text": "to morph one shape into another. If we highlight both layers and press the U"
+    },
+    {
+      "t": 50.32,
+      "text": "key, we'll see that there's key frames set for their mask path. The Apple logo"
+    },
+    {
+      "t": 52.72,
+      "text": "set for their mask path. The Apple logo has two paths because the logo has two"
+    },
+    {
+      "t": 54.56,
+      "text": "has two paths because the logo has two separate parts and the Google logo only"
+    },
+    {
+      "t": 56.64,
+      "text": "separate parts and the Google logo only has one because it's just one solid"
+    },
+    {
+      "t": 60.48,
+      "text": "shape. You'll want to start with the logo that has more paths because it's"
+    },
+    {
+      "t": 62.32,
+      "text": "logo that has more paths because it's easier to go from two shapes to one"
+    },
+    {
+      "t": 68.4,
+      "text": "create two new shape layers since we have a max of two mask paths. Then open"
+    },
+    {
+      "t": 71.52,
+      "text": "have a max of two mask paths. Then open each shape layer and go to add path and"
+    },
+    {
+      "t": 75.04,
+      "text": "each shape layer and go to add path and add stroke. Make sure you do this for"
+    },
+    {
+      "t": 77.68,
+      "text": "add stroke. Make sure you do this for both of the shape layers. Then we can"
+    },
+    {
+      "t": 80.24,
+      "text": "both of the shape layers. Then we can copy the mask path of the first logo"
+    },
+    {
+      "t": 82.32,
+      "text": "copy the mask path of the first logo into one of the shape layers. Copy the"
+    },
+    {
+      "t": 84.56,
+      "text": "into one of the shape layers. Copy the second shape path into the other shape"
+    },
+    {
+      "t": 86.56,
+      "text": "second shape path into the other shape layer. Then increase the stroke width a"
+    },
+    {
+      "t": 88.56,
+      "text": "layer. Then increase the stroke width a bit on both layers. And now we have a"
+    },
+    {
+      "t": 90.32,
+      "text": "bit on both layers. And now we have a recreated version of the logo. To"
+    },
+    {
+      "t": 92.4,
+      "text": "recreated version of the logo. To animate the morph, all you need to do is"
+    },
+    {
+      "t": 94.24,
+      "text": "animate the morph, all you need to do is copy the mask path of the second logo"
+    },
+    {
+      "t": 96.16,
+      "text": "copy the mask path of the second logo and paste it in as a key frame on the"
+    },
+    {
+      "t": 98.16,
+      "text": "and paste it in as a key frame on the path of both shape layers. And each"
+    },
+    {
+      "t": 100.0,
+      "text": "path of both shape layers. And each shape will then animate itself, morphing"
+    },
+    {
+      "t": 102.08,
+      "text": "shape will then animate itself, morphing in to the shape of that path. Since we"
+    },
+    {
+      "t": 104.64,
+      "text": "in to the shape of that path. Since we have two paths animating into the shape"
+    },
+    {
+      "t": 106.4,
+      "text": "have two paths animating into the shape of one path, you can see that there's a"
+    }
+  ],
+  "technical_snippets": [
+    "nimating and into the one that we're animating and edit the speed graph to pull it into the edit the speed graph to pull it into the center just like the last an",
+    "asy ease. Adjust the speed key frames easy ease. Adjust the speed graph so that it's max speed in the graph so that it's max speed in the middle. Set our layer t",
+    "do is highlight the key frames, press F9 to make them easy ease. Open the graph to make them easy ease. Open the graph editor, pull both sides of the gra",
+    "ur shape on the second. Now we can make our key frames easy ease. Adjust the speed key frames easy ease. Adjust the speed graph so that it's max speed in",
+    "hat you enable quickly and make sure that you enable motion blur on all of the layers. Now motion blur on all of the layers. Now when it animates you can",
+    "r layer to have motion middle. Set our layer to have motion blur. And now it will morph from one blur. And now it will morph from one logo into the next."
+  ],
+  "reference_frames": [
+    "references/xvCTlEIvC8U_ref1_3s.png",
+    "references/xvCTlEIvC8U_ref2_11s.png"
+  ],
+  "transcript_segment_count": 126
+}
