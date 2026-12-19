@@ -117,4 +117,87 @@
         return prop;
     };
 
+    // ========================================================================
+    // SMART-MERGE UPGRADE (Amin Ameri `PiSxftDea4w`, `t32WFFNXpqE` & `FSSn4qT_Rog`)
+    // ========================================================================
+
+    // 7. Timeline Frame OFFSET Staggering Cascade
+    S.Expressions.offsetLayerTiming = function (layers, frameDelay) {
+        if (!layers || layers.length === 0) return [];
+        var comp = layers[0].containingComp;
+        var df = (frameDelay !== undefined) ? frameDelay : 1;
+        var dt = df / comp.frameRate;
+        for (var i = 0; i < layers.length; i++) {
+            if (!layers[i]) continue;
+            layers[i].startTime += i * dt;
+        }
+        return layers;
+    };
+
+    // 8. Volume-Preserving Squash & Stretch (`[s, 200 - s]`) driven by keyframed X or Slider
+    S.Expressions.injectVolumePreservingSquashStretch = function (scaleProp, opts) {
+        var o = opts || {};
+        var is3D = (scaleProp.propertyValueType === PropertyValueType.ThreeD);
+        if (o.sliderLayerName) {
+            var escL = String(o.sliderLayerName).replace(/"/g, "\\\"");
+            var fxN = String(o.sliderEffectName || "SquashWidth_Pct").replace(/"/g, "\\\"");
+            scaleProp.expression =
+                "var s = thisComp.layer(\"" + escL + "\").effect(\"" + fxN + "\")(1);\r" +
+                (is3D ? "[s, 200 - s, value[2]];" : "[s, 200 - s];");
+        } else {
+            scaleProp.expression =
+                "var s = value[0];\r" +
+                (is3D ? "[s, 200 - s, value[2]];" : "[s, 200 - s];");
+        }
+        return scaleProp;
+    };
+
+    // 9. Posterized Boil / Random Seed Expressions (`posterizeTime(fps); time * speed;` / `random(0, maxVal)`)
+    S.Expressions.injectPosterizedBoilExpr = function (prop, fps, speed) {
+        var f = (fps !== undefined) ? fps : 8;
+        var sp = (speed !== undefined) ? speed : 400;
+        prop.expression = "posterizeTime(" + f + "); time * " + sp + ";";
+        return prop;
+    };
+
+    S.Expressions.injectPosterizedRandomExpr = function (prop, fps, maxVal) {
+        var f = (fps !== undefined) ? fps : 8;
+        var mx = (maxVal !== undefined) ? maxVal : 3600;
+        prop.expression = "posterizeTime(" + f + "); random(0, " + mx + ");";
+        return prop;
+    };
+
+    // 10. Dashed Ring Dash-Offset Sync (`-leader.position[0]` or Slider Control — Fake-3D spin sync!)
+    S.Expressions.injectDashOffsetSyncExpr = function (dashOffsetProp, leaderLayerName, sliderNameOpt, sign) {
+        var escL = String(leaderLayerName).replace(/"/g, "\\\"");
+        var mult = (sign !== undefined) ? sign : -1;
+        if (sliderNameOpt) {
+            var escS = String(sliderNameOpt).replace(/"/g, "\\\"");
+            dashOffsetProp.expression = "(" + mult + ") * thisComp.layer(\"" + escL + "\").effect(\"" + escS + "\")(1);";
+        } else {
+            dashOffsetProp.expression = "(" + mult + ") * thisComp.layer(\"" + escL + "\").transform.position[0];";
+        }
+        return dashOffsetProp;
+    };
+
+    // 11. Master Slider Spin Rig (links horizontal wrap offset to a single Slider Control)
+    S.Expressions.injectSliderSpinRig = function (targetPosProp, ctrlLayerName, sliderName, scaleFactor) {
+        var escL = String(ctrlLayerName).replace(/"/g, "\\\"");
+        var escS = String(sliderName || "Spinning").replace(/"/g, "\\\"");
+        var k = (scaleFactor !== undefined) ? scaleFactor : 1.0;
+        targetPosProp.expression =
+            "var sx = thisComp.layer(\"" + escL + "\").effect(\"" + escS + "\")(1) * " + k + ";\r" +
+            "[value[0] + sx, value[1]];";
+        return targetPosProp;
+    };
+
+    // 12. Analog Film Gate Jitter Shake (`posterizeTime(fps); wiggle(freq, amp);`)
+    S.Expressions.injectGateJitterWiggle = function (prop, fps, freq, amp) {
+        var f = (fps !== undefined) ? fps : 6;
+        var fr = (freq !== undefined) ? freq : 2;
+        var a = (amp !== undefined) ? amp : 12;
+        prop.expression = "posterizeTime(" + f + "); wiggle(" + fr + ", " + a + ");";
+        return prop;
+    };
+
 })(AEStudio);

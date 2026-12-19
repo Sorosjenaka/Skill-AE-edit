@@ -1,0 +1,1354 @@
+{
+  "repo_root": "c:\\Users\\Refalia\\Downloads\\Video Motion\\Skill-AE-edit",
+  "highest_folder_number": 79,
+  "next_new_folder_number": 80,
+  "counts": {
+    "skills_numbered": 80,
+    "ae_studio_40dept_numbered": 40,
+    "skills_other": 194
+  },
+  "skills_numbered": [
+    {
+      "num": 0,
+      "folder": "00-core-sdk-and-linter",
+      "has_skill_md": true,
+      "jsx_files": [
+        "ae_studio_sdk.jsx",
+        "auto_polish_qa.jsx"
+      ],
+      "ref_count": 0,
+      "summary": ">-"
+    },
+    {
+      "num": 1,
+      "folder": "01-director-pacing-story",
+      "has_skill_md": true,
+      "jsx_files": [
+        "director_pacing.jsx"
+      ],
+      "ref_count": 4,
+      "summary": ">-"
+    },
+    {
+      "num": 2,
+      "folder": "02-camera-rig-transitions",
+      "has_skill_md": true,
+      "jsx_files": [
+        "camera_rig_transitions.jsx"
+      ],
+      "ref_count": 14,
+      "summary": ">-"
+    },
+    {
+      "num": 3,
+      "folder": "03-typography-kinetic-text",
+      "has_skill_md": true,
+      "jsx_files": [
+        "typography_kinetic_text.jsx"
+      ],
+      "ref_count": 9,
+      "summary": ">-"
+    },
+    {
+      "num": 4,
+      "folder": "04-liquid-glass-ui-cards",
+      "has_skill_md": true,
+      "jsx_files": [
+        "liquid_glass_ui_cards.jsx"
+      ],
+      "ref_count": 7,
+      "summary": ">-"
+    },
+    {
+      "num": 5,
+      "folder": "05-3d-spatial-compositing",
+      "has_skill_md": true,
+      "jsx_files": [
+        "spatial_compositing_3d.jsx"
+      ],
+      "ref_count": 10,
+      "summary": ">-"
+    },
+    {
+      "num": 6,
+      "folder": "06-data-charts-infographics",
+      "has_skill_md": true,
+      "jsx_files": [
+        "data_charts_infographics.jsx"
+      ],
+      "ref_count": 3,
+      "summary": ">-"
+    },
+    {
+      "num": 7,
+      "folder": "07-backgrounds-textures-lighting",
+      "has_skill_md": true,
+      "jsx_files": [
+        "backgrounds_textures_lighting.jsx"
+      ],
+      "ref_count": 7,
+      "summary": ">-"
+    },
+    {
+      "num": 8,
+      "folder": "08-color-grade-finishing-vfx",
+      "has_skill_md": true,
+      "jsx_files": [
+        "color_grade_finishing.jsx"
+      ],
+      "ref_count": 7,
+      "summary": ">-"
+    },
+    {
+      "num": 9,
+      "folder": "09-audio-sync-sfx-design",
+      "has_skill_md": true,
+      "jsx_files": [
+        "audio_sync_sfx.jsx"
+      ],
+      "ref_count": 3,
+      "summary": ">-"
+    },
+    {
+      "num": 10,
+      "folder": "10-3d-rotation-orbit-gimbal",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\rotation_orbit_gimbal.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 11,
+      "folder": "11-camera-flythrough-portals",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\camera_flythrough_portals.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 12,
+      "folder": "12-transitions-whip-zoom-spin",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\transitions_whip_zoom_spin.jsx"
+      ],
+      "ref_count": 4,
+      "summary": ">-"
+    },
+    {
+      "num": 13,
+      "folder": "13-transitions-morph-mask-luma",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\transitions_morph_mask_luma.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 14,
+      "folder": "14-velocity-speedramp-timeremap",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\velocity_speedramp_timeremap.jsx"
+      ],
+      "ref_count": 4,
+      "summary": ">-"
+    },
+    {
+      "num": 15,
+      "folder": "15-font-styling-editorial-pairing",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\font_styling_editorial.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 16,
+      "folder": "16-3d-extruded-text-titles",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\extruded_3d_titles.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 17,
+      "folder": "17-text-liquid-blur-stretch",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\text_liquid_blur_stretch.jsx"
+      ],
+      "ref_count": 5,
+      "summary": ">-"
+    },
+    {
+      "num": 18,
+      "folder": "18-text-mask-matte-callout",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\text_mask_matte_callout.jsx"
+      ],
+      "ref_count": 4,
+      "summary": ">-"
+    },
+    {
+      "num": 19,
+      "folder": "19-logo-stroke-draw-reveal",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\logo_stroke_draw.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 20,
+      "folder": "20-logo-2d-to-3d-extrusion",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\logo_2d_to_3d_extrusion.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 21,
+      "folder": "21-logo-morph-glow-energy",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\logo_morph_glow_energy.jsx"
+      ],
+      "ref_count": 4,
+      "summary": ">-"
+    },
+    {
+      "num": 22,
+      "folder": "22-2d-to-3d-ui-perspective",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\ui_2d_to_3d_perspective.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 23,
+      "folder": "23-2d-to-3d-parallax-faux3d",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\parallax_faux3d.jsx"
+      ],
+      "ref_count": 4,
+      "summary": ">-"
+    },
+    {
+      "num": 24,
+      "folder": "24-ui-hud-bento-interactions",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\ui_hud_bento_interactions.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 25,
+      "folder": "25-documentary-collage-map-vfx",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\documentary_collage_map.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 26,
+      "folder": "26-vfx-lighting-godrays-flares",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\vfx_lighting_godrays.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 27,
+      "folder": "27-vfx-particles-atmosphere",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\vfx_particles_atmosphere.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 28,
+      "folder": "28-vfx-optics-chromatic-distortion",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\vfx_optics_chromatic.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 29,
+      "folder": "29-sfx-layering-acoustic-transitions",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\sfx_layering_acoustic.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 30,
+      "folder": "30-vertical-shorts-reels-9x16",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\vertical_9x16_engine.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 31,
+      "folder": "31-3d-device-browser-mockups",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\device_browser_mockups.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 32,
+      "folder": "32-talking-head-framing-splitscreen",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\talking_head_splitscreen.jsx"
+      ],
+      "ref_count": 4,
+      "summary": ">-"
+    },
+    {
+      "num": 33,
+      "folder": "33-dynamic-spoken-captions",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\dynamic_spoken_captions.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 34,
+      "folder": "34-ae-expressions-physics-engine",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\ae_expressions_physics.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 35,
+      "folder": "35-glowing-node-circuit-flows",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\glowing_node_circuits.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 36,
+      "folder": "36-cyber-glitch-hud-displacement",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\cyber_glitch_hud.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 37,
+      "folder": "37-liquid-wave-turbulent-morphs",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\liquid_wave_turbulent.jsx"
+      ],
+      "ref_count": 4,
+      "summary": ">-"
+    },
+    {
+      "num": 38,
+      "folder": "38-viral-hooks-cta-endscreens",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\viral_hooks_cta.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 39,
+      "folder": "39-style-autopsy-cloner-engine",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\style_autopsy_cloner.jsx"
+      ],
+      "ref_count": 4,
+      "summary": ">-"
+    },
+    {
+      "num": 40,
+      "folder": "40-logo-motion-signature",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Rancang identitas gerak logo dari satu gestur khas merek; pakai untuk bumper atau penutup yang harus kembali ke logo resmi tanpa mengubah geometrinya."
+    },
+    {
+      "num": 41,
+      "folder": "41-reference-eyeline-relay",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Terjemahkan mekanik cut referensi ke storyboard orisinal berbasis arah tatapan, landmark, dan catatan per frame; bukan penyalin gambar atau pengekstrak video."
+    },
+    {
+      "num": 42,
+      "folder": "42-matte-and-finish-proof",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Diagnosis kotak latar, halo transparansi, lubang visor atau logo, dan grain yang pecah setelah kompresi; pakai sebelum menyetujui composite atau preview."
+    },
+    {
+      "num": 43,
+      "folder": "43-lockup-variants",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Buat dua varian judul atau logo dari satu precomp menggunakan Essential Properties, sambil menjaga lockup, waktu hold dan varian saudara tetap utuh."
+    },
+    {
+      "num": 44,
+      "folder": "44-word-beat-title-performance",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Direction and native After Effects setup for titles whose words must land on specific beats while staying readable. Use for a hook or end card with uneven word timing, not for logo motion or text-effe"
+    },
+    {
+      "num": 45,
+      "folder": "45-font-pairing-source-and-license",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Choose and document font roles for After Effects titles and labels; compare one-family and two-family pairs, check glyph coverage and font rights before editable handoff. Not a font installer or kinet"
+    },
+    {
+      "num": 46,
+      "folder": "46-small-screen-title-optical-qa",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Stress test lower-thirds, name plates and callouts in encoded video on small screens. Use for optical readability, overlay collision and hold-time review, not matte or grain troubleshooting."
+    },
+    {
+      "num": 47,
+      "folder": "47-mascot-source-identity-lock",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Audit sumber karakter maskot After Effects saat siluet, visor, aksesori, atau pose resmi harus berasal dari aset resmi tanpa digambar ulang. Bukan desain atau animasi logo."
+    },
+    {
+      "num": 48,
+      "folder": "48-raster-sampling-and-scale-budget",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Hitung budget piksel efektif footage raster dan crop/zoom untuk komposisi HD atau UHD After Effects, serta bedakan master 4K dari detail native. Bukan rig kamera atau rendering akhir."
+    },
+    {
+      "num": 49,
+      "folder": "49-import-alpha-interpretation",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Diagnose straight or premultiplied transparency when imported footage shows a halo before effects in After Effects. Use Interpret Footage instead of masking off silhouette pixels. Not encoded-edge QA."
+    },
+    {
+      "num": 50,
+      "folder": "50-layered-source-ingest-and-relink",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Import layered Photoshop or Illustrator artwork into AE with controlled bounds, named anchors, and verified relinks. Use for source-file revisions, not whole-project packaging."
+    },
+    {
+      "num": 51,
+      "folder": "51-source-profile-and-tag-interpretation",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Resolve known/untagged mixed-source color interpretation in Adobe After Effects at input. Use for RGB art, video and data maps before effects; not grading or output levels."
+    },
+    {
+      "num": 52,
+      "folder": "52-linear-light-blend-a-b",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Compare linear-light vs project-space blending choices for fades, light layers and translucent compositing in AE. Use controlled A/B before changing any global color setting."
+    },
+    {
+      "num": 53,
+      "folder": "53-sdr-output-color-and-levels-proof",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Verify output color conversion, tags and full/limited signal mapping against approved SDR delivery spec in AE. Use a controlled re-import proof; not an export codec recipe or creative grade."
+    },
+    {
+      "num": 54,
+      "folder": "54-collect-files-portable-handoff",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Audit dependency closure for a portable After Effects project copy using Collect Files, report-only preview, and fresh-location relink checks. Not delivery transfer, rendering, or project cleanup."
+    },
+    {
+      "num": 55,
+      "folder": "55-point-track-attachment",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Tempel label, titik efek, atau indikator 2D ke satu landmark yang berpindah dalam rekaman AE; gunakan bila hanya posisi yang diperlukan."
+    },
+    {
+      "num": 56,
+      "folder": "56-live-footage-stabilization",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Kurangi getaran kamera rekaman pada salinan shot dengan menjaga gerak pan yang disengaja, struktur geometris, dan ruang framing."
+    },
+    {
+      "num": 57,
+      "folder": "57-mocha-planar-corner-pin",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Pasang konten pada layar, papan, atau permukaan datar dalam rekaman nyata lewat planar tracking Mocha AE dan Corner Pin."
+    },
+    {
+      "num": 58,
+      "folder": "58-roto-brush-occluders",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Pisahkan tangan, kain, atau objek bergerak sebagai occluder depan memakai Roto Brush; perbaiki urutan overlap pada shot nyata."
+    },
+    {
+      "num": 59,
+      "folder": "59-chroma-key-edge-cleanup",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Buat alpha dari rekaman greenscreen atau bluescreen melalui Keylight; pisahkan noise matte, detail semitransparan, dan spill warna."
+    },
+    {
+      "num": 60,
+      "folder": "60-clean-plate-object-removal",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Bersihkan benda pengganggu dalam rekaman yang sah diedit dengan plate sendiri atau Content-Aware Fill; uji kontinuitas tekstur dan bayangan."
+    },
+    {
+      "num": 61,
+      "folder": "61-rolling-shutter-repair",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Koreksi tiang condong atau jello karena sensor membaca baris saat kamera/subjek bergerak; pakai Rolling Shutter Repair tanpa retime atau stabilisasi yang tak perlu."
+    },
+    {
+      "num": 62,
+      "folder": "62-live-footage-camera-solve",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Pulihkan gerak kamera dari video nyata agar elemen 3D menempel pada beberapa kedalaman; bedakan solve kamera dan planar track."
+    },
+    {
+      "num": 63,
+      "folder": "63-client-revision-closure",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Gunakan ketika catatan klien bertimestamp perlu dipetakan ke versi After Effects serta ditutup dengan bukti dan persetujuan yang terpisah."
+    },
+    {
+      "num": 64,
+      "folder": "64-timed-caption-sidecar-qa",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Gunakan untuk menguji aksesibilitas, timing, dan keterbacaan file caption SRT terpisah terhadap video final tanpa membakar teks dari After Effects."
+    },
+    {
+      "num": 65,
+      "folder": "65-shot-handle-timecode-conform",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Gunakan untuk menyelaraskan shot VFX pulang-pergi antara edit dan After Effects dengan handle, source/record timecode, dan verifikasi batas frame."
+    },
+    {
+      "num": 66,
+      "folder": "66-proxy-performance-workflow",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Gunakan ketika preview After Effects terlalu lambat dan proxy sementara perlu dibuktikan cepat, sinkron, serta tidak terbawa ke render final."
+    },
+    {
+      "num": 67,
+      "folder": "67-image-sequence-render-recovery",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Gunakan untuk meneruskan image-sequence After Effects yang terputus setelah memeriksa integritas frame dan aturan Skip Existing Files."
+    },
+    {
+      "num": 68,
+      "folder": "68-gpu-encoder-proof",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Gunakan ketika perlu membuktikan secara terpisah percepatan GPU untuk efek After Effects dan hardware encoding MP4 tanpa mengubah pengaturan sistem."
+    },
+    {
+      "num": 69,
+      "folder": "69-audio-stem-delivery-qa",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Gunakan untuk memvalidasi stem WAV, M&E, versi mute, dan audio final yang sejajar dengan picture lock tanpa merancang atau mencampur SFX."
+    },
+    {
+      "num": 70,
+      "folder": "70-live-screen-occlusion",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Tempel konten ke layar perangkat yang difilmkan dengan perspektif, tangan yang melintas, fokus, dan pantulan kaca yang tetap masuk akal. Mulai setelah empat sudut layar sudah tersedia."
+    },
+    {
+      "num": 71,
+      "folder": "71-practical-light-spill",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Cocokkan perubahan cahaya lampu properti dengan respons pipi, tangan, atau dinding dalam satu shot live action. Untuk nyala yang punya sumber jelas, bukan flare atau lampu panggung 3D."
+    },
+    {
+      "num": 72,
+      "folder": "72-day-for-night-subject-sky",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Ubah shot eksterior siang yang layak menjadi malam dengan hierarki langit, subjek dan sumber cahaya yang bisa dibaca. Bukan LUT biru untuk seluruh film atau pengaturan color management."
+    },
+    {
+      "num": 73,
+      "folder": "73-occluder-hidden-cut",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Menyatukan dua shot melalui objek foreground yang melintas; keluaran berupa potongan kontinuitas, bukan preset wipe atau mask roto umum."
+    },
+    {
+      "num": 74,
+      "folder": "74-window-reflection-composite",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Menggabungkan pantulan lingkungan pada kaca jendela dengan batas panel, intensitas, occlusion, dan pantulan ganda hanya jika ada bukti optik."
+    },
+    {
+      "num": 75,
+      "folder": "75-lens-response-for-inserts",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Mencocokkan geometri lensa dan ketajaman insert CG pada plate yang sudah dilayout; bukan membuat track kamera atau menambah efek lensa dekoratif."
+    },
+    {
+      "num": 76,
+      "folder": "76-prop-to-surface-contact",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Membumikan prop komposit di atas permukaan nyata lewat contact patch, cast shadow dan pantulan warna lokal di bawah objek; tidak merelighting adegan."
+    },
+    {
+      "num": 77,
+      "folder": "77-kontinuitas-warna-antarshot",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Cocokkan exposure dan cast dua shot berurutan dari adegan yang sama menggunakan frame acuan, Lumetri Scopes dan pengujian saat dipotong, bukan grading gaya."
+    },
+    {
+      "num": 78,
+      "folder": "78-halation-tepi-highlight",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Simulasikan pijar merah tipis yang melekat pada batas sumber cahaya kuat di footage; jangan gunakan untuk bloom, grain, atau warna seluruh gambar."
+    },
+    {
+      "num": 79,
+      "folder": "79-dialogue-bridge-j-l-cut",
+      "has_skill_md": true,
+      "jsx_files": [],
+      "ref_count": 0,
+      "summary": "Geser batas dengar terhadap batas gambar untuk memperkenalkan ruang atau mempertahankan reaksi antarshot, tanpa menggeser sinkron bibir."
+    }
+  ],
+  "ae_studio_40dept_numbered": [
+    {
+      "num": 0,
+      "folder": "00-core-sdk-and-linter",
+      "has_skill_md": true,
+      "jsx_files": [
+        "ae_studio_sdk.jsx",
+        "auto_polish_qa.jsx"
+      ],
+      "ref_count": 0,
+      "summary": ">-"
+    },
+    {
+      "num": 1,
+      "folder": "01-director-pacing-story",
+      "has_skill_md": true,
+      "jsx_files": [
+        "director_pacing.jsx"
+      ],
+      "ref_count": 4,
+      "summary": ">-"
+    },
+    {
+      "num": 2,
+      "folder": "02-camera-rig-transitions",
+      "has_skill_md": true,
+      "jsx_files": [
+        "camera_rig_transitions.jsx"
+      ],
+      "ref_count": 14,
+      "summary": ">-"
+    },
+    {
+      "num": 3,
+      "folder": "03-typography-kinetic-text",
+      "has_skill_md": true,
+      "jsx_files": [
+        "typography_kinetic_text.jsx"
+      ],
+      "ref_count": 9,
+      "summary": ">-"
+    },
+    {
+      "num": 4,
+      "folder": "04-liquid-glass-ui-cards",
+      "has_skill_md": true,
+      "jsx_files": [
+        "liquid_glass_ui_cards.jsx"
+      ],
+      "ref_count": 7,
+      "summary": ">-"
+    },
+    {
+      "num": 5,
+      "folder": "05-3d-spatial-compositing",
+      "has_skill_md": true,
+      "jsx_files": [
+        "spatial_compositing_3d.jsx"
+      ],
+      "ref_count": 10,
+      "summary": ">-"
+    },
+    {
+      "num": 6,
+      "folder": "06-data-charts-infographics",
+      "has_skill_md": true,
+      "jsx_files": [
+        "data_charts_infographics.jsx"
+      ],
+      "ref_count": 3,
+      "summary": ">-"
+    },
+    {
+      "num": 7,
+      "folder": "07-backgrounds-textures-lighting",
+      "has_skill_md": true,
+      "jsx_files": [
+        "backgrounds_textures_lighting.jsx"
+      ],
+      "ref_count": 7,
+      "summary": ">-"
+    },
+    {
+      "num": 8,
+      "folder": "08-color-grade-finishing-vfx",
+      "has_skill_md": true,
+      "jsx_files": [
+        "color_grade_finishing.jsx"
+      ],
+      "ref_count": 7,
+      "summary": ">-"
+    },
+    {
+      "num": 9,
+      "folder": "09-audio-sync-sfx-design",
+      "has_skill_md": true,
+      "jsx_files": [
+        "audio_sync_sfx.jsx"
+      ],
+      "ref_count": 3,
+      "summary": ">-"
+    },
+    {
+      "num": 10,
+      "folder": "10-3d-rotation-orbit-gimbal",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\rotation_orbit_gimbal.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 11,
+      "folder": "11-camera-flythrough-portals",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\camera_flythrough_portals.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 12,
+      "folder": "12-transitions-whip-zoom-spin",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\transitions_whip_zoom_spin.jsx"
+      ],
+      "ref_count": 4,
+      "summary": ">-"
+    },
+    {
+      "num": 13,
+      "folder": "13-transitions-morph-mask-luma",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\transitions_morph_mask_luma.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 14,
+      "folder": "14-velocity-speedramp-timeremap",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\velocity_speedramp_timeremap.jsx"
+      ],
+      "ref_count": 4,
+      "summary": ">-"
+    },
+    {
+      "num": 15,
+      "folder": "15-font-styling-editorial-pairing",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\font_styling_editorial.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 16,
+      "folder": "16-3d-extruded-text-titles",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\extruded_3d_titles.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 17,
+      "folder": "17-text-liquid-blur-stretch",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\text_liquid_blur_stretch.jsx"
+      ],
+      "ref_count": 5,
+      "summary": ">-"
+    },
+    {
+      "num": 18,
+      "folder": "18-text-mask-matte-callout",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\text_mask_matte_callout.jsx"
+      ],
+      "ref_count": 4,
+      "summary": ">-"
+    },
+    {
+      "num": 19,
+      "folder": "19-logo-stroke-draw-reveal",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\logo_stroke_draw.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 20,
+      "folder": "20-logo-2d-to-3d-extrusion",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\logo_2d_to_3d_extrusion.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 21,
+      "folder": "21-logo-morph-glow-energy",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\logo_morph_glow_energy.jsx"
+      ],
+      "ref_count": 4,
+      "summary": ">-"
+    },
+    {
+      "num": 22,
+      "folder": "22-2d-to-3d-ui-perspective",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\ui_2d_to_3d_perspective.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 23,
+      "folder": "23-2d-to-3d-parallax-faux3d",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\parallax_faux3d.jsx"
+      ],
+      "ref_count": 4,
+      "summary": ">-"
+    },
+    {
+      "num": 24,
+      "folder": "24-ui-hud-bento-interactions",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\ui_hud_bento_interactions.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 25,
+      "folder": "25-documentary-collage-map-vfx",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\documentary_collage_map.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 26,
+      "folder": "26-vfx-lighting-godrays-flares",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\vfx_lighting_godrays.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 27,
+      "folder": "27-vfx-particles-atmosphere",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\vfx_particles_atmosphere.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 28,
+      "folder": "28-vfx-optics-chromatic-distortion",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\vfx_optics_chromatic.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 29,
+      "folder": "29-sfx-layering-acoustic-transitions",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\sfx_layering_acoustic.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 30,
+      "folder": "30-vertical-shorts-reels-9x16",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\vertical_9x16_engine.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 31,
+      "folder": "31-3d-device-browser-mockups",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\device_browser_mockups.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 32,
+      "folder": "32-talking-head-framing-splitscreen",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\talking_head_splitscreen.jsx"
+      ],
+      "ref_count": 4,
+      "summary": ">-"
+    },
+    {
+      "num": 33,
+      "folder": "33-dynamic-spoken-captions",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\dynamic_spoken_captions.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 34,
+      "folder": "34-ae-expressions-physics-engine",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\ae_expressions_physics.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 35,
+      "folder": "35-glowing-node-circuit-flows",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\glowing_node_circuits.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 36,
+      "folder": "36-cyber-glitch-hud-displacement",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\cyber_glitch_hud.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 37,
+      "folder": "37-liquid-wave-turbulent-morphs",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\liquid_wave_turbulent.jsx"
+      ],
+      "ref_count": 4,
+      "summary": ">-"
+    },
+    {
+      "num": 38,
+      "folder": "38-viral-hooks-cta-endscreens",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\viral_hooks_cta.jsx"
+      ],
+      "ref_count": 6,
+      "summary": ">-"
+    },
+    {
+      "num": 39,
+      "folder": "39-style-autopsy-cloner-engine",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\style_autopsy_cloner.jsx"
+      ],
+      "ref_count": 4,
+      "summary": ">-"
+    }
+  ],
+  "skills_other": [
+    "2d-anime-ultrasharp-synced-sub-production",
+    "2d-longform-viral-camera-pacing-fx",
+    "3d-acting-reaction-comfort-fx",
+    "3d-camera-scene-lighting-v6-fx",
+    "3d-pill-stickman-cinematic-fx",
+    "acid-lime-bento-zine-amv-3d-fx",
+    "addictive-storytelling-4pillar-formula",
+    "ae-effect-stacks-hud-vfx",
+    "ae-volumetric-3d-kinetic-text-fx",
+    "after-effects-optimum-mcp",
+    "ai-drama-cinema-transitions-ad-fx",
+    "ai-dropshipper-2012-vs-2026-flow-fx",
+    "amber-punk-scrapbook-hiphop-fx",
+    "ao-soros-3d-13cuts-trailer-fx",
+    "aurora-saas-ui-launch-fx",
+    "b4pp-flow-stickman-studio",
+    "b4pp-thriller-doc-cinema-production",
+    "bangkok-blue-hologram-kinetic-fx",
+    "bart-vfx-ae2026-mastery",
+    "bauhaus-dither-kinetic-type-fx",
+    "bauhaus-pagepeel-dome-collage-3d-fx",
+    "bot-master-script",
+    "bot-video-animasi",
+    "bot-video-motions",
+    "bot-viral-research",
+    "breakdown",
+    "cad",
+    "cartoon-audio-short-3d-fx",
+    "challenger-3dshatter-popcutout-ad-fx",
+    "chameleon-kinetic-ui-3d-lyric-fx",
+    "chibi-cyber-pixel-gaming-motion-fx",
+    "chibi-folk-science-diorama-3d-fx",
+    "cinematic-ui-journal-amv-fx",
+    "coastal-disaster-3d-survival-explainer-fx",
+    "crayon-scrapbook-crimson-3dsign-amv-fx",
+    "crimson-cinema-p5-hallway-dare-fx",
+    "crimson-cosmos-kinetic-lyric-3d-fx",
+    "crimson-cyberhud-moltendrip-ae-fx",
+    "crimson-gothic-zine-lyric-fx",
+    "crimson-hiphop-3dprop-lyric-fx",
+    "crimson-studio-doodle-ig-kinetic-fx",
+    "cyber-blade-rift-motion-fx",
+    "dan-koe",
+    "dark-glass-3d-ui-release-fx",
+    "dark-manga-3dcrt-deepglow-amv-fx",
+    "dark-obsidian-75s-launch-cinema-fx",
+    "dark-saas-chromium-ae2026-fx",
+    "deathnote-3d-detective-crt-ae-fx",
+    "deep-research",
+    "deslop",
+    "detective-board-plot-twist-hype-3d-fx",
+    "dimensional-blade-rift-vfx",
+    "directing-stickman-videos",
+    "dkv-editorial-video-standard",
+    "dual-polarity-apple-glass-ui-fx",
+    "earshot",
+    "editorial-code-driven-motion-fx-50",
+    "editorial-wireframe-spline-explainer-fx",
+    "egm-bootstrap",
+    "egm-brainstorm",
+    "egm-draft",
+    "egm-drift-report",
+    "egm-in-chat",
+    "egm-lite",
+    "egm-resolve",
+    "egm-review",
+    "egm-review-loop",
+    "elite-motion-editor-director",
+    "engineering-3d-cutaway-explainer-fx",
+    "engineering-drawing",
+    "fashionkilla-manga-acid-halftone-fx",
+    "fea",
+    "figma",
+    "flow-stickman-qc",
+    "fluted-glass-ai-agent-ui-fx",
+    "gemini-frontend-design",
+    "graph",
+    "highcraft-3d-serialized-story-fx",
+    "hyperframes",
+    "hyperframes-cli",
+    "hyperframes-editorial-duo-launch-fx",
+    "hyperframes-registry",
+    "hyperframes-to-after-effects",
+    "ice-lightning-dragon-blade-vfx",
+    "impeccable-design-polish",
+    "implicits",
+    "interactive-ui-atelier-motion-fx",
+    "ios-desk-metaloop-ticket-fx",
+    "ios-liquid-ui-kinetic-lyric-fx",
+    "jpop-popbrutalist-rubik-totem-uno-fx",
+    "kinetic-3d-brand-hype-vfx",
+    "kinetic-vector-pop-typography-fx",
+    "kurzgesagt",
+    "liquid-glass",
+    "logo-3dstroke-colorama-trail-fx",
+    "low-poly",
+    "lowpoly-toon-explainer-3d-fx",
+    "luminous-atelier-editorial-reels-ae2026-fx",
+    "macos-crt-desk-collage-3d-fx",
+    "manga-excalidraw-classroom-explainer-fx",
+    "map-route",
+    "media-use",
+    "minecraft",
+    "minimalistic-graphics",
+    "moneytrees-ink-halftone-editorial-fx",
+    "moodreel",
+    "motion-design",
+    "motion-graphics",
+    "motion-video",
+    "museng-3d-cinema-motion-v3-fx",
+    "museng-3d-fable-cinema-formula",
+    "museng-story-engine-flow",
+    "neobrutalist-cyberhud-ae-glitch-fx",
+    "noir-ink-manga-psychological-amv-fx",
+    "obsidian-glass-ai-agent-launch-fx",
+    "open-design-workspace",
+    "openseo-zero-api-research",
+    "openverse-media-sfx",
+    "optimum-liquid-ui-masonry-morph-fx",
+    "optimum-p5-seinen-allout-ae2026-fx",
+    "optimum-signal-chrome-ui-commercial-fx",
+    "optimum-signal-institutional-3d-fx",
+    "optimum-signature-logo-ae2026-fx",
+    "optimum-switch-signal-3d-sakuga-ae2026-fx",
+    "opus-motion",
+    "papercraft",
+    "pcb",
+    "persona-jrpg-anime-ui-collage-fx",
+    "persona-trilogy-3world-kinetic-ae-fx",
+    "persona-zine-cutout-p2id-fx",
+    "persona4-midnight-channel-tv-fx",
+    "persona5-phantom-heist-crimson-fx",
+    "phonk-liquid-glass-ui-motion-fx",
+    "pixel-scan-prismatic-glass-fx",
+    "pop-brutalist-3d-sign-crt-kinetic-fx",
+    "pop-kinetic-3dplane-chibi-amv-fx",
+    "pop-kinetic-collage-ae2026-fx",
+    "popup-paper-diorama-motion-fx",
+    "pov-mc-addictive-story-system",
+    "print3d",
+    "pro-js-motion-3d-animation-stack",
+    "pvium-midnight-drama-optimum-ae2026-fx",
+    "pvium-platform4-papercraft-ae2026-fx",
+    "rea-video",
+    "real-sfx",
+    "real-sound",
+    "reference-techwear-parkour-kinetic-showcase",
+    "reference-windah-collage-kinetic-lyric-edit",
+    "remotion-to-hyperframes",
+    "render",
+    "retro-ios6-pastel-stickerbomb-fx",
+    "retro-vinyl-collage-kinetic-fx",
+    "reverse-any-video",
+    "robot-simulation",
+    "runitup-y2k-zine-toaster-collage-fx",
+    "sendcutsend",
+    "slideshow",
+    "social-ui-3dcorner-lcd-mograph-fx",
+    "solidcraft-checking",
+    "solidcraft-editing",
+    "solidcraft-mechanisms",
+    "solidcraft-modeling",
+    "solidcraft-reporting",
+    "solidcraft-sheetmetal",
+    "sonduckfilm-ae2026-mastery",
+    "souleater-crimson-sakuga-portal-amv-fx",
+    "soundcraft-daw",
+    "split-screen-protocol-research-explainer-fx",
+    "stick-figure",
+    "style-sampling",
+    "swiss-aperture-kinetic-iris-fx",
+    "swiss-event-recap-mascot-reel-fx",
+    "swiss-horology-3d-editorial-fx",
+    "symphony-3d-volumetric-amv-fx",
+    "tabbit",
+    "tactile-blob-dynamic-island-saas-fx",
+    "texturecraft-pbr",
+    "ui-kinetic-collage-zresin-fx",
+    "underground-tbm-pov-cutaway-3d-fx",
+    "vectorcraft-svg",
+    "velvet-noir-marionette-lyric-fx",
+    "vinyl-wave-bento-amv-fx",
+    "viral-chemistry-secret-reveal-fx",
+    "viral-curiosity-fact-short-fx",
+    "viral-share-v6-indo-script-system",
+    "viral-short-story-3d-stickman-fx",
+    "vogue-editorial-squad-motion-fx",
+    "watchparty-podcast-mascot-companion-fx",
+    "y2k-arcade-pixel-kinetic-3d-fx",
+    "y2k-poppunk-collage-template-fx",
+    "youtube",
+    "yt-dlp-viral-forensics",
+    "zach-3d-films",
+    "zach-d-films"
+  ],
+  "docs": [
+    "ae-studio"
+  ],
+  "rules": [
+    "ae-studio-10dept-anti-slop.md",
+    "affiliate-direct-response-strategist.md",
+    "b4pp-ironclad-clone-law.md",
+    "character-pose-variety.md",
+    "dkv-video-production-standard.md",
+    "flow-still-parallel-qc.md",
+    "google-flow-2k-mandatory.md",
+    "graph-first-memory.md",
+    "post-acc-skill-and-disk-hygiene.md",
+    "session-continuity.md"
+  ],
+  "core_sdk_files": [
+    "MASTER_ROUTER_40.md",
+    "SKILL.md",
+    "ae_studio_sdk.jsx",
+    "auto_polish_qa.jsx",
+    "design_tokens.json"
+  ]
+}

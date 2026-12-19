@@ -238,4 +238,18 @@
         return lyr;
     };
 
+    // SMART-MERGE UPGRADE (Amin Ameri `t32WFFNXpqE`): Offset logo sub-layers/letters by frame cascade
+    S.LogoStroke.staggerLogoLayersOffset = function (layers, frameDelay) {
+        if (!layers || layers.length === 0) return [];
+        if (S.offsetLayerTiming) {
+            return S.offsetLayerTiming(layers, frameDelay !== undefined ? frameDelay : 1);
+        }
+        var comp = layers[0].containingComp;
+        var dt = (frameDelay !== undefined ? frameDelay : 1) / comp.frameRate;
+        for (var i = 0; i < layers.length; i++) {
+            if (layers[i]) layers[i].startTime += i * dt;
+        }
+        return layers;
+    };
+
 })(AEStudio);

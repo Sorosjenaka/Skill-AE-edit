@@ -11,9 +11,10 @@ Backup & sinkronisasi lintas device untuk seluruh **After Effects 2026 skills**,
 - **[Latihan Graph Editor](docs/ae-studio/graph-editor-title-easing.md)**: buat judul masuk cepat dan berhenti rapi tanpa menggeser keyframe.
 
 ## Isi Repository
-- `skills/` — **274 skill** dengan `SKILL.md`, termasuk **40 tambahan AE Studio** bernomor `40–79` (manifest batas tugas terpadu: [audit-40-79.md](docs/ae-studio/audit-40-79.md)). Routing terhubung di bagian 4 `MASTER_ROUTER_40.md` sebagai panduan SOP/QA; modul SDK `.jsx` `00–39` tetap terpisah.
+- `skills/` — **279 skill** dengan `SKILL.md`, termasuk **45 modul SDK `.jsx`** (`00–39` + **`80–84`**) dan **40 tambahan SOP/QA/VFX Markdown** (`40–79`, manifest batas tugas terpadu: [audit-40-79.md](docs/ae-studio/audit-40-79.md)).
+- **`GEMINI.md`** — Aturan **2-Stage Hierarchical Routing (8 Cluster → 85 folder `00–84`)** & **3 Mode Estetika Resmi** (`MODE_SLEEK_SAAS_GLASS`, `MODE_TACTILE_VECTOR_CRAFT`, `MODE_ANALOG_GRUNGE_FILM`).
 - `rules/` — **10** global rules (Anti-AI-Slop, `30fps` lock, post-ACC cleanup, karakter/pose variety, B4++ clone law, DKV V4 standard, Google Flow 2K, dll.)
-- `ae_studio_40dept/` — Full **AE Studio 40-Department SDK**, `ae_studio_sdk.jsx`, `MASTER_ROUTER_40.md`, `design_tokens.json`, `auto_polish_qa.jsx`, dan training dossiers.
+- `ae_studio_40dept/` — Full **AE Studio 85-Department SDK (`v5.0.0-85dept`)**, `ae_studio_sdk.jsx`, **`MASTER_ROUTER.md`** (8-Cluster 2-Stage Router), `MASTER_ROUTER_40.md` (arsip kompatibilitas), `design_tokens.json`, `auto_polish_qa.jsx`, modul baru **`80–84`** (Amin Ameri & Grungy Title), dan training dossiers.
 - `assets/` — Paket utama **aset karakter & brand Optimum** (`49` file, `~67.65 MB`):
   - `assets/p5_cards_2k_final/` — 12 kartu karakter canonical 2K (Optimum, Flash, Sunday, Jultoshi, Soros, Muriel, Kent, dll.)
   - `assets/souleater_v3/` — 8 cutout zero-hole + 16 plate raw + 3 logo resmi Optimum (`cutouts/`, `raw/`, `brand/`)

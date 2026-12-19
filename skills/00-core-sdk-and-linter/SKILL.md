@@ -72,3 +72,12 @@ var qaReport = AEStudio.autoPolishAndFinish(comp);
   - `bart_left_peak` (`88/32`) & `bart_mid_whip` (`82/76`): `Bart_VFX` — `https://www.youtube.com/watch?v=I5_TTAhPrxI`, `PbBBClzQDUE`
   - `snapIn` (`35/88`): `STUDIO.X` — `https://www.youtube.com/watch?v=K6LuM95MtJw`
   - Non-pure-white light canvas `#ECEEF1` + `Glow Threshold 100%`: `SonduckFilm` — `https://www.youtube.com/watch?v=qe8_xGizSF0`, `DJAR4m4l_PY`
+
+---
+
+## Upgrade `v5.0.0-85dept` (Amin Ameri + Prince Tutorials)
+- **Default Frame Rate**: **`30 fps`** (`design_tokens.json` & `auto_polish_qa.jsx`, bukan lagi `60 fps`!).
+- **3 Mode Estetika Resmi (`AEStudio.setAestheticMode(...)`)**: `MODE_SLEEK_SAAS_GLASS`, `MODE_TACTILE_VECTOR_CRAFT`, `MODE_ANALOG_GRUNGE_FILM` — `auto_polish_qa.jsx` **mempertahankan `ADBE Posterize Time` (`8–12 fps`)** dan melewati paksaan smooth motion blur saat mode Tactile/Grunge aktif.
+- **5 Modul Baru (`80`–`84`)**: `80-fake3d-shape-spin-rig`, `81-halftone-hatching-shaders`, `82-value-graph-logo-character`, `83-handdrawn-line-boil-text-morph`, `84-analog-grunge-film-titles`.
+- **2-Stage Hierarchical Router**: [`MASTER_ROUTER.md`](MASTER_ROUTER.md) (8 Cluster → 85 folder `00–84`) + helper `AEStudio.offsetLayerTiming(layers, frameDelay)`.
+- **Guarded `ADBE Fractal Noise`**: Tetap diblokir default di `AEStudio.addEffect()`; hanya diizinkan eksplisit dengan `{ allowFractalNoiseInIsolatedPrecomp: true }` di dalam `Dept 84` `createProceduralGrungeMapComp()`.

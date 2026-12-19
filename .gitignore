@@ -8,6 +8,7 @@ node_modules/
 *.log
 .DS_Store
 Thumbs.db
+_training_cache/
 
 # Secrets & Credentials (NEVER commit)
 .env

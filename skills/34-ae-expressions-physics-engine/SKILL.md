@@ -54,3 +54,17 @@ AEStudio.Expressions.injectSmoothFormattedCounter(numTxt.property("ADBE Text Pro
 | **Bart_VFX** | *Every Editor Uses that Bounce Effect* (`https://www.youtube.com/watch?v=JgQrFKR6LGk`) | `00:03`, `00:11` | Inertial bounce expression (`amp/freq/decay`) dengan decay bersih anti-cut | [JgQrFKR6LGk_ref1_3s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/34-ae-expressions-physics-engine/references/JgQrFKR6LGk_ref1_3s.png), [JgQrFKR6LGk_ref2_11s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/34-ae-expressions-physics-engine/references/JgQrFKR6LGk_ref2_11s.png) |
 | **Bart_VFX** | *Smooth Movement + Bounce = Insane Edits* (`https://www.youtube.com/watch?v=Zg4QAyt-izY`) | `00:03`, `00:23` | Kombinasi Speed Graph `fastOut` + elastic spring settle untuk UI mulus | [Zg4QAyt-izY_ref1_3s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/34-ae-expressions-physics-engine/references/Zg4QAyt-izY_ref1_3s.png), [Zg4QAyt-izY_ref2_11s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/34-ae-expressions-physics-engine/references/Zg4QAyt-izY_ref2_11s.png) |
 | **Bart_VFX** | *Your animations don't feel smooth? Watch This.* (`https://www.youtube.com/watch?v=DZ8wARtYT1A`) | `00:03`, `00:52` | Follow-through delay (`valueAtTime`) & organic continuous drift | [DZ8wARtYT1A_ref1_3s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/34-ae-expressions-physics-engine/references/DZ8wARtYT1A_ref1_3s.png), [DZ8wARtYT1A_ref2_11s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/34-ae-expressions-physics-engine/references/DZ8wARtYT1A_ref2_11s.png) |
+
+---
+
+## Smart-Merge Upgrade `v5.0` — Amin Ameri & Analog Film Expression Helpers
+
+| Fungsi Baru (`AEStudio.Expressions.*`) | Ekspresi / Fungsi | Sumber & Bukti (`references/`) |
+| :--- | :--- | :--- |
+| `offsetLayerTiming(layers, frameDelay)` | Menggeser `startTime` berurutan (`0, 1, 2, 3f` cascade) | `t32WFFNXpqE` (`04:55`) — `A06_04_offset_cascade_04m55.png` |
+| `injectVolumePreservingSquashStretch(scaleProp, opts)` | `[s, 200 - s]` menjaga volume/area | `t32WFFNXpqE` (`04:55`) |
+| `injectPosterizedBoilExpr(prop, fps, speed)` | `posterizeTime(fps); time * speed;` | `FSSn4qT_Rog` (`01:50`) |
+| `injectPosterizedRandomExpr(prop, fps, maxVal)` | `posterizeTime(fps); random(0, maxVal);` | `FSSn4qT_Rog` (`02:43`) |
+| `injectDashOffsetSyncExpr(dashOffsetProp, leader, slider, sign)` | Sinkronisasi Dash Offset ring ke `-logoX` / Slider | `PiSxftDea4w` (`05:05`) — `A01_03_null_rig_RL_05m05.png` |
+| `injectSliderSpinRig(targetPosProp, ctrl, slider, scale)` | Master Slider mengontrol offset horizontal Fake-3D | `PiSxftDea4w` (`05:05`) — `A01_03_null_rig_RL_05m05.png` |
+| `injectGateJitterWiggle(prop, fps, freq, amp)` | `posterizeTime(fps); wiggle(freq, amp);` | `FSSn4qT_Rog` (`10:02`) |

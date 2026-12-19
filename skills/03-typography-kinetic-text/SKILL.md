@@ -71,3 +71,17 @@ AEStudio.Typography.createPrismaticOutlineReveal(comp, {
 | **jayd3nfx** | *Mastering The Basics of Typography* (`https://www.youtube.com/watch?v=-R5cvp8NBsY`) | `00:05.0`, `00:07.3` | Wave Path Ribbon + Hard-Edge Drop Shadow `59px`, 3D Per-Char Orbit Ring (`+90° / -98°`) + `CC Wide Time` | [jayd3nfx_R5cvp8NBsY_t00m05s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_10dept/03-typography-kinetic-text/references/jayd3nfx_R5cvp8NBsY_t00m05s.png), [jayd3nfx_R5cvp8NBsY_t00m07s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_10dept/03-typography-kinetic-text/references/jayd3nfx_R5cvp8NBsY_t00m07s.png) |
 | **STUDIO.X** | *EPIC Glow Text Reveal in After Effects* (`https://www.youtube.com/watch?v=8re2JUCv_dA`) | `00:02.1` | `CC Radial Blur (-21)` + `Levels2` Alpha step + Alpha Inverted Matte + dual `ADD` 4-Color Glow sweep | [studiox_8re2JUCv_dA_t00m02s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_10dept/03-typography-kinetic-text/references/studiox_8re2JUCv_dA_t00m02s.png) |
 | **SonduckFilm** | *Light / Apple / Documentary Motion Graphics* (`2xXl_vFoRcM`, `DJAR4m4l_PY`, `Br_BS5I4E9Y`) | `00:11.2`, `00:08.9`, `00:16.8` | Horizon-arc editorial type, Apple wide-tracked eyebrows (`+195`), occluded 3D title (`Z=427`, `Orient Towards Camera`) | [sonduck_2xXl_vFoRcM_t00m11s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_10dept/03-typography-kinetic-text/references/sonduck_2xXl_vFoRcM_t00m11s.png), [sonduck_DJAR4m4l_PY_t00m08s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_10dept/03-typography-kinetic-text/references/sonduck_DJAR4m4l_PY_t00m08s.png), [sonduck_Br_BS5I4E9Y_t00m16s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_10dept/03-typography-kinetic-text/references/sonduck_Br_BS5I4E9Y_t00m16s.png) |
+
+---
+
+## Smart-Merge Upgrade `v5.0` — Amin Ameri `Master Text Animator` & `Text on Path`
+
+| Fungsi Baru (`AEStudio.Typography.*`) | Kegunaan | Sumber & Bukti (`references/`) |
+| :--- | :--- | :--- |
+| `createSquareMaskTextReveal(comp, opts)` | Square intro (`Start`) / outro (`End`) anti-reverse + `Tracking -70` mask slide | `_v4DlWdhPFg` (`02:18`, `09:20`) — `A05_01_square_animator_02m18.png` |
+| `createLineRampTextReveal(comp, opts)` | `Ramp Up/Down`, `Ease High 25` / `Ease Low 80`, `Based On = Line` (**`Offset -50..50`**) | `_v4DlWdhPFg` (`06:24`, `09:20`) — `A05_02_ramp_up_ease_06m24.png`, `A05_03_mask_ramp_line_09m20.png` |
+| `createWigglyHangingLetters(comp, opts)` | `Grouping Alignment Y` lifted + `Rotation 5°` + `Wiggly Selector` (`Corr 25`) + optional `Posterize Time 12` | `_v4DlWdhPFg` (`11:55`) — `A05_04_wiggly_hanging_11m55.png` |
+| `createExpressionSelectorWave(comp, opts)` | Expression Selector di ATAS Range Selector: elastic reveal atau wave + `Fill Hue` loop | `_v4DlWdhPFg` (`13:35`, `16:48`) — `A05_05_expr_selector_13m35.png`, `A05_06_wave_hue_loop_16m48.png` |
+| `createCrispTextOnPath(comp, bezierShape, opts)` | `Mask 1`, `First Margin`, opacity `Smoothness = 0%` crisp snap | `RRHtzgGwe9Q` (`43:35`) — `A07_06_text_on_path_43m35.png` |
+
+*(Cross-link: Fake-3D letter flip-morph → **`83-handdrawn-line-boil-text-morph`**; distressed grunge title → **`84-analog-grunge-film-titles`**.)*

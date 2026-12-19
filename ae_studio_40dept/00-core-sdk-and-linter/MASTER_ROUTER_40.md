@@ -1,5 +1,7 @@
 # AE STUDIO 40-DEPARTMENT MASTER ROUTER (`MASTER_ROUTER_40.md`)
 
+> **Upgrade v5.0:** Gunakan **[MASTER_ROUTER.md](MASTER_ROUTER.md)** untuk **2-Stage Hierarchical Routing (8 Cluster → 85 Folder `00–84`)** dan **3 Mode Estetika Resmi** (`MODE_SLEEK_SAAS_GLASS`, `MODE_TACTILE_VECTOR_CRAFT`, `MODE_ANALOG_GRUNGE_FILM`). File ini dipertahankan utuh sebagai arsip kompatibilitas.
+
 **Engine Version:** `4.0.0-40dept+40sop` | **Trained DNA:** `jayd3nfx`, `Bart_VFX`, `SonduckFilm`, `Bricks (@bricksdept)`, `STUDIO.X` (**91 verified tutorials** across 327-video catalog) | **Target Host:** Adobe After Effects 2026 (`16-bit`, **`30 fps` LOCKED**, GPU CUDA Safe — ZERO `ADBE Fractal Noise`)
 
 ---

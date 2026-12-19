@@ -79,6 +79,45 @@ var AEStudio = (function () {
 
     var tokensPath = dept00Dir.fsName + "/design_tokens.json";
     var tokens = parseJSON(readTextFile(tokensPath));
+    var currentAestheticMode = tokens.defaultAestheticMode || "MODE_SLEEK_SAAS_GLASS";
+
+    function setAestheticMode(modeName) {
+        var key = String(modeName || "").toUpperCase();
+        if (!tokens.aestheticModes || !tokens.aestheticModes[key]) {
+            throw new Error("[AEStudio] Unknown aesthetic mode: " + modeName + " (valid: MODE_SLEEK_SAAS_GLASS, MODE_TACTILE_VECTOR_CRAFT, MODE_ANALOG_GRUNGE_FILM)");
+        }
+        currentAestheticMode = key;
+        log("[SDK-Mode] Active Aesthetic Mode set to " + key);
+        return tokens.aestheticModes[key];
+    }
+
+    function getAestheticMode() {
+        return currentAestheticMode;
+    }
+
+    function getAestheticModeConfig(modeNameOpt) {
+        var key = modeNameOpt ? String(modeNameOpt).toUpperCase() : currentAestheticMode;
+        if (tokens.aestheticModes && tokens.aestheticModes[key]) return tokens.aestheticModes[key];
+        return {
+            frameRate: 30,
+            allowPosterize: false,
+            preserveBoil: false,
+            motionBlur: true,
+            enforceMasterFinish: true,
+            allowFractalNoiseInIsolatedPrecomp: false
+        };
+    }
+
+    function offsetLayerTiming(layers, frameDelay) {
+        if (!layers || layers.length === 0) return [];
+        var comp = layers[0].containingComp;
+        var df = (frameDelay !== undefined) ? frameDelay : 1;
+        var dt = df / comp.frameRate;
+        for (var i = 0; i < layers.length; i++) {
+            if (layers[i]) layers[i].startTime += i * dt;
+        }
+        return layers;
+    }
 
     // ------------------------------------------------------------------------
     // 1. Safe Logged AE Property Helpers (Zero Silent Failure / GPU CUDA Safe)
@@ -107,9 +146,15 @@ var AEStudio = (function () {
         return pr;
     }
 
-    function addEffect(layer, matchName, customName) {
+    function addEffect(layer, matchName, customName, fxOpts) {
+        var o = fxOpts || {};
         if (matchName === "ADBE Fractal Noise") {
-            throw new Error("[AEStudio-GPU-Safety] ADBE Fractal Noise is BANNED on Windows CUDA GPU! Use Dept 07 Ramp/4ColorGradient/Grid/CC Ball Action.");
+            var modeCfg = getAestheticModeConfig();
+            var allowed = (o.allowFractalNoiseInIsolatedPrecomp === true) || (modeCfg && modeCfg.allowFractalNoiseInIsolatedPrecomp === true && o.isolatedPrecomp === true);
+            if (!allowed) {
+                throw new Error("[AEStudio-GPU-Safety] ADBE Fractal Noise is BANNED on Windows CUDA GPU! Use Dept 07 Ramp/4ColorGradient/Grid/CC Ball Action, OR pass { allowFractalNoiseInIsolatedPrecomp: true } strictly inside Dept 84 createProceduralGrungeMapComp().");
+            }
+            log("[GPU-Notice] ADBE Fractal Noise allowed inside isolated grunge precomp on '" + layer.name + "' (use Mercury Software CPU or pre-bake if CUDA scanlines appear).");
         }
         var fxParade = layer.property("ADBE Effect Parade");
         if (!fxParade) throw new Error("[AEStudio] Layer has no Effect Parade: " + layer.name);
@@ -330,7 +375,7 @@ var AEStudio = (function () {
             fpsOpt || cfg.frameRate
         );
         comp.bgColor = safeColor("obsidianDeep"); // #08090E
-        comp.motionBlur = true;
+        comp.motionBlur = getAestheticModeConfig().motionBlur !== false;
         comp.shutterAngle = cfg.shutterAngle;
         comp.shutterPhase = cfg.shutterPhase;
         log("[Comp] Initialized '" + comp.name + "' (" + comp.width + "x" + comp.height + " @" + comp.frameRate + "fps, 16-bit)");
@@ -491,17 +536,35 @@ var AEStudio = (function () {
         "36": "36-cyber-glitch-hud-displacement/scripts/cyber_glitch_hud.jsx",
         "37": "37-liquid-wave-turbulent-morphs/scripts/liquid_wave_turbulent.jsx",
         "38": "38-viral-hooks-cta-endscreens/scripts/viral_hooks_cta.jsx",
-        "39": "39-style-autopsy-cloner-engine/scripts/style_autopsy_cloner.jsx"
+        "39": "39-style-autopsy-cloner-engine/scripts/style_autopsy_cloner.jsx",
+        "80": "80-fake3d-shape-spin-rig/scripts/fake3d_shape_spin_rig.jsx",
+        "81": "81-halftone-hatching-shaders/scripts/halftone_hatching_shaders.jsx",
+        "82": "82-value-graph-logo-character/scripts/value_graph_logo_character.jsx",
+        "83": "83-handdrawn-line-boil-text-morph/scripts/handdrawn_line_boil_text_morph.jsx",
+        "84": "84-analog-grunge-film-titles/scripts/analog_grunge_film_titles.jsx"
     };
 
     var divisionsMap = {
         "A": ["01", "00-qa"],
         "B": ["02", "10", "11", "12", "13", "14"],
-        "C": ["03", "15", "16", "17", "18", "33"],
-        "D": ["19", "20", "21", "22", "23"],
+        "C": ["03", "15", "16", "17", "18", "33", "83", "84"],
+        "D": ["19", "20", "21", "22", "23", "80", "82"],
         "E": ["04", "05", "06", "24", "25", "31", "32", "35"],
-        "F": ["07", "08", "09", "26", "27", "28", "29", "34", "36", "37"],
-        "G": ["30", "38", "39"]
+        "F": ["07", "08", "09", "26", "27", "28", "29", "34", "36", "37", "81"],
+        "G": ["30", "38", "39"],
+        "H": ["80", "81", "82", "83", "84"]
+    };
+
+    // 2-Stage Hierarchical Routing Clusters (8 Clusters covering SDK 00-39, 80-84 + SOP 40-79)
+    var clustersMap = {
+        "1": { name: "Core & Pacing", sdk: ["00-qa", "01"], sop: ["47", "48", "49", "50", "51", "52", "53", "54", "63", "65", "66", "67", "68"] },
+        "2": { name: "3D Camera & Transitions", sdk: ["02", "10", "11", "12", "13", "14"], sop: ["41", "55", "56", "57", "58", "61", "62", "73"] },
+        "3": { name: "Typography & 3D/Grunge Titles", sdk: ["03", "15", "16", "17", "18", "33", "83", "84"], sop: ["43", "44", "45", "46", "64"] },
+        "4": { name: "Logo & 2D-to-3D/Fake-3D Rigging", sdk: ["19", "20", "21", "22", "23", "80", "82"], sop: ["40"] },
+        "5": { name: "SaaS Glass UI & Mockups", sdk: ["04", "05", "06", "24", "25", "31", "32", "35"], sop: ["70", "74", "75", "76"] },
+        "6": { name: "Handcrafted Vector, Halftone & Shaders", sdk: ["34", "37", "80", "81", "82", "83"], sop: ["42"] },
+        "7": { name: "Atmospheric/Optical VFX & Grade", sdk: ["07", "08", "26", "27", "28", "36", "84"], sop: ["59", "60", "71", "72", "77", "78"] },
+        "8": { name: "Audio/SFX & Format Cloning", sdk: ["09", "29", "30", "38", "39"], sop: ["69", "79"] }
     };
 
     function loadDept(deptKey) {
@@ -538,14 +601,20 @@ var AEStudio = (function () {
             "10", "11", "12", "13", "14", "15", "16", "17", "18", "19",
             "20", "21", "22", "23", "24", "25", "26", "27", "28", "29",
             "30", "31", "32", "33", "34", "35", "36", "37", "38", "39",
+            "80", "81", "82", "83", "84",
             "00-qa"
         ];
         return loadDepartments(order);
     }
 
     var API = {
-        version: "4.0.0-40dept",
+        version: "5.0.0-85dept",
         divisionsMap: divisionsMap,
+        clustersMap: clustersMap,
+        setAestheticMode: setAestheticMode,
+        getAestheticMode: getAestheticMode,
+        getAestheticModeConfig: getAestheticModeConfig,
+        offsetLayerTiming: offsetLayerTiming,
         loadDepartments: loadDepartments,
         loadDivision: loadDivision,
         sdkFile: sdkFile,

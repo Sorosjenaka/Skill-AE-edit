@@ -198,4 +198,28 @@
         return hud;
     };
 
+    // SMART-MERGE UPGRADE (Prince Tutorials `FSSn4qT_Rog`): Paper/grunge texture displacement bridge
+    // Reuses Dept 84 `createProceduralGrungeMapComp()` (defaults to GPU-safe mode unless MODE_ANALOG_GRUNGE_FILM!)
+    S.CyberGlitch.addAnalogGrungeDisplacement = function (comp, targetLayer, opts) {
+        var o = opts || {};
+        if (!S.deptsLoaded["84"]) S.loadDept("84");
+        var mapComp = S.AnalogGrunge.createProceduralGrungeMapComp(comp, {
+            name: o.mapName || ("GRUNGE_DISP_MAP_" + comp.numLayers),
+            proceduralMode: o.proceduralMode || "gpu_safe_vector",
+            boilFps: o.boilFps || 8
+        });
+        var mapLyr = comp.layers.add(mapComp);
+        mapLyr.name = "MAP_ANALOG_GRUNGE_HIDDEN";
+        mapLyr.enabled = false;
+        mapLyr.moveAfter(targetLayer);
+
+        var dm = S.addEffect(targetLayer, "ADBE Displacement Map", "Analog_Grunge_Displace");
+        S.safeSet(dm, "ADBE Displacement Map-0001", mapLyr.index, "mapIdx");
+        S.safeSet(dm, "ADBE Displacement Map-0002", 5, "lumaH");
+        S.safeSet(dm, "ADBE Displacement Map-0004", 5, "lumaV");
+        S.safeSet(dm, "ADBE Displacement Map-0003", o.maxHorizontalPx !== undefined ? o.maxHorizontalPx : 20, "maxH");
+        S.safeSet(dm, "ADBE Displacement Map-0005", o.maxVerticalPx !== undefined ? o.maxVerticalPx : 20, "maxV");
+        return { displacement: dm, mapLayer: mapLyr, mapComp: mapComp };
+    };
+
 })(AEStudio);

@@ -192,8 +192,30 @@
             throw new Error("[AutoPolishQA] No active CompItem supplied.");
         }
 
+        // Detect active Aesthetic Mode & any intentional Posterize Time (8-12fps) layer
+        var activeMode = o.aestheticMode || (S.getAestheticMode ? S.getAestheticMode() : "MODE_SLEEK_SAAS_GLASS");
+        var modeCfg = (S.getAestheticModeConfig) ? S.getAestheticModeConfig(activeMode) : { frameRate: 30, allowPosterize: false, preserveBoil: false, motionBlur: true, enforceMasterFinish: true };
+        var hasIntentionalPosterize = false;
+        for (var pi = 1; pi <= comp.numLayers; pi++) {
+            var pLyr = comp.layer(pi);
+            var pFx = pLyr.property("ADBE Effect Parade");
+            if (pFx) {
+                for (var pf = 1; pf <= pFx.numProperties; pf++) {
+                    if (pFx.property(pf).matchName === "ADBE Posterize Time") {
+                        hasIntentionalPosterize = true;
+                        break;
+                    }
+                }
+            }
+            if (hasIntentionalPosterize) break;
+        }
+        var preserveStopMotion = !!(o.allowPosterize || o.handDrawnBoil || modeCfg.allowPosterize || modeCfg.preserveBoil || hasIntentionalPosterize);
+        var targetFps = (o.frameRate !== undefined) ? o.frameRate : (S.tokens.compDefaults.frameRate || 30);
+
         var report = {
             compName: comp.name,
+            aestheticMode: activeMode,
+            posterizePreserved: hasIntentionalPosterize || !!modeCfg.allowPosterize,
             passed: true,
             enforced: {
                 bitsPerChannelChanged: false,
@@ -213,16 +235,17 @@
             warnings: []
         };
 
-        // 1. Force 16-bit color depth, 60fps, and Comp Motion Blur (Laws #5 & #8)
+        // 1. Force 16-bit color depth & 30fps master (NEVER override intentional 8-12fps Posterize Time!)
         if (app.project.bitsPerChannel !== 16 && app.project.bitsPerChannel !== 32) {
             app.project.bitsPerChannel = 16;
             report.enforced.bitsPerChannelChanged = true;
         }
-        if (!o.allowPosterize && Math.abs(comp.frameRate - 60) > 0.01) {
-            comp.frameRate = 60;
+        if (!o.allowCustomFps && Math.abs(comp.frameRate - targetFps) > 0.01) {
+            comp.frameRate = targetFps;
             report.enforced.frameRateChanged = true;
         }
-        if (!comp.motionBlur) {
+        // Only force smooth motion blur when NOT in analog grunge / hand-drawn boil mode
+        if (!preserveStopMotion && !comp.motionBlur) {
             comp.motionBlur = true;
             report.enforced.compMotionBlurChanged = true;
         }
@@ -243,10 +266,10 @@
                 }
             }
 
-            // Enable Motion Blur on animated non-BG visual layers (skip dynamic expression text counters to keep digits crisp!)
+            // Enable Motion Blur on animated non-BG visual layers (skip counters & stop-motion boil/grunge modes!)
             var isStaticBg = (lyr.name.indexOf("BG_") === 0);
             var isExprCounter = (lyr instanceof TextLayer) && lyr.property("ADBE Text Properties").property("ADBE Text Document").expressionEnabled;
-            if (!lyr.nullLayer && !lyr.adjustmentLayer && !(lyr instanceof CameraLayer) && !(lyr instanceof LightLayer) && lyr.hasVideo && !isStaticBg && !isExprCounter) {
+            if (!preserveStopMotion && !lyr.nullLayer && !lyr.adjustmentLayer && !(lyr instanceof CameraLayer) && !(lyr instanceof LightLayer) && lyr.hasVideo && !isStaticBg && !isExprCounter) {
                 if (!lyr.motionBlur && _hasKeyframesRecursive(lyr)) {
                     lyr.motionBlur = true;
                     report.enforced.layerMotionBlurEnabledCount++;
@@ -389,27 +412,32 @@
             }
         }
 
-        // 5. Guarantee Master Finishing Adjustment Layer is Layer #1 (Dept 08)
+        // 5. Guarantee Master Finishing Adjustment Layer is Layer #1 (respects Analog Grunge & Tactile Craft modes!)
         var masterLyr = null;
         for (var m = 1; m <= comp.numLayers; m++) {
             var candidate = comp.layer(m);
-            if ((candidate.name === S.Finishing.MASTER_LAYER_NAME || candidate.name === "MASTER_ANTI_SLOP_GRADE") && candidate.adjustmentLayer) {
+            if ((candidate.name === S.Finishing.MASTER_LAYER_NAME ||
+                 candidate.name === "MASTER_ANTI_SLOP_GRADE" ||
+                 candidate.name === "GRUNGE_MASTER_FINISH" ||
+                 candidate.name.indexOf("GRUNGE_POSTERIZE_TIME_") === 0) && candidate.adjustmentLayer) {
                 masterLyr = candidate;
                 break;
             }
         }
-        if (!masterLyr) {
+        if (!masterLyr && modeCfg.enforceMasterFinish !== false) {
             if (!S.Finishing || !S.Finishing.applyMasterFinishing) {
                 S.loadDept("08");
             }
             var created = S.Finishing.applyMasterFinishing(comp);
             masterLyr = created.layer;
             report.masterFinishingAction = "auto_created_at_layer_1";
-        } else if (masterLyr.index !== 1) {
+        } else if (!masterLyr && modeCfg.enforceMasterFinish === false) {
+            report.masterFinishingAction = "skipped_for_mode_" + activeMode;
+        } else if (masterLyr.index !== 1 && masterLyr.name.indexOf("GRUNGE_POSTERIZE_TIME_") !== 0) {
             masterLyr.moveToBeginning();
             report.masterFinishingAction = "moved_to_layer_1";
         }
-        report.masterFinishingLayerIndex = masterLyr.index;
+        report.masterFinishingLayerIndex = masterLyr ? masterLyr.index : -1;
 
         // Open comp in viewer cleanly
         comp.openInViewer();

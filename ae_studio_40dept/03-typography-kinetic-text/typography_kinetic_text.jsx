@@ -552,4 +552,226 @@
         return { layer: layer, rect: rect };
     };
 
+    // ========================================================================
+    // SMART-MERGE UPGRADE (Amin Ameri `_v4DlWdhPFg` Master Text Animator + `RRHtzgGwe9Q` Text on Path)
+    // ========================================================================
+
+    // 10. Square Mask Intro/Outro (uses Start for intro & End for outro so letters never reverse!)
+    S.Typography.createSquareMaskTextReveal = function (comp, opts) {
+        var o = opts || {};
+        var rawText = S.sanitizeStudioText(o.text || "PRECISION MOTION");
+        var tIn = (o.inPoint !== undefined) ? o.inPoint : 0;
+        var tOut = (o.outPoint !== undefined) ? o.outPoint : comp.duration;
+        var revDur = o.revealSec || 0.65;
+        var exitDur = o.exitSec || 0.45;
+
+        var layer = comp.layers.addText(rawText);
+        layer.name = o.name || ("TXT_SQMASK_" + rawText.substring(0, 12).replace(/\s+/g, "_"));
+        layer.inPoint = tIn;
+        layer.outPoint = tOut;
+        layer.threeDLayer = !!o.is3D;
+        _setupTextDoc(layer, o, S.tokens.typography.scalePx.sectionHeadline, S.tokens.typography.display.bold, "offWhite", -30);
+
+        var rect = S.centerAnchorToRect(layer, tIn + 0.05);
+        var cx = (o.x !== undefined) ? o.x : comp.width * 0.5;
+        var cy = (o.y !== undefined) ? o.y : comp.height * 0.5;
+        layer.transform.position.setValue(layer.threeDLayer ? [cx, cy, o.z || 0] : [cx, cy]);
+
+        // Rectangular wipe mask holding letter slide reveal
+        var m = layer.property("ADBE Mask Parade").addProperty("ADBE Mask Atom");
+        var pad = o.maskPad || 24;
+        var mSh = new Shape();
+        mSh.vertices = [
+            [rect.left - pad, rect.top - pad],
+            [rect.left + rect.width + pad, rect.top - pad],
+            [rect.left + rect.width + pad, rect.top + rect.height + pad],
+            [rect.left - pad, rect.top + rect.height + pad]
+        ];
+        mSh.closed = true;
+        m.property("ADBE Mask Shape").setValue(mSh);
+
+        var anim = layer.property("ADBE Text Properties").property("ADBE Text Animators").addProperty("ADBE Text Animator");
+        anim.name = "Amin_SquareIntroOutro";
+        var ap = anim.property("ADBE Text Animator Properties");
+        ap.addProperty("ADBE Text Position 3D").setValue([0, rect.height + 36, 0]);
+        ap.addProperty("ADBE Text Tracking Amount").setValue(o.introTracking !== undefined ? o.introTracking : -70);
+
+        var sel = anim.property("ADBE Text Selectors").addProperty("ADBE Text Selector");
+        var adv = sel.property("ADBE Text Range Advanced");
+        adv.property("ADBE Text Range Shape").setValue(1); // Square
+        var pStart = sel.property("ADBE Text Percent Start");
+        var pEnd = sel.property("ADBE Text Percent End");
+        pStart.setValueAtTime(tIn, 0);
+        pStart.setValueAtTime(tIn + revDur, 100);
+        S.applyStudioEase(pStart, "studio");
+
+        if (o.animateOut !== false && (tOut - tIn) > (revDur + exitDur + 0.35)) {
+            pEnd.setValueAtTime(tOut - exitDur, 100);
+            pEnd.setValueAtTime(tOut, 0);
+            S.applyStudioEase(pEnd, "whip");
+        }
+        return { layer: layer, rect: rect };
+    };
+
+    // 11. Ramp Up / Down Reveal (Ease High 20-30, Ease Low 80; Based On = Line uses Offset -50..50!)
+    S.Typography.createLineRampTextReveal = function (comp, opts) {
+        var o = opts || {};
+        var rawText = S.sanitizeStudioText(o.text || "LINE ONE\rLINE TWO");
+        var tIn = (o.inPoint !== undefined) ? o.inPoint : 0;
+        var tOut = (o.outPoint !== undefined) ? o.outPoint : comp.duration;
+        var dur = o.revealSec || 0.85;
+        var basedOnLine = (o.basedOnLine !== false);
+
+        var layer = comp.layers.addText(rawText);
+        layer.name = o.name || "TXT_RAMP_LINE";
+        layer.inPoint = tIn;
+        layer.outPoint = tOut;
+        layer.threeDLayer = !!o.is3D;
+        _setupTextDoc(layer, o, S.tokens.typography.scalePx.sectionHeadline, S.tokens.typography.display.bold, "offWhite", -28);
+        var rect = S.centerAnchorToRect(layer, tIn + 0.05);
+        layer.transform.position.setValue(layer.threeDLayer ? [o.x || comp.width * 0.5, o.y || comp.height * 0.5, o.z || 0] : [o.x || comp.width * 0.5, o.y || comp.height * 0.5]);
+
+        var anim = layer.property("ADBE Text Properties").property("ADBE Text Animators").addProperty("ADBE Text Animator");
+        anim.name = "Amin_RampReveal";
+        var ap = anim.property("ADBE Text Animator Properties");
+        ap.addProperty("ADBE Text Position 3D").setValue([0, o.riseY || 56, 0]);
+        ap.addProperty("ADBE Text Opacity").setValue(0);
+
+        var sel = anim.property("ADBE Text Selectors").addProperty("ADBE Text Selector");
+        var adv = sel.property("ADBE Text Range Advanced");
+        adv.property("ADBE Text Range Shape").setValue(o.rampDown ? 3 : 2); // Ramp Up = 2, Ramp Down = 3
+        adv.property("ADBE Text Range Type2").setValue(basedOnLine ? 4 : 1); // Line = 4, Chars = 1
+        adv.property("ADBE Text Levels Max Ease").setValue(o.easeHigh !== undefined ? o.easeHigh : 25);
+        adv.property("ADBE Text Levels Min Ease").setValue(o.easeLow !== undefined ? o.easeLow : 80);
+
+        var off = sel.property("ADBE Text Percent Offset");
+        // Verified Amin Ameri rule: Based On Line uses -50..50 instead of -100..100!
+        var minOff = basedOnLine ? -50 : -100;
+        var maxOff = basedOnLine ? 50 : 100;
+        off.setValueAtTime(tIn, minOff);
+        off.setValueAtTime(tIn + dur, maxOff);
+        S.applyStudioEase(off, "studio");
+        return { layer: layer, rect: rect };
+    };
+
+    // 12. Wiggly Hanging Dancing Letters (Grouping Alignment Y lifted + Rotation 5° + Posterize Time 12)
+    S.Typography.createWigglyHangingLetters = function (comp, opts) {
+        var o = opts || {};
+        var rawText = S.sanitizeStudioText(o.text || "DANCING TYPE");
+        var tIn = (o.inPoint !== undefined) ? o.inPoint : 0;
+        var tOut = (o.outPoint !== undefined) ? o.outPoint : comp.duration;
+
+        var layer = comp.layers.addText(rawText);
+        layer.name = o.name || "TXT_WIGGLY_HANG";
+        layer.inPoint = tIn;
+        layer.outPoint = tOut;
+        _setupTextDoc(layer, o, o.fontSize || 112, S.tokens.typography.display.black, o.color || "offWhite", -24);
+        var rect = S.centerAnchorToRect(layer, tIn + 0.05);
+        layer.transform.position.setValue([o.x || comp.width * 0.5, o.y || comp.height * 0.5]);
+
+        var tProps = layer.property("ADBE Text Properties");
+        var moreOpts = tProps.property("ADBE Text More Options");
+        if (moreOpts) {
+            S.safeSet(moreOpts, "ADBE Text Anchor Point Option", 1, "groupByChar");
+            S.safeSet(moreOpts, "ADBE Text Anchor Point Align", [0, o.hangingPivotY !== undefined ? o.hangingPivotY : -100], "liftPivotY");
+        }
+
+        var anim = tProps.property("ADBE Text Animators").addProperty("ADBE Text Animator");
+        anim.name = "Amin_WigglyHang";
+        anim.property("ADBE Text Animator Properties").addProperty("ADBE Text Rotation").setValue(o.swingDeg !== undefined ? o.swingDeg : 5);
+        var wSel = anim.property("ADBE Text Selectors").addProperty("ADBE Text Wiggly Selector");
+        S.safeSet(wSel, "ADBE Text Correlation", o.correlation !== undefined ? o.correlation : 25, "corr25");
+        S.safeSet(wSel, "ADBE Text Wiggles/Second", o.wigglesPerSec !== undefined ? o.wigglesPerSec : 2.5, "wiggleSec");
+
+        if (o.posterizeFps) {
+            var pt = S.addEffect(layer, "ADBE Posterize Time", "Hang_Posterize");
+            S.safeSet(pt, "ADBE Posterize Time-0001", o.posterizeFps, "fps");
+        }
+        return { layer: layer, rect: rect };
+    };
+
+    // 13. Expression Selector Elastic Reveal + Optional Wave Fill Hue Loop (stacked ABOVE Range Selector!)
+    S.Typography.createExpressionSelectorWave = function (comp, opts) {
+        var o = opts || {};
+        var rawText = S.sanitizeStudioText(o.text || "ANIMATION");
+        var tIn = (o.inPoint !== undefined) ? o.inPoint : 0;
+        var tOut = (o.outPoint !== undefined) ? o.outPoint : comp.duration;
+
+        var layer = comp.layers.addText(rawText);
+        layer.name = o.name || "TXT_EXPR_WAVE";
+        layer.inPoint = tIn;
+        layer.outPoint = tOut;
+        _setupTextDoc(layer, o, o.fontSize || 118, S.tokens.typography.display.black, o.color || "offWhite", -28);
+        var rect = S.centerAnchorToRect(layer, tIn + 0.05);
+        layer.transform.position.setValue([o.x || comp.width * 0.5, o.y || comp.height * 0.5]);
+
+        var anims = layer.property("ADBE Text Properties").property("ADBE Text Animators");
+        var anim = anims.addProperty("ADBE Text Animator");
+        anim.name = "Amin_ExprWave";
+        var ap = anim.property("ADBE Text Animator Properties");
+        ap.addProperty("ADBE Text Position 3D").setValue([0, o.waveAmpY !== undefined ? o.waveAmpY : 68, 0]);
+        if (o.enableHueWave) {
+            ap.addProperty("ADBE Text Fill Hue").setValue(360);
+        }
+
+        // Stack Expression Selector BEFORE/ABOVE Range Selector as proven in `_v4DlWdhPFg`!
+        var exSel = anim.property("ADBE Text Selectors").addProperty("ADBE Text Expressible Selector");
+        var amt = exSel.property("ADBE Text Expressible Amount");
+        if (o.waveMode === "elastic") {
+            var delay = (o.delay !== undefined) ? o.delay : 0.08;
+            var freq = (o.freq !== undefined) ? o.freq : 3.0;
+            var amp = (o.amp !== undefined) ? o.amp : 100;
+            var decay = (o.decay !== undefined) ? o.decay : 6.0;
+            amt.expression =
+                "var delay = " + delay + "; var freq = " + freq + "; var amp = " + amp + "; var decay = " + decay + ";\r" +
+                "var t = time - (inPoint + delay * textIndex);\r" +
+                "if (t < 0) { 100; } else { Math.sin(freq * t * 2 * Math.PI) / Math.exp(decay * t) * amp; }";
+        } else {
+            var wFreq = (o.freq !== undefined) ? o.freq : -1;
+            var wAmp = (o.amp !== undefined) ? o.amp : 100;
+            amt.expression =
+                "var amp = " + wAmp + "; var freq = " + wFreq + ";\r" +
+                "Math.sin((time * freq + textIndex * 0.14) * Math.PI * 2) * amp;";
+        }
+        return { layer: layer, rect: rect };
+    };
+
+    // 14. Crisp Text on Path (`Mask 1`, `First Margin` animated, Opacity `Smoothness = 0%`!)
+    S.Typography.createCrispTextOnPath = function (comp, bezierShape, opts) {
+        var o = opts || {};
+        var rawText = S.sanitizeStudioText(o.text || "FOLLOW THE LINE");
+        var tIn = (o.inPoint !== undefined) ? o.inPoint : 0;
+        var tOut = (o.outPoint !== undefined) ? o.outPoint : comp.duration;
+        var dur = o.duration || 2.2;
+
+        var layer = comp.layers.addText(rawText);
+        layer.name = o.name || "TXT_ON_PATH_CRISP";
+        layer.inPoint = tIn;
+        layer.outPoint = tOut;
+        _setupTextDoc(layer, o, o.fontSize || 42, S.tokens.typography.ui.bold, o.color || "obsidianDeep", 24);
+
+        var m = layer.property("ADBE Mask Parade").addProperty("ADBE Mask Atom");
+        m.property("ADBE Mask Shape").setValue(bezierShape);
+        var pOpts = layer.property("ADBE Text Properties").property("ADBE Text Path Options");
+        S.safeSet(pOpts, "ADBE Text Path", 1, "mask1");
+        var fm = pOpts.property("ADBE Text First Margin");
+        if (fm) {
+            fm.setValueAtTime(tIn, o.startMargin !== undefined ? o.startMargin : -240);
+            fm.setValueAtTime(tIn + dur, o.endMargin !== undefined ? o.endMargin : 280);
+            S.applyStudioEase(fm, "gentle");
+        }
+
+        // Crisp pop-in without blurry fade (Smoothness = 0%!)
+        var anim = layer.property("ADBE Text Properties").property("ADBE Text Animators").addProperty("ADBE Text Animator");
+        anim.property("ADBE Text Animator Properties").addProperty("ADBE Text Opacity").setValue(0);
+        var sel = anim.property("ADBE Text Selectors").addProperty("ADBE Text Selector");
+        S.safeSet(sel.property("ADBE Text Range Advanced"), "ADBE Text Levels Max Smooth", 0, "smoothZero");
+        S.safeSet(sel.property("ADBE Text Range Advanced"), "ADBE Text Range Smoothness", 0, "rangeSmooth0");
+        var pS = sel.property("ADBE Text Percent Start");
+        pS.setValueAtTime(tIn, 0);
+        pS.setValueAtTime(tIn + Math.min(dur * 0.7, 1.2), 100);
+        S.applyStudioEase(pS, "studio");
+        return layer;
+    };
+
 })(AEStudio);
