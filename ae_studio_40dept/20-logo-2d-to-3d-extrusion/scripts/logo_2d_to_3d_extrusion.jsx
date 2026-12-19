@@ -234,4 +234,75 @@
         return { pivot: pivot, frontFace: rasterLogoLayer, slices: sliceLayers };
     };
 
+    // METHOD C: a planar depth silhouette for outlined lettering / logos.
+    // This is not a mesh, a raster Z-stack, or a conversion of editable Source Text.
+    S.Logo3D.createVectorRepeaterDepth = function (comp, contours, opts) {
+        var o = opts || {}, scope = "validate", layer = null, i, j;
+        function fail(reason) { throw new Error("[Dept20 repeater] " + reason); }
+        function num(value, fallback, low, high, label) {
+            var n = value === undefined ? fallback : value;
+            if (typeof n !== "number" || !isFinite(n) || n < low || n > high) fail(label + " must be in [" + low + ", " + high + "].");
+            return n;
+        }
+        var copies = num(o.copies, 18, 2, 64, "copies");
+        if (copies !== Math.floor(copies)) fail("copies must be an integer.");
+        var dx = num(o.depthX, 12, -256, 256, "depthX"), dy = num(o.depthY, 9, -256, 256, "depthY");
+        var x = num(o.x, comp.width / 2, -30000, 30000, "x"), y = num(o.y, comp.height / 2, -30000, 30000, "y");
+        if (!contours || !contours.length || contours.length > 128) fail("Supply 1-128 closed Shape values in the same local coordinates (not a TextLayer).");
+        for (i = 0; i < contours.length; i++) {
+            var path = contours[i], verts = path && path.vertices;
+            if (!path || path.closed !== true || !verts || verts.length < 3) fail("Contour " + (i + 1) + " needs a closed outline with at least three vertices.");
+            for (j = 0; j < verts.length; j++) {
+                if (!verts[j] || verts[j].length !== 2) fail("Contour vertex is not a 2D point.");
+                num(verts[j][0], null, -1000000, 1000000, "vertex x"); num(verts[j][1], null, -1000000, 1000000, "vertex y");
+            }
+        }
+        function get(parent, match) {
+            var item = parent && parent.property(match);
+            if (!item) fail("Missing " + match + " in " + scope + "; inspect this host's shape properties.");
+            return item;
+        }
+        function add(parent, match) {
+            if (!parent.canAddProperty(match)) fail("Cannot add " + match + " in " + scope + ".");
+            return parent.addProperty(match);
+        }
+        try {
+            layer = comp.layers.addShape(); layer.name = o.name || "VECTOR REPEATER DEPTH";
+            layer.transform.anchorPoint.setValue([0, 0]); layer.transform.position.setValue([x, y]);
+            var root = get(layer, "ADBE Root Vectors Group"), side;
+            for (side = 0; side < 2; side++) {
+                scope = side ? "Sidewalls" : "Face";
+                var group = add(root, "ADBE Vector Group"); group.name = scope;
+                var contents = get(group, "ADBE Vectors Group");
+                for (i = 0; i < contours.length; i++) {
+                    var c = add(contents, "ADBE Vector Shape - Group"); c.name = "Contour " + (i + 1);
+                    var shape = get(c, "ADBE Vector Shape");
+                    if (side) {
+                        if (!shape.canSetExpression) fail("Side contour cannot follow the face.");
+                        shape.expression = 'thisLayer.content("Face").content("Contour ' + (i + 1) + '").path;';
+                        if (!shape.expressionEnabled || shape.expressionError) fail("Side contour expression: " + shape.expressionError);
+                    } else {
+                        shape.setValue(contours[i]);
+                    }
+                }
+                var fill = add(contents, "ADBE Vector Graphic - Fill");
+                get(fill, "ADBE Vector Fill Rule").setValue(2); // even/odd: nested glyph counters stay holes
+                var color = get(fill, "ADBE Vector Fill Color");
+                var rgb = S.safeColor(side ? (o.sideColor || "#394665") : (o.faceColor || "offWhite"));
+                color.setValue(color.value.length === 4 ? [rgb[0], rgb[1], rgb[2], 1] : rgb);
+                if (side) {
+                    var repeater = add(contents, "ADBE Vector Filter - Repeater");
+                    get(repeater, "ADBE Vector Repeater Copies").setValue(copies);
+                    var tr = get(repeater, "ADBE Vector Repeater Transform");
+                    get(tr, "ADBE Vector Repeater Position").setValue([dx / (copies - 1), dy / (copies - 1)]);
+                }
+            }
+            // Reacquire after adding indexed siblings: AE invalidates earlier handles.
+            return { layer: layer, face: root.property("Face"), sidewalls: root.property("Sidewalls") };
+        } catch (e) {
+            if (layer) layer.remove();
+            fail("Failed in " + scope + ": " + e);
+        }
+    };
+
 })(AEStudio);

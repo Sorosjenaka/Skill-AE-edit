@@ -774,4 +774,111 @@
         return layer;
     };
 
+    function reelNumber(value, fallback, min, max, label) {
+        var n = value === undefined ? fallback : value;
+        if (typeof n !== "number" || !isFinite(n) || n < min || n > max) throw new Error("[Dept03 reels] " + label + " must be in [" + min + ", " + max + "].");
+        return n;
+    }
+
+    // Each strip is a sequence of physical lines, not a changing Source Text number.
+    S.Typography.planDigitReels = function (from, to, places) {
+        reelNumber(from, null, 0, 99999999, "from");
+        reelNumber(to, null, 0, 99999999, "to");
+        if (from !== Math.floor(from) || to !== Math.floor(to) || Math.abs(to - from) > 120) throw new Error("[Dept03 reels] Use nonnegative integers at most 120 counts apart.");
+        var natural = String(Math.max(from, to)).length;
+        var n = reelNumber(places, natural, natural, 8, "places");
+        if (n !== Math.floor(n)) throw new Error("[Dept03 reels] places must be an integer.");
+        var strips = [], i, k, place, lo, hi, rows;
+        for (i = n - 1; i >= 0; i--) {
+            place = Math.pow(10, i);
+            lo = Math.floor(Math.min(from, to) / place); hi = Math.floor(Math.max(from, to) / place);
+            rows = [];
+            for (k = lo; k <= hi; k++) rows.push(String(k % 10));
+            strips.push({ place: place, first: lo, text: rows.join("\r") });
+        }
+        return strips;
+    };
+
+    function reelPosExpr(from, to, strip, step) {
+        return 'var u=Math.max(0,Math.min(100,parent.effect("Count progress")(1)))/100;\n' +
+            'var v=' + from + '+(' + (to - from) + ')*u; var p=' + strip.place + ';\n' +
+            // A higher-order wheel moves only on the last unit before its rollover.
+            'var q=Math.floor(v/p); var row=q+Math.max(0,(v-q*p)-(p-1));\n' +
+            '[value[0],value[1]-(row-' + strip.first + ')*' + step + '];';
+    }
+
+    S.Typography.createRollingDigits = function (comp, opts) {
+        var o = opts || {}, from = o.from === undefined ? 0 : o.from, to = o.to === undefined ? 10 : o.to;
+        var strips = S.Typography.planDigitReels(from, to, o.places);
+        var size = reelNumber(o.fontSize, 80, 4, 240, "fontSize");
+        var pad = reelNumber(o.paddingPx, 2, 0, 64, "paddingPx");
+        var gap = reelNumber(o.columnGapPx, 3, 0, 128, "columnGapPx");
+        var t0 = reelNumber(o.inPoint, 0, 0, comp.duration, "inPoint");
+        var t1 = reelNumber(o.outPoint, comp.duration, t0, comp.duration, "outPoint");
+        var last = t1 - t0 - comp.frameDuration;
+        var sec = reelNumber(o.rollSec, Math.min(1.2, last), comp.frameDuration, last, "rollSec (leave one visible frame for the endpoint)");
+        var x = reelNumber(o.x, comp.width / 2, -30000, 30000, "x"), y = reelNumber(o.y, comp.height / 2, -30000, 30000, "y");
+        if (!S.FontStyling || !S.FontStyling.resolveInstalledFont) S.loadDept("15");
+        var face = S.FontStyling.resolveInstalledFont(o.fonts === undefined ? ["Consolas", "Menlo-Regular", "CourierNewPSMT"] : o.fonts);
+        var color = S.safeColor(o.color || "offWhite");
+        var pre = null, host = null, layers = [], scope = "precomp";
+        function applyDoc(layer, txt, leading) {
+            var tp = layer.property("ADBE Text Properties").property("ADBE Text Document"), td = tp.value;
+            td.resetCharStyle(); td.resetParagraphStyle(); td.text = txt;
+            td.fontObject = face; td.fontSize = size; td.justification = ParagraphJustification.CENTER_JUSTIFY;
+            td.tracking = 0; td.applyStroke = false; td.applyFill = true; td.fillColor = color;
+            td.spaceBefore = 0; td.spaceAfter = 0;
+            td.leading = leading; td.autoLeading = false;
+            tp.setValue(td);
+            var written = tp.value;
+            if (written.autoLeading || Math.abs(written.leading - leading) > 0.01 || !written.fontObject || written.fontObject.isSubstitute || written.fontObject.postScriptName !== face.postScriptName) {
+                throw new Error("Host did not retain the requested font or fixed leading; check the face and paragraph settings.");
+            }
+        }
+        try {
+            // Precomp bounds are the stationary rectangular aperture. No matte adjacency or UI commands.
+            pre = app.project.items.addComp(o.name || "DIGIT REELS", 128, 128, comp.pixelAspect, t1 - t0, comp.frameRate);
+            var probe = pre.layers.addText("0"), top = Infinity, bottom = -Infinity, extent = 0, i, r;
+            scope = "digit metrics";
+            for (i = 0; i < 10; i++) {
+                applyDoc(probe, String(i), size);
+                r = probe.sourceRectAtTime(0, false);
+                if (!r || !(r.width > 0 && r.height > 0) || !isFinite(r.width + r.height + r.left + r.top)) throw new Error("Unmeasurable glyph: " + i);
+                extent = Math.max(extent, -r.left, r.left + r.width);
+                top = Math.min(top, r.top); bottom = Math.max(bottom, r.top + r.height);
+            }
+            probe.remove();
+            var cell = Math.max(4, Math.ceil(2 * (extent + pad)));
+            var height = Math.max(4, Math.ceil(bottom - top + 2 * pad));
+            pre.width = Math.ceil(strips.length * cell + (strips.length - 1) * gap); pre.height = height;
+            var base = (height - (bottom - top)) / 2 - top;
+            var ctrl = pre.layers.addShape(); ctrl.name = "Reel controls";
+            ctrl.transform.anchorPoint.setValue([0, 0]); ctrl.transform.position.setValue([0, 0]);
+            scope = "editable Count progress slider";
+            var fx = ctrl.property("ADBE Effect Parade");
+            if (!fx.canAddProperty("ADBE Slider Control")) throw new Error("Native Slider Control unavailable.");
+            var slider = fx.addProperty("ADBE Slider Control"); slider.name = "Count progress";
+            var prop = slider.property(1);
+            prop.setValueAtTime(0, 0); prop.setValueAtTime(sec, 100); S.applyStudioEase(prop, "gentle");
+            for (i = 0; i < strips.length; i++) {
+                scope = "digit strip " + strips[i].place;
+                var layer = pre.layers.addText(strips[i].text); layers.push(layer);
+                layer.name = "Place " + strips[i].place; applyDoc(layer, strips[i].text, height);
+                layer.parent = ctrl; layer.transform.anchorPoint.setValue([0, 0]);
+                var pos = layer.transform.position; pos.setValue([i * (cell + gap) + cell / 2, base]);
+                if (!pos.canSetExpression) throw new Error("Position does not accept expressions.");
+                pos.expression = reelPosExpr(from, to, strips[i], height);
+                if (!pos.expressionEnabled || pos.expressionError) throw new Error("Position expression: " + pos.expressionError);
+            }
+            scope = "master comp placement";
+            host = comp.layers.add(pre); host.startTime = t0; host.inPoint = t0; host.outPoint = t1;
+            host.transform.anchorPoint.setValue([pre.width / 2, pre.height / 2]); host.transform.position.setValue([x, y]);
+            return { preComp: pre, hostLayer: host, controller: ctrl, progress: prop, strips: layers };
+        } catch (e) {
+            if (host) host.remove();
+            if (pre) pre.remove();
+            throw new Error("[Dept03 reels] Failed at " + scope + ": " + e);
+        }
+    };
+
 })(AEStudio);

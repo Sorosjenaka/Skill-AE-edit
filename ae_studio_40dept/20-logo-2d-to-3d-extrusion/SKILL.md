@@ -2,10 +2,10 @@
 name: 20-logo-2d-to-3d-extrusion
 description: >-
   Department 20 of the AE Studio 40-Department Architecture (Division D — Logo Animation & 2D-to-3D Motion;
-  DNA: STUDIO.X, SonduckFilm). Converts flat 2D logos into volumetric 3D brand marks using TWO native AE 2026
+  DNA: STUDIO.X, SonduckFilm). Converts flat 2D logos into volumetric 3D brand marks using native AE
   methods: (A) Pre-Comp Isolated `ADBE Advanced 3d` Vector Extrusion (metallic or Apple refractive glass) and
   (B) Classic-3D 2.5D Multi-Layer Z-Stack Extrusion (`16–20` slices with `index * stepZ` expression & progressive
-  side shading) specifically engineered for PNG / raster brand assets.
+  side shading) for raster assets, or a planar vector Repeater for outlined type.
 ---
 
 # Department 20 — Logo 2D-to-3D Extrusion Engine (`scripts/logo_2d_to_3d_extrusion.jsx`)
@@ -50,6 +50,23 @@ var zStack = AEStudio.Logo3D.extrudeRasterLogoZStack25D(comp, importedPngLogoLay
 
 | Channel | Video & URL | Timestamp | Teknik Kunci | Bukti Frame (`references/`) |
 | :--- | :--- | :--- | :--- | :--- |
-| **STUDIO.X** | *How to Create an Apple-Style Glass Logo for SAAS* (`https://www.youtube.com/watch?v=VWFCF_XR-5M`) | `00:03`, `00:11` | Ekstrusi logo kaca transparan dengan specular highlight & refraksi rim cahaya | [VWFCF_XR-5M_ref1_3s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/20-logo-2d-to-3d-extrusion/references/VWFCF_XR-5M_ref1_3s.png), [VWFCF_XR-5M_ref2_11s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/20-logo-2d-to-3d-extrusion/references/VWFCF_XR-5M_ref2_11s.png) |
-| **SonduckFilm** | *Create Hyper-Cinematic Logo Animations* (`https://www.youtube.com/watch?v=MXPUsi-EZoo`) | `00:03`, `00:11` | Z-stacking bevel sisi gelap, specular face light sweep, dan orbit kamera 3D sinematik | [MXPUsi-EZoo_ref1_3s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/20-logo-2d-to-3d-extrusion/references/MXPUsi-EZoo_ref1_3s.png), [MXPUsi-EZoo_ref2_11s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/20-logo-2d-to-3d-extrusion/references/MXPUsi-EZoo_ref2_11s.png) |
-| **STUDIO.X** | *How to Turn ANY Shape, Text & Logo Into 3D* (`https://www.youtube.com/watch?v=K6LuM95MtJw`) | `00:03`, `00:11` | Perbandingan Classic 3D vs Cinema 4D/Advanced 3D `Extrusion Depth` tanpa plugin pihak ketiga | [K6LuM95MtJw_ref1_3s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/20-logo-2d-to-3d-extrusion/references/K6LuM95MtJw_ref1_3s.png), [K6LuM95MtJw_ref2_11s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/20-logo-2d-to-3d-extrusion/references/K6LuM95MtJw_ref2_11s.png) |
+| **STUDIO.X** | *How to Create an Apple-Style Glass Logo for SAAS* (`https://www.youtube.com/watch?v=VWFCF_XR-5M`) | `00:03`, `00:11` | Ekstrusi logo kaca transparan dengan specular highlight & refraksi rim cahaya | [VWFCF_XR-5M_ref1_3s.png](references/VWFCF_XR-5M_ref1_3s.png), [VWFCF_XR-5M_ref2_11s.png](references/VWFCF_XR-5M_ref2_11s.png) |
+| **SonduckFilm** | *Create Hyper-Cinematic Logo Animations* (`https://www.youtube.com/watch?v=MXPUsi-EZoo`) | `00:03`, `00:11` | Z-stacking bevel sisi gelap, specular face light sweep, dan orbit kamera 3D sinematik | [MXPUsi-EZoo_ref1_3s.png](references/MXPUsi-EZoo_ref1_3s.png), [MXPUsi-EZoo_ref2_11s.png](references/MXPUsi-EZoo_ref2_11s.png) |
+| **STUDIO.X** | *How to Turn ANY Shape, Text & Logo Into 3D* (`https://www.youtube.com/watch?v=K6LuM95MtJw`) | `00:03`, `00:11` | Perbandingan Classic 3D vs Cinema 4D/Advanced 3D `Extrusion Depth` tanpa plugin pihak ketiga | [K6LuM95MtJw_ref1_3s.png](references/K6LuM95MtJw_ref1_3s.png), [K6LuM95MtJw_ref2_11s.png](references/K6LuM95MtJw_ref2_11s.png) |
+
+
+## Method C: planar Repeater depth for outlined wordmarks
+
+Use this when the shot needs a graphic sidewall in straight-on type, not true rotation, lighting, or refraction. Pass one or more **closed AE Shape values in the same layer-local coordinate space**, for example `pathProperty.value`. This function never invokes Create Shapes From Text or modifies the source text or path layers. If all you have is live text and the letters must remain retypable, use Dept 16 for geometric extrusion, or keep an editable source alongside outlines. A Repeater is not a 3D mesh.
+
+```jsx
+AEStudio.loadDept("20");
+var badge = new Shape();
+badge.vertices = [[-60,-30],[60,-30],[60,30],[-60,30]];
+badge.closed = true;
+var depth = AEStudio.Logo3D.createVectorRepeaterDepth(comp, [badge], {
+    copies: 18, depthX: 12, depthY: 9, faceColor: "offWhite", sideColor: "#394665"
+});
+```
+
+One shape layer contains **Face** and **Sidewalls**. Edit the Face contour paths and the corresponding side paths follow by expression. Both fills use even/odd winding for nested holes; intersecting independent silhouettes should use separate shapes or appropriately prepared compound contours. The side group’s Repeater sits **after** the fill. Its first copy is the unshifted base, so each of `copies - 1` intervals moves by `[depthX, depthY] / (copies - 1)`. Increase copies if diagonal stair-steps show; 2–64 are accepted. Animate the native Repeater Position or Copies for motion. Changing the Face group’s own transform does not transform the side group: transform the containing layer instead. Renaming control groups may break expressions. [Adobe’s Repeater guide explains operator order and virtual copies](https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html).

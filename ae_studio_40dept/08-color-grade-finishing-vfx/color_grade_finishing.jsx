@@ -9,6 +9,35 @@
     S.Finishing = {};
 
     S.Finishing.MASTER_LAYER_NAME = "STUDIO_MASTER_FINISH_2D";
+    var masterFinishTag = "[[AEStudio:master-finish=v1]]";
+
+    S.Finishing.isOwnedMasterFinishing = function (layer) {
+        if (!layer.adjustmentLayer) return false;
+        var lines = String(layer.comment || "").split(/\r\n|\r|\n/);
+        for (var i = 0; i < lines.length; i++) if (lines[i] === masterFinishTag) return true;
+        return false;
+    };
+
+    S.Finishing.findMasterFinishing = function (comp) {
+        var legacy = null;
+        for (var i = 1; i <= comp.numLayers; i++) {
+            var layer = comp.layer(i);
+            if (S.Finishing.isOwnedMasterFinishing(layer)) return layer;
+            if (legacy || !layer.adjustmentLayer ||
+                (layer.name !== S.Finishing.MASTER_LAYER_NAME && layer.name !== "MASTER_ANTI_SLOP_GRADE")) continue;
+            // Do not assume that a matching name means this is our adjustment.
+            var parade = layer.property("ADBE Effect Parade");
+            var glow = false, grain = false, vignette = false;
+            for (var j = 1; parade && j <= parade.numProperties; j++) {
+                var fx = parade.property(j);
+                if (fx.matchName === "ADBE Glo2" || (fx.name === "Studio_DeepGlow" && fx.matchName === S.Finishing.findDeepGlowMatchName())) glow = true;
+                if (fx.matchName === "ADBE Noise2") grain = true;
+                if (fx.matchName === "CS Vignette") vignette = true;
+            }
+            if (glow && grain && vignette) legacy = layer;
+        }
+        return legacy;
+    };
 
     S.Finishing.findDeepGlowMatchName = function () {
         for (var i = 0; i < app.effects.length; i++) {
@@ -42,50 +71,62 @@
         var cfg = S.tokens.finishing;
         if (app.project.bitsPerChannel < 16) app.project.bitsPerChannel = 16;
 
-        for (var i = comp.numLayers; i >= 1; i--) {
-            if (comp.layer(i).name === S.Finishing.MASTER_LAYER_NAME) comp.layer(i).remove();
-        }
-
-        var adj = comp.layers.addSolid(S.safeColor("offWhite"), S.Finishing.MASTER_LAYER_NAME, comp.width, comp.height, 1.0, comp.duration);
-        adj.adjustmentLayer = true;
-        adj.threeDLayer = false;
-        adj.moveToBeginning();
-
-        var dgMatch = S.Finishing.findDeepGlowMatchName();
-        var glowUsed = "EXPONENTIAL_3STACK_ADBE_GLO2";
-        if (dgMatch && !o.forceNativeGlow) {
-            S.addEffect(adj, dgMatch, "Studio_DeepGlow");
-            glowUsed = dgMatch;
-        } else {
-            var stacks = o.exponentialGlow || cfg.exponentialGlow;
-            for (var g = 0; g < stacks.length; g++) {
-                var st = stacks[g];
-                var gl = S.addEffect(adj, "ADBE Glo2", st.name);
-                S.setProp(gl, "ADBE Glo2-0001", 2, "colorChannels");
-                S.setProp(gl, "ADBE Glo2-0002", S.pctTo255(st.thresholdPct), "threshold0_255");
-                S.setProp(gl, "ADBE Glo2-0003", st.radius, "radius");
-                S.setProp(gl, "ADBE Glo2-0004", st.intensity, "intensity");
-                S.setProp(gl, "ADBE Glo2-0005", 2, "compositeOnTop");
-                S.setProp(gl, "ADBE Glo2-0006", 2, "screenOperation");
+        var existing = S.Finishing.findMasterFinishing(comp);
+        if (existing) return { layer: existing, glowMode: "existing" };
+        var name = S.Finishing.MASTER_LAYER_NAME;
+        for (var i = 1; i <= comp.numLayers; i++) {
+            if (comp.layer(i).name === name) {
+                name += " (AEStudio)";
+                break;
             }
         }
+        var adj = comp.layers.addSolid(S.safeColor("offWhite"), name, comp.width, comp.height, 1.0, comp.duration);
+        try {
+            adj.adjustmentLayer = true;
+            adj.threeDLayer = false;
+            adj.moveToBeginning();
 
-        var us = S.addEffect(adj, "ADBE Unsharp Mask2", "Studio_MicroCrisp");
-        S.setProp(us, "ADBE Unsharp Mask2-0004", 0, "colorModeRGB");
-        S.setProp(us, "ADBE Unsharp Mask2-0001", o.unsharpAmount !== undefined ? o.unsharpAmount : cfg.unsharpAmount, "amount");
-        S.setProp(us, "ADBE Unsharp Mask2-0002", o.unsharpRadius !== undefined ? o.unsharpRadius : cfg.unsharpRadius, "radius");
+            var dgMatch = S.Finishing.findDeepGlowMatchName();
+            var glowUsed = "EXPONENTIAL_3STACK_ADBE_GLO2";
+            if (dgMatch && !o.forceNativeGlow) {
+                S.addEffect(adj, dgMatch, "Studio_DeepGlow");
+                glowUsed = dgMatch;
+            } else {
+                var stacks = o.exponentialGlow || cfg.exponentialGlow;
+                for (var g = 0; g < stacks.length; g++) {
+                    var st = stacks[g];
+                    var gl = S.addEffect(adj, "ADBE Glo2", st.name);
+                    S.setProp(gl, "ADBE Glo2-0001", 2, "colorChannels");
+                    S.setProp(gl, "ADBE Glo2-0002", S.pctTo255(st.thresholdPct), "threshold0_255");
+                    S.setProp(gl, "ADBE Glo2-0003", st.radius, "radius");
+                    S.setProp(gl, "ADBE Glo2-0004", st.intensity, "intensity");
+                    S.setProp(gl, "ADBE Glo2-0005", 2, "compositeOnTop");
+                    S.setProp(gl, "ADBE Glo2-0006", 2, "screenOperation");
+                }
+            }
 
-        var ns = S.addEffect(adj, "ADBE Noise2", "Studio_MonoGrain_3pct");
-        S.setProp(ns, "ADBE Noise2-0001", o.grainPct !== undefined ? o.grainPct : cfg.monoFilmGrainPct, "amount");
-        S.setProp(ns, "ADBE Noise2-0002", 0, "monochromatic");
-        S.setProp(ns, "ADBE Noise2-0003", 1, "clippingOn");
+            var us = S.addEffect(adj, "ADBE Unsharp Mask2", "Studio_MicroCrisp");
+            S.setProp(us, "ADBE Unsharp Mask2-0004", 0, "colorModeRGB");
+            S.setProp(us, "ADBE Unsharp Mask2-0001", o.unsharpAmount !== undefined ? o.unsharpAmount : cfg.unsharpAmount, "amount");
+            S.setProp(us, "ADBE Unsharp Mask2-0002", o.unsharpRadius !== undefined ? o.unsharpRadius : cfg.unsharpRadius, "radius");
 
-        var vig = S.addEffect(adj, "CS Vignette", "Studio_CinemaVignette");
-        S.setProp(vig, "CS Vignette-0001", o.vignetteAmount !== undefined ? o.vignetteAmount : cfg.vignetteAmount, "amount");
-        S.setProp(vig, "CS Vignette-0002", 45, "angleOfView");
-        S.setProp(vig, "CS Vignette-0005", cfg.vignettePinHighlights, "pinHighlights");
+            var ns = S.addEffect(adj, "ADBE Noise2", "Studio_MonoGrain_3pct");
+            S.setProp(ns, "ADBE Noise2-0001", o.grainPct !== undefined ? o.grainPct : cfg.monoFilmGrainPct, "amount");
+            S.setProp(ns, "ADBE Noise2-0002", 0, "monochromatic");
+            S.setProp(ns, "ADBE Noise2-0003", 1, "clippingOn");
 
-        S.log("[Dept08] Applied Layer #1 Master Finishing (" + app.project.bitsPerChannel + "-bit, glow=" + glowUsed + ").");
+            var vig = S.addEffect(adj, "CS Vignette", "Studio_CinemaVignette");
+            S.setProp(vig, "CS Vignette-0001", o.vignetteAmount !== undefined ? o.vignetteAmount : cfg.vignetteAmount, "amount");
+            S.setProp(vig, "CS Vignette-0002", 45, "angleOfView");
+            S.setProp(vig, "CS Vignette-0005", cfg.vignettePinHighlights, "pinHighlights");
+
+            S.log("[Dept08] Applied Layer #1 Master Finishing (" + app.project.bitsPerChannel + "-bit, glow=" + glowUsed + ").");
+            adj.comment = masterFinishTag;
+        } catch (e) {
+            // Only roll back the new layer; never delete a pre-existing layer.
+            adj.remove();
+            throw e;
+        }
         return { layer: adj, glowMode: glowUsed };
     };
 

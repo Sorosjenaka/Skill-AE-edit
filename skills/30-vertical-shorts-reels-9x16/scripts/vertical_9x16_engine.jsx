@@ -3,7 +3,7 @@
 // DNA: Bart_VFX (blCH-34Y6yo, 3E9IqnLcy9Q, WD1fG3W21Ps)
 //
 // IRONCLAD 9:16 SOCIAL UI SAFE-ZONE LAW:
-//   - Width: 1080px, Height: 1920px (16-bit, 60fps default)
+//   - Width: 1080px, Height: 1920px (16+ bpc, 30fps default; 60fps opt-in)
 //   - FORBIDDEN BOTTOM 22% (Y > 1497px): Covered by TikTok/Reels/Shorts captions & nav!
 //   - FORBIDDEN RIGHT 14% (X > 928px): Covered by Like/Comment/Share/Audio icons!
 //   - FORBIDDEN TOP 11% (Y < 211px): Covered by Following/ForYou/Search HUD!
@@ -51,7 +51,12 @@
     // 1. Initialize 1080x1920 16-bit Vertical Comp + Non-Rendering Safe-Zone Guide Overlay
     S.Vertical9x16.initVertical9x16Comp = function (name, durationSec, opts) {
         var o = opts || {};
-        var comp = S.initProComp(name || "REEL_9x16_MASTER", 1080, 1920, durationSec || 30, o.frameRate || 60);
+        var comp = S.createStudioComp(name || "REEL_9x16_MASTER", durationSec || 30, {
+            width: 1080,
+            height: 1920,
+            frameRate: o.frameRate,
+            outputPreset: o.outputPreset
+        });
         if (o.addSafeZoneGuide !== false) {
             var safe = S.Vertical9x16.getVerticalSafeBounds(comp);
             var guide = comp.layers.addShape();
@@ -104,7 +109,11 @@
         var vComp = S.Vertical9x16.initVertical9x16Comp(
             o.name || (srcComp16x9.name + "_9x16"),
             srcComp16x9.duration,
-            { frameRate: srcComp16x9.frameRate }
+            {
+                frameRate: (o.outputPreset === undefined && o.frameRate === undefined) ? srcComp16x9.frameRate : o.frameRate,
+                outputPreset: o.outputPreset,
+                addSafeZoneGuide: o.addSafeZoneGuide
+            }
         );
 
         if (mode === "fill_crop") {

@@ -1,5 +1,4 @@
-import os
-import sys
+import argparse
 import json
 import math
 import subprocess
@@ -151,12 +150,19 @@ def classify_and_route(w, h, stats):
 
     return genre, depts
 
-def main():
-    if len(sys.argv) < 2:
-        print("Usage: autopsy_style_fingerprint.py <video_path> [output_json_path]")
-        sys.exit(1)
-    vpath = Path(sys.argv[1])
-    out_path = Path(sys.argv[2]) if len(sys.argv) >= 3 else vpath.with_suffix(".style_fingerprint.json")
+def parse_cli(argv=None):
+    parser = argparse.ArgumentParser(description="Build a reference video style fingerprint.")
+    parser.add_argument("video_path", type=Path)
+    parser.add_argument("output_json_path", nargs="?", type=Path)
+    parser.add_argument("--fps", type=int, choices=(30, 60),
+                        help="Explicit composition preset. Defaults to 30 fps; source frame rate is measured independently.")
+    return parser.parse_args(argv)
+
+
+def main(argv=None):
+    args = parse_cli(argv)
+    vpath = args.video_path
+    out_path = args.output_json_path or vpath.with_suffix(".style_fingerprint.json")
     w, h, fps, dur = probe_video(vpath)
     stats = analyze_frames(vpath, dur)
     genre, depts = classify_and_route(w, h, stats)
@@ -169,14 +175,16 @@ def main():
             "height": h,
             "aspect": "9:16" if h > w else ("1:1" if w == h else "16:9"),
             "source_fps": fps,
-            "recommended_ae_fps": 60,
+            "recommended_ae_fps": args.fps if args.fps is not None else 30,
             "duration_sec": dur
         },
         "visual_dna": stats,
         "genre_classification": genre,
         "recommended_departments": depts,
-        "router_reference": "00-core-sdk-and-linter/MASTER_ROUTER_40.md"
+        "router_reference": "00-core-sdk-and-linter/MASTER_ROUTER.md"
     }
+    if args.fps is not None:
+        result["format"]["requested_ae_fps"] = args.fps
     out_path.write_text(json.dumps(result, indent=2), encoding="utf-8")
     print(json.dumps(result, indent=2))
 

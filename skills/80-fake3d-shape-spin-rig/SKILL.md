@@ -63,3 +63,9 @@ AEStudio.applyStudioEase(rig.spinSlider, "studio");
 | idem | `03:45` | Modular shape hierarchy (`top/body/ring/bottom`) | `references/A02_02_shape_hierarchy_03m45.png` |
 | idem | `09:10` | Dashes `150/60` + Wave taper stroke | `references/A02_03_dashes_ring_wave_09m10.png` |
 | idem | `14:25` | `HL` 25% + `Shadow` 30% di antara Stroke & Fill | `references/A02_04_shadow_highlight_14m25.png` |
+
+### Tambah spin berbake atau keluarkan subjek dari bingkai foto
+
+Buat rig Dept 80 dengan label periodik dan matte bawaan, lalu jalankan `AEStudio.Fake3DRig.bakeControlledSpin(rig, 0, 2, travelPx)` pada Slider baru. `travelPx` adalah jarak geser label yang **diukur** untuk satu pengulangan, bukan 360 derajat atau lebar asumsi. Lihat frame pertama/akhir dan seam ring di host sebelum menyatakan loop mulus.
+
+Untuk foto: siapkan foto datar, matte bingkai, dan duplikat subjek yang sudah dipisah alpha di atas foto. `AEStudio.Fake3DRig.bakeAlphaPhotoPopout(photo, frameMatte, subjectCutout, {start: 0, end: 0.8, offsetPx: [8,-32], scalePct: 106})` membatasi foto pada matte dan menggerakkan cutout bebas di atasnya. Gunakan API matte eksplisit AE 2026; fungsi menolak mengganti matte yang sudah ada, tidak memotong foto otomatis, dan tidak membuat bayangan/rekonstruksi yang belum disiapkan. Cek halo alfa serta area foto yang tersingkap pada pose akhir.

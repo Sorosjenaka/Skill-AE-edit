@@ -19,10 +19,11 @@ description: >-
   - **Skor Agresivitas Kamera (`0–100`)**
   - **Polaritas Latar (`dark_obsidian` vs `light_studio`)** & **1 Aksen Terkurasi** (snap otomatis ke palet Anti-AI-Slop!)
   - **Klasifikasi Genre** + **Daftar Departemen Otomatis (`00`–`38`)** dari `MASTER_ROUTER_40.md`.
+- Target komposisi **30 fps secara default**, independen dari frame rate sumber. Jika diminta, pilih **60 fps secara eksplisit** dengan flag autopsy `--fps 60` atau opsi ketiga scaffold `{ frameRate: 60 }`. Opsi scaffold mengalahkan permintaan di fingerprint; rekomendasi 60 otomatis pada fingerprint lama bukan opt-in.
 - Lalu panggil `AEStudio.AutopsyCloner.scaffoldCompFromFingerprint(fpPath, compName)` di dalam script AE 2026 agar komposisi, marker cut referensi, 3-Tier Camera Rig, dan seluruh modul departemen langsung terpasang deterministik!
 
 ### KAPAN DILARANG
-- **DILARANG** melompat langsung menulis kode AE mentah sebelum menjalankan Autopsy (`style_fingerprint.json`) + membaca `00-core-sdk-and-linter/MASTER_ROUTER_40.md`.
+- **DILARANG** melompat langsung menulis kode AE mentah sebelum menjalankan Autopsy (`style_fingerprint.json`) + membaca `00-core-sdk-and-linter/MASTER_ROUTER.md`.
 - **DILARANG** menyalin mentah warna RGB programmer (`#00FF00`/`#FF00FF`) dari video referensi — selalu gunakan `curated_accent_token` yang sudah disanitasi ke palet studio!
 
 ---
@@ -38,7 +39,7 @@ description: >-
 AEStudio.loadDept("39");
 
 var session = AEStudio.AutopsyCloner.scaffoldCompFromFingerprint(
-    "c:/Users/Refalia/Downloads/Video Motion/project/ref.style_fingerprint.json",
+    "<workspace>/project/ref.style_fingerprint.json",
     "ADAPTED_MASTER_16x9"
 );
 // session.comp, session.rig, session.accentToken, and all routed Dept 01-38 modules are ready!
@@ -50,6 +51,6 @@ var session = AEStudio.AutopsyCloner.scaffoldCompFromFingerprint(
 
 | Channel | Video & URL | Timestamp | Teknik Kunci | Bukti Frame (`references/`) |
 | :--- | :--- | :--- | :--- | :--- |
-| **jayd3nfx** | *How 2: REMAKE Any TRANSITION Edit* (`https://www.youtube.com/watch?v=F-G2HFDimgY`) | `00:03`, `00:11` | Metode dekonstruksi cut-by-cut, analisis tempo & agresivitas kamera, pemetaan ulang transisi | [F-G2HFDimgY_ref1_3s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/39-style-autopsy-cloner-engine/references/F-G2HFDimgY_ref1_3s.png), [F-G2HFDimgY_ref2_11s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/39-style-autopsy-cloner-engine/references/F-G2HFDimgY_ref2_11s.png) |
-| **Bart_VFX** | *Your Edits Look CHEAP? Watch This* (`https://www.youtube.com/watch?v=6NzEuOXCS10`) | `00:03`, `00:11` | Audit kualitas anti-amatir: kurva speed graph, kontras warna, pencahayaan, dan tekstur finishing | [6NzEuOXCS10_ref1_3s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/39-style-autopsy-cloner-engine/references/6NzEuOXCS10_ref1_3s.png), [6NzEuOXCS10_ref2_11s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/39-style-autopsy-cloner-engine/references/6NzEuOXCS10_ref2_11s.png) |
+| **jayd3nfx** | *How 2: REMAKE Any TRANSITION Edit* (`https://www.youtube.com/watch?v=F-G2HFDimgY`) | `00:03`, `00:11` | Metode dekonstruksi cut-by-cut, analisis tempo & agresivitas kamera, pemetaan ulang transisi | [F-G2HFDimgY_ref1_3s.png](references/F-G2HFDimgY_ref1_3s.png), [F-G2HFDimgY_ref2_11s.png](references/F-G2HFDimgY_ref2_11s.png) |
+| **Bart_VFX** | *Your Edits Look CHEAP? Watch This* (`https://www.youtube.com/watch?v=6NzEuOXCS10`) | `00:03`, `00:11` | Audit kualitas anti-amatir: kurva speed graph, kontras warna, pencahayaan, dan tekstur finishing | [6NzEuOXCS10_ref1_3s.png](references/6NzEuOXCS10_ref1_3s.png), [6NzEuOXCS10_ref2_11s.png](references/6NzEuOXCS10_ref2_11s.png) |
 | **Bart_VFX** | *This animation opens Iman Gadzhi's most popular video* (`https://www.youtube.com/watch?v=ERzbAhSttC4`) | `00:00–00:25` | Reverse-engineering struktur opening viral menjadi blok modular reusable | *Dossier studied (`_training_dossiers/ERzbAhSttC4.json`)* |

@@ -200,4 +200,113 @@
         return prop;
     };
 
+
+    // Animate original alpha-cut layers or explicit, author-placed Puppet pins. No automatic
+    // mesh or masks. The base pose is exact at start and at each loop boundary.
+    S.Expressions.rigLivingCutout = function (comp, regions, opts) {
+        var o = opts || {};
+        var start = o.start === undefined ? 0 : o.start;
+        var period = o.period === undefined ? 4 : o.period;
+        var jobs = [], warnings = [], i, j, written = 0;
+        function number(n) { return typeof n === "number" && isFinite(n); }
+        function scalar(v, bound) { return number(v) && Math.abs(v) <= bound; }
+        function vector(v, bound) {
+            return v && v.length === 2 && scalar(v[0], bound) && scalar(v[1], bound);
+        }
+        function linkedEffectOnLayer(p, layer, prefix) {
+            var g, k, effectFound = false;
+            if (!p || !p.propertyGroup || !p.propertyDepth) return false;
+            for (k = 1; k <= p.propertyDepth; k++) {
+                g = p.propertyGroup(k);
+                if (g === layer) return effectFound;
+                if (g && g.matchName && g.matchName.indexOf(prefix) === 0) effectFound = true;
+            }
+            return false;
+        }
+        function stage(p, expr, dims) {
+            if (!p || !p.canSetExpression || p.expression || (dims && (!p.value || p.value.length !== 2)) ||
+                    (!dims && !number(p.value)) || p.dimensionsSeparated) {
+                throw new Error("[Dept34] Expected an editable unsplit property without an existing expression.");
+            }
+            for (var k = 0; k < jobs.length; k++) if (jobs[k].prop === p) {
+                throw new Error("[Dept34] Duplicate motion property.");
+            }
+            jobs.push({ prop: p, expression: expr });
+        }
+        if (!comp || !regions || !regions.length || !number(start) || !number(period) ||
+                start < 0 || start >= comp.duration || period < 0.5 || period > 30) {
+            throw new Error("[Dept34] Supply regions and a 0.5-30 second loop starting in the comp.");
+        }
+        for (i = 0; i < regions.length; i++) {
+            var r = regions[i] || {};
+            var layer = r.layer;
+            if (!layer || layer.containingComp !== comp || layer.locked || layer.nullLayer ||
+                    layer.threeDLayer || layer.adjustmentLayer || !layer.transform) {
+                throw new Error("[Dept34] Use unlocked 2D alpha cutouts or a supplied Puppet layer.");
+            }
+            var phase = r.phase === undefined ? (i % 7) * 0.43 : r.phase;
+            var tr = layer.transform;
+            if (!scalar(phase, Math.PI * 2)) throw new Error("[Dept34] Phase must be within +/- 2 pi.");
+            var wave = "var angle = Math.max(0, time - " + start + ") * 2 * Math.PI / " + period +
+                ";\nvar u = (Math.sin(angle + (" + phase + ")) - Math.sin(" + phase + ")) * 0.5;\n" +
+                "var v = (Math.sin(angle * 2 + (" + phase + ")) - Math.sin(" + phase + ")) * 0.5;\n";
+            if (r.offsetPx !== undefined) {
+                if (!vector(r.offsetPx, 24)) throw new Error("[Dept34] Offset must be two values within +/-24 px.");
+                stage(tr.position, wave + "[value[0] + (" + r.offsetPx[0] + ") * u, value[1] + (" + r.offsetPx[1] + ") * v];", true);
+            }
+            if (r.rotationDeg !== undefined) {
+                if (!scalar(r.rotationDeg, 8)) throw new Error("[Dept34] Rotation must be within +/-8 degrees.");
+                stage(tr.rotation, wave + "value + (" + r.rotationDeg + ") * u;", false);
+            }
+            if (r.breathPct !== undefined) {
+                if (!vector(r.breathPct, 6)) throw new Error("[Dept34] Breathing scale must be within +/-6 percent.");
+                stage(tr.scale, wave + "[value[0] * (1 + (" + r.breathPct[0] / 100 + ") * u), value[1] * (1 + (" + r.breathPct[1] / 100 + ") * u)];", true);
+            }
+            var pins = r.pins || [];
+            for (j = 0; j < pins.length; j++) {
+                var pin = pins[j];
+                if (!pin || !vector(pin.offsetPx, 12)) throw new Error("[Dept34] Puppet offset must be two values within +/-12 px.");
+                var p = pin.position;
+                if (!p || !/^ADBE FreePin\d* PosPin Position$/.test(p.matchName || "") ||
+                        !linkedEffectOnLayer(p, layer, "ADBE FreePin")) {
+                    if (pin.optional === true) { warnings.push("Region " + (i + 1) + ": Puppet pin unavailable; no pin written."); continue; }
+                    throw new Error("[Dept34] Supply a Position property from a preconfigured Puppet pin on this layer.");
+                }
+                stage(p, wave + "[value[0] + (" + pin.offsetPx[0] + ") * u, value[1] + (" + pin.offsetPx[1] + ") * v];", true);
+            }
+            if (r.bend !== undefined) {
+                var bend = r.bend;
+                if (!bend || !scalar(bend.degrees, 8) || !bend.amount ||
+                        bend.amount.matchName !== "CC Bend It-0001" || !linkedEffectOnLayer(bend.amount, layer, "CC Bend It")) {
+                    throw new Error("[Dept34] Supply the Bend property from a preconfigured CC Bend It on this layer.");
+                }
+                stage(bend.amount, wave + "value + (" + bend.degrees + ") * u;", false);
+            }
+            if (r.turbulence !== undefined) {
+                var td = r.turbulence;
+                if (!td || !number(td.maxDeltaPx) || td.maxDeltaPx < 0 || td.maxDeltaPx > 4 || !td.amount ||
+                        td.amount.matchName !== "ADBE Turbulent Displace-0002" ||
+                        !linkedEffectOnLayer(td.amount, layer, "ADBE Turbulent Displace")) {
+                    throw new Error("[Dept34] Supply a preconfigured Turbulent Displace Amount property and delta from 0 to 4.");
+                }
+                stage(td.amount, wave + "Math.max(0, value + " + td.maxDeltaPx + " * u);", false);
+            }
+        }
+        if (!jobs.length) throw new Error("[Dept34] No active living-cutout properties were supplied.");
+        try {
+            for (i = 0; i < jobs.length; i++) {
+                written = i + 1;
+                var job = jobs[i];
+                job.prop.expression = job.expression;
+                if (!job.prop.expressionEnabled || job.prop.expressionError) {
+                    throw new Error("[Dept34] Host rejected an expression: " + job.prop.expressionError);
+                }
+            }
+        } catch (err) {
+            for (i = 0; i < written; i++) { try { jobs[i].prop.expression = ""; } catch (ignored) {} }
+            throw err;
+        }
+        return { propertiesAnimated: jobs.length, warnings: warnings, period: period };
+    };
+
 })(AEStudio);

@@ -1,6 +1,7 @@
 ---
 name: manga-excalidraw-classroom-explainer-fx
-description: Dynamic 16:9 (1920x1080 @ 60fps, 100-165s) Manga Chalkboard & Weekly Recap Chat-Card Mascot Explainer System distilled from Optimum-Soros-Manga-Excalidraw-1080p60.mp4 and Optimum-Weekly-Recap-Revised-v2-1080p60.mp4. Covers two tightly coupled 60fps companion formats: (A) Dark-Mode Manga/Excalidraw Classroom with sketched anime backdrop, glowing emerald data cards ('$48.7B / +10,163.7%'), and interactive mascot tutors; and (B) High-Key Lime-to-Cream Weekly Recap Deck with bold green title slate ('WEEKLY RECAP'), sleek glassmorphic chat-status cards ('THE RECAP HAS ENTERED THE CHAT'), and bantering chibi hosts.
+description: >-
+  Dynamic 16:9 (1920x1080 @ 60fps, 100-165s) Manga Chalkboard & Weekly Recap Chat-Card Mascot Explainer System distilled from Optimum-Soros-Manga-Excalidraw-1080p60.mp4 and Optimum-Weekly-Recap-Revised-v2-1080p60.mp4. Covers two tightly coupled 60fps companion formats: (A) Dark-Mode Manga/Excalidraw Classroom with sketched anime backdrop, glowing emerald data cards ('$48.7B / +10,163.7%'), and interactive mascot tutors; and (B) High-Key Lime-to-Cream Weekly Recap Deck with bold green title slate ('WEEKLY RECAP'), sleek glassmorphic chat-status cards ('THE RECAP HAS ENTERED THE CHAT'), and bantering chibi hosts.
 ---
 
 # Manga Excalidraw Classroom & Weekly Recap Mascot Explainer (`16:9 @ 60fps`)

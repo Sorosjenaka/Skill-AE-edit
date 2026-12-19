@@ -29,17 +29,98 @@ var AEStudio = (function () {
 
     function parseJSON(str) {
         if (!str) return null;
-        return eval("(" + str + ")");
+        var src = String(str).replace(/^\uFEFF/, "");
+        var i = 0;
+        function error(msg) {
+            throw new Error("[AEStudio] Invalid JSON at offset " + i + ": " + msg);
+        }
+        function ws() {
+            while (i < src.length && /[ \t\r\n]/.test(src.charAt(i))) i++;
+        }
+        function text() {
+            i++;
+            var v = "";
+            while (i < src.length) {
+                var ch = src.charAt(i++);
+                if (ch === '"') return v;
+                if (ch === "\\") {
+                    var esc = src.charAt(i++);
+                    if (esc === '"' || esc === "\\" || esc === "/") v += esc;
+                    else if (esc === "b") v += "\b";
+                    else if (esc === "f") v += "\f";
+                    else if (esc === "n") v += "\n";
+                    else if (esc === "r") v += "\r";
+                    else if (esc === "t") v += "\t";
+                    else if (esc === "u") {
+                        var hex = src.substr(i, 4);
+                        if (!/^[0-9a-fA-F]{4}$/.test(hex)) error("bad Unicode escape");
+                        i += 4;
+                        v += String.fromCharCode(parseInt(hex, 16));
+                    } else error("bad string escape");
+                } else {
+                    if (ch.charCodeAt(0) < 32) error("unescaped string control character");
+                    v += ch;
+                }
+            }
+            error("unclosed string");
+        }
+        function value(depth) {
+            if (depth > 128) error("maximum nesting depth exceeded");
+            ws();
+            var ch = src.charAt(i);
+            if (ch === '"') return text();
+            if (ch === "[" || ch === "{") {
+                var object = ch === "{";
+                var result = object ? {} : [];
+                var close = object ? "}" : "]";
+                i++;
+                ws();
+                if (src.charAt(i) === close) { i++; return result; }
+                while (i < src.length) {
+                    if (object) {
+                        if (src.charAt(i) !== '"') error("expected object key");
+                        var key = text();
+                        ws();
+                        if (src.charAt(i++) !== ":") error("expected colon");
+                        var item = value(depth + 1);
+                        // Treat this member as ordinary data, not an inherited prototype setter.
+                        if (key === "__proto__" && key in result && !Object.prototype.hasOwnProperty.call(result, key)) {
+                            if (typeof Object.defineProperty !== "function") error("host cannot safely store this object key");
+                            Object.defineProperty(result, key, { value: item, writable: true, enumerable: true, configurable: true });
+                        } else result[key] = item;
+                    } else result.push(value(depth + 1));
+                    ws();
+                    if (src.charAt(i) === close) { i++; return result; }
+                    if (src.charAt(i++) !== ",") error("expected comma or closing delimiter");
+                    ws();
+                }
+                error("unclosed container");
+            }
+            if (src.substr(i, 4) === "true") { i += 4; return true; }
+            if (src.substr(i, 5) === "false") { i += 5; return false; }
+            if (src.substr(i, 4) === "null") { i += 4; return null; }
+            var start = i;
+            while (i < src.length && /[-+0-9.eE]/.test(src.charAt(i))) i++;
+            var token = src.substring(start, i);
+            if (!/^-?(?:0|[1-9][0-9]*)(?:\.[0-9]+)?(?:[eE][+-]?[0-9]+)?$/.test(token)) error("expected value");
+            var num = Number(token);
+            if (!isFinite(num)) error("number is outside the supported finite range");
+            return num;
+        }
+        var result = value(0);
+        ws();
+        if (i !== src.length) error("unexpected trailing data");
+        return result;
     }
 
     function stringifyJSON(v) {
         function esc(s) {
-            return String(s)
-                .replace(/\\/g, "\\\\")
-                .replace(/"/g, "\\\"")
-                .replace(/\r/g, "\\r")
-                .replace(/\n/g, "\\n")
-                .replace(/\t/g, "\\t");
+            return String(s).replace(/["\\\u0000-\u001F]/g, function (ch) {
+                if (ch === '"' || ch === "\\") return "\\" + ch;
+                if (ch === "\r") return "\\r";
+                if (ch === "\n") return "\\n";
+                return "\\u" + ("000" + ch.charCodeAt(0).toString(16)).slice(-4);
+            });
         }
         if (v === null || v === undefined) return "null";
         var t = typeof v;
@@ -254,8 +335,9 @@ var AEStudio = (function () {
         return baseTimeSec + (stepIndex * fStep) / comp.frameRate;
     }
 
-    function applyStudioEase(prop, presetOrInInf, outInfOpt) {
-        if (!prop || prop.numKeys < 2) return prop;
+    function applyStudioEase(prop, presetOrInInf, outInfOpt, options) {
+        if (options) options.changedKeys = 0;
+        if (!prop || prop.numKeys < 2 || !prop.isInterpolationTypeValid(KeyframeInterpolationType.BEZIER)) return prop;
 
         var inInf = tokens.motionLaws.defaultEaseInfluence; // 85
         var outInf = tokens.motionLaws.defaultEaseInfluence;
@@ -274,19 +356,9 @@ var AEStudio = (function () {
             outInf = (typeof outInfOpt === "number") ? Math.max(0.1, Math.min(100, outInfOpt)) : inInf;
         }
 
-        // Spatial properties (Position / Anchor / POI) require 1D temporal ease array in AE!
+        // Only nonspatial TwoD/ThreeD require multiple temporal handles.
         var vt = prop.propertyValueType;
-        var dim = 1;
-        if (vt === PropertyValueType.TwoD_SPATIAL || vt === PropertyValueType.ThreeD_SPATIAL) {
-            dim = 1;
-        } else if (vt === PropertyValueType.TwoD) {
-            dim = 2;
-        } else if (vt === PropertyValueType.ThreeD) {
-            dim = 3;
-        } else {
-            var kv = prop.keyValue(1);
-            dim = (kv instanceof Array) ? kv.length : 1;
-        }
+        var dim = vt === PropertyValueType.TwoD ? 2 : (vt === PropertyValueType.ThreeD ? 3 : 1);
 
         var eIn = [], eOut = [];
         for (var d = 0; d < dim; d++) {
@@ -295,8 +367,16 @@ var AEStudio = (function () {
         }
 
         for (var k = 1; k <= prop.numKeys; k++) {
+            var inType = prop.keyInInterpolationType(k);
+            var outType = prop.keyOutInterpolationType(k);
+            if (inType === KeyframeInterpolationType.HOLD || outType === KeyframeInterpolationType.HOLD) continue;
+            // Preserve both handles on mixed keys and leave roving keys alone in QA.
+            if (options && options.linearOnly &&
+                (inType !== KeyframeInterpolationType.LINEAR || outType !== KeyframeInterpolationType.LINEAR ||
+                    (prop.isSpatial && prop.keyRoving(k)))) continue;
             prop.setInterpolationTypeAtKey(k, KeyframeInterpolationType.BEZIER, KeyframeInterpolationType.BEZIER);
             prop.setTemporalEaseAtKey(k, eIn, eOut);
+            if (options) options.changedKeys++;
         }
         return prop;
     }
@@ -363,28 +443,78 @@ var AEStudio = (function () {
     // ------------------------------------------------------------------------
     // 5. Carbon Gold-Standard Top-Level Convenience API (AE 2026 Hardened!)
     // ------------------------------------------------------------------------
-    function initProComp(name, w, h, dur, fpsOpt) {
+    // Save an explicit output rate with the comp so it survives QA reloads
+    // and saving/reopening the project. Existing user comment text is retained.
+    var outputFpsTag = /(^|\r\n|\r|\n)\[\[AEStudio:output-fps=(\d+(?:\.\d+)?)\]\](?=$|\r|\n)/;
+
+    function resolveOutputFrameRate(fps, outputPreset, comp) {
+        var profiles = tokens.outputPresets || {};
+        var presetFps;
+        if (outputPreset !== undefined) {
+            if (typeof outputPreset !== "string" || !Object.prototype.hasOwnProperty.call(profiles, outputPreset)) {
+                throw new Error("[AEStudio] Unknown output preset: " + outputPreset);
+            }
+            presetFps = profiles[outputPreset].frameRate;
+        }
+        if (fps !== undefined && presetFps !== undefined && fps !== presetFps) {
+            throw new Error("[AEStudio] frameRate conflicts with output preset: " + outputPreset);
+        }
+        var saved = comp ? outputFpsTag.exec(comp.comment || "") : null;
+        var resolved = (fps !== undefined) ? fps : presetFps;
+        if (resolved === undefined) resolved = saved ? Number(saved[2]) : tokens.compDefaults.frameRate;
+        if (typeof resolved !== "number" || !isFinite(resolved) || resolved < 1 || resolved > 99) {
+            throw new Error("[AEStudio] Expected a frameRate between 1 and 99: " + resolved);
+        }
+        return resolved;
+    }
+
+    function rememberOutputFrameRate(comp, fps) {
+        var tag = "[[AEStudio:output-fps=" + fps + "]]";
+        var comment = comp.comment || "";
+        var updated = outputFpsTag.test(comment)
+            ? comment.replace(outputFpsTag, "$1" + tag)
+            : (comment ? comment + "\n" : "") + tag;
+        if (updated !== comment) {
+            // Adobe truncates item comments beyond 15,999 encoded bytes.
+            // Counting supplementary characters as two units is conservative.
+            var bytes = 0;
+            for (var i = 0; i < updated.length; i++) {
+                var unit = updated.charCodeAt(i);
+                bytes += unit < 128 ? 1 : (unit < 2048 ? 2 : 3);
+            }
+            if (bytes > 15999) throw new Error("[AEStudio] Composition comment is too long to store the output frame rate");
+            comp.comment = updated;
+        }
+        var saved = outputFpsTag.exec(comp.comment || "");
+        if (!saved || Number(saved[2]) !== fps) {
+            throw new Error("[AEStudio] Could not store the output frame rate in the composition comment");
+        }
+    }
+
+    function initProComp(name, w, h, dur, fpsOpt, outputPreset) {
         var cfg = tokens.compDefaults;
-        app.project.bitsPerChannel = cfg.bitsPerChannel; // 16-bit
+        var fps = resolveOutputFrameRate(fpsOpt, outputPreset);
+        if (app.project.bitsPerChannel < cfg.bitsPerChannel) app.project.bitsPerChannel = cfg.bitsPerChannel;
         var comp = app.project.items.addComp(
             name || "Studio_Edit",
             w || cfg.width,
             h || cfg.height,
             1.0,
             dur || 10,
-            fpsOpt || cfg.frameRate
+            fps
         );
+        if (fpsOpt !== undefined || outputPreset !== undefined) rememberOutputFrameRate(comp, fps);
         comp.bgColor = safeColor("obsidianDeep"); // #08090E
         comp.motionBlur = getAestheticModeConfig().motionBlur !== false;
         comp.shutterAngle = cfg.shutterAngle;
         comp.shutterPhase = cfg.shutterPhase;
-        log("[Comp] Initialized '" + comp.name + "' (" + comp.width + "x" + comp.height + " @" + comp.frameRate + "fps, 16-bit)");
+        log("[Comp] Initialized '" + comp.name + "' (" + comp.width + "x" + comp.height + " @" + comp.frameRate + "fps, " + app.project.bitsPerChannel + "-bit)");
         return comp;
     }
 
     function createStudioComp(name, durationSec, opts) {
         var o = opts || {};
-        return initProComp(name, o.width, o.height, durationSec, o.frameRate);
+        return initProComp(name, o.width, o.height, durationSec, o.frameRate, o.outputPreset);
     }
 
     function create3DCameraRig(comp, opts) {
@@ -394,16 +524,15 @@ var AEStudio = (function () {
 
     function applyStudioGlow(layer, opts) {
         var o = opts || {};
-        var hasDeepGlow = false;
-        for (var e = 0; e < app.effects.length; e++) {
-            var dn = (app.effects[e].displayName || "").toLowerCase();
-            if (dn.indexOf("deep glow") >= 0) {
-                addEffect(layer, app.effects[e].matchName, "Studio_DeepGlow");
-                hasDeepGlow = true;
-                break;
+        if (!o.forceNative) {
+            for (var e = 0; e < app.effects.length; e++) {
+                var dn = (app.effects[e].displayName || "").toLowerCase();
+                if (dn.indexOf("deep glow") >= 0) {
+                    addEffect(layer, app.effects[e].matchName, "Studio_DeepGlow");
+                    return;
+                }
             }
         }
-        if (hasDeepGlow && !o.forceNative) return;
 
         var stacks = o.stacks || tokens.finishing.exponentialGlow;
         for (var i = 0; i < stacks.length; i++) {
@@ -487,9 +616,7 @@ var AEStudio = (function () {
     }
 
     function autoPolishAndFinish(comp, opts) {
-        if (!deptsLoaded["08"]) loadDept("08");
         if (!deptsLoaded["00-qa"]) loadDept("00-qa");
-        API.Finishing.applyMasterFinishing(comp, opts);
         return API.QA.run(comp, opts);
     }
 
@@ -647,6 +774,8 @@ var AEStudio = (function () {
         centerAnchorToRect: centerAnchorToRect,
         getSafeBounds: getSafeBounds,
         initProComp: initProComp,
+        resolveOutputFrameRate: resolveOutputFrameRate,
+        rememberOutputFrameRate: rememberOutputFrameRate,
         createStudioComp: createStudioComp,
         create3DCameraRig: create3DCameraRig,
         applyStudioGlow: applyStudioGlow,

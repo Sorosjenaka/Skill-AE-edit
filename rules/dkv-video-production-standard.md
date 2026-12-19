@@ -19,19 +19,19 @@ Setiap kali adik user (atau user) meminta dibuatkan video baru tanpa detail visu
 
 ## 2. Wajib Bedah Link / Video Referensi dengan `rea-video` + `moodreel`
 Setiap kali user/adik memberikan **link video** (Pinterest, Reels, TikTok, YouTube, Instagram, dll.) atau **file video referensi apa pun**:
-- **WAJIB** unduh dan bedah secara menyeluruh memakai skill **`rea-video`** (`rea-video survey` / `decompose` / `tiles` + visual review mandiri) dan **`moodreel`** (kurva easing, energi kamera, ritme beat, transisi, tipografi, palet warna).
+- Untuk file yang diizinkan, bedah memakai skill **`rea-video`** (`survey` / `decompose` / `tiles` + visual review) dan **`moodreel`** (easing, kamera, beat, transisi, tipografi, warna). Untuk link publik, gunakan player, deskripsi, atau caption; jangan mengunduh/mengekstrak tanpa izin atau lisensi yang jelas. Catat bagian yang tidak bisa diverifikasi.
 - Susun `adaptation_plan.json` berdasarkan hasil bedahan nyata sebelum membangun 1 frame pun. Dilarang keras menebak-nebak atau meniru setengah-setengah.
 
 ---
 
 ## 3. Wajib Koneksi & Aplikasi Adobe After Effects 2026 Terbuka (HARD GATE)
-- **SETIAP video WAJIB melewati proses compositing & finishing 16-bit di Adobe After Effects 2026 via MCP `aftereffects` + `aerender.exe`**. Dilarang keras menyerahkan video HTML/FFmpeg mentah atau slideshow kaku tanpa AE 2026!
+- **SETIAP video WAJIB melewati proses compositing & finishing 16 bpc (atau 32 bpc yang sudah aktif) di Adobe After Effects 2026 via MCP `aftereffects` + `aerender.exe`**. Dilarang keras menyerahkan video HTML/FFmpeg mentah atau slideshow kaku tanpa AE 2026!
 - Sebelum memanggil tool MCP `aftereffects` (`ae_context` / `ae_do`), **WAJIB** cek dulu lewat PowerShell:
   `Get-Process AfterFX -ErrorAction SilentlyContinue`
 - Jika `AfterFX` **belum terbuka**:
   - **BERHENTI** dan minta user membuka aplikasi **Adobe After Effects 2026** terlebih dahulu (jika muncul pop-up *Crash Repair Options*, klik **Continue** — jangan Safe Mode/Reset Preferences).
   - Jangan memaksa membuka GUI AE sendiri dan jangan pernah memanggil MCP AE sebelum `AfterFX.exe` benar-benar aktif dan terkoneksi.
-- Setelah `AEStudio.QA.run(comp)` di proyek `30 fps`, **WAJIB re-lock** `comp.frameRate = 30; app.project.bitsPerChannel = 16; app.project.save(...)` agar framerate tidak diam-diam berubah jadi `60 fps`.
+- Jalankan `AEStudio.QA.run(comp)` dengan preset output yang sama seperti komposisi. Verifikasi `30 fps` default atau `60 fps` untuk opt-in eksplisit `studio60`, serta default `16 bpc` tanpa menurunkan project yang sudah `32 bpc`. Jangan hard-set ulang fps/depth sesudah QA; rujuk [kebijakan output repo](../AGENTS.md#output-dan-timing).
 
 ---
 

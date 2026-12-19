@@ -141,4 +141,85 @@
         return fl;
     };
 
+
+    // Prepare shot in a new centered, perpendicular camera. Do not call on a comp
+    // with an existing camera or preanimated/parented plates: those need a matchmove.
+    S.ParallaxFaux3D.bakeMultiplaneCamera = function (comp, planes, opts) {
+        var o = opts || {};
+        var d = o.zoomPx === undefined && comp ? comp.width * 1.388 : o.zoomPx;
+        var start = o.start === undefined ? 0 : o.start;
+        var end = o.end === undefined && comp ? comp.duration : o.end;
+        var delta = o.cameraDelta === undefined ? [0, 0, 0] : o.cameraDelta;
+        var i, j, dx, dy, dz, l, tr, v, s, a, snapshot = [], nearestZ = Infinity;
+        function number(n) { return typeof n === "number" && isFinite(n); }
+        function plain(p) { return p && !p.numKeys && !p.expression && !p.dimensionsSeparated; }
+        if (!comp || !comp.layers || !comp.layers.addCamera || !planes || planes.length < 2 ||
+                !number(d) || d <= 0 || !number(start) || !number(end) || start < 0 ||
+                end > comp.duration || end - start < comp.frameDuration - 0.000001 ||
+                !delta || delta.length !== 3 || !number(delta[0]) || !number(delta[1]) || !number(delta[2])) {
+            throw new Error("[Dept23] Provide two or more still planes, a positive zoom and a valid camera time range.");
+        }
+        if (comp.activeCamera) throw new Error("[Dept23] The comp already has a camera.");
+        for (i = 1; i <= comp.numLayers; i++) {
+            if (comp.layer(i).matchName === "ADBE Camera Layer") throw new Error("[Dept23] The comp already has a camera.");
+        }
+        for (i = 0; i < planes.length; i++) {
+            a = planes[i];
+            l = a && a.layer;
+            if (!l || l.containingComp !== comp || l.locked || l.parent || l.threeDLayer ||
+                    l.enabled === false || l.nullLayer || l.adjustmentLayer || l.collapseTransformation ||
+                    l.inPoint > start || l.outPoint < end || !number(a.z) || d + a.z < d * 0.15) {
+                throw new Error("[Dept23] Duplicate/flatten into clean static 2D plates and supply visible Z depths.");
+            }
+            for (j = 0; j < snapshot.length; j++) {
+                if (snapshot[j].layer === l) throw new Error("[Dept23] A plate may only be used once.");
+            }
+            tr = l.transform;
+            if (!tr || !plain(tr.position) || !plain(tr.scale) || !plain(tr.anchorPoint) || !plain(tr.rotation)) {
+                throw new Error("[Dept23] Bake or flatten plate transforms before projection.");
+            }
+            v = tr.position.value;
+            s = tr.scale.value;
+            if (!v || v.length !== 2 || !s || s.length !== 2 ||
+                    !number(v[0]) || !number(v[1]) || !number(s[0]) || !number(s[1])) {
+                throw new Error("[Dept23] This operation requires 2D position and scale.");
+            }
+            snapshot.push({ layer: l, position: [v[0], v[1]], scale: [s[0], s[1]], motionBlur: l.motionBlur });
+            nearestZ = Math.min(nearestZ, a.z);
+        }
+        dx = delta[0]; dy = delta[1]; dz = delta[2];
+        if (d + nearestZ - dz < d * 0.15) throw new Error("[Dept23] The camera move crosses or approaches the nearest plate.");
+        var cx = comp.width / 2, cy = comp.height / 2, camera = null, result;
+        try {
+            camera = comp.layers.addCamera(o.name || "PARALLAX_PROJECTION", [cx, cy]);
+            camera.autoOrient = AutoOrientType.NO_AUTO_ORIENT;
+            camera.inPoint = start;
+            camera.outPoint = comp.duration;
+            var zoom = camera.property("ADBE Camera Options Group").property("ADBE Camera Zoom");
+            zoom.setValue(d);
+            var pos = camera.transform.position;
+            pos.setValueAtTime(start, [cx, cy, -d]);
+            pos.setValueAtTime(end, [cx + dx, cy + dy, -d + dz]);
+            if (S.applyStudioEase) S.applyStudioEase(pos, "gentle");
+            // No blur/effects during projection; preserve the original plate coverage at the first pose.
+            result = S.ParallaxFaux3D.build25DParallaxScene(comp, planes, { cameraZoomPx: d, autoDepthBlur: false });
+            for (i = 0; i < snapshot.length; i++) {
+                snapshot[i].layer.motionBlur = snapshot[i].motionBlur;
+            }
+        } catch (err) {
+            if (camera) { try { camera.remove(); } catch (ignored) {} }
+            for (i = 0; i < snapshot.length; i++) {
+                var saved = snapshot[i];
+                try {
+                    saved.layer.threeDLayer = false;
+                    saved.layer.transform.position.setValue(saved.position);
+                    saved.layer.transform.scale.setValue(saved.scale);
+                    saved.layer.motionBlur = saved.motionBlur;
+                } catch (ignoredRestore) {}
+            }
+            throw err;
+        }
+        return { camera: camera, planes: result, frameOffset: [cx, cy], zoom: d };
+    };
+
 })(AEStudio);

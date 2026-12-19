@@ -1,10 +1,10 @@
 # AE Studio 10-Department Anti-AI-Slop Architecture (`v3.0.0-master5` Always-On Rule)
 
-Setiap kali membuat, merombak, atau mengadaptasi video motion graphics di Adobe After Effects 2026:
+Alur Dept `00–09` di bawah adalah rute kompatibilitas v3. Untuk pekerjaan pada repo aktif, ikuti [SOP dan kebijakan output saat ini](../AGENTS.md); aturan visual berikut tetap menjadi panduan untuk alur lama.
 
 1. **SOP Adaptasi Video Otomatis**:
    - **ANALISIS DNA (`read_file` + `rea-video` + `moodreel`)**: Bedah video input ke `adaptation_plan.json` (beat timestamps, layout type, camera energy & easing curve, audio/SFX cues, 1 curated scene accent).
-   - **ROUTING DEPARTEMEN (`00`–`09`) VIA TRIGGER RULES**: Baca Trigger Rules (`KAPAN DIPAKAI` & `KAPAN DILARANG`) di `SKILL.md` Dept `01`–`09`, WAJIB load `c:\Users\Refalia\Downloads\Video Motion\ae_studio_10dept\00-core-sdk-and-linter\ae_studio_sdk.jsx` (`AEStudio.loadAllDepartments()`) dan panggil fungsi modular Dept `01`–`09` (terlatih dari 25 video `jayd3nfx`, `Bart_VFX`, `SonduckFilm`, `Bricks`, `STUDIO.X`). **DILARANG KERAS** menulis kode efek/animasi AE mentah dari nol di luar SDK!
+   - **ROUTING DEPARTEMEN (`00`–`09`) VIA TRIGGER RULES**: Baca Trigger Rules (`KAPAN DIPAKAI` & `KAPAN DILARANG`) di `SKILL.md` Dept `01`–`09`, WAJIB load `<workspace>/ae_studio_10dept\00-core-sdk-and-linter\ae_studio_sdk.jsx` (`AEStudio.loadAllDepartments()`) dan panggil fungsi modular Dept `01`–`09` (terlatih dari 25 video `jayd3nfx`, `Bart_VFX`, `SonduckFilm`, `Bricks`, `STUDIO.X`). **DILARANG KERAS** menulis kode efek/animasi AE mentah dari nol di luar SDK!
    - **EKSEKUSI & AUTO-LINTER**: Wajib jalankan `AEStudio.autoPolishAndFinish(comp)` / `AEStudio.QA.run(comp)` (`00-core-sdk-and-linter/auto_polish_qa.jsx`) sebelum render.
    - **VISUAL ANTI-SLOP QA LOOP**: Render preview MP4 + frame screenshots, tonton langsung dengan `read_file`, dan lakukan minimal 2× iterasi perbaikan visual mandiri bila ditemukan 1 saja cacat/kesan AI Slop sebelum lapor selesai.
 
@@ -16,6 +16,6 @@ Setiap kali membuat, merombak, atau mengadaptasi video motion graphics di Adobe 
    - Haram linear keyframe (`applyStudioEase()` dengan 15 preset Speed Graph empiris + `motionBlur = true`, kecuali counter angka & 15fps doc slices).
    - Haram clutter (max 1 Focal Point/shot, headline 4–6 kata, negative space >= 35%, Safe Margin 85%).
    - Haram teks tabrakan/keluar layar (`sourceRectAtTime(time, false)`).
-   - Haram 8-bit banding (`bitsPerChannel = 16`, `frameRate = 60`, ZERO `ADBE Fractal Noise` on GPU CUDA).
+   - Hindari 8-bit banding: default `16 bpc`, pertahankan project yang sudah `32 bpc`. Master default `30 fps`; `60 fps` hanya dengan opt-in output `studio60` dan dipertahankan QA. Untuk rute legacy ini tetap ZERO `ADBE Fractal Noise` pada GPU CUDA.
    - Haram pacing metronom (asymmetric beats).
    - Max 2 font families terverifikasi terinstal per comp (`Poppins` + `Segoe UI Variable`).

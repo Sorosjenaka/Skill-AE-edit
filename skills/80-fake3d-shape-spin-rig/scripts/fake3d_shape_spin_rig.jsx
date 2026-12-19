@@ -486,4 +486,86 @@
         return tr;
     };
 
+
+    // Spin the existing matte/controller rig; travel is measured in wrap-layer pixels,
+    // not degrees. No automatic seamless claim: use a periodic label and measure its repeat.
+    S.Fake3DRig.bakeControlledSpin = function (rig, start, end, travelPx) {
+        var p = rig && rig.spinSlider;
+        function number(n) { return typeof n === "number" && isFinite(n); }
+        if (!p || !rig.logoLayer || !rig.matteLayer || !rig.nullL || !number(start) || !number(end) ||
+                !number(travelPx) || !travelPx || !number(p.value) || p.numKeys || p.expression ||
+                start < rig.logoLayer.inPoint || end > rig.logoLayer.outPoint || end <= start ||
+                !rig.logoLayer.hasTrackMatte || rig.logoLayer.trackMatteLayer !== rig.matteLayer) {
+            throw new Error("[Dept80] Supply an unkeyed, matted spin rig, in-range times and a measured nonzero wrap travel.");
+        }
+        var base = p.value;
+        try {
+            p.setValueAtTime(start, base);
+            p.setValueAtTime(end, base + travelPx);
+            p.setInterpolationTypeAtKey(1, KeyframeInterpolationType.LINEAR, KeyframeInterpolationType.LINEAR);
+            p.setInterpolationTypeAtKey(2, KeyframeInterpolationType.LINEAR, KeyframeInterpolationType.LINEAR);
+        } catch (err) {
+            try { while (p.numKeys > 0) p.removeKey(p.numKeys); p.setValue(base); } catch (ignored) {}
+            throw err;
+        }
+        return p;
+    };
+
+    // Already-cut subject can extend past a photo frame without leaking the underlying plate.
+    // Install an explicit nonadjacent matte in AE 2026; do not rearrange existing siblings.
+    S.Fake3DRig.bakeAlphaPhotoPopout = function (photo, matte, cutout, opts) {
+        var o = opts || {};
+        var comp = photo && photo.containingComp;
+        var start = o.start, end = o.end;
+        var offset = o.offsetPx === undefined ? [0, -40] : o.offsetPx;
+        var scalePct = o.scalePct === undefined ? 108 : o.scalePct;
+        function number(n) { return typeof n === "number" && isFinite(n); }
+        function clean(l) {
+            return l && l.containingComp === comp && !l.locked && !l.nullLayer && !l.adjustmentLayer &&
+                !l.threeDLayer && !l.parent && l.enabled && l.inPoint <= start && l.outPoint >= end;
+        }
+        function plain(p) {
+            return p && !p.numKeys && !p.expression && !p.dimensionsSeparated && p.value && p.value.length === 2 &&
+                number(p.value[0]) && number(p.value[1]);
+        }
+        if (!comp || !number(start) || !number(end) || start < 0 || end > comp.duration ||
+                end - start < comp.frameDuration - 0.000001 ||
+                !clean(photo) || !clean(cutout) || !clean(matte) || photo === matte || cutout === matte ||
+                photo === cutout || photo.hasTrackMatte || cutout.hasTrackMatte || matte.hasTrackMatte || matte.isTrackMatte ||
+                cutout.index >= photo.index || typeof photo.setTrackMatte !== "function" || typeof photo.removeTrackMatte !== "function" ||
+                !offset || offset.length !== 2 || !number(offset[0]) || !number(offset[1]) ||
+                Math.abs(offset[0]) > comp.width || Math.abs(offset[1]) > comp.height ||
+                !number(scalePct) || scalePct < 80 || scalePct > 160 ||
+                !cutout.transform || !plain(cutout.transform.position) || !plain(cutout.transform.scale)) {
+            throw new Error("[Dept80] Supply a flat photo, a dedicated alpha matte and a clean cutout above the photo.");
+        }
+        var p = cutout.transform.position, s = cutout.transform.scale;
+        var p0 = p.value, s0 = s.value;
+        var oldMatteEnabled = matte.enabled;
+        try {
+            photo.setTrackMatte(matte, TrackMatteType.ALPHA);
+            if (!photo.hasTrackMatte || photo.trackMatteLayer !== matte) throw new Error("[Dept80] The host did not install the intended Alpha Matte.");
+            matte.enabled = false;
+            p.setValueAtTime(start, p0);
+            s.setValueAtTime(start, s0);
+            p.setValueAtTime(end, [p0[0] + offset[0], p0[1] + offset[1]]);
+            s.setValueAtTime(end, [s0[0] * scalePct / 100, s0[1] * scalePct / 100]);
+            p.setInterpolationTypeAtKey(1, KeyframeInterpolationType.BEZIER, KeyframeInterpolationType.BEZIER);
+            p.setInterpolationTypeAtKey(2, KeyframeInterpolationType.BEZIER, KeyframeInterpolationType.BEZIER);
+            s.setInterpolationTypeAtKey(1, KeyframeInterpolationType.BEZIER, KeyframeInterpolationType.BEZIER);
+            s.setInterpolationTypeAtKey(2, KeyframeInterpolationType.BEZIER, KeyframeInterpolationType.BEZIER);
+            var e = new KeyframeEase(0, 42), posEase = [e], scaleEase = [e, e];
+            p.setTemporalEaseAtKey(1, posEase, posEase);
+            p.setTemporalEaseAtKey(2, posEase, posEase);
+            s.setTemporalEaseAtKey(1, scaleEase, scaleEase);
+            s.setTemporalEaseAtKey(2, scaleEase, scaleEase);
+        } catch (err) {
+            try { photo.removeTrackMatte(); matte.enabled = oldMatteEnabled; } catch (ignoredMatte) {}
+            try { while (p.numKeys > 0) p.removeKey(p.numKeys); p.setValue(p0); } catch (ignoredPos) {}
+            try { while (s.numKeys > 0) s.removeKey(s.numKeys); s.setValue(s0); } catch (ignoredScale) {}
+            throw err;
+        }
+        return { photo: photo, matte: matte, cutout: cutout };
+    };
+
 })(AEStudio);

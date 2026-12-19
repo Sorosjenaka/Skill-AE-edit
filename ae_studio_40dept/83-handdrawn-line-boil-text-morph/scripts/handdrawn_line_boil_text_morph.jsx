@@ -88,8 +88,9 @@
         _setContVelEase(tEnd, 3, 0, 65);
 
         // Apply ink roughen edge boil (`Border 5, Scale 400, Choker 1.5`)
+        var inkReport = null;
         if (o.inkBoil !== false) {
-            S.LineBoilMorph.applyOrganicInkBoil(lineLayer, {
+            inkReport = S.LineBoilMorph.applyOrganicInkBoil(lineLayer, {
                 isBlob: false,
                 boilFps: o.boilFps || 8,
                 boilSpeed: o.boilSpeed || 0
@@ -124,7 +125,7 @@
         }
 
         S.log("[Dept83-LineBoil] Built Continuous Line Rig (Velocity 10 mid, inkBoil=" + (o.inkBoil !== false) + ").");
-        return { lineLayer: lineLayer, trim: trim, controlNull: ctrlNull, camera: cam };
+        return { lineLayer: lineLayer, trim: trim, controlNull: ctrlNull, camera: cam, ink: inkReport };
     };
 
     // 2. Parallel Offset Speed Lines (`Start 20 -> End 40` animated via `Offset`, 80/80 ease)
@@ -219,17 +220,29 @@
         _setFx(re, "ADBE Roughen Edges-0004", "Fractal Influence", o.influence || 1.0);
         _setFx(re, "ADBE Roughen Edges-0005", "Scale", scale);
 
-        if (o.boilSpeed && o.boilSpeed > 0) {
-            var ev = _fxProp(re, "ADBE Roughen Edges-0007", "Evolution");
-            if (ev) ev.expression = "posterizeTime(" + (o.boilFps || 8) + "); time * " + o.boilSpeed + ";";
-        } else if (o.seedBoil !== false && o.animateSeed) {
-            var rnd = _fxProp(re, "ADBE Roughen Edges-0009", "Random Seed");
-            if (rnd) rnd.expression = "posterizeTime(" + (o.boilFps || 8) + "); Math.floor(random(0, 999));";
-        }
+        var animated = false;
+        try {
+            if (o.boilSpeed && o.boilSpeed > 0) {
+                // Do not fall back to a numbered slot: host versions expose other controls there.
+                var ev = re && re.property("Evolution");
+                if (ev && ev.canSetExpression && typeof ev.value === "number") {
+                    ev.expression = "posterizeTime(" + (o.boilFps || 8) + "); time * " + o.boilSpeed + ";";
+                    animated = ev.expressionEnabled && !ev.expressionError;
+                    if (!animated) ev.expression = "";
+                }
+            } else if (o.seedBoil !== false && o.animateSeed) {
+                var rnd = re && re.property("Random Seed");
+                if (rnd && rnd.canSetExpression && typeof rnd.value === "number") {
+                    rnd.expression = "var hz = " + (o.boilFps || 8) + "; posterizeTime(hz); seedRandom(Math.floor(time * hz), true); Math.floor(random(0, 999));";
+                    animated = rnd.expressionEnabled && !rnd.expressionError;
+                    if (!animated) rnd.expression = "";
+                }
+            }
+        } catch (eBoil) { S.log("[Dept83-WARN] Ink boil control unavailable: " + eBoil); }
 
         var ch = S.addEffect(layer, "ADBE Simple Choker", "Organic_InkChoker");
         _setFx(ch, "ADBE Simple Choker-0001", "Choke Matte", choke);
-        return { roughen: re, choker: ch };
+        return { roughen: re, choker: ch, animated: animated };
     };
 
     // 5. Camera-Wide Paper Texture Overlay (`Motion Tile + Mirror Edges`, `Overlay 50%`)
@@ -420,6 +433,45 @@
 
         S.log("[Dept83-LineBoil] Added Surface-Only Shine (Extrusion=0 matte) + 4-pt rounded Polystar gleam.");
         return { shineLayer: shine, matteLayer: matteLyr, mattePrecomp: mattePre, starGleam: star };
+    };
+
+
+    // Reuse the Trim Paths rig without creating a competing camera. Opt-in actual
+    // animated roughness, not a low-fps project/comp or a baked paper texture.
+    S.LineBoilMorph.createCutoutInkAccent = function (comp, path, opts) {
+        var o = opts || {};
+        var t0 = o.startTime === undefined ? 0 : o.startTime;
+        var duration = o.duration === undefined ? 0.6 : o.duration;
+        var fps = o.boilFps === undefined ? 8 : o.boilFps;
+        var speed = o.boilSpeed === undefined ? 48 : o.boilSpeed;
+        function number(n) { return typeof n === "number" && isFinite(n); }
+        if (!comp || !comp.layers || !path || !path.vertices || path.vertices.length < 2 ||
+                !path.inTangents || path.inTangents.length !== path.vertices.length ||
+                !path.outTangents || path.outTangents.length !== path.vertices.length ||
+                !number(t0) || t0 < 0 || !number(duration) || duration < comp.frameDuration ||
+                t0 + duration > comp.duration || !number(fps) || fps < 8 || fps > 12 ||
+                !number(speed) || speed <= 0 || speed > 180) {
+            throw new Error("[Dept83] Supply a valid Bezier path and a visible range; ink boil must be 8-12 fps.");
+        }
+        for (var i = 0; i < path.vertices.length; i++) {
+            var v = [path.vertices[i], path.inTangents[i], path.outTangents[i]];
+            for (var j = 0; j < v.length; j++) {
+                if (!v[j] || v[j].length !== 2 || !number(v[j][0]) || !number(v[j][1])) {
+                    throw new Error("[Dept83] Non-finite 2D Bezier coordinate.");
+                }
+            }
+        }
+        var rig = S.LineBoilMorph.createContinuousLineFollowRig(comp, path, {
+            attachCamera: false, inkBoil: true, boilFps: fps, boilSpeed: speed,
+            startTime: t0, duration: duration, name: o.name, strokeColor: o.strokeColor, strokeWidth: o.strokeWidth
+        });
+        rig.lineLayer.threeDLayer = false;
+        rig.lineLayer.motionBlur = false;
+        rig.warnings = [];
+        if (!rig.ink || !rig.ink.animated) {
+            rig.warnings.push("Draw-on added; this host did not expose an editable Roughen Edges Evolution control.");
+        }
+        return rig;
     };
 
 })(AEStudio);

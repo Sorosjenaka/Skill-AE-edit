@@ -1,6 +1,7 @@
 ---
 name: bart-vfx-ae2026-mastery
-description: Complete native Adobe After Effects 2026 motion-craft, SaaS/Apple UI animation, 3D camera choreography, stylization, and ExtendScript ES3 expression toolkit distilled from 12 @Bart_VFX masterclasses (~4+ hours: Viral SaaS/Stripe, Trending Apple UI, Apple Motion Graphics, Anti-Cheap Motion, Stylize/Poster-to-3D, 5 Movement Ideas, 3D Camera, Match-Cut, 2026 Luxury Transitions). Activate whenever building or upgrading any After Effects 2026 composition, kinetic UI, 3D parallax scene, or ExtendScript builder via aftereffects MCP.
+description: >-
+  Complete native Adobe After Effects 2026 motion-craft, SaaS/Apple UI animation, 3D camera choreography, stylization, and ExtendScript ES3 expression toolkit distilled from 12 @Bart_VFX masterclasses (~4+ hours: Viral SaaS/Stripe, Trending Apple UI, Apple Motion Graphics, Anti-Cheap Motion, Stylize/Poster-to-3D, 5 Movement Ideas, 3D Camera, Match-Cut, 2026 Luxury Transitions). Activate whenever building or upgrading any After Effects 2026 composition, kinetic UI, 3D parallax scene, or ExtendScript builder via aftereffects MCP.
 ---
 
 # `bart-vfx-ae2026-mastery` — Legacy Reference (Consolidated into AE Studio 10-Department SDK)

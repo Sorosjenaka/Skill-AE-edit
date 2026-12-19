@@ -2,7 +2,7 @@
 // AE_STUDIO_40DEPT — Department 15: Editorial Font Styling & Designer Pairing
 // DNA: Bart_VFX (oveMo0zgiqI), STUDIO.X (_-ICKROJbwk), Bricks (RdsmHq1VdAc)
 //
-// Verified Local Windows Fonts on User Machine:
+// Candidate PostScript names; never assume a host has these faces:
 //   - Geometric Modern Sans: Poppins-Black, Poppins-Bold, Poppins-SemiBold,
 //     Poppins-Light, LTSuperior-Bold, LTSuperior-Light, SegoeUIVariable-BoldDisplay
 //   - Luxury Editorial Serif Italic: BodoniMT-Italic, BodoniMT-BoldItalic,
@@ -22,7 +22,7 @@
 (function (S) {
     S.FontStyling = {};
 
-    // Verified locally installed font pairings (zero missing-font fallback risk!)
+    // Editorial presets; exact availability is checked on the running AE host.
     S.FontStyling.PAIRINGS = {
         apple_luxury: {
             sansBold: "Poppins-SemiBold",
@@ -58,16 +58,132 @@
         }
     };
 
+    function fontError(message) { throw new Error("[Dept15] " + message); }
+
+    // Read-only snapshot, no activation, scanning of disk or probing by assigning a name.
+    S.FontStyling.fontInventory = function () {
+        var api = (typeof app !== "undefined") ? app.fonts : null;
+        var families = api && api.allFonts;
+        if (!families || typeof families.length !== "number") {
+            fontError("Font inventory unavailable. Run in After Effects 24+ with app.fonts.allFonts.");
+        }
+        var out = [], i, j, face;
+        for (i = 0; i < families.length; i++) {
+            for (j = 0; j < families[i].length; j++) {
+                face = families[i][j];
+                if (face && face.isSubstitute === false && face.postScriptName) out.push(face);
+            }
+        }
+        return out;
+    };
+
+    S.FontStyling.resolveInstalledFont = function (names, inventory) {
+        if (typeof names === "string") names = [names];
+        if (!names || !names.length || typeof names.join !== "function") fontError("Pass one or more exact PostScript names in preference order.");
+        var faces = inventory || S.FontStyling.fontInventory(), i, j, match;
+        for (i = 0; i < names.length; i++) {
+            if (typeof names[i] !== "string" || !names[i].length) fontError("Invalid PostScript name.");
+            match = null;
+            for (j = 0; j < faces.length; j++) {
+                if (faces[j].isSubstitute !== false || faces[j].postScriptName !== names[i]) continue;
+                if (match) fontError("Duplicate installed PostScript name: " + names[i] + ". Disable the duplicate or choose another face.");
+                match = faces[j];
+            }
+            if (match) return match;
+        }
+        fontError("No installed face matched: " + names.join(", ") + ". Activate one or pass exact names from fontInventory().");
+    };
+
+    function roleFont(pair, o, role, inventory) {
+        var names = o.fonts && o.fonts[role] !== undefined ? o.fonts[role] : pair[role];
+        return S.FontStyling.resolveInstalledFont(names, inventory);
+    }
+
+    function preset(o) {
+        var name = o.pairing || "apple_luxury";
+        if (!Object.prototype.hasOwnProperty.call(S.FontStyling.PAIRINGS, name)) fontError("Unknown pairing: " + name);
+        return S.FontStyling.PAIRINGS[name];
+    }
+
+    function typeNumber(value, fallback, low, high, label) {
+        var n = value === undefined ? fallback : value;
+        if (typeof n !== "number" || !isFinite(n) || n < low || n > high) fontError(label + " must be a finite number in [" + low + ", " + high + "].");
+        return n;
+    }
+
+    function typeExpr(prop, expr) {
+        if (!prop || !prop.canSetExpression) fontError("Host cannot set this layout expression.");
+        prop.expression = expr;
+        if (!prop.expressionEnabled || prop.expressionError) fontError("Optical layout expression: " + prop.expressionError);
+    }
+
+    // Single-line two-run lockup. Layer Controls survive layer renames/reordering.
+    S.FontStyling.createLiveOpticalPair = function (comp, lead, accent, opts) {
+        var o = opts || {}, pair = preset(o), faces = S.FontStyling.fontInventory();
+        if (typeof lead !== "string" || typeof accent !== "string" || !/\S/.test(lead) || !/\S/.test(accent) || /[\r\n]/.test(lead + accent)) fontError("Use two nonempty single-line text runs.");
+        var sans = roleFont(pair, o, "sansBold", faces), serif = roleFont(pair, o, "serifItalic", faces);
+        var size = typeNumber(o.fontSize, 86, 1, 1000, "fontSize");
+        var gap = typeNumber(o.gapPx, Math.round(size * 0.21), -size / 2, size * 2, "gapPx");
+        var shift = typeNumber(o.accentBaselinePx, 0, -size, size, "accentBaselinePx");
+        var maxW = typeNumber(o.maxWidthPx, comp.width * 0.85, 1, 30000, "maxWidthPx");
+        var x = typeNumber(o.x, comp.width / 2, -30000, 30000, "x"), y = typeNumber(o.y, comp.height / 2, -30000, 30000, "y");
+        var made = [], i, text = [], ctrl;
+        function control(kind, name, val) {
+            var fx = ctrl.property("ADBE Effect Parade");
+            if (!fx.canAddProperty(kind)) fontError("Host cannot add " + kind);
+            var e = fx.addProperty(kind); e.name = name; e.property(1).setValue(val);
+        }
+        try {
+            ctrl = comp.layers.addShape(); made.push(ctrl);
+            ctrl.startTime = 0; ctrl.inPoint = 0; ctrl.outPoint = comp.duration;
+            ctrl.name = o.name || "OPTICAL PAIR"; ctrl.transform.anchorPoint.setValue([0, 0]); ctrl.transform.position.setValue([x, y]);
+            for (i = 0; i < 2; i++) {
+                var lyr = comp.layers.addText(i ? accent : lead); made.push(lyr); text.push(lyr);
+                lyr.startTime = 0; lyr.inPoint = 0; lyr.outPoint = comp.duration;
+                lyr.name = ctrl.name + (i ? " / Accent" : " / Lead"); lyr.parent = ctrl;
+                lyr.transform.anchorPoint.setValue([0, 0]);
+                var tp = lyr.property("ADBE Text Properties").property("ADBE Text Document"), td = tp.value;
+                td.resetCharStyle(); td.resetParagraphStyle();
+                td.fontObject = i ? serif : sans; td.fontSize = i ? size * pair.serifScaleBoost : size;
+                if (typeof AutoKernType === "undefined" || AutoKernType.OPTICAL_KERN === undefined) fontError("Optical kerning is unavailable; run in After Effects 24+.");
+                td.autoKernType = AutoKernType.OPTICAL_KERN;
+                td.tracking = i ? pair.serifTracking : pair.sansTracking;
+                td.justification = ParagraphJustification.LEFT_JUSTIFY;
+                td.applyFill = true; td.applyStroke = false;
+                td.fillColor = S.safeColor(i ? (o.accentColor || "iceCyan") : (o.color || "offWhite"));
+                tp.setValue(td);
+                var assigned = tp.value.fontObject;
+                if (!assigned || assigned.isSubstitute || assigned.postScriptName !== (i ? serif : sans).postScriptName) fontError("Font changed during layout. Refresh the font inventory and retry.");
+            }
+            control("ADBE Layer Control", "Lead run", text[0].index);
+            control("ADBE Layer Control", "Accent run", text[1].index);
+            control("ADBE Slider Control", "Ink gap px", gap);
+            control("ADBE Slider Control", "Accent baseline px", shift);
+            control("ADBE Slider Control", "Max width px", maxW);
+            var metrics = 'var a=c.effect("Lead run")(1).sourceRectAtTime(time,false);\n' +
+                'var b=c.effect("Accent run")(1).sourceRectAtTime(time,false);\n' +
+                'var g=c.effect("Ink gap px")(1); var w=a.width+g+b.width;\n';
+            typeExpr(text[0].transform.position, 'var c=parent;\n' + metrics + '[-w/2-a.left,0];');
+            typeExpr(text[1].transform.position, 'var c=parent;\n' + metrics + '[-w/2+a.width+g-b.left,c.effect("Accent baseline px")(1)];');
+            typeExpr(ctrl.transform.scale, 'var c=thisLayer;\n' + metrics + 'var s=100*Math.min(1,Math.max(1,c.effect("Max width px")(1))/Math.max(1,w)); [s,s];');
+            return { controller: ctrl, lead: text[0], accent: text[1], fonts: [sans.postScriptName, serif.postScriptName] };
+        } catch (e) {
+            for (i = made.length - 1; i >= 0; i--) made[i].remove();
+            throw e;
+        }
+    };
+
     function _applyTextReveal(layer, startTime, dur, yOffset) {
         var anim = layer.property("ADBE Text Properties").property("ADBE Text Animators").addProperty("ADBE Text Animator");
         anim.name = "Editorial_Rise_Reveal";
         var props = anim.property("ADBE Text Animator Properties");
-        props.addProperty("ADBE Text Position 3D").setValue([0, yOffset || 44, 0]);
+        var pos = props.addProperty("ADBE Text Position 3D");
+        pos.setValue(pos.value.length === 3 ? [0, yOffset || 44, 0] : [0, yOffset || 44]);
         props.addProperty("ADBE Text Opacity").setValue(0);
         var sel = anim.property("ADBE Text Selectors").addProperty("ADBE Text Selector");
         S.safeSet(sel.property("ADBE Text Range Advanced"), "ADBE Text Range Type2", 1, "chars");
         S.safeSet(sel.property("ADBE Text Range Advanced"), "ADBE Text Range Shape", 2, "rampUp");
-        S.safeSet(sel.property("ADBE Text Range Advanced"), "ADBE Text Levels Ease High", 75, "easeHigh");
+        S.safeSet(sel.property("ADBE Text Range Advanced"), "ADBE Text Levels Max Ease", 75, "easeHigh");
         var off = sel.property("ADBE Text Percent Offset");
         off.setValueAtTime(startTime, -100);
         off.setValueAtTime(startTime + (dur || 0.58), 100);
@@ -78,7 +194,13 @@
     // segments: [{ text: "Build", style: "sans" }, { text: "timeless", style: "serifItalic", color: "iceCyan" }, { text: "systems", style: "sans" }]
     S.FontStyling.createEditorialPairedHeadline = function (comp, segments, opts) {
         var o = opts || {};
-        var pair = S.FontStyling.PAIRINGS[o.pairing || "apple_luxury"] || S.FontStyling.PAIRINGS.apple_luxury;
+        var pair = preset(o), inventory = S.FontStyling.fontInventory(), resolved = {}, k, style, role;
+        if (!segments || !segments.length) fontError("Supply at least one headline segment.");
+        for (k = 0; k < segments.length; k++) {
+            style = segments[k].style;
+            role = (style === "serifItalic" || style === "serif") ? "serifItalic" : ((style === "sansLight" || style === "light") ? "sansLight" : "sansBold");
+            if (!resolved[role]) resolved[role] = roleFont(pair, o, role, inventory);
+        }
         var baseSize = o.fontSize || 92;
         var gapPx = (o.wordGapPx !== undefined) ? o.wordGapPx : Math.round(baseSize * 0.28);
         var inT = (o.inPoint !== undefined) ? o.inPoint : 0;
@@ -112,7 +234,7 @@
             var doc = tp.value;
             var isSerif = (seg.style === "serifItalic" || seg.style === "serif");
             var isLight = (seg.style === "sansLight" || seg.style === "light");
-            doc.font = isSerif ? pair.serifItalic : (isLight ? pair.sansLight : pair.sansBold);
+            doc.fontObject = isSerif ? resolved.serifItalic : (isLight ? resolved.sansLight : resolved.sansBold);
             doc.fontSize = isSerif ? Math.round(baseSize * pair.serifScaleBoost) : baseSize;
             doc.tracking = isSerif ? pair.serifTracking : pair.sansTracking;
             doc.fillColor = S.safeColor(seg.color || (isSerif ? S.tokens.palette.defaultSceneAccent : "offWhite"));
@@ -203,7 +325,8 @@
     // 3. Extreme Weight-Contrast Editorial Stack (Light Eyebrow + Heavy Headline + Hairline Rule)
     S.FontStyling.createWeightContrastLockup = function (comp, eyebrowStr, heroStr, opts) {
         var o = opts || {};
-        var pair = S.FontStyling.PAIRINGS[o.pairing || "apple_luxury"];
+        var pair = preset(o), inventory = S.FontStyling.fontInventory();
+        var light = roleFont(pair, o, "sansLight", inventory), bold = roleFont(pair, o, "sansBold", inventory);
         var inT = (o.inPoint !== undefined) ? o.inPoint : 0;
         var outT = (o.outPoint !== undefined) ? o.outPoint : comp.duration;
         var cx = (o.x !== undefined) ? o.x : comp.width * 0.5;
@@ -225,7 +348,7 @@
         eye.outPoint = outT;
         var ep = eye.property("ADBE Text Properties").property("ADBE Text Document");
         var ed = ep.value;
-        ed.font = pair.sansLight;
+        ed.fontObject = light;
         ed.fontSize = o.eyebrowSize || 22;
         ed.tracking = 220;
         ed.fillColor = S.safeColor(o.accentColor || "slateSecondary");
@@ -245,7 +368,7 @@
         hero.outPoint = outT;
         var hp = hero.property("ADBE Text Properties").property("ADBE Text Document");
         var hd = hp.value;
-        hd.font = pair.sansBold;
+        hd.fontObject = bold;
         hd.fontSize = o.heroSize || 104;
         hd.tracking = -42;
         hd.fillColor = S.safeColor("offWhite");

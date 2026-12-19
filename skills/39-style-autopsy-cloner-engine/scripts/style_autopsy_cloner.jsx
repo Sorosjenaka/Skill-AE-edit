@@ -24,10 +24,19 @@
     };
 
     // Build an AE 2026 Comp scaffold pre-wired to match a reference video's DNA!
-    S.AutopsyCloner.scaffoldCompFromFingerprint = function (fingerprintOrPath, compName) {
+    S.AutopsyCloner.scaffoldCompFromFingerprint = function (fingerprintOrPath, compName, opts) {
         var fp = (typeof fingerprintOrPath === "string")
             ? S.AutopsyCloner.loadStyleFingerprint(fingerprintOrPath)
             : fingerprintOrPath;
+
+        var o = opts || {};
+        var fmt = fp.format || { width: 1920, height: 1080, duration_sec: 15 };
+        // Legacy V1 recommended_ae_fps values were automatic, not an explicit 60 fps request.
+        var requested = (o.frameRate !== undefined) ? o.frameRate : fmt.requested_ae_fps;
+        var projectFps = (requested === undefined || requested === null) ? 30 : Number(requested);
+        if (projectFps !== 30 && projectFps !== 60) {
+            throw new Error("[Dept39-AutopsyCloner] frameRate must be the 30 or 60 fps preset.");
+        }
 
         var depts = fp.recommended_departments || ["01", "02", "03", "07", "08"];
         for (var i = 0; i < depts.length; i++) {
@@ -36,14 +45,13 @@
             try { S.loadDept(dk); } catch (e) { S.log("[Dept39-Warn] Skip dept " + dk + ": " + e.toString()); }
         }
 
-        var fmt = fp.format || { width: 1920, height: 1080, duration_sec: 15, recommended_ae_fps: 60 };
         var isVert = (fmt.height > fmt.width);
         var comp;
         if (isVert && S.Vertical9x16) {
             comp = S.Vertical9x16.initVertical9x16Comp(
                 compName || ("CLONE_9x16_" + fp.genre_classification),
                 fmt.duration_sec,
-                { frameRate: fmt.recommended_ae_fps || 60 }
+                { frameRate: projectFps }
             );
         } else {
             comp = S.initProComp(
@@ -51,7 +59,7 @@
                 fmt.width >= 1080 ? fmt.width : 1920,
                 fmt.height >= 1080 ? fmt.height : 1080,
                 fmt.duration_sec,
-                fmt.recommended_ae_fps || 60
+                projectFps
             );
         }
 
@@ -91,6 +99,7 @@
             rig: rig,
             markerNull: markerNull,
             fingerprint: fp,
+            frameRate: projectFps,
             accentToken: dna.curated_accent_token || S.tokens.palette.defaultSceneAccent,
             loadedDepartments: depts
         };

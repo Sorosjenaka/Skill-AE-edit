@@ -1,10 +1,10 @@
 {
-  "repo_root": "c:\\Users\\Refalia\\Downloads\\Video Motion\\Skill-AE-edit",
-  "highest_folder_number": 79,
-  "next_new_folder_number": 80,
+  "repo_root": ".",
+  "highest_folder_number": 84,
+  "next_new_folder_number": 85,
   "counts": {
-    "skills_numbered": 80,
-    "ae_studio_40dept_numbered": 40,
+    "skills_numbered": 85,
+    "ae_studio_40dept_numbered": 45,
     "skills_other": 194
   },
   "skills_numbered": [
@@ -17,7 +17,7 @@
         "auto_polish_qa.jsx"
       ],
       "ref_count": 0,
-      "summary": ">-"
+      "summary": "Department 00 of the AE Studio 10-Department Anti-AI-Slop Architecture (v3.0.0-master5, trained on 25 tutorials across jayd3nfx, Bart_VFX, SonduckFilm, Bricks, and STUDIO.X). Provides the unified IIFE ExtendScript SDK (`ae_studio_sdk.jsx` with 15 empirically measured Speed Graph presets & Bricks Eased Bounce), verified Windows/AE 2026 `design_tokens.json` (`Poppins` + `Segoe UI Variable`, Rich Obsidian `#08090E`, Light Studio `#ECEEF1`), and mandatory pre-render validator (`auto_polish_qa.jsx`). Activate FIRST on every Adobe After Effects 2026 task before Departments 01-09."
     },
     {
       "num": 1,
@@ -27,7 +27,7 @@
         "director_pacing.jsx"
       ],
       "ref_count": 4,
-      "summary": ">-"
+      "summary": "Department 01 of the AE Studio 10-Department Architecture (DNA: jayd3nfx, Bart_VFX, SonduckFilm, Bricks). Decomposes reference videos into `adaptation_plan.json`, enforces asymmetric pacing (fast hooks 0.8s-1.5s, UI/data beats 2.6s-4.0s), 1 Focal Point per shot, 4-6 word headlines, infinite 3D scene chaining, modular swappable UI shells, and optional 15fps documentary posterization. Activate immediately after analyzing any reference video before writing AE scene code."
     },
     {
       "num": 2,
@@ -37,7 +37,7 @@
         "camera_rig_transitions.jsx"
       ],
       "ref_count": 14,
-      "summary": ">-"
+      "summary": "Department 02 of the AE Studio 10-Department Architecture (DNA: jayd3nfx, Bart_VFX, Bricks, STUDIO.X). Builds the canonical 3-Tier 3D Camera Null Rig (`Null_Continuous_Drift -> Null_XY_Pan -> Null_Z_Zoom_Orbit -> STUDIO_CAM_3D`), Overlapping Momentum Null chains (zero dead-stops), Bricks Matched-Momentum J-to-L Spin Cuts, jayd3nfx 3D Tunnel Roll Dive, STUDIO.X 3D Word Cascade pullback, native Flow Hyperslide Transition, and Bart_VFX 2026 60fps-scaled micro-transitions."
     },
     {
       "num": 3,
@@ -46,8 +46,8 @@
       "jsx_files": [
         "typography_kinetic_text.jsx"
       ],
-      "ref_count": 9,
-      "summary": ">-"
+      "ref_count": 16,
+      "summary": "Department 03 of the AE Studio 10-Department Architecture (DNA: jayd3nfx, Bricks, SonduckFilm, STUDIO.X). Builds kinetic typography strictly via native AE Text Animators (per-word/char Position Y + Opacity + Blur, Bricks Dual-Animator Style 4 Bonus, Tracking Swirl Style 3, Char Pop-Rise Style 2, jayd3nfx Mixed Editorial Lockup & 3D Circular Orbit Ring, STUDIO.X Prismatic Hollow Outline Reveal, SonduckFilm 3D Scene-Integrated Title). ZERO crude layer-scale pops, ZERO emojis, strict 2-font Design Tokens (`Poppins` + `Segoe UI Variable`)."
     },
     {
       "num": 4,
@@ -57,7 +57,7 @@
         "liquid_glass_ui_cards.jsx"
       ],
       "ref_count": 7,
-      "summary": ">-"
+      "summary": "Department 04 of the AE Studio 10-Department Architecture (DNA: Bricks @bricksdept, STUDIO.X, SonduckFilm). Builds Apple-style Optical Refractive Liquid Glass (`CC Glass` + 200% Ambient Light OR `Displacement Map` + Dual Orthogonal Edge-Only `CC Light Sweep` rim), fast 4-layer dark obsidian frosted cards (zero 3D Z-fighting), Light-Mode `#ECEEF1` frosted Bento cards, Parametric Single-Shape Morphing (`Card -> Square -> Circle -> Pill`) with Bricks Eased Bounce, Spatial-Distance UI Stagger (`100%` in-inf), 2D `toComp()` cursor clicks, and 3D extruded metallic glass cursors."
     },
     {
       "num": 5,
@@ -67,7 +67,7 @@
         "spatial_compositing_3d.jsx"
       ],
       "ref_count": 10,
-      "summary": ">-"
+      "summary": "Department 05 of the AE Studio 10-Department Architecture (DNA: Bart_VFX, jayd3nfx, SonduckFilm, Bricks, STUDIO.X). Constructs true multi-plane 3D Z-Space (BG +900 / Mid 0 / FG -350 with perspective scale compensation), Bart_VFX selective per-plane graduated Box Blur & horizon masked blur (keeping 3D text/sky crisp), 5-column documentary vertical slices (`8f@60fps` domino), STUDIO.X native 3D extruded rings/logos with 3-point spotlights, tilted 3D grid floor + shadow catcher, Motion Tile parallax extension, auto BG dim+blur, and 3D CC Particle World soft bokeh (all 6 guides OFF)."
     },
     {
       "num": 6,
@@ -77,7 +77,7 @@
         "data_charts_infographics.jsx"
       ],
       "ref_count": 3,
-      "summary": ">-"
+      "summary": "Department 06 of the AE Studio 10-Department Architecture (DNA: Bricks @bricksdept, SonduckFilm, Bart_VFX). Builds animated number counters (`ADBE Slider Control` + high-capacity `ADBE Angle Control` for values > 1,000,000), glowing Trim-Paths spline charts with peak beacon dots, staggered comparison bar charts, SaaS Blueprint Repeater grids, documentary Typewriter evidence cards, pill progress bars, and geometric node connectors (ZERO emojis)."
     },
     {
       "num": 7,
@@ -87,7 +87,7 @@
         "backgrounds_textures_lighting.jsx"
       ],
       "ref_count": 7,
-      "summary": ">-"
+      "summary": "Department 07 of the AE Studio 10-Department Architecture (DNA: SonduckFilm, STUDIO.X, Bart_VFX). 100% WINDOWS GPU-CUDA SAFE (ZERO ADBE Fractal Noise!). Builds Living Obsidian backdrops (Radial Ramp + 4ColorGradient Aurora + 6.5% Grid + Volumetric Spotlight), STUDIO.X Interactive `CC Ball Action` Dot-Matrix illuminated via `toComp()` cursor matte, SonduckFilm GPU-safe floating dust (`CC Ball Action` Scatter 900), Tapered Horizon Glow Arcs, Orbiting Glass Light Orbs, Bart_VFX Backlit Silhouette God Rays, Flickering Archival Exposure, and Hero Light Sweeps."
     },
     {
       "num": 8,
@@ -97,7 +97,7 @@
         "color_grade_finishing.jsx"
       ],
       "ref_count": 7,
-      "summary": ">-"
+      "summary": "Department 08 (Anti-AI-Slop Finishing Department) of the AE Studio 10-Department Architecture (DNA: SonduckFilm, Bart_VFX, Bricks, STUDIO.X, jayd3nfx). Builds the mandatory Layer #1 `STUDIO_MASTER_FINISH_2D` (16-bit, Deep Glow auto-probe -> 3-Stack Procedural Exponential `ADBE Glo2` Radius 18/75/220 Screen, `ADBE Unsharp Mask2`, 3% Mono `ADBE Noise2`, `CS Vignette` Pin Highlights=100), plus Bart_VFX Peripheral Optical Edge FX & 7-Effect Anti-Flat Tactile Stack, Bricks Iman Gadzhi Optical Lens Wrap & Non-Destructive Rounded Corners, Archival CRT Documentary Grade, Native Liquid Metaball Precomp, and jayd3nfx Selective Depth Polish."
     },
     {
       "num": 9,
@@ -107,7 +107,7 @@
         "audio_sync_sfx.jsx"
       ],
       "ref_count": 3,
-      "summary": ">-"
+      "summary": "Department 09 of the AE Studio 10-Department Architecture (DNA: jayd3nfx, Bart_VFX, Bricks). Provides pure-NumPy beat/transient detection & clean SFX synthesis (`detect_beats_and_synth_sfx.py`), AE native `Convert Audio to Keyframes` peak extraction, and deterministic frame-exact SFX placement: Riser 12-15 frames (default 14f@60fps) BEFORE cuts, Whoosh peak locked onto peak camera velocity / cut, Soft Mechanical Click / UI Pop dead-on 0f, and Bounce peak thump at +2f@60fps."
     },
     {
       "num": 10,
@@ -117,7 +117,7 @@
         "scripts\\rotation_orbit_gimbal.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 10 of the AE Studio 40-Department Architecture (Division B — Camera, 3D Orbit & Transitions; DNA: Bart_VFX, jayd3nfx, STUDIO.X). Eliminates 3D Euler gimbal-lock using nested Yaw->Pitch->Roll Orbit Pivot Nulls, builds 180°/360° 3D card/panel flips with camera-facing backface culling, designer Isometric Hero Tilts with organic sine float, and zero-plugin cylindrical 3D UI Carousels."
     },
     {
       "num": 11,
@@ -127,7 +127,7 @@
         "scripts\\camera_flythrough_portals.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 11 of the AE Studio 40-Department Architecture (Division B — Camera, 3D Orbit & Transitions; DNA: STUDIO.X, jayd3nfx, SonduckFilm). Executes 3D Camera Z-Portal Fly-Throughs directly through text/logo/UI frames with automatic near-plane opacity fade, true cinematic Dolly-Zoom (Vertigo focal-length/Z lock), and optical 3D Depth-of-Field Rack Focus pulls."
     },
     {
       "num": 12,
@@ -137,7 +137,7 @@
         "scripts\\transitions_whip_zoom_spin.jsx"
       ],
       "ref_count": 4,
-      "summary": ">-"
+      "summary": "Department 12 of the AE Studio 40-Department Architecture (Division B — Camera, 3D Orbit & Transitions; DNA: Bart_VFX, jayd3nfx, STUDIO.X). Builds edge-safe Whip-Pan, Zoom Punch (with Optics Compensation), and Matched-Momentum Spin Cut adjustment layers where EVERY transition automatically prepends `ADBE Tile` (Motion Tile 260/260 + `Mirror Edges = true`) so black frame borders NEVER leak."
     },
     {
       "num": 13,
@@ -147,7 +147,7 @@
         "scripts\\transitions_morph_mask_luma.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 13 of the AE Studio 40-Department Architecture (Division B — Camera, 3D Orbit & Transitions; DNA: STUDIO.X, Bart_VFX, jayd3nfx). Builds clean Apple/SaaS transitions without chaotic motion blur: expanding rounded-rect/circle Alpha Portal Wipes, soft-feathered Luma Gradient Wipes, center-out Alpha Curtain Splits, and parametric Geometry Match-Cut Morph Bridges with optional Bricks Inertial Bounce."
     },
     {
       "num": 14,
@@ -157,7 +157,7 @@
         "scripts\\velocity_speedramp_timeremap.jsx"
       ],
       "ref_count": 4,
-      "summary": ">-"
+      "summary": "Department 14 of the AE Studio 40-Department Architecture (Division B — Camera, 3D Orbit & Transitions; DNA: STUDIO.X, jayd3nfx). Builds AE 2026 safe Time-Remapping velocity speed-ramps (slow anticipation -> beat-locked fast snap -> Pixel Motion slow-mo settle), forward-reverse bounce edits, ADBE Echo ghost motion trails, and selective 12fps/15fps Posterize Time stylistic accents."
     },
     {
       "num": 15,
@@ -167,7 +167,7 @@
         "scripts\\font_styling_editorial.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 15 of the AE Studio 40-Department Architecture (Division C — Fonts, 3D Titles & Captions; DNA: Bart_VFX, STUDIO.X, Bricks). Implements designer-grade Mixed Sans-Bold + Editorial Italic Serif headlines on a locked typographic baseline using verified local Windows fonts (Poppins / LTSuperior / Segoe UI Variable paired with Bodoni MT Italic / Georgia Italic / Garamond Italic), 4-stop Metallic Gradient + Light Sweep fills, and Extreme Weight-Contrast Editorial Lockups."
     },
     {
       "num": 16,
@@ -177,7 +177,7 @@
         "scripts\\extruded_3d_titles.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 16 of the AE Studio 40-Department Architecture (Division C — Fonts, 3D Titles & Captions; DNA: SonduckFilm, STUDIO.X). Builds true extruded 3D metallic typography using mandatory Pre-Comp Isolation (`renderer = \"ADBE Advanced 3d\"`, `ADBE Extrsn Depth`, `ADBE Bevel Styles`, `ADBE Bevel Depth`, 3-Point Specular Lighting + Orbit Camera) dropped into a Classic 3D Master Comp so 16-bit Multi-Glow & Film Grain stay intact."
     },
     {
       "num": 17,
@@ -187,7 +187,7 @@
         "scripts\\text_liquid_blur_stretch.jsx"
       ],
       "ref_count": 5,
-      "summary": ">-"
+      "summary": "Department 17 of the AE Studio 40-Department Architecture (Division C — Fonts, 3D Titles & Captions; DNA: jayd3nfx, STUDIO.X). Builds organic Liquid/Gooey Blur Morph text transitions (`Gaussian Blur 2` + `Simple Choker` matte threshold inside an isolated Pre-Comp), cinematic Wide-Tracking Pull-Ins (`+160 -> 0` with horizontal directional blur settle), and squash-and-stretch Kinetic Elastic titles with optional `CC Scale Wipe` viral pixel-stretch accents."
     },
     {
       "num": 18,
@@ -197,7 +197,7 @@
         "scripts\\text_mask_matte_callout.jsx"
       ],
       "ref_count": 4,
-      "summary": ">-"
+      "summary": "Department 18 of the AE Studio 40-Department Architecture (Division C — Fonts, 3D Titles & Captions; DNA: STUDIO.X, Bricks). Builds invisible floor Alpha Track-Matte text rises (`sourceRectAtTime`-padded so descenders never clip), animated left-to-right highlighter pill swipes, center-bar split-line typography reveals, and geometric HUD leader-line callouts (beacon dot + Trim-Paths elbow line + label)."
     },
     {
       "num": 19,
@@ -206,8 +206,8 @@
       "jsx_files": [
         "scripts\\logo_stroke_draw.jsx"
       ],
-      "ref_count": 6,
-      "summary": ">-"
+      "ref_count": 7,
+      "summary": "Department 19 of the AE Studio 40-Department Architecture (Division D — Logo Animation & 2D-to-3D Motion; DNA: STUDIO.X, jayd3nfx, SonduckFilm). Builds 3-stage vector logo reveals (Glowing Trim Paths Outline Draw -> Solid Fill Bloom -> Diagonal CC Light Sweep specular sheen), recursive staggered Trim Paths injectors, and dual-pass Neon Comet Ribbon Traces powered by ADBE Echo."
     },
     {
       "num": 20,
@@ -217,7 +217,7 @@
         "scripts\\logo_2d_to_3d_extrusion.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 20 of the AE Studio 40-Department Architecture (Division D — Logo Animation & 2D-to-3D Motion; DNA: STUDIO.X, SonduckFilm). Converts flat 2D logos into volumetric 3D brand marks using TWO native AE 2026 methods: (A) Pre-Comp Isolated `ADBE Advanced 3d` Vector Extrusion (metallic or Apple refractive glass) and (B) Classic-3D 2.5D Multi-Layer Z-Stack Extrusion (`16–20` slices with `index * stepZ` expression & progressive side shading) specifically engineered for PNG / raster brand assets."
     },
     {
       "num": 21,
@@ -227,7 +227,7 @@
         "scripts\\logo_morph_glow_energy.jsx"
       ],
       "ref_count": 4,
-      "summary": ">-"
+      "summary": "Department 21 of the AE Studio 40-Department Architecture (Division D — Logo Animation & 2D-to-3D Motion; DNA: SonduckFilm, STUDIO.X). Builds universal Shape-to-Logo gooey choker morph bridges, 100% plugin-free native AE Saber Contour Energy Traces (hot-white core + Turbulent Displace plasma aura + 16-bit Glow), optical shockwave impact rings, and unclipped Apple-style minimal logo outros."
     },
     {
       "num": 22,
@@ -237,7 +237,7 @@
         "scripts\\ui_2d_to_3d_perspective.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 22 of the AE Studio 40-Department Architecture (Division D — Logo Animation & 2D-to-3D Motion; DNA: Bart_VFX, STUDIO.X, SonduckFilm). Transforms flat 2D UI screens, cards, and images into 3D Floating Perspective Decks with detached forward Z-pop sub-elements (`Z: -52` to `-90`), depth-scaled cast shadows, studio reflection light sweeps, and 90° bottom-hinged 3D Pop-Up book entrances."
     },
     {
       "num": 23,
@@ -247,7 +247,7 @@
         "scripts\\parallax_faux3d.jsx"
       ],
       "ref_count": 4,
-      "summary": ">-"
+      "summary": "Department 23 of the AE Studio 40-Department Architecture (Division D — Logo Animation & 2D-to-3D Motion; DNA: SonduckFilm, Bart_VFX). Builds scale-compensated 2.5D Photo Parallax multi-plane projections (`scale * (camDist + Z) / camDist` preserving exact original framing), curved 3D ribbon/carousel wraps via `CC Cylinder`, rotating 3D orbs/globes via `CC Sphere`, and 90° 3D studio floor planes."
     },
     {
       "num": 24,
@@ -257,7 +257,7 @@
         "scripts\\ui_hud_bento_interactions.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 24 of the AE Studio 40-Department Architecture (Division E — UI Mockups, Node Flows, Talking-Head & Data; DNA: STUDIO.X, Bart_VFX). Builds staggered 3D Bento Grid cascades, Apple/SaaS 3D Glass Toggle Switches with inertial thumb glide & bounce, live Search Bar typing widgets with blinking caret expressions and vector magnifier icons, and razor-sharp vector cursor flight + click depression + expanding ripple animations."
     },
     {
       "num": 25,
@@ -267,7 +267,7 @@
         "scripts\\documentary_collage_map.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 25 of the AE Studio 40-Department Architecture (Division E — UI Mockups, Node Flows, Talking-Head & Data; DNA: Bart_VFX, SonduckFilm). Builds 3D tilted tactical GPS map fly-overs with glowing Trim-Paths routes & bouncing beacons, Vox-style 3D archival article excerpt cards with Multiply-blend highlighter sweeps, and tactile paper-cutout collage framing (`Roughen Edges` + drop shadow + optional stop-motion posterize)."
     },
     {
       "num": 26,
@@ -277,7 +277,7 @@
         "scripts\\vfx_lighting_godrays.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 26 of the AE Studio 40-Department Architecture (Division F — VFX, Expressions, Textures & Audio; DNA: STUDIO.X, SonduckFilm). Builds 3-Point 3D Spotlight rigs with soft shadow diffusion, Volumetric God-Rays via `CC Radial Fast Blur` (Zoom = Brightest), unclipped Screen-blend Light Leak washes, specular `CC Light Sweep`, and backlit radial rim-glows — 100% GPU CUDA safe with ZERO `ADBE Fractal Noise`."
     },
     {
       "num": 27,
@@ -287,7 +287,7 @@
         "scripts\\vfx_particles_atmosphere.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 27 of the AE Studio 40-Department Architecture (Division F — VFX, Expressions, Textures & Audio; DNA: jayd3nfx, SonduckFilm). Builds 100% plugin-free true 3D camera-aware particles using native AE `CC Particle World` (automatically disabling debug grid/horizon/axis and pre-rolling startTime by -3.5s so Frame 0 is already richly populated!): 3D Ambient Dust, Rising Embers, and Soft Depth Bokeh Orbs."
     },
     {
       "num": 28,
@@ -297,7 +297,7 @@
         "scripts\\vfx_optics_chromatic.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 28 of the AE Studio 40-Department Architecture (Division F — VFX, Expressions, Textures & Audio; DNA: Bart_VFX, jayd3nfx, STUDIO.X). Builds mathematically damped Sine-Wave Impact Camera Shakes (with mandatory `ADBE Tile 260/260 Mirror Edges` — ZERO cheap random wiggle!), `ADBE Optics Compensation` zoom-edge lens warps, 100% native RGB Chromatic Aberration splits (`ADBE Shift Channels`, zero Sapphire!), and Tilt-Shift depth bands."
     },
     {
       "num": 29,
@@ -307,7 +307,7 @@
         "scripts\\sfx_layering_acoustic.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 29 of the AE Studio 40-Department Architecture (Division F — VFX, Expressions, Textures & Audio; DNA: STUDIO.X, jayd3nfx, Bart_VFX). Builds studio acoustic polish natively in AE: 3-band impact SFX stacking (Sub + Mid + High Shimmer), Low-Pass muffled underwater music transitions (`ADBE Aud_HiLo` 18kHz -> 420Hz), decelerating micro-tick counter SFX sync (`u^2.2`), and dramatic Dead-Silence Drops (`Build -> Drop -> Hit`)."
     },
     {
       "num": 30,
@@ -317,7 +317,7 @@
         "scripts\\vertical_9x16_engine.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 30 of the AE Studio 40-Department Architecture (Division G — Multi-Format, Hooks & Autopsy Cloner; DNA: Bart_VFX). Enforces TikTok/Reels/Shorts 1080×1920 Safe-Zones (FORBIDDEN Bottom 22%, FORBIDDEN Right 14%, FORBIDDEN Top 11%), injects non-rendering guide overlays, auto-clamps text/UI layers inside safe coordinates, and provides responsive 16:9 <-> 9:16 editorial conversion."
     },
     {
       "num": 31,
@@ -327,7 +327,7 @@
         "scripts\\device_browser_mockups.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 31 of the AE Studio 40-Department Architecture (Division E — UI Mockups, Node Flows, Talking-Head & Data; DNA: Bart_VFX, STUDIO.X). Builds sleek 3D Dark Browser Windows (vector macOS traffic-light dots + URL pill + alpha viewport matte + diagonal glass glare sweep + vertical scroll) and 3D Titanium iPhone Bezel Mockups with Dynamic Island, inner rounded alpha screen matte, and smooth scroll choreography."
     },
     {
       "num": 32,
@@ -337,7 +337,7 @@
         "scripts\\talking_head_splitscreen.jsx"
       ],
       "ref_count": 4,
-      "summary": ">-"
+      "summary": "Department 32 of the AE Studio 40-Department Architecture (Division E — UI Mockups, Node Flows, Talking-Head & Data; DNA: Bart_VFX, SonduckFilm). Handles speaker/podcast video framing: full-screen to Floating Rounded PiP corner dock with synced glass border, dynamic 2-panel/3-panel sliding Split-Screens with staggered Alpha Mattes, and unclipped radial Edge Rim Backlight subject separation."
     },
     {
       "num": 33,
@@ -347,7 +347,7 @@
         "scripts\\dynamic_spoken_captions.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 33 of the AE Studio 40-Department Architecture (Division C — Fonts, 3D Titles & Captions; DNA: Bart_VFX, STUDIO.X). Builds audio-synced word-by-word / phrase dynamic captions where the active spoken word pops to 112% scale with a travelling glowing highlight pill (`sourceRectAtTime`-measured) while inactive words gracefully dim to 60% opacity, auto-respecting 9:16 Reels/Shorts Safe Zones."
     },
     {
       "num": 34,
@@ -356,8 +356,8 @@
       "jsx_files": [
         "scripts\\ae_expressions_physics.jsx"
       ],
-      "ref_count": 6,
-      "summary": ">-"
+      "ref_count": 8,
+      "summary": "Department 34 of the AE Studio 40-Department Architecture (Division F — VFX, Expressions, Textures & Audio; DNA: Bart_VFX, Bricks). Battle-tested After Effects JavaScript Expression library ready for direct injection: Ease-Out Damped Inertial Bounce (`amp/freq/decay`), Snappy Elastic Spring, `valueAtTime()` Whip Delay Trails, `loopOut()`, Smooth Formatted Number Counters (supporting >1M multipliers), and Organic Anti-Dead-Frame Hover Drift."
     },
     {
       "num": 35,
@@ -367,7 +367,7 @@
         "scripts\\glowing_node_circuits.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 35 of the AE Studio 40-Department Architecture (Division E — UI Mockups, Node Flows, Talking-Head & Data; DNA: SonduckFilm, STUDIO.X). Builds SaaS/AI architecture node diagrams with smooth Cubic-Bezier S-curve circuit wires firing looping glowing light energy pulses (`Trim Paths` expression window + ADD blend + 16-bit Multi-Glow) from a central Hub Node to satellite UI cards."
     },
     {
       "num": 36,
@@ -376,8 +376,8 @@
       "jsx_files": [
         "scripts\\cyber_glitch_hud.jsx"
       ],
-      "ref_count": 6,
-      "summary": ">-"
+      "ref_count": 7,
+      "summary": "Department 36 of the AE Studio 40-Department Architecture (Division F — VFX, Expressions, Textures & Audio; DNA: jayd3nfx, STUDIO.X, SonduckFilm). Builds 100% GPU CUDA-safe digital glitch & cyber-HUD VFX with ZERO `ADBE Fractal Noise`: vector-driven `ADBE Displacement Map` glitch bursts (with Motion Tile edge protection), `ADBE Venetian Blinds` CRT scanlines, `ADBE Mosaic` pixel-scan reveals, and counter-rotating Sci-Fi HUD reticles."
     },
     {
       "num": 37,
@@ -387,7 +387,7 @@
         "scripts\\liquid_wave_turbulent.jsx"
       ],
       "ref_count": 4,
-      "summary": ">-"
+      "summary": "Department 37 of the AE Studio 40-Department Architecture (Division F — VFX, Expressions, Textures & Audio; DNA: STUDIO.X, Bart_VFX). Builds 100% GPU CUDA-safe organic liquid silk ribbons (`ADBE Wave Warp` + `ADBE Turbulent Displace`), liquid cut morph distortions, elastic `CC Bend It` whip-peel curves, and living 4-Color SaaS Aurora Gradient Meshes — ZERO `ADBE Fractal Noise`."
     },
     {
       "num": 38,
@@ -397,7 +397,7 @@
         "scripts\\viral_hooks_cta.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 38 of the AE Studio 40-Department Architecture (Division G — Multi-Format, Hooks & Autopsy Cloner; DNA: Bart_VFX). Builds 0.0s–2.4s Pattern-Interrupt Cold Hooks (zero blank Frame 0, radial flash + 132%->100% zoom-blur headline slam + glowing underline), frosted Glass `@username` Social Badges with vector checkmarks (zero emojis), and Interactive CTA End-Screens with tactile click-pulse buttons."
     },
     {
       "num": 39,
@@ -407,7 +407,7 @@
         "scripts\\style_autopsy_cloner.jsx"
       ],
       "ref_count": 4,
-      "summary": ">-"
+      "summary": "Department 39 of the AE Studio 40-Department Architecture (Division G — Multi-Format, Hooks & Autopsy Cloner; DNA: jayd3nfx, Bart_VFX). Reference Video Autopsy & Automatic Cloner Engine: extracts a deterministic `style_fingerprint.json` (aspect ratio, Cuts-Per-Minute, Camera Aggressiveness 0–100, polarity, sampled & curated accent hex, and genre classification) via `autopsy_style_fingerprint.py`, then auto-routes and scaffolds the exact AE 2026 module set (`00`–`38`) through `MASTER_ROUTER_40.md`."
     },
     {
       "num": 40,
@@ -728,6 +728,56 @@
       "jsx_files": [],
       "ref_count": 0,
       "summary": "Geser batas dengar terhadap batas gambar untuk memperkenalkan ruang atau mempertahankan reaksi antarshot, tanpa menggeser sinkron bibir."
+    },
+    {
+      "num": 80,
+      "folder": "80-fake3d-shape-spin-rig",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\fake3d_shape_spin_rig.jsx"
+      ],
+      "ref_count": 11,
+      "summary": "Department 80 of the AE Studio 85-Department Architecture (Cluster 4 & 6; DNA: Amin Ameri PiSxftDea4w & ZHAE-sr_06A). 100% no-plugin Fake-3D 360-degree spinning object rig (ADBE Tile + ALPHA Track Matte + Fast Box Blur wrap edge + R/L corner pivot nulls + Master Slider 'Spinning' + dashed ring Dash Offset sync), pure ES3 Bezier new Shape() with Merge/Offset/Round Corners boolean ops, dynamic contact shadow, CC Bend It 0.1 bug fix, and Value-Graph slow-mo."
+    },
+    {
+      "num": 81,
+      "folder": "81-halftone-hatching-shaders",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\halftone_hatching_shaders.jsx"
+      ],
+      "ref_count": 10,
+      "summary": "Department 81 of the AE Studio 85-Department Architecture (Cluster 6; DNA: Amin Ameri 5YteODxPhL4 & XPN86u2uoN8). 100% no-plugin procedural comic/editorial Halftone (+/-45 deg CC Ball Action + Solid Composite + CC Composite Hard Mix + Threshold + Legacy Brightness/Contrast + 4K scaler) and Cross-Hatching (+/-45 deg ADBE Grid + Color Burn 25%) shaders, plus Face/Side separation using chroma Color Key and Fill."
+    },
+    {
+      "num": 82,
+      "folder": "82-value-graph-logo-character",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\value_graph_logo_character.jsx"
+      ],
+      "ref_count": 8,
+      "summary": "Department 82 of the AE Studio 85-Department Architecture (Cluster 4 & 6; DNA: Amin Ameri t32WFFNXpqE & QWTlI79dtXI). Characterful playful logo & wordmark motion powered by 5-point cycle markers (Step 1/Middle/Step 2/Middle/Loop), 80/20 bounce Value-Graph timing, seamless timeline frame OFFSET staggering cascades, volume-preserving squash & stretch ([s, 200-s]) + CC Bend It secondary whip, and a dual-leg Bezier walking cycle rig."
+    },
+    {
+      "num": 83,
+      "folder": "83-handdrawn-line-boil-text-morph",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\handdrawn_line_boil_text_morph.jsx"
+      ],
+      "ref_count": 14,
+      "summary": "Department 83 of the AE Studio 85-Department Architecture (Cluster 3 & 6; DNA: Amin Ameri RRHtzgGwe9Q 46m Line Animation, SXInx1rlxJI Smooth 3D Text Morph, & g9jcY7tjofY). Builds continuous Velocity-10 Trim Paths + 3D camera-follow one-line art, offset speed lines, staggered behind-line paint blobs, Roughen Edges + Simple Choker ink boil, Motion Tile paper overlay, and Advanced-3D Extrusion-120 letter-by-letter X-Rot Source Text 1-frame morph with Extrusion=0 surface-only shine matte."
+    },
+    {
+      "num": 84,
+      "folder": "84-analog-grunge-film-titles",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\analog_grunge_film_titles.jsx"
+      ],
+      "ref_count": 1,
+      "summary": "Department 84 of the AE Studio 85-Department Architecture (Cluster 3 & 7; DNA: Prince Tutorials FSSn4qT_Rog — 240K views). 100% procedural zero-missing-asset distressed analog film & xerox title engine: createProceduralGrungeMapComp() (isolated multi-stack ADBE Fractal Noise w/ posterizeTime(8); random(0,3600) + Turbulent Displace OR GPU-CUDA-safe CC Ball Action/Grid fallback), roughened 258px brush strokes, Typewriter + Wiggly jitter, Luma Matte + ADBE Displacement Map, dust/grain/flicker/gate-jitter, dual-mask vignette, Sharpen 20, Posterize Time 8-12fps, and punch-in Lens Blur."
     }
   ],
   "ae_studio_40dept_numbered": [
@@ -740,7 +790,7 @@
         "auto_polish_qa.jsx"
       ],
       "ref_count": 0,
-      "summary": ">-"
+      "summary": "Department 00 of the AE Studio 10-Department Anti-AI-Slop Architecture (v3.0.0-master5, trained on 25 tutorials across jayd3nfx, Bart_VFX, SonduckFilm, Bricks, and STUDIO.X). Provides the unified IIFE ExtendScript SDK (`ae_studio_sdk.jsx` with 15 empirically measured Speed Graph presets & Bricks Eased Bounce), verified Windows/AE 2026 `design_tokens.json` (`Poppins` + `Segoe UI Variable`, Rich Obsidian `#08090E`, Light Studio `#ECEEF1`), and mandatory pre-render validator (`auto_polish_qa.jsx`). Activate FIRST on every Adobe After Effects 2026 task before Departments 01-09."
     },
     {
       "num": 1,
@@ -750,7 +800,7 @@
         "director_pacing.jsx"
       ],
       "ref_count": 4,
-      "summary": ">-"
+      "summary": "Department 01 of the AE Studio 10-Department Architecture (DNA: jayd3nfx, Bart_VFX, SonduckFilm, Bricks). Decomposes reference videos into `adaptation_plan.json`, enforces asymmetric pacing (fast hooks 0.8s-1.5s, UI/data beats 2.6s-4.0s), 1 Focal Point per shot, 4-6 word headlines, infinite 3D scene chaining, modular swappable UI shells, and optional 15fps documentary posterization. Activate immediately after analyzing any reference video before writing AE scene code."
     },
     {
       "num": 2,
@@ -760,7 +810,7 @@
         "camera_rig_transitions.jsx"
       ],
       "ref_count": 14,
-      "summary": ">-"
+      "summary": "Department 02 of the AE Studio 10-Department Architecture (DNA: jayd3nfx, Bart_VFX, Bricks, STUDIO.X). Builds the canonical 3-Tier 3D Camera Null Rig (`Null_Continuous_Drift -> Null_XY_Pan -> Null_Z_Zoom_Orbit -> STUDIO_CAM_3D`), Overlapping Momentum Null chains (zero dead-stops), Bricks Matched-Momentum J-to-L Spin Cuts, jayd3nfx 3D Tunnel Roll Dive, STUDIO.X 3D Word Cascade pullback, native Flow Hyperslide Transition, and Bart_VFX 2026 60fps-scaled micro-transitions."
     },
     {
       "num": 3,
@@ -769,8 +819,8 @@
       "jsx_files": [
         "typography_kinetic_text.jsx"
       ],
-      "ref_count": 9,
-      "summary": ">-"
+      "ref_count": 16,
+      "summary": "Department 03 of the AE Studio 10-Department Architecture (DNA: jayd3nfx, Bricks, SonduckFilm, STUDIO.X). Builds kinetic typography strictly via native AE Text Animators (per-word/char Position Y + Opacity + Blur, Bricks Dual-Animator Style 4 Bonus, Tracking Swirl Style 3, Char Pop-Rise Style 2, jayd3nfx Mixed Editorial Lockup & 3D Circular Orbit Ring, STUDIO.X Prismatic Hollow Outline Reveal, SonduckFilm 3D Scene-Integrated Title). ZERO crude layer-scale pops, ZERO emojis, strict 2-font Design Tokens (`Poppins` + `Segoe UI Variable`)."
     },
     {
       "num": 4,
@@ -780,7 +830,7 @@
         "liquid_glass_ui_cards.jsx"
       ],
       "ref_count": 7,
-      "summary": ">-"
+      "summary": "Department 04 of the AE Studio 10-Department Architecture (DNA: Bricks @bricksdept, STUDIO.X, SonduckFilm). Builds Apple-style Optical Refractive Liquid Glass (`CC Glass` + 200% Ambient Light OR `Displacement Map` + Dual Orthogonal Edge-Only `CC Light Sweep` rim), fast 4-layer dark obsidian frosted cards (zero 3D Z-fighting), Light-Mode `#ECEEF1` frosted Bento cards, Parametric Single-Shape Morphing (`Card -> Square -> Circle -> Pill`) with Bricks Eased Bounce, Spatial-Distance UI Stagger (`100%` in-inf), 2D `toComp()` cursor clicks, and 3D extruded metallic glass cursors."
     },
     {
       "num": 5,
@@ -790,7 +840,7 @@
         "spatial_compositing_3d.jsx"
       ],
       "ref_count": 10,
-      "summary": ">-"
+      "summary": "Department 05 of the AE Studio 10-Department Architecture (DNA: Bart_VFX, jayd3nfx, SonduckFilm, Bricks, STUDIO.X). Constructs true multi-plane 3D Z-Space (BG +900 / Mid 0 / FG -350 with perspective scale compensation), Bart_VFX selective per-plane graduated Box Blur & horizon masked blur (keeping 3D text/sky crisp), 5-column documentary vertical slices (`8f@60fps` domino), STUDIO.X native 3D extruded rings/logos with 3-point spotlights, tilted 3D grid floor + shadow catcher, Motion Tile parallax extension, auto BG dim+blur, and 3D CC Particle World soft bokeh (all 6 guides OFF)."
     },
     {
       "num": 6,
@@ -800,7 +850,7 @@
         "data_charts_infographics.jsx"
       ],
       "ref_count": 3,
-      "summary": ">-"
+      "summary": "Department 06 of the AE Studio 10-Department Architecture (DNA: Bricks @bricksdept, SonduckFilm, Bart_VFX). Builds animated number counters (`ADBE Slider Control` + high-capacity `ADBE Angle Control` for values > 1,000,000), glowing Trim-Paths spline charts with peak beacon dots, staggered comparison bar charts, SaaS Blueprint Repeater grids, documentary Typewriter evidence cards, pill progress bars, and geometric node connectors (ZERO emojis)."
     },
     {
       "num": 7,
@@ -810,7 +860,7 @@
         "backgrounds_textures_lighting.jsx"
       ],
       "ref_count": 7,
-      "summary": ">-"
+      "summary": "Department 07 of the AE Studio 10-Department Architecture (DNA: SonduckFilm, STUDIO.X, Bart_VFX). 100% WINDOWS GPU-CUDA SAFE (ZERO ADBE Fractal Noise!). Builds Living Obsidian backdrops (Radial Ramp + 4ColorGradient Aurora + 6.5% Grid + Volumetric Spotlight), STUDIO.X Interactive `CC Ball Action` Dot-Matrix illuminated via `toComp()` cursor matte, SonduckFilm GPU-safe floating dust (`CC Ball Action` Scatter 900), Tapered Horizon Glow Arcs, Orbiting Glass Light Orbs, Bart_VFX Backlit Silhouette God Rays, Flickering Archival Exposure, and Hero Light Sweeps."
     },
     {
       "num": 8,
@@ -820,7 +870,7 @@
         "color_grade_finishing.jsx"
       ],
       "ref_count": 7,
-      "summary": ">-"
+      "summary": "Department 08 (Anti-AI-Slop Finishing Department) of the AE Studio 10-Department Architecture (DNA: SonduckFilm, Bart_VFX, Bricks, STUDIO.X, jayd3nfx). Builds the mandatory Layer #1 `STUDIO_MASTER_FINISH_2D` (16-bit, Deep Glow auto-probe -> 3-Stack Procedural Exponential `ADBE Glo2` Radius 18/75/220 Screen, `ADBE Unsharp Mask2`, 3% Mono `ADBE Noise2`, `CS Vignette` Pin Highlights=100), plus Bart_VFX Peripheral Optical Edge FX & 7-Effect Anti-Flat Tactile Stack, Bricks Iman Gadzhi Optical Lens Wrap & Non-Destructive Rounded Corners, Archival CRT Documentary Grade, Native Liquid Metaball Precomp, and jayd3nfx Selective Depth Polish."
     },
     {
       "num": 9,
@@ -830,7 +880,7 @@
         "audio_sync_sfx.jsx"
       ],
       "ref_count": 3,
-      "summary": ">-"
+      "summary": "Department 09 of the AE Studio 10-Department Architecture (DNA: jayd3nfx, Bart_VFX, Bricks). Provides pure-NumPy beat/transient detection & clean SFX synthesis (`detect_beats_and_synth_sfx.py`), AE native `Convert Audio to Keyframes` peak extraction, and deterministic frame-exact SFX placement: Riser 12-15 frames (default 14f@60fps) BEFORE cuts, Whoosh peak locked onto peak camera velocity / cut, Soft Mechanical Click / UI Pop dead-on 0f, and Bounce peak thump at +2f@60fps."
     },
     {
       "num": 10,
@@ -840,7 +890,7 @@
         "scripts\\rotation_orbit_gimbal.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 10 of the AE Studio 40-Department Architecture (Division B — Camera, 3D Orbit & Transitions; DNA: Bart_VFX, jayd3nfx, STUDIO.X). Eliminates 3D Euler gimbal-lock using nested Yaw->Pitch->Roll Orbit Pivot Nulls, builds 180°/360° 3D card/panel flips with camera-facing backface culling, designer Isometric Hero Tilts with organic sine float, and zero-plugin cylindrical 3D UI Carousels."
     },
     {
       "num": 11,
@@ -850,7 +900,7 @@
         "scripts\\camera_flythrough_portals.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 11 of the AE Studio 40-Department Architecture (Division B — Camera, 3D Orbit & Transitions; DNA: STUDIO.X, jayd3nfx, SonduckFilm). Executes 3D Camera Z-Portal Fly-Throughs directly through text/logo/UI frames with automatic near-plane opacity fade, true cinematic Dolly-Zoom (Vertigo focal-length/Z lock), and optical 3D Depth-of-Field Rack Focus pulls."
     },
     {
       "num": 12,
@@ -860,7 +910,7 @@
         "scripts\\transitions_whip_zoom_spin.jsx"
       ],
       "ref_count": 4,
-      "summary": ">-"
+      "summary": "Department 12 of the AE Studio 40-Department Architecture (Division B — Camera, 3D Orbit & Transitions; DNA: Bart_VFX, jayd3nfx, STUDIO.X). Builds edge-safe Whip-Pan, Zoom Punch (with Optics Compensation), and Matched-Momentum Spin Cut adjustment layers where EVERY transition automatically prepends `ADBE Tile` (Motion Tile 260/260 + `Mirror Edges = true`) so black frame borders NEVER leak."
     },
     {
       "num": 13,
@@ -870,7 +920,7 @@
         "scripts\\transitions_morph_mask_luma.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 13 of the AE Studio 40-Department Architecture (Division B — Camera, 3D Orbit & Transitions; DNA: STUDIO.X, Bart_VFX, jayd3nfx). Builds clean Apple/SaaS transitions without chaotic motion blur: expanding rounded-rect/circle Alpha Portal Wipes, soft-feathered Luma Gradient Wipes, center-out Alpha Curtain Splits, and parametric Geometry Match-Cut Morph Bridges with optional Bricks Inertial Bounce."
     },
     {
       "num": 14,
@@ -880,7 +930,7 @@
         "scripts\\velocity_speedramp_timeremap.jsx"
       ],
       "ref_count": 4,
-      "summary": ">-"
+      "summary": "Department 14 of the AE Studio 40-Department Architecture (Division B — Camera, 3D Orbit & Transitions; DNA: STUDIO.X, jayd3nfx). Builds AE 2026 safe Time-Remapping velocity speed-ramps (slow anticipation -> beat-locked fast snap -> Pixel Motion slow-mo settle), forward-reverse bounce edits, ADBE Echo ghost motion trails, and selective 12fps/15fps Posterize Time stylistic accents."
     },
     {
       "num": 15,
@@ -890,7 +940,7 @@
         "scripts\\font_styling_editorial.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 15 of the AE Studio 40-Department Architecture (Division C — Fonts, 3D Titles & Captions; DNA: Bart_VFX, STUDIO.X, Bricks). Implements designer-grade Mixed Sans-Bold + Editorial Italic Serif headlines on a locked typographic baseline using verified local Windows fonts (Poppins / LTSuperior / Segoe UI Variable paired with Bodoni MT Italic / Georgia Italic / Garamond Italic), 4-stop Metallic Gradient + Light Sweep fills, and Extreme Weight-Contrast Editorial Lockups."
     },
     {
       "num": 16,
@@ -900,7 +950,7 @@
         "scripts\\extruded_3d_titles.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 16 of the AE Studio 40-Department Architecture (Division C — Fonts, 3D Titles & Captions; DNA: SonduckFilm, STUDIO.X). Builds true extruded 3D metallic typography using mandatory Pre-Comp Isolation (`renderer = \"ADBE Advanced 3d\"`, `ADBE Extrsn Depth`, `ADBE Bevel Styles`, `ADBE Bevel Depth`, 3-Point Specular Lighting + Orbit Camera) dropped into a Classic 3D Master Comp so 16-bit Multi-Glow & Film Grain stay intact."
     },
     {
       "num": 17,
@@ -910,7 +960,7 @@
         "scripts\\text_liquid_blur_stretch.jsx"
       ],
       "ref_count": 5,
-      "summary": ">-"
+      "summary": "Department 17 of the AE Studio 40-Department Architecture (Division C — Fonts, 3D Titles & Captions; DNA: jayd3nfx, STUDIO.X). Builds organic Liquid/Gooey Blur Morph text transitions (`Gaussian Blur 2` + `Simple Choker` matte threshold inside an isolated Pre-Comp), cinematic Wide-Tracking Pull-Ins (`+160 -> 0` with horizontal directional blur settle), and squash-and-stretch Kinetic Elastic titles with optional `CC Scale Wipe` viral pixel-stretch accents."
     },
     {
       "num": 18,
@@ -920,7 +970,7 @@
         "scripts\\text_mask_matte_callout.jsx"
       ],
       "ref_count": 4,
-      "summary": ">-"
+      "summary": "Department 18 of the AE Studio 40-Department Architecture (Division C — Fonts, 3D Titles & Captions; DNA: STUDIO.X, Bricks). Builds invisible floor Alpha Track-Matte text rises (`sourceRectAtTime`-padded so descenders never clip), animated left-to-right highlighter pill swipes, center-bar split-line typography reveals, and geometric HUD leader-line callouts (beacon dot + Trim-Paths elbow line + label)."
     },
     {
       "num": 19,
@@ -929,8 +979,8 @@
       "jsx_files": [
         "scripts\\logo_stroke_draw.jsx"
       ],
-      "ref_count": 6,
-      "summary": ">-"
+      "ref_count": 7,
+      "summary": "Department 19 of the AE Studio 40-Department Architecture (Division D — Logo Animation & 2D-to-3D Motion; DNA: STUDIO.X, jayd3nfx, SonduckFilm). Builds 3-stage vector logo reveals (Glowing Trim Paths Outline Draw -> Solid Fill Bloom -> Diagonal CC Light Sweep specular sheen), recursive staggered Trim Paths injectors, and dual-pass Neon Comet Ribbon Traces powered by ADBE Echo."
     },
     {
       "num": 20,
@@ -940,7 +990,7 @@
         "scripts\\logo_2d_to_3d_extrusion.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 20 of the AE Studio 40-Department Architecture (Division D — Logo Animation & 2D-to-3D Motion; DNA: STUDIO.X, SonduckFilm). Converts flat 2D logos into volumetric 3D brand marks using TWO native AE 2026 methods: (A) Pre-Comp Isolated `ADBE Advanced 3d` Vector Extrusion (metallic or Apple refractive glass) and (B) Classic-3D 2.5D Multi-Layer Z-Stack Extrusion (`16–20` slices with `index * stepZ` expression & progressive side shading) specifically engineered for PNG / raster brand assets."
     },
     {
       "num": 21,
@@ -950,7 +1000,7 @@
         "scripts\\logo_morph_glow_energy.jsx"
       ],
       "ref_count": 4,
-      "summary": ">-"
+      "summary": "Department 21 of the AE Studio 40-Department Architecture (Division D — Logo Animation & 2D-to-3D Motion; DNA: SonduckFilm, STUDIO.X). Builds universal Shape-to-Logo gooey choker morph bridges, 100% plugin-free native AE Saber Contour Energy Traces (hot-white core + Turbulent Displace plasma aura + 16-bit Glow), optical shockwave impact rings, and unclipped Apple-style minimal logo outros."
     },
     {
       "num": 22,
@@ -960,7 +1010,7 @@
         "scripts\\ui_2d_to_3d_perspective.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 22 of the AE Studio 40-Department Architecture (Division D — Logo Animation & 2D-to-3D Motion; DNA: Bart_VFX, STUDIO.X, SonduckFilm). Transforms flat 2D UI screens, cards, and images into 3D Floating Perspective Decks with detached forward Z-pop sub-elements (`Z: -52` to `-90`), depth-scaled cast shadows, studio reflection light sweeps, and 90° bottom-hinged 3D Pop-Up book entrances."
     },
     {
       "num": 23,
@@ -970,7 +1020,7 @@
         "scripts\\parallax_faux3d.jsx"
       ],
       "ref_count": 4,
-      "summary": ">-"
+      "summary": "Department 23 of the AE Studio 40-Department Architecture (Division D — Logo Animation & 2D-to-3D Motion; DNA: SonduckFilm, Bart_VFX). Builds scale-compensated 2.5D Photo Parallax multi-plane projections (`scale * (camDist + Z) / camDist` preserving exact original framing), curved 3D ribbon/carousel wraps via `CC Cylinder`, rotating 3D orbs/globes via `CC Sphere`, and 90° 3D studio floor planes."
     },
     {
       "num": 24,
@@ -980,7 +1030,7 @@
         "scripts\\ui_hud_bento_interactions.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 24 of the AE Studio 40-Department Architecture (Division E — UI Mockups, Node Flows, Talking-Head & Data; DNA: STUDIO.X, Bart_VFX). Builds staggered 3D Bento Grid cascades, Apple/SaaS 3D Glass Toggle Switches with inertial thumb glide & bounce, live Search Bar typing widgets with blinking caret expressions and vector magnifier icons, and razor-sharp vector cursor flight + click depression + expanding ripple animations."
     },
     {
       "num": 25,
@@ -990,7 +1040,7 @@
         "scripts\\documentary_collage_map.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 25 of the AE Studio 40-Department Architecture (Division E — UI Mockups, Node Flows, Talking-Head & Data; DNA: Bart_VFX, SonduckFilm). Builds 3D tilted tactical GPS map fly-overs with glowing Trim-Paths routes & bouncing beacons, Vox-style 3D archival article excerpt cards with Multiply-blend highlighter sweeps, and tactile paper-cutout collage framing (`Roughen Edges` + drop shadow + optional stop-motion posterize)."
     },
     {
       "num": 26,
@@ -1000,7 +1050,7 @@
         "scripts\\vfx_lighting_godrays.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 26 of the AE Studio 40-Department Architecture (Division F — VFX, Expressions, Textures & Audio; DNA: STUDIO.X, SonduckFilm). Builds 3-Point 3D Spotlight rigs with soft shadow diffusion, Volumetric God-Rays via `CC Radial Fast Blur` (Zoom = Brightest), unclipped Screen-blend Light Leak washes, specular `CC Light Sweep`, and backlit radial rim-glows — 100% GPU CUDA safe with ZERO `ADBE Fractal Noise`."
     },
     {
       "num": 27,
@@ -1010,7 +1060,7 @@
         "scripts\\vfx_particles_atmosphere.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 27 of the AE Studio 40-Department Architecture (Division F — VFX, Expressions, Textures & Audio; DNA: jayd3nfx, SonduckFilm). Builds 100% plugin-free true 3D camera-aware particles using native AE `CC Particle World` (automatically disabling debug grid/horizon/axis and pre-rolling startTime by -3.5s so Frame 0 is already richly populated!): 3D Ambient Dust, Rising Embers, and Soft Depth Bokeh Orbs."
     },
     {
       "num": 28,
@@ -1020,7 +1070,7 @@
         "scripts\\vfx_optics_chromatic.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 28 of the AE Studio 40-Department Architecture (Division F — VFX, Expressions, Textures & Audio; DNA: Bart_VFX, jayd3nfx, STUDIO.X). Builds mathematically damped Sine-Wave Impact Camera Shakes (with mandatory `ADBE Tile 260/260 Mirror Edges` — ZERO cheap random wiggle!), `ADBE Optics Compensation` zoom-edge lens warps, 100% native RGB Chromatic Aberration splits (`ADBE Shift Channels`, zero Sapphire!), and Tilt-Shift depth bands."
     },
     {
       "num": 29,
@@ -1030,7 +1080,7 @@
         "scripts\\sfx_layering_acoustic.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 29 of the AE Studio 40-Department Architecture (Division F — VFX, Expressions, Textures & Audio; DNA: STUDIO.X, jayd3nfx, Bart_VFX). Builds studio acoustic polish natively in AE: 3-band impact SFX stacking (Sub + Mid + High Shimmer), Low-Pass muffled underwater music transitions (`ADBE Aud_HiLo` 18kHz -> 420Hz), decelerating micro-tick counter SFX sync (`u^2.2`), and dramatic Dead-Silence Drops (`Build -> Drop -> Hit`)."
     },
     {
       "num": 30,
@@ -1040,7 +1090,7 @@
         "scripts\\vertical_9x16_engine.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 30 of the AE Studio 40-Department Architecture (Division G — Multi-Format, Hooks & Autopsy Cloner; DNA: Bart_VFX). Enforces TikTok/Reels/Shorts 1080×1920 Safe-Zones (FORBIDDEN Bottom 22%, FORBIDDEN Right 14%, FORBIDDEN Top 11%), injects non-rendering guide overlays, auto-clamps text/UI layers inside safe coordinates, and provides responsive 16:9 <-> 9:16 editorial conversion."
     },
     {
       "num": 31,
@@ -1050,7 +1100,7 @@
         "scripts\\device_browser_mockups.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 31 of the AE Studio 40-Department Architecture (Division E — UI Mockups, Node Flows, Talking-Head & Data; DNA: Bart_VFX, STUDIO.X). Builds sleek 3D Dark Browser Windows (vector macOS traffic-light dots + URL pill + alpha viewport matte + diagonal glass glare sweep + vertical scroll) and 3D Titanium iPhone Bezel Mockups with Dynamic Island, inner rounded alpha screen matte, and smooth scroll choreography."
     },
     {
       "num": 32,
@@ -1060,7 +1110,7 @@
         "scripts\\talking_head_splitscreen.jsx"
       ],
       "ref_count": 4,
-      "summary": ">-"
+      "summary": "Department 32 of the AE Studio 40-Department Architecture (Division E — UI Mockups, Node Flows, Talking-Head & Data; DNA: Bart_VFX, SonduckFilm). Handles speaker/podcast video framing: full-screen to Floating Rounded PiP corner dock with synced glass border, dynamic 2-panel/3-panel sliding Split-Screens with staggered Alpha Mattes, and unclipped radial Edge Rim Backlight subject separation."
     },
     {
       "num": 33,
@@ -1070,7 +1120,7 @@
         "scripts\\dynamic_spoken_captions.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 33 of the AE Studio 40-Department Architecture (Division C — Fonts, 3D Titles & Captions; DNA: Bart_VFX, STUDIO.X). Builds audio-synced word-by-word / phrase dynamic captions where the active spoken word pops to 112% scale with a travelling glowing highlight pill (`sourceRectAtTime`-measured) while inactive words gracefully dim to 60% opacity, auto-respecting 9:16 Reels/Shorts Safe Zones."
     },
     {
       "num": 34,
@@ -1079,8 +1129,8 @@
       "jsx_files": [
         "scripts\\ae_expressions_physics.jsx"
       ],
-      "ref_count": 6,
-      "summary": ">-"
+      "ref_count": 8,
+      "summary": "Department 34 of the AE Studio 40-Department Architecture (Division F — VFX, Expressions, Textures & Audio; DNA: Bart_VFX, Bricks). Battle-tested After Effects JavaScript Expression library ready for direct injection: Ease-Out Damped Inertial Bounce (`amp/freq/decay`), Snappy Elastic Spring, `valueAtTime()` Whip Delay Trails, `loopOut()`, Smooth Formatted Number Counters (supporting >1M multipliers), and Organic Anti-Dead-Frame Hover Drift."
     },
     {
       "num": 35,
@@ -1090,7 +1140,7 @@
         "scripts\\glowing_node_circuits.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 35 of the AE Studio 40-Department Architecture (Division E — UI Mockups, Node Flows, Talking-Head & Data; DNA: SonduckFilm, STUDIO.X). Builds SaaS/AI architecture node diagrams with smooth Cubic-Bezier S-curve circuit wires firing looping glowing light energy pulses (`Trim Paths` expression window + ADD blend + 16-bit Multi-Glow) from a central Hub Node to satellite UI cards."
     },
     {
       "num": 36,
@@ -1099,8 +1149,8 @@
       "jsx_files": [
         "scripts\\cyber_glitch_hud.jsx"
       ],
-      "ref_count": 6,
-      "summary": ">-"
+      "ref_count": 7,
+      "summary": "Department 36 of the AE Studio 40-Department Architecture (Division F — VFX, Expressions, Textures & Audio; DNA: jayd3nfx, STUDIO.X, SonduckFilm). Builds 100% GPU CUDA-safe digital glitch & cyber-HUD VFX with ZERO `ADBE Fractal Noise`: vector-driven `ADBE Displacement Map` glitch bursts (with Motion Tile edge protection), `ADBE Venetian Blinds` CRT scanlines, `ADBE Mosaic` pixel-scan reveals, and counter-rotating Sci-Fi HUD reticles."
     },
     {
       "num": 37,
@@ -1110,7 +1160,7 @@
         "scripts\\liquid_wave_turbulent.jsx"
       ],
       "ref_count": 4,
-      "summary": ">-"
+      "summary": "Department 37 of the AE Studio 40-Department Architecture (Division F — VFX, Expressions, Textures & Audio; DNA: STUDIO.X, Bart_VFX). Builds 100% GPU CUDA-safe organic liquid silk ribbons (`ADBE Wave Warp` + `ADBE Turbulent Displace`), liquid cut morph distortions, elastic `CC Bend It` whip-peel curves, and living 4-Color SaaS Aurora Gradient Meshes — ZERO `ADBE Fractal Noise`."
     },
     {
       "num": 38,
@@ -1120,7 +1170,7 @@
         "scripts\\viral_hooks_cta.jsx"
       ],
       "ref_count": 6,
-      "summary": ">-"
+      "summary": "Department 38 of the AE Studio 40-Department Architecture (Division G — Multi-Format, Hooks & Autopsy Cloner; DNA: Bart_VFX). Builds 0.0s–2.4s Pattern-Interrupt Cold Hooks (zero blank Frame 0, radial flash + 132%->100% zoom-blur headline slam + glowing underline), frosted Glass `@username` Social Badges with vector checkmarks (zero emojis), and Interactive CTA End-Screens with tactile click-pulse buttons."
     },
     {
       "num": 39,
@@ -1130,7 +1180,57 @@
         "scripts\\style_autopsy_cloner.jsx"
       ],
       "ref_count": 4,
-      "summary": ">-"
+      "summary": "Department 39 of the AE Studio 40-Department Architecture (Division G — Multi-Format, Hooks & Autopsy Cloner; DNA: jayd3nfx, Bart_VFX). Reference Video Autopsy & Automatic Cloner Engine: extracts a deterministic `style_fingerprint.json` (aspect ratio, Cuts-Per-Minute, Camera Aggressiveness 0–100, polarity, sampled & curated accent hex, and genre classification) via `autopsy_style_fingerprint.py`, then auto-routes and scaffolds the exact AE 2026 module set (`00`–`38`) through `MASTER_ROUTER_40.md`."
+    },
+    {
+      "num": 80,
+      "folder": "80-fake3d-shape-spin-rig",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\fake3d_shape_spin_rig.jsx"
+      ],
+      "ref_count": 11,
+      "summary": "Department 80 of the AE Studio 85-Department Architecture (Cluster 4 & 6; DNA: Amin Ameri PiSxftDea4w & ZHAE-sr_06A). 100% no-plugin Fake-3D 360-degree spinning object rig (ADBE Tile + ALPHA Track Matte + Fast Box Blur wrap edge + R/L corner pivot nulls + Master Slider 'Spinning' + dashed ring Dash Offset sync), pure ES3 Bezier new Shape() with Merge/Offset/Round Corners boolean ops, dynamic contact shadow, CC Bend It 0.1 bug fix, and Value-Graph slow-mo."
+    },
+    {
+      "num": 81,
+      "folder": "81-halftone-hatching-shaders",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\halftone_hatching_shaders.jsx"
+      ],
+      "ref_count": 10,
+      "summary": "Department 81 of the AE Studio 85-Department Architecture (Cluster 6; DNA: Amin Ameri 5YteODxPhL4 & XPN86u2uoN8). 100% no-plugin procedural comic/editorial Halftone (+/-45 deg CC Ball Action + Solid Composite + CC Composite Hard Mix + Threshold + Legacy Brightness/Contrast + 4K scaler) and Cross-Hatching (+/-45 deg ADBE Grid + Color Burn 25%) shaders, plus Face/Side separation using chroma Color Key and Fill."
+    },
+    {
+      "num": 82,
+      "folder": "82-value-graph-logo-character",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\value_graph_logo_character.jsx"
+      ],
+      "ref_count": 8,
+      "summary": "Department 82 of the AE Studio 85-Department Architecture (Cluster 4 & 6; DNA: Amin Ameri t32WFFNXpqE & QWTlI79dtXI). Characterful playful logo & wordmark motion powered by 5-point cycle markers (Step 1/Middle/Step 2/Middle/Loop), 80/20 bounce Value-Graph timing, seamless timeline frame OFFSET staggering cascades, volume-preserving squash & stretch ([s, 200-s]) + CC Bend It secondary whip, and a dual-leg Bezier walking cycle rig."
+    },
+    {
+      "num": 83,
+      "folder": "83-handdrawn-line-boil-text-morph",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\handdrawn_line_boil_text_morph.jsx"
+      ],
+      "ref_count": 14,
+      "summary": "Department 83 of the AE Studio 85-Department Architecture (Cluster 3 & 6; DNA: Amin Ameri RRHtzgGwe9Q 46m Line Animation, SXInx1rlxJI Smooth 3D Text Morph, & g9jcY7tjofY). Builds continuous Velocity-10 Trim Paths + 3D camera-follow one-line art, offset speed lines, staggered behind-line paint blobs, Roughen Edges + Simple Choker ink boil, Motion Tile paper overlay, and Advanced-3D Extrusion-120 letter-by-letter X-Rot Source Text 1-frame morph with Extrusion=0 surface-only shine matte."
+    },
+    {
+      "num": 84,
+      "folder": "84-analog-grunge-film-titles",
+      "has_skill_md": true,
+      "jsx_files": [
+        "scripts\\analog_grunge_film_titles.jsx"
+      ],
+      "ref_count": 1,
+      "summary": "Department 84 of the AE Studio 85-Department Architecture (Cluster 3 & 7; DNA: Prince Tutorials FSSn4qT_Rog — 240K views). 100% procedural zero-missing-asset distressed analog film & xerox title engine: createProceduralGrungeMapComp() (isolated multi-stack ADBE Fractal Noise w/ posterizeTime(8); random(0,3600) + Turbulent Displace OR GPU-CUDA-safe CC Ball Action/Grid fallback), roughened 258px brush strokes, Typewriter + Wiggly jitter, Luma Matte + ADBE Displacement Map, dust/grain/flicker/gate-jitter, dual-mask vignette, Sharpen 20, Posterize Time 8-12fps, and punch-in Lens Blur."
     }
   ],
   "skills_other": [
@@ -1345,6 +1445,7 @@
     "session-continuity.md"
   ],
   "core_sdk_files": [
+    "MASTER_ROUTER.md",
     "MASTER_ROUTER_40.md",
     "SKILL.md",
     "ae_studio_sdk.jsx",

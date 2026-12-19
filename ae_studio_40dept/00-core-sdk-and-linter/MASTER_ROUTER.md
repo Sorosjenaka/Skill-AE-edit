@@ -2,19 +2,19 @@
 
 **Engine Version:** `5.0.0-85dept` (`45` SDK `.jsx` modules `00–39` + `80–84`, `40` Markdown SOP/QA/VFX guides `40–79`)  
 **Trained DNA:** `jayd3nfx`, `Bart_VFX`, `SonduckFilm`, `Bricks (@bricksdept)`, `STUDIO.X`, **Amin Ameri (`@aminamery`)**, **Prince Tutorials (`FSSn4qT_Rog`)** — **103 verified tutorials**  
-**Host Target:** Adobe After Effects 2026 (`16-bit`, **`30 fps` master**, `8–12 fps` `Posterize Time` preserved when `MODE_ANALOG_GRUNGE_FILM` / `MODE_TACTILE_VECTOR_CRAFT` active!)
+**Host Target:** Adobe After Effects 2026 (`16 bpc` default; pertahankan project `32 bpc`; **30 fps master default**, **60 fps hanya opt-in `studio60`**). Timing artistik tetap pada layer/precomp, bukan master.
 
 ---
 
 ## 0. Tiga Mode Estetika Resmi (`AEStudio.setAestheticMode(...)`)
 
-Pilih **1 mode** sebelum menjalankan `AEStudio.autoPolishAndFinish(comp)` / `AEStudio.QA.run(comp)`:
+Pilih **1 mode** sebelum menjalankan `AEStudio.autoPolishAndFinish(comp)` / `AEStudio.QA.run(comp)`. Mode mengatur gaya, **bukan** preset fps output:
 
-| Mode | Kapan Dipakai | FPS & Posterize | Motion Blur & Finish | `ADBE Fractal Noise` |
+| Mode | Kapan Dipakai | Timing internal layer/precomp | Motion Blur & Finish | `ADBE Fractal Noise` |
 | :--- | :--- | :--- | :--- | :--- |
-| **`MODE_SLEEK_SAAS_GLASS`** *(default)* | SaaS, Apple/Linear glass UI, node circuits, dark obsidian launch film | `30 fps`, no posterize | `motionBlur = true`, Layer #1 Glow + 3% grain + vignette | **DILARANG** (CUDA safe!) |
-| **`MODE_TACTILE_VECTOR_CRAFT`** | Vector character rigs, halftone/hatching comic text, one-line ink boil, paper collage | `30 fps` master + optional `12 fps` boil preserved | `motionBlur = false` (crisp ink!), custom paper finish | **DILARANG** (pakai `CC Ball Action`/`ADBE Grid`) |
-| **`MODE_ANALOG_GRUNGE_FILM`** | Distressed xerox/film titles, brushed ink, dust/grain/flicker/gate jitter | `30 fps` master + **`8–12 fps` `Posterize Time` preserved** | `motionBlur = false`, analog grain 12% + sharpen 20 + vignette | **Diizinkan HANYA di isolated precomp `createProceduralGrungeMapComp()`** (fallback: `gpu_safe_vector`) |
+| **`MODE_SLEEK_SAAS_GLASS`** *(default)* | SaaS, Apple/Linear glass UI, node circuits, dark obsidian launch film | Tanpa posterize gaya tactile/grunge | `motionBlur = true`, Layer #1 Glow + 3% grain + vignette | **DILARANG** (CUDA safe!) |
+| **`MODE_TACTILE_VECTOR_CRAFT`** | Vector character rigs, halftone/hatching comic text, one-line ink boil, paper collage | Boil opsional `12 fps` dipertahankan | `motionBlur = false` (crisp ink!), custom paper finish | **DILARANG** (pakai `CC Ball Action`/`ADBE Grid`) |
+| **`MODE_ANALOG_GRUNGE_FILM`** | Distressed xerox/film titles, brushed ink, dust/grain/flicker/gate jitter | **`8–12 fps` `Posterize Time` dipertahankan** | `motionBlur = false`, analog grain 12% + sharpen 20 + vignette | **Diizinkan HANYA di isolated precomp `createProceduralGrungeMapComp()`** (fallback: `gpu_safe_vector`) |
 
 ---
 
@@ -38,7 +38,7 @@ Saat menerima video referensi atau brief, **JANGAN langsung menyapu 85 folder**.
 ## 2. Stage 2 — Routing Sub-Folder Spesifik (`00` s/d `84`)
 
 ### Cluster 1 — Core & Pacing
-- **`00-core-sdk-and-linter`** (`AEStudio` + `AEStudio.QA`): SDK `v5.0`, `design_tokens.json`, 3 Aesthetic Modes, `auto_polish_qa.jsx` (`30 fps`, preserve `8–12 fps` Posterize).
+- **`00-core-sdk-and-linter`** (`AEStudio` + `AEStudio.QA`): SDK `v5.0`, `design_tokens.json`, 3 Aesthetic Modes, `auto_polish_qa.jsx` (default `30 fps`, pertahankan opt-in `studio60` dan timing artistik `8–12 fps` yang terisolasi).
 - **`01-director-pacing-story`** (`AEStudio.Director`): Beat sheet asimetris, validate plan, 15fps doc slices.
 - **SOP/QA (`47–54`, `63`, `65–68`)**: `47` mascot identity lock, `48` raster scale budget, `49` alpha interpret, `50` PSD/AI relink, `51` source profile, `52` linear-light A/B, `53` SDR proof, `54` Collect Files, `63` client revision closure, `65` handle/timecode conform, `66` proxy workflow, `67` image-sequence recovery, `68` GPU/encoder proof.
 
@@ -75,7 +75,7 @@ Saat menerima video referensi atau brief, **JANGAN langsung menyapu 85 folder**.
 ### Cluster 5 — SaaS Glass UI & Mockups
 - **`04-liquid-glass-ui-cards`** (`AEStudio.GlassUI`): Frosted obsidian/light glass cards & borders.
 - **`05-3d-spatial-compositing`** (`AEStudio.Spatial3D`): Ground grids, depth shadows, spatial card stacks.
-- **`06-data-charts-infographics`** (`AEStudio.DataCharts`): Animated counters, spline charts, progress bars.
+- **`06-data-charts-infographics`** (`AEStudio.DataViz`): Animated counters, spline charts, progress bars.
 - **`24-ui-hud-bento-interactions`** (`AEStudio.UIInteractions`): Bento grids, glowing toggles, search/cursor clicks.
 - **`25-documentary-collage-map-vfx`** (`AEStudio.DocCollageMap`): Vox 3D GPS maps, multiply highlighters, archival collage.
 - **`31-3d-device-browser-mockups`** (`AEStudio.DeviceMockups`): Dark browser & titanium iPhone bezel mockups.
@@ -93,7 +93,7 @@ Saat menerima video referensi atau brief, **JANGAN langsung menyapu 85 folder**.
 - **SOP (`42`)**: `42-matte-and-finish-proof` (halo/hole/grain encode proof).
 
 ### Cluster 7 — Atmospheric/Optical VFX & Grade
-- **`07-backgrounds-textures-lighting`** (`AEStudio.Backgrounds`): GPU-safe dot-matrix, ambient dust, radial studio BGs.
+- **`07-backgrounds-textures-lighting`** (`AEStudio.Backdrop`): GPU-safe dot-matrix, ambient dust, radial studio BGs.
 - **`08-color-grade-finishing-vfx`** (`AEStudio.Finishing`): Layer #1 16-bit Multi-Glow, 3% grain, vignette, metaball morph.
 - **`26-vfx-lighting-godrays-flares`** (`AEStudio.LightingVFX`): Volumetric god-rays & subtle optical flares.
 - **`27-vfx-particles-atmosphere`** (`AEStudio.Particles3D`): Native `CC Particle World` embers/dust/bokeh.
@@ -111,5 +111,7 @@ Saat menerima video referensi atau brief, **JANGAN langsung menyapu 85 folder**.
 - **SOP/QA (`69`, `79`)**: `69` audio stem delivery QA, `79` J-cut / L-cut dialogue bridge.
 
 ---
+
+> Ikuti [SOP brief → bukti → modul → QA](../../AGENTS.md#sop-produksi) dan [contoh bukti tutorial publik](../../docs/ae-studio/reference-evidence.md).
 
 > Arsip router lama tetap utuh di [MASTER_ROUTER_40.md](MASTER_ROUTER_40.md). Manifest batas tugas `40–79` ada di [docs/ae-studio/audit-40-79.md](../../docs/ae-studio/audit-40-79.md).

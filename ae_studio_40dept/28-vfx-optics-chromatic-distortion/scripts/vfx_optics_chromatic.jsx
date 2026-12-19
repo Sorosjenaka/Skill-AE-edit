@@ -168,4 +168,56 @@
         return adj;
     };
 
+    // 5. Auto-Detect QCA3 (Plugin Everything — Quick Chromatic Aberration 3) with Native Fallback
+    S.OpticsDistort.findQCA3MatchName = function () {
+        try {
+            var effs = app.effects;
+            for (var i = 0; i < effs.length; i++) {
+                var dn = String(effs[i].displayName || "");
+                var mn = String(effs[i].matchName || "");
+                if (dn.indexOf("Quick Chromatic Aberration") >= 0 || mn.indexOf("QCA") >= 0 || mn.indexOf("QuickChromatic") >= 0) {
+                    return mn;
+                }
+            }
+        } catch (e) {}
+        return null;
+    };
+
+    S.OpticsDistort.addChromaticAberrationAuto = function (comp, targetLayer, opts) {
+        var o = opts || {};
+        var qcaMatch = S.OpticsDistort.findQCA3MatchName();
+        if (qcaMatch) {
+            var host = targetLayer;
+            if (!host) {
+                host = comp.layers.addSolid([1, 1, 1], o.name || "VFX_QCA3_OPTICS", comp.width, comp.height, 1.0, comp.duration);
+                host.adjustmentLayer = true;
+                host.inPoint = (o.inPoint !== undefined) ? o.inPoint : 0;
+                host.outPoint = (o.outPoint !== undefined) ? o.outPoint : comp.duration;
+            }
+            var fx = S.addEffect(host, qcaMatch, "PE_QCA3_Chromatic");
+            // Safe property setting across QCA3 versions (Scale / Position / Rotation)
+            var amt = (o.amount !== undefined) ? o.amount : 1.006;
+            for (var p = 1; p <= fx.numProperties; p++) {
+                var pr = fx.property(p);
+                if (!pr) continue;
+                var pn = String(pr.name || "").toLowerCase();
+                try {
+                    if (pn.indexOf("scale") >= 0 && pr.propertyValueType === PropertyValueType.OneD) {
+                        pr.setValue(o.qcaScale !== undefined ? o.qcaScale : (amt * 100));
+                    } else if (pn.indexOf("position") >= 0 && pr.propertyValueType === PropertyValueType.TwoD_SPATIAL) {
+                        pr.setValue(o.qcaPos || [o.offsetPx || 2.5, 0]);
+                    }
+                } catch (e) {}
+            }
+            S.log("[Dept28-OpticsDistort] Applied Plugin Everything QCA3 (" + qcaMatch + ") on '" + host.name + "'");
+            return { engine: "QCA3", layer: host, effect: fx };
+        }
+        if (targetLayer) {
+            var res = S.OpticsDistort.addSubtleRGBChromaticSplit(comp, targetLayer, o);
+            return { engine: "NATIVE_FALLBACK", layers: res };
+        }
+        S.log("[Dept28-OpticsDistort] QCA3 not installed yet and no targetLayer supplied for native fallback.");
+        return null;
+    };
+
 })(AEStudio);

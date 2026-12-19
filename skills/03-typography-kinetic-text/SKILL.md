@@ -66,11 +66,11 @@ AEStudio.Typography.createPrismaticOutlineReveal(comp, {
 
 | Channel | Video & URL | Timestamp | Teknik Kunci | Bukti Frame (`references/`) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Bricks** | *How to Animate Text in After Effects (Free Presets)* (`https://www.youtube.com/watch?v=MpaGgpw9Qys`) | `00:04.2`, `00:09.4` | 4 preset AE Text Animator (Style 2 `33.33%/74.19%`, Style 3 Tracking Swirl, Style 4 Dual-Animator `18.44%/92%`) | [bricks_MpaGgpw9Qys_t00m04s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_10dept/03-typography-kinetic-text/references/bricks_MpaGgpw9Qys_t00m04s.png), [bricks_MpaGgpw9Qys_t00m09s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_10dept/03-typography-kinetic-text/references/bricks_MpaGgpw9Qys_t00m09s.png) |
-| **jayd3nfx** | *3D Camera Typography Tunnel* (`https://www.youtube.com/watch?v=dQhMNN2Ku0Q`) | `00:03.5` | Dual-font offset twin (`+15,+3`) di atas diagonal Trim-Paths rail + `+119px` Text Animator rise | [jayd3nfx_dQhMNN2Ku0Q_t00m03s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_10dept/03-typography-kinetic-text/references/jayd3nfx_dQhMNN2Ku0Q_t00m03s.png) |
-| **jayd3nfx** | *Mastering The Basics of Typography* (`https://www.youtube.com/watch?v=-R5cvp8NBsY`) | `00:05.0`, `00:07.3` | Wave Path Ribbon + Hard-Edge Drop Shadow `59px`, 3D Per-Char Orbit Ring (`+90° / -98°`) + `CC Wide Time` | [jayd3nfx_R5cvp8NBsY_t00m05s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_10dept/03-typography-kinetic-text/references/jayd3nfx_R5cvp8NBsY_t00m05s.png), [jayd3nfx_R5cvp8NBsY_t00m07s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_10dept/03-typography-kinetic-text/references/jayd3nfx_R5cvp8NBsY_t00m07s.png) |
-| **STUDIO.X** | *EPIC Glow Text Reveal in After Effects* (`https://www.youtube.com/watch?v=8re2JUCv_dA`) | `00:02.1` | `CC Radial Blur (-21)` + `Levels2` Alpha step + Alpha Inverted Matte + dual `ADD` 4-Color Glow sweep | [studiox_8re2JUCv_dA_t00m02s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_10dept/03-typography-kinetic-text/references/studiox_8re2JUCv_dA_t00m02s.png) |
-| **SonduckFilm** | *Light / Apple / Documentary Motion Graphics* (`2xXl_vFoRcM`, `DJAR4m4l_PY`, `Br_BS5I4E9Y`) | `00:11.2`, `00:08.9`, `00:16.8` | Horizon-arc editorial type, Apple wide-tracked eyebrows (`+195`), occluded 3D title (`Z=427`, `Orient Towards Camera`) | [sonduck_2xXl_vFoRcM_t00m11s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_10dept/03-typography-kinetic-text/references/sonduck_2xXl_vFoRcM_t00m11s.png), [sonduck_DJAR4m4l_PY_t00m08s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_10dept/03-typography-kinetic-text/references/sonduck_DJAR4m4l_PY_t00m08s.png), [sonduck_Br_BS5I4E9Y_t00m16s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_10dept/03-typography-kinetic-text/references/sonduck_Br_BS5I4E9Y_t00m16s.png) |
+| **Bricks** | *How to Animate Text in After Effects (Free Presets)* (`https://www.youtube.com/watch?v=MpaGgpw9Qys`) | `00:04.2`, `00:09.4` | 4 preset AE Text Animator (Style 2 `33.33%/74.19%`, Style 3 Tracking Swirl, Style 4 Dual-Animator `18.44%/92%`) | [bricks_MpaGgpw9Qys_t00m04s.png](references/bricks_MpaGgpw9Qys_t00m04s.png), [bricks_MpaGgpw9Qys_t00m09s.png](references/bricks_MpaGgpw9Qys_t00m09s.png) |
+| **jayd3nfx** | *3D Camera Typography Tunnel* (`https://www.youtube.com/watch?v=dQhMNN2Ku0Q`) | `00:03.5` | Dual-font offset twin (`+15,+3`) di atas diagonal Trim-Paths rail + `+119px` Text Animator rise | [jayd3nfx_dQhMNN2Ku0Q_t00m03s.png](references/jayd3nfx_dQhMNN2Ku0Q_t00m03s.png) |
+| **jayd3nfx** | *Mastering The Basics of Typography* (`https://www.youtube.com/watch?v=-R5cvp8NBsY`) | `00:05.0`, `00:07.3` | Wave Path Ribbon + Hard-Edge Drop Shadow `59px`, 3D Per-Char Orbit Ring (`+90° / -98°`) + `CC Wide Time` | [jayd3nfx_R5cvp8NBsY_t00m05s.png](references/jayd3nfx_R5cvp8NBsY_t00m05s.png), [jayd3nfx_R5cvp8NBsY_t00m07s.png](references/jayd3nfx_R5cvp8NBsY_t00m07s.png) |
+| **STUDIO.X** | *EPIC Glow Text Reveal in After Effects* (`https://www.youtube.com/watch?v=8re2JUCv_dA`) | `00:02.1` | `CC Radial Blur (-21)` + `Levels2` Alpha step + Alpha Inverted Matte + dual `ADD` 4-Color Glow sweep | [studiox_8re2JUCv_dA_t00m02s.png](references/studiox_8re2JUCv_dA_t00m02s.png) |
+| **SonduckFilm** | *Light / Apple / Documentary Motion Graphics* (`2xXl_vFoRcM`, `DJAR4m4l_PY`, `Br_BS5I4E9Y`) | `00:11.2`, `00:08.9`, `00:16.8` | Horizon-arc editorial type, Apple wide-tracked eyebrows (`+195`), occluded 3D title (`Z=427`, `Orient Towards Camera`) | [sonduck_2xXl_vFoRcM_t00m11s.png](references/sonduck_2xXl_vFoRcM_t00m11s.png), [sonduck_DJAR4m4l_PY_t00m08s.png](references/sonduck_DJAR4m4l_PY_t00m08s.png), [sonduck_Br_BS5I4E9Y_t00m16s.png](references/sonduck_Br_BS5I4E9Y_t00m16s.png) |
 
 ---
 
@@ -85,3 +85,18 @@ AEStudio.Typography.createPrismaticOutlineReveal(comp, {
 | `createCrispTextOnPath(comp, bezierShape, opts)` | `Mask 1`, `First Margin`, opacity `Smoothness = 0%` crisp snap | `RRHtzgGwe9Q` (`43:35`) — `A07_06_text_on_path_43m35.png` |
 
 *(Cross-link: Fake-3D letter flip-morph → **`83-handdrawn-line-boil-text-morph`**; distressed grunge title → **`84-analog-grunge-film-titles`**.)*
+
+
+## Numeric motion: rolling strips with mechanical carry
+
+```jsx
+AEStudio.loadDept("03");
+var meter = AEStudio.Typography.createRollingDigits(comp, {
+    from: 98, to: 101, places: 3, inPoint: 0.25, outPoint: 2.5, rollSec: 1.2,
+    fonts: ["Consolas", "Menlo-Regular"], fontSize: 92, columnGapPx: 4
+});
+```
+
+This produces **098 → 099 → 100 → 101**. Source Text does not switch between numbers: each column is one editable vertical strip moving through a stationary rectangular precomp aperture. At 99.5 the outgoing and incoming numerals are halfway through the 099→100 carry in all three columns. A descending count retraces the same path. Hold frames after the roll so the final value can be read. Edit the two **Count progress** slider keys in the precomp’s Graph Editor to change timing; keep strip order and line leading intact. Rebuild to change the range or typeface so digits can be remeasured. The precomp inherits frame rate and pixel aspect; the helper does not change project bpc, render settings, or cadence.
+
+Supports unsigned integers 0–99,999,999, 1–8 places, at most 120 counts apart; explicit places retain leading zeros. For long/high-speed totals, use a numeric counter instead of forcing unreadably fast mechanical wheels. Requires AE 24+ inventory (Dept 15 loads on demand); pass exact installed PostScript names. Studio tutorials demonstrate a [rectangular reveal, Y keys and eased velocity](https://www.youtube.com/watch?v=Fe_ZNd_ADB8&t=89s) (1:29, 1:51, 2:22); digit carry, per-face measurement and a clipped precomp are this implementation, not a transcription. For a separate traveling-matte treatment, see [Adobe’s matte guide](https://helpx.adobe.com/after-effects/desktop/work-with-transparency-and-compositing/work-with-alpha-channels-and-masks/alpha-channels-masks-mattes.html).

@@ -51,3 +51,9 @@ AEStudio.LineBoilMorph.addSurfaceOnlyShineAndGleam(comp, morph.precomp, { startT
 | **Amin Ameri** — *Smooth 3D Text Morph* (`https://www.youtube.com/watch?v=SXInx1rlxJI`, `287K` views) | `00:10`, `01:18`, `03:45` | Result + `Advanced 3D` `Extrusion 120` + continuous X-Rot graph | `references/A04_01_intro_result_00m10.png`, `references/A04_02_adv3d_extrusion_01m18.png`, `references/A04_03_graph_xrot_cont_03m45.png` |
 | idem | `08:25`, `14:15` | `1f` stagger `Source Text` morph + `Extrusion=0` shine matte | `references/A04_04_source_text_morph_08m25.png`, `references/A04_05_surface_matte_shine_14m15.png` |
 | **Amin Ameri** — *Line Animation Demo* (`g9jcY7tjofY`) | `00:02–00:08` | Paper texture + crimson/ochre/ivory ink blobs | `references/A09_01_t2_00m02.png`, `references/A09_02_t5_00m05.png`, `references/A09_03_t8_00m08.png` |
+
+### Draw-on accent untuk lapisan cutout
+
+`AEStudio.LineBoilMorph.createCutoutInkAccent(comp, bezierShape, {startTime: 0.15, duration: 0.6, boilFps: 8})` memakai jalur Trim Paths Dept 83 dalam ruang 2D, tanpa membuat kamera baru. Roughen Edges memakai evolusi yang sengaja diposterize 8–12 fps; comp tetap 30 fps (atau preset 60 yang sudah dipilih). Animasi alpha matte subjek tidak diganti. Cek `warnings`; jika Evolution tidak tersedia, hasilnya draw-on tanpa boil aktif. Tambahkan `addOffsetSpeedLines` hanya jika garis paralel benar-benar membantu arah gerak.
+
+Referensi: [Amin Ameri](https://www.youtube.com/watch?v=RRHtzgGwe9Q&t=628s) 10:28 Trim Paths, 21:06 garis paralel (pemendekan 22:03–22:08), 37:16 Roughen Edges. Periksa edge serta stroke yang tetap dapat dibaca pada frame cepat.

@@ -21,6 +21,10 @@
     "shutterAngle": 180,
     "shutterPhase": -90
   },
+  "outputPresets": {
+    "studio30": { "frameRate": 30 },
+    "studio60": { "frameRate": 60 }
+  },
   "defaultAestheticMode": "MODE_SLEEK_SAAS_GLASS",
   "aestheticModes": {
     "MODE_SLEEK_SAAS_GLASS": {

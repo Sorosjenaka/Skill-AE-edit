@@ -249,4 +249,86 @@
         return layer;
     };
 
+
+    // Frame-quantized stop motion for prepared cutouts. Animate only the given layer
+    // and (optionally) its author-placed bend control. Do not change comp fps.
+    S.DocCollageMap.bakeTactileExposure = function (layer, opts) {
+        var o = opts || {};
+        var comp = layer && layer.containingComp;
+        var rate = comp && comp.frameRate;
+        var cadence = o.cadence === undefined ? 12 : o.cadence;
+        var fps = Math.round(rate);
+        var t0 = o.start === undefined ? 0 : o.start;
+        var props = [], authored = 0, i, j;
+        function number(n) { return typeof n === "number" && isFinite(n); }
+        function plain(p) { return p && p.setValueAtTime && !p.numKeys && !p.expression && !p.dimensionsSeparated; }
+        if (!comp || layer.locked || layer.threeDLayer || !layer.transform ||
+                (fps !== 30 && fps !== 60) || Math.abs(rate - fps) > 0.001 ||
+                !number(cadence) || cadence !== Math.round(cadence) || cadence < 8 || cadence > 12 ||
+                !number(t0) || t0 < 0 || !o.poses || o.poses.length < 2 || o.poses.length > 200) {
+            throw new Error("[Dept25] Supply 2-200 cutout poses at stylized 8-12 fps in a 30 or 60 fps master.");
+        }
+        var tr = layer.transform;
+        if (!plain(tr.position) || !plain(tr.rotation)) throw new Error("[Dept25] Use a flat, unanimated cutout layer.");
+        props.push(tr.position, tr.rotation);
+        var fold = o.bendAmount;
+        if (fold) {
+            if (!plain(fold) || fold.matchName !== "CC Bend It-0001" || !number(fold.value) ||
+                    typeof fold.propertyGroup !== "function" || fold.propertyDepth < 2 ||
+                    fold.propertyGroup(fold.propertyDepth) !== layer) {
+                throw new Error("[Dept25] Choose Bend Amount from a preconfigured CC Bend It on this cutout.");
+            }
+            props.push(fold);
+        }
+        var pos = tr.position.value, rot = tr.rotation.value;
+        if (!pos || pos.length !== 2 || !number(pos[0]) || !number(pos[1]) || !number(rot)) {
+            throw new Error("[Dept25] The cutout must use a flat Position and Rotation.");
+        }
+        var startFrame = Math.round(t0 * fps);
+        var schedule = [], step, dx, dy, rz, angle;
+        for (i = 0; i < o.poses.length; i++) {
+            var p = o.poses[i] || {};
+            step = (startFrame + Math.round(i * fps / cadence)) / fps;
+            if (step < layer.inPoint - 0.000001 || step >= layer.outPoint - 0.000001 || step >= comp.duration) {
+                throw new Error("[Dept25] The frame-aligned pose sequence exceeds the visible cutout range.");
+            }
+            dx = p.x === undefined ? 0 : p.x;
+            dy = p.y === undefined ? 0 : p.y;
+            rz = p.rotation === undefined ? 0 : p.rotation;
+            if (!number(dx) || !number(dy) || !number(rz) || Math.abs(rz) > 90 ||
+                    Math.abs(dx) > comp.width || Math.abs(dy) > comp.height ||
+                    (!fold && p.bendDeg !== undefined)) {
+                throw new Error("[Dept25] Invalid cutout translation/rotation or missing preconfigured Bend Amount.");
+            }
+            angle = p.bendDeg === undefined && fold ? fold.value : p.bendDeg;
+            if (fold && (!number(angle) || Math.abs(angle) > 70)) throw new Error("[Dept25] Fold angles must be within +/-70 degrees.");
+            schedule.push({ time: step, values: [[pos[0] + dx, pos[1] + dy], rot + rz, angle] });
+        }
+        function setHold(prop, k) {
+            prop.setInterpolationTypeAtKey(k, KeyframeInterpolationType.HOLD, KeyframeInterpolationType.HOLD);
+        }
+        var oldBlur = layer.motionBlur, states = [];
+        for (j = 0; j < props.length; j++) states.push(props[j].value);
+        try {
+            for (i = 0; i < schedule.length; i++) {
+                for (j = 0; j < props.length; j++) {
+                    props[j].setValueAtTime(schedule[i].time, schedule[i].values[j]);
+                    setHold(props[j], i + 1);
+                    authored++;
+                }
+            }
+            layer.motionBlur = false;
+        } catch (err) {
+            for (j = 0; j < props.length; j++) {
+                try {
+                    while (props[j].numKeys > 0) props[j].removeKey(props[j].numKeys);
+                    props[j].setValue(states[j]);
+                } catch (ignored) {}
+            }
+            try { layer.motionBlur = oldBlur; } catch (ignoredBlur) {}
+            throw err;
+        }
+        return { layer: layer, cadence: cadence, frameRate: fps, keyCount: authored, schedule: schedule };
+    };
+
 })(AEStudio);
