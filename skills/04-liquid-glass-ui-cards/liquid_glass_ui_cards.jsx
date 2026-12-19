@@ -197,7 +197,7 @@
         S.setProp(sBlur, "ADBE Box Blur2-0002", 3, "iter3");
         var sGeo = S.addEffect(shad, "ADBE Geometry2", "GlassShad_Offset");
         S.setProp(sGeo, "ADBE Geometry2-0002", [comp.width / 2, comp.height / 2 + 18], "posDown18");
-        S.setProp(sGeo, "ADBE Geometry2-0010", 35, "opacity35");
+        S.setProp(sGeo, "ADBE Geometry2-0008", 35, "opacity35");
         try { shad.setTrackMatte(master, TrackMatteType.ALPHA_INVERTED); } catch (e) { shad.trackMatteType = TrackMatteType.ALPHA_INVERTED; }
         shad.moveAfter(master);
 

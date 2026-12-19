@@ -48,6 +48,7 @@
             pos.setValueAtTime(tCut + tailSec, [cx, cy]);
             S.applyStudioEase(pos, "whip");
         }
+        S.safeSet(tf, "ADBE Geometry2-0008", 100, "opacity100");
         S.safeSet(tf, "ADBE Geometry2-0009", 0, "useCompShutterOff");
         S.safeSet(tf, "ADBE Geometry2-0010", 240, "shutterAngle");
 
@@ -74,8 +75,8 @@
         var adj = _createEdgeSafeAdj(comp, "TRANS_ZOOM_" + mode.toUpperCase(), tCut, leadSec, tailSec);
 
         var tf = S.addEffect(adj, "ADBE Geometry2", "ZoomPunch_Transform");
-        S.safeSet(tf, "ADBE Geometry2-0003", 1, "uniformScale");
-        var sc = tf.property("ADBE Geometry2-0004"); // Scale Height (uniform controls both)
+        S.safeSet(tf, "ADBE Geometry2-0011", 1, "uniformScale");
+        var sc = tf.property("ADBE Geometry2-0003"); // Scale Height (uniform controls both)
         var f1 = 1.0 / comp.frameRate;
         if (sc) {
             if (mode === "in") {
@@ -91,6 +92,7 @@
             }
             S.applyStudioEase(sc, "whip");
         }
+        S.safeSet(tf, "ADBE Geometry2-0008", 100, "opacity100");
         S.safeSet(tf, "ADBE Geometry2-0009", 0, "useCompShutterOff");
         S.safeSet(tf, "ADBE Geometry2-0010", 220, "shutterAngle");
 
@@ -118,8 +120,9 @@
         var adj = _createEdgeSafeAdj(comp, "TRANS_SPIN_CUT", tCut, leadSec, tailSec);
 
         var tf = S.addEffect(adj, "ADBE Geometry2", "SpinCut_Transform");
-        var rot = tf.property("ADBE Geometry2-0008"); // Rotation
-        var sc = tf.property("ADBE Geometry2-0004");  // Scale
+        S.safeSet(tf, "ADBE Geometry2-0011", 1, "uniformScale");
+        var rot = tf.property("ADBE Geometry2-0007"); // Rotation
+        var sc = tf.property("ADBE Geometry2-0003");  // Scale Height
         var f1 = 1.0 / comp.frameRate;
         if (rot) {
             rot.setValueAtTime(tCut - leadSec, 0);
@@ -134,6 +137,7 @@
             sc.setValueAtTime(tCut + tailSec, 100);
             S.applyStudioEase(sc, "bart_mid_whip");
         }
+        S.safeSet(tf, "ADBE Geometry2-0008", 100, "opacity100");
         S.safeSet(tf, "ADBE Geometry2-0009", 0, "useCompShutterOff");
         S.safeSet(tf, "ADBE Geometry2-0010", 240, "shutterAngle");
 

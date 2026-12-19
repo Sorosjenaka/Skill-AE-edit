@@ -107,7 +107,7 @@
 
         // 1) Pre-rotate +45°
         var t1 = _addEffectSafe(adj, ["ADBE Geometry2"], "Halftone_RotPlus45");
-        if (t1) _setFx(t1, "ADBE Geometry2-0008", "Rotation", o.angleDeg !== undefined ? o.angleDeg : 45);
+        if (t1) _setFx(t1, "ADBE Geometry2-0007", "Rotation", o.angleDeg !== undefined ? o.angleDeg : 45);
 
         // 2) CC Ball Action dot raster
         var ba = _addEffectSafe(adj, ["CC Ball Action"], "Halftone_CCBall");
@@ -119,7 +119,7 @@
 
         // 3) Counter-rotate -45°
         var t2 = _addEffectSafe(adj, ["ADBE Geometry2"], "Halftone_RotMinus45");
-        if (t2) _setFx(t2, "ADBE Geometry2-0008", "Rotation", -(o.angleDeg !== undefined ? o.angleDeg : 45));
+        if (t2) _setFx(t2, "ADBE Geometry2-0007", "Rotation", -(o.angleDeg !== undefined ? o.angleDeg : 45));
 
         // 4) Dot ink Fill + white Solid Composite backing
         var fl = _addEffectSafe(adj, ["ADBE Fill"], "Halftone_InkFill");
@@ -188,7 +188,7 @@
         }
 
         var t1 = _addEffectSafe(adj, ["ADBE Geometry2"], "Hatch_RotPlus45");
-        if (t1) _setFx(t1, "ADBE Geometry2-0008", "Rotation", angle);
+        if (t1) _setFx(t1, "ADBE Geometry2-0007", "Rotation", angle);
 
         var gr = _addEffectSafe(adj, ["ADBE Grid"], "Hatch_LineGrid");
         if (gr) {
@@ -200,7 +200,7 @@
         }
 
         var t2 = _addEffectSafe(adj, ["ADBE Geometry2"], "Hatch_RotMinus45");
-        if (t2) _setFx(t2, "ADBE Geometry2-0008", "Rotation", -angle);
+        if (t2) _setFx(t2, "ADBE Geometry2-0007", "Rotation", -angle);
 
         if (o.organicTwist !== false) {
             var td = _addEffectSafe(adj, ["ADBE Turbulent Displace"], "Hatch_OrganicTwist");

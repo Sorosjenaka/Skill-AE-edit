@@ -40,6 +40,10 @@
         S.safeSet(mt, "ADBE Tile-0006", 1, "mirrorEdges");
 
         var tf = S.addEffect(adj, "ADBE Geometry2", "Damped_Sine_Shake");
+        // AE 2026 ADBE Geometry2 matchNames verified live:
+        // -0001 Anchor, -0002 Pos, -0011 Uniform Scale, -0003 Scale H, -0004 Scale W,
+        // -0007 Rotation, -0008 Opacity, -0009 Use Comp Shutter, -0010 Shutter Angle.
+        S.safeSet(tf, "ADBE Geometry2-0008", 100, "opacity100");
         S.safeSet(tf, "ADBE Geometry2-0009", 0, "useCompShutterOff");
         S.safeSet(tf, "ADBE Geometry2-0010", 180, "shutterAngle");
 
@@ -55,7 +59,7 @@
                 "  value + [dx, dy];\r" +
                 "}";
         }
-        var rot = tf.property("ADBE Geometry2-0008");
+        var rot = tf.property("ADBE Geometry2-0007");
         if (rot) {
             rot.expression =
                 "var t0 = " + tImpact.toFixed(4) + ";\r" +
@@ -110,7 +114,8 @@
             S.safeSet(sc, "ADBE Shift Channels-0004", takeB, "blue");
 
             var tf = S.addEffect(dup, "ADBE Geometry2", "Chroma_Radial_Shift");
-            var sProp = tf.property("ADBE Geometry2-0004");
+            S.safeSet(tf, "ADBE Geometry2-0011", 1, "uniformScale");
+            var sProp = tf.property("ADBE Geometry2-0003");
             if (sProp) {
                 if (tPeak !== undefined) {
                     var span = o.burstDuration || 0.28;
