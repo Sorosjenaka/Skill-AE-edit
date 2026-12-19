@@ -2,7 +2,7 @@
 
 Empat puluh panduan Markdown melengkapi katalog 00–39. Pilih panduan menurut hasil yang dibutuhkan, ikuti latihan di komposisi terpisah, lalu periksa kriteria lulus sebelum memakainya dalam produksi. Panduan tidak menyertakan file proyek, preset, media tutorial, atau skrip.
 
-Folder baru ditambahkan ke pustaka skills. Router SDK 00–39 tidak berubah, dan paket ini bukan bukti instalasi atau pengujian di aplikasi.
+Folder baru ditambahkan ke pustaka `skills/`. Tabel routing ringkasnya terhubung di bagian 4 [MASTER_ROUTER_40.md](../../ae_studio_40dept/00-core-sdk-and-linter/MASTER_ROUTER_40.md) sebagai panduan SOP/QA (bukan modul kode `AEStudio.*`), dan paket ini bukan bukti pengujian otomatis di aplikasi.
 
 ## Sumber dan pengujian
 
@@ -11,6 +11,7 @@ Sebagian modul memakai dokumentasi atau metadata tutorial; yang memiliki bukti p
 - [Lima sumber tutorial untuk 40–43](reference-notes-40-43.md)
 - [Latihan tipografi 90 frame](typography-90-frame-drill.md)
 - [Audit ruang lingkup 47–69](audit-47-69.md)
+- [Audit & manifest batas tugas terpadu 40–79](audit-40-79.md)
 - [Panduan master horizontal 16:9](horizontal-16-9-guide.md)
 - [Latihan Graph Editor](graph-editor-title-easing.md), dokumen terpisah di luar hitungan skill
 

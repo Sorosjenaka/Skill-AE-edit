@@ -1,6 +1,6 @@
 # AE STUDIO 40-DEPARTMENT MASTER ROUTER (`MASTER_ROUTER_40.md`)
 
-**Engine Version:** `4.0.0-40dept` | **Trained DNA:** `jayd3nfx`, `Bart_VFX`, `SonduckFilm`, `Bricks (@bricksdept)`, `STUDIO.X` (**91 verified tutorials** across 327-video catalog) | **Target Host:** Adobe After Effects 2026 (`16-bit`, `60 fps`, GPU CUDA Safe — ZERO `ADBE Fractal Noise`)
+**Engine Version:** `4.0.0-40dept+40sop` | **Trained DNA:** `jayd3nfx`, `Bart_VFX`, `SonduckFilm`, `Bricks (@bricksdept)`, `STUDIO.X` (**91 verified tutorials** across 327-video catalog) | **Target Host:** Adobe After Effects 2026 (`16-bit`, **`30 fps` LOCKED**, GPU CUDA Safe — ZERO `ADBE Fractal Noise`)
 
 ---
 
@@ -19,7 +19,7 @@
 [Dept 00] ae_studio_sdk.jsx (v4.0) ──► AEStudio.loadDepartments([...]) + Build Comp di AE 2026
         │
         ▼
-[Dept 00] auto_polish_qa.jsx (v4.0) ──► 16-bit, 60fps, Auto-Bezier, Safe-Margin (16:9 & 9:16), Grain Layer #1
+[Dept 00] auto_polish_qa.jsx (v4.0) ──► 16-bit, 30fps (re-lock setelah QA!), Auto-Bezier, Safe-Margin (16:9 & 9:16), Grain Layer #1
         │
         ▼
 [Visual Anti-Slop QA Loop >= 2x] ──► Render Preview MP4 + Contact Sheet -> Tonton via read_file -> ACC!
@@ -105,3 +105,18 @@
 | **G — Multi-Format, Hooks & Autopsy** | `30` | `30-vertical-shorts-reels-9x16` | `AEStudio.Vertical9x16` |
 | **G — Multi-Format, Hooks & Autopsy** | `38` | `38-viral-hooks-cta-endscreens` | `AEStudio.ViralHooks` |
 | **G — Multi-Format, Hooks & Autopsy** | `39` | `39-style-autopsy-cloner-engine` | `AEStudio.AutopsyCloner` |
+
+---
+
+## 4. Routing Tambahan: SOP, QA, Live-Action VFX & Sinematik (`40` s/d `79`)
+
+> **Penting:** Skill `40–79` di `skills/` adalah **panduan SOP, checklist, dan QA murni Markdown** — **bukan** modul `.jsx` untuk `AEStudio.loadDepartments()`. Gunakan `40–79` untuk mengambil keputusan arah, diagnosa masalah, dan validasi hasil **sebelum/sesudah** mengeksekusi modul SDK `00–39`. Manifest batas tugas lengkap: [docs/ae-studio/audit-40-79.md](../../docs/ae-studio/audit-40-79.md).
+
+| IF Kondisi / Masalah Produksi | THEN Buka Panduan Skill (`skills/`) | Batas vs SDK `00–39` |
+| :--- | :--- | :--- |
+| **Konsep gerak logo resmi, relay eyeline cut, bukti cutout/grain, atau varian Essential Properties** | `40` (`logo-motion-signature`), `41` (`reference-eyeline-relay`), `42` (`matte-and-finish-proof`), `43` (`lockup-variants`) | `19–21` eksekusi animasi logo; `39` hitung CPM/fingerprint otomatis; `40–43` jaga konsep, bukti, & isolasi varian. |
+| **Ritme judul per beat, pilihan/lisensi font, & uji keterbacaan di layar kecil** | `44` (`word-beat-title-performance`), `45` (`font-pairing-source-and-license`), `46` (`small-screen-title-optical-qa`) | `03/15/17` eksekusi teks/fill; `30/33` layout `9:16` & caption; `44–46` audit tipografi & keterbacaan encode. |
+| **Audit maskot, budget piksel crop/zoom, alpha impor, relink PSD/AI, profil warna, linear-light A/B, proof SDR, & Collect Files** | `47`–`54` (`mascot-source-identity-lock` s/d `collect-files-portable-handoff`) | `00` lint umum; `08` look/finishing; `47–54` menjaga integritas sumber, warna teknis, & paket portabel. |
+| **Tracking 2D, stabilisasi, Mocha planar corner pin, roto occluder, chroma key, clean plate, rolling shutter, & 3D camera solve** | `55`–`62` (`point-track-attachment` s/d `live-footage-camera-solve`) | `02/05/23` rig & 3D sintetis; `55–62` mengekstrak gerak/matte dari **live-action footage**. |
+| **Tutup revisi klien, QA caption `.srt`, conform handle/timecode, proxy workflow, recovery image-sequence, isolasi GPU/encoder, & QA stem audio** | `63`–`69` (`client-revision-closure` s/d `audio-stem-delivery-qa`) | `01/09/29/33` kreasi beat, SFX, & burned-in caption; `63–69` validasi delivery & pipeline. |
+| **Komposit layar perangkat nyata, spill lampu praktis, day-for-night, hidden cut occluder, refleksi jendela, lens match, kontak prop, kontinuitas warna, halation, & J/L-cut** | `70`–`79` (`live-screen-occlusion` s/d `dialogue-bridge-j-l-cut`) | `31` mockup sintetis (`70` live plate); `12/13` wipe grafis (`73` occluder nyata); `08/26/28` look/glow/warp (`71/72/74–78` realism plate); `09/29` SFX hit (`79` batas klip dialog). |
