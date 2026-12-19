@@ -2,6 +2,8 @@
 
 Mulai dengan satu latihan dan simpan bukti A/B, bukan dengan menumpuk efek. Untuk film pendek, sesuaikan pelajaran dengan masalah shot: gerak, framing, sambungan, komposit, lalu finishing. [Katalog 40–79](README.md) berisi prosedur, latihan, dan kriteria lulus per skill.
 
+Untuk gambar diam, pilih [Puppet 2D, kamera paralaks 2.5D, atau objek 3D](gerak-dan-kedalaman.md) sesuai sisi objek yang perlu tampak.
+
 **Cara membaca status:** *Putar penuh* berarti rentang pemutar berjalan dari awal sampai akhir pada 1×; yang diperiksa adalah frame visual berkala dan takarir bila tersedia, bukan seluruh audio. *Segmen* berarti hanya bagian yang ditulis di tabel diperiksa. *Rujukan tertulis* berarti dokumentasi, halaman kreator, metadata, atau bab diperiksa, bukan pemutaran penuh. *Contoh hasil* menunjukkan hasil, bukan langkah tutorial. Semua latihan paket ini belum dijalankan di After Effects.
 
 ## Urutan belajar

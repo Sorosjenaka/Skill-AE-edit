@@ -1,6 +1,6 @@
 # Bukti referensi teknik After Effects
 
-Catatan selektif untuk routing delapan cluster, bukan audit seluruh katalog. Bukti di bawah berasal dari caption publik di halaman YouTube atau chapter yang ditulis kreator (ditandai); waktu merujuk ke tutorial, bukan timing yang harus disalin. Tidak ada video, footage, file latihan, preset, atau ekspresi kreator yang diunduh/disalin. Kolom terakhir adalah **usulan implementasi asli**, bukan klaim bahwa sudah dibuat atau diuji di AE.
+Catatan selektif untuk routing delapan cluster, bukan audit seluruh katalog. Bukti pada tabel pertama berasal dari caption publik di halaman YouTube atau chapter yang ditulis kreator (ditandai); waktu merujuk ke tutorial, bukan timing yang harus disalin. Tidak ada video, footage, file latihan, preset, atau ekspresi kreator yang diunduh/disalin. Kolom terakhir adalah **usulan implementasi asli**, bukan klaim bahwa sudah dibuat atau diuji di AE.
 
 | Sumber | Yang didukung sumber | Adaptasi asli → cluster / dept |
 | --- | --- | --- |
@@ -14,5 +14,18 @@ Catatan selektif untuk routing delapan cluster, bukan audit seluruh katalog. Buk
 | **Amin Ameri** · [Halftone](https://www.youtube.com/watch?v=5YteODxPhL4&t=503s) | Caption 08:23–09:04: CC Ball Action; 09:46–10:23: blur/Hard Mix/Threshold; 15:33: Grid sebagai alternatif. | Mask halftone pada bayangan vector saja dan uji ukuran 1080p/4K; fallback grid native bila dot tidak terbaca → **C6 / 81**. |
 | **Amin Ameri** · [Text Reveal](https://www.youtube.com/watch?v=_v4DlWdhPFg&t=326s) | Caption 05:26–05:35: Offset selector Ramp Up; 06:18: selector ease; 07:41: Ramp Down. | Atur selector untuk masuk dan keluar terpisah serta tahan headline di state terbaca; cek animasi pada master 30 dan 60 opt-in → **C3 / 03, 18**. |
 | **Bart VFX** · [3D camera/parallax](https://www.youtube.com/watch?v=ACz18GHdbjI&t=67s) | Caption 01:07–01:28: kamera 35 mm pada null 3D; 03:46–04:05: bidang Z berbeda dengan skala manual; 05:18–05:45: dolly/ease; 08:18–08:39: roughen + mask. | Bagi shot ke bidang Z dan pertahankan ukuran awal bila perlu; kompensasi berbasis kedalaman aksial ruang kamera/zoom adalah usulan dari model perspektif, bukan rumus yang diberikan Bart → **C2/C4 / 02, 23**. |
+
+## Frame pratinjau saat menggeser posisi video
+
+Di enam sumber berikut, frame pratinjau resmi pada posisi tertentu menambah bukti visual di atas. Frame terpisah **bukan pemutaran beruntun**: tidak membuktikan durasi transisi, easing, atau sinkronisasi suara. Bricks dan video Amin *Living Illustration*, *Halftone*, dan *Text Reveal* di tabel atas tetap berbasis caption saja.
+
+| Sumber | Apa yang tampak pada frame pembanding |
+| --- | --- |
+| [Amin Ameri: Fake 3D](https://www.youtube.com/watch?v=PiSxftDea4w&t=82s) | 01:22, 02:27, 02:42: label yang semula keluar dari tepi bodi kemudian terbatas pada siluet. |
+| [Bart VFX: paralaks](https://www.youtube.com/watch?v=ACz18GHdbjI&t=232s) | 03:52, 05:28, 05:40: bidang kertas depan tampak lebih besar dan menutup bagian di belakangnya. |
+| [jayd3nfx: animasi teks](https://www.youtube.com/watch?v=IQ8VNLhKEb8&t=27s) | 00:27 dan 00:34: teks terkumpul di tengah; pada 00:42 huruf terlihat menyebar. |
+| [STUDIO.X: Rolling Text](https://www.youtube.com/watch?v=Fe_ZNd_ADB8&t=90s) | 01:30: jendela alpha membatasi bagian tipografi vertikal yang terlihat. |
+| [SonduckFilm: collage](https://www.youtube.com/watch?v=pLYMa77h97w&t=130s) | 02:10, 02:18, 02:25 serta 05:05 dan 05:15: tekstur belakang berbeda, tetapi subjek utama tetap tajam. Berbeda dari video paralaks dalam [jalur 2.5D](gerak-dan-kedalaman.md). |
+| [Prince Tutorials: grungy title](https://www.youtube.com/watch?v=FSSn4qT_Rog&t=497s) | 08:17, 09:05, 09:34, 10:16, 10:59: tepi dan permukaan huruf bertekstur kasar, tetapi judul tetap terbaca. |
 
 Rujukan perilaku host: Adobe [text animators dan selectors](https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html), [alpha/mattes](https://helpx.adobe.com/after-effects/desktop/work-with-transparency-and-compositing/work-with-alpha-channels-and-masks/alpha-channels-masks-mattes.html), [kamera/POI](https://helpx.adobe.com/after-effects/desktop/work-with-layers/camera-layer/cameras-lights-points-interest.html), [noise dan grain](https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/noise-grain-effects.html), dan [Posterize Time](https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/time-effects.html). Lanjutkan ke [SOP produksi](../../AGENTS.md#sop-produksi) atau [router](../../ae_studio_40dept/00-core-sdk-and-linter/MASTER_ROUTER.md).

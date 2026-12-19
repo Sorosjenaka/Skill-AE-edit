@@ -18,7 +18,7 @@ Claims intentionally not made: no native AE 2026 render, full application/plugin
 
 ## Reproduce the checks
 
-From the checkout root, using Node 24 and the existing Python/PyYAML environment:
+From the checkout root, run `node tests/run-ae-studio-checks.cjs` with Node 24 and `python3` plus PyYAML already available. The runner invokes all four suites below and stops on the first failure. Check the diff separately:
 
     git diff --check BASE HEAD
     node tests/ae-studio-audit-static.cjs .

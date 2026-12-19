@@ -1,10 +1,11 @@
 # Skill-AE-edit
 
-Backup & sinkronisasi lintas device untuk seluruh **After Effects 2026 skills**, **AE Studio 40-Department SDK (`v4.0`)**, **video/motion/3D/audio skills**, dan **global rules** agar bisa langsung dipakai di device baru tanpa salin data manual.
+Backup & sinkronisasi lintas device untuk seluruh **After Effects 2026 skills**, **AE Studio 85-Department SDK (`v5.0.0-85dept`)**, **video/motion/3D/audio skills**, dan **global rules** agar bisa langsung dipakai di device baru tanpa salin data manual.
 
 ## Mulai di sini
 
 - **[Tutorial dan urutan latihan AE](docs/ae-studio/tutorial-index.md)**: dari penataan frame dan easing sampai komposit, warna, dan sambungan suara. Status pemutaran dan uji dipisahkan.
+- **[Gambar diam: 2D, 2.5D, atau 3D?](docs/ae-studio/gerak-dan-kedalaman.md)** Pilih antara Puppet, kamera paralaks, ekstrusi, dan mesh native.
 - **[40 skill tambahan AE Studio 40–79](docs/ae-studio/README.md)**: pilih langkah kerja dan latihan berdasarkan masalah shot, dari tipografi dan aset sampai QC ekspor.
 - **[Cinematic dan short film 70–79](docs/ae-studio/tutorial-index.md#jalur-film-pendek)**: sambungan antargambar, cahaya praktis, refleksi, lensa, kontinuitas warna, dan audio.
 - **[Master horizontal 16:9](docs/ae-studio/horizontal-16-9-guide.md)**: susun 1080p atau UHD dan adaptasi sumber vertikal tanpa merusak master.
@@ -21,6 +22,16 @@ Backup & sinkronisasi lintas device untuk seluruh **After Effects 2026 skills**,
   - `assets/flow_7_karakter_refs/` — 7 referensi karakter siap upload ke Google Flow
   - `assets/optimum_brand/` — logo resmi & `optimum_logo_geometry.json`
 - `install.ps1` — Installer 1-perintah untuk Windows (sinkron otomatis ke `.gemini\config\skills`, `.claude\skills`, `.gemini\config\rules`, workspace `ae_studio_40dept`, dan `optimum_assets`).
+
+## Jalankan tes tanpa After Effects
+
+Dari root checkout, gunakan Node.js 24 dan `python3` dengan PyYAML yang sudah tersedia:
+
+```sh
+node tests/run-ae-studio-checks.cjs
+```
+
+Perintah ini menjalankan audit statis, tes inti/JSON, living images, dan tipografi. Tes berhenti saat ada kegagalan. Tidak menginstal dependensi, membuka AE, atau membuat render. [Rincian dan perintah per suite](CHANGELOG.md#reproduce-the-checks).
 
 ## Cara Pakai di Device Baru (Windows)
 ```powershell
