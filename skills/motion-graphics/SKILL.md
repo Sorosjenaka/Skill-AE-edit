@@ -7,6 +7,8 @@ metadata:
   version: "1.4.1"
 ---
 
+> **AE Studio · 30 fps** — Perlakukan timing asli di bawah sebagai referensi. Konversi waktu ke frame master dengan pembulatan dari detik × 30. Untuk skrip lama, periksa FPS, jumlah frame, cue audio dan durasi ekspor pada salinan sebelum render.
+
 # Motion graphics
 
 Make a video that looks like a motion designer's showreel and sounds like it was scored for it — entirely from code:

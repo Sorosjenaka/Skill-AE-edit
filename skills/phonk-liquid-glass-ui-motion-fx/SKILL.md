@@ -3,6 +3,8 @@ name: phonk-liquid-glass-ui-motion-fx
 description: Full HD 1920x1080 @ 60fps (19.00s, 10-shot, 126.32 BPM) Drift Phonk x True Optical Liquid-Glass x Ultra-HD 4K-Supersampled Icon Interactive UI Product Showcase System. Use this skill whenever the user wants to create a dark-mode/frost-mode Drift Phonk UI motion-graphics reel featuring real optical convex-refraction liquid glass panels, prismatic Crimson/Violet/Ice-Cyan Fresnel rims, 4K (3840x2160) supersampled macro dock icons (zero blur), native high-res brand/chart embeds, selective beat-impact camera punch (91.7% rock-steady zero-shake clarity + 8.3% surgical drop/shatter/click impact slams), 48 kHz Memphis Drift Phonk audio with vinyl turntable tape-stop brakes and glass-shatter SFX, and 100% CPU-safe Windows headless rendering.
 ---
 
+> **AE Studio · 30 fps** — Perlakukan timing asli di bawah sebagai referensi. Konversi waktu ke frame master dengan pembulatan dari detik × 30. Untuk skrip lama, periksa FPS, jumlah frame, cue audio dan durasi ekspor pada salinan sebelum render.
+
 # Phonk Liquid-Glass UI Motion FX (`1080p60`, `19.00s`, `126.32 BPM`, Zero-Defect System)
 
 Reusable 16:9 high-impact product, crypto, AI, and SaaS UI motion-graphics showcase pipeline combining OlafMotion's viral 10-shot match-cut choreography with **Drift Phonk aesthetics**, **true live-backdrop optical liquid-glass refraction**, **4K-supersampled Ultra-HD zero-blur icons**, and **selective drop-synced impact dynamics** (never nonstop camera vibration).

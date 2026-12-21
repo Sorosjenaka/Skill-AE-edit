@@ -65,7 +65,7 @@ def synth_studio_sfx_bank(out_dir):
     rng = np.random.default_rng(2026)
     manifest = {}
 
-    # 1. Clean Riser (0.40s — peaks right at end so 14f @ 60fps = 0.233s sits on steepest swell!)
+    # 1. Clean Riser (0.40s — peaks right at end so 7f @ 30fps = 0.233s sits on steepest swell!)
     dur = 0.42
     t = np.linspace(0, dur, int(SR * dur), endpoint=False)
     env = (t / dur) ** 2.6 * np.exp(-np.maximum(0, (t - (dur - 0.02)) / 0.015))

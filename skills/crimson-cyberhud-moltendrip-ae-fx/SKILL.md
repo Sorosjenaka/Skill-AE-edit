@@ -9,6 +9,8 @@ description: >-
   production (ZERO ADBE Fractal Noise, ZERO paid 3rd-party plugins, ZERO salmon wash).
 ---
 
+> **AE Studio · 30 fps** — Perlakukan timing asli di bawah sebagai referensi. Konversi waktu ke frame master dengan pembulatan dari detik × 30. Untuk skrip lama, periksa FPS, jumlah frame, cue audio dan durasi ekspor pada salinan sebelum render.
+
 # Crimson Cyber-HUD & Molten Liquid-Drip AE 2026 System (`crimson-cyberhud-moltendrip-ae-fx` v2.2)
 
 Reverse-engineered via `rea-video` (`confidence 0.879`, 10/10 visual review) + `moodreel` (`origin`, `dossier`, `camera`, `sync`) from `document_6116264803687211757.mp4` (`21.25s`, `128.8 BPM`, by `@r7anied`) and battle-tested in live Adobe After Effects 2026 (`26.0x67`) production (`Optimum_Crimson_CyberHUD_21s_V2_1080p_30fps.mp4`).

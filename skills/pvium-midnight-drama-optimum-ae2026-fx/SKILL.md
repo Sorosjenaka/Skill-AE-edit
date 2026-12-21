@@ -1,6 +1,6 @@
 ---
 name: pvium-midnight-drama-optimum-ae2026-fx
-description: Production-proven 16:9 (1920x1080 @ 30fps, 16-bit) Pixar/Sony-style Multi-Character 3D Cinema Drama x Optimum AE 2026 Dark-Glass UI system built for Pvium P2ID ("2:14 AM: Paid by Email — $528"). Features 12 custom multi-character 3D plates (10+ cast members across 5 locations), Zero-Box 1024x1024 padded 3D Glass Emblem with safe Grow Bounds, eye-comfort 16-bit Multi-Glow (242/246/250), Bart_VFX all-3 edge-safe micro-transitions, 3-Tier 3D Camera Rig with damped sine impact shake, and audio-first 48kHz multi-voice storytelling.
+description: "Production-proven 16:9 (1920x1080 @ 30fps, 16-bit) Pixar/Sony-style Multi-Character 3D Cinema Drama x Optimum AE 2026 Dark-Glass UI system built for Pvium P2ID (\"2:14 AM: Paid by Email — $528\"). Features 12 custom multi-character 3D plates (10+ cast members across 5 locations), Zero-Box 1024x1024 padded 3D Glass Emblem with safe Grow Bounds, eye-comfort 16-bit Multi-Glow (242/246/250), Bart_VFX all-3 edge-safe micro-transitions, 3-Tier 3D Camera Rig with damped sine impact shake, and audio-first 48kHz multi-voice storytelling."
 ---
 
 # Pvium Midnight Drama × Optimum AE 2026 FX

@@ -4,6 +4,8 @@ description: >-
   21.50s (16:9 1920x1080 @ 30fps, 645 frames, 14 shots / 6 acts, 143.6 BPM F major) Silicon-Valley Iridescent Aurora AI SaaS Product Launch & Interactive UI Motion-Graphics System reverse-engineered via rea-video + 0.5s visual inspection from 10.mp4 ("Lovable"). Use whenever building modern AI/Web3/SaaS product launch reels, protocol explainers, or brand-plus-mascot UI showcases featuring warm-ivory (#F7F3EE) vs deep-obsidian (#050507) polarity flips, concentric iridescent 8-petal glass blossom tunnels, frosted 3D question-mark wipes, glowing aurora hero logo reveals, 2.8x macro AI prompt-bar typing with tactile cursor clicks, 3D orbital constellations of 20+ floating UI dashboards, flowing coral-violet-cobalt mesh gradients, live Sign-In modal morphs with checkmark confirmation, expanding 4-icon dark glass tool docks, and live Header bounding-box visual website editors.
 ---
 
+> **AE Studio · 30 fps** — Perlakukan timing asli di bawah sebagai referensi. Konversi waktu ke frame master dengan pembulatan dari detik × 30. Untuk skrip lama, periksa FPS, jumlah frame, cue audio dan durasi ekspor pada salinan sebelum render.
+
 # Aurora AI SaaS UI Launch FX (`aurora-saas-ui-launch-fx`)
 
 Reusable 16:9 Silicon-Valley product launch blueprint reverse-engineered from `10.mp4` (`1024×576` source → `1920×1080 @ 30fps` HD master, `21.50s`, `645 frames`, `14` shots / `6` acts, `143.6 BPM` F major, `36.3 cuts/min`, `1.54s` avg shot, `8` tactile UI SFX hits).

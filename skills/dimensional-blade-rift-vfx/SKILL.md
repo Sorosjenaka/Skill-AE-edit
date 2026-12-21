@@ -11,6 +11,8 @@ description: >-
   character action/style poses, and brand logos.
 ---
 
+> **AE Studio · 30 fps** — Perlakukan timing asli di bawah sebagai referensi. Konversi waktu ke frame master dengan pembulatan dari detik × 30. Untuk skrip lama, periksa FPS, jumlah frame, cue audio dan durasi ekspor pada salinan sebelum render.
+
 # Dimensional Blade Rift VFX System (`16:9` | `60fps` | `14.60s` / `876 frames`)
 
 Reverse-engineered via **`rea-video`** (`VIDEO.md`, `timeline.md`, `rhythm.md`, `sound.md`, `packaging.md`) and manual frame-by-frame visual review from `media_1795090651745_a4281ce8.mp4` (`14.60s` @ `60.0fps`, `876 frames`, `129.2 BPM` F major). Production target is a clean **`1920×1080` (`16:9`) `60fps`** standalone master (stripping any top/bottom split-comparison labels).

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human Video Edit"
+  short_description: "Atur tempo, gerak, dan suara agar edit terasa alami"
+  default_prompt: "Gunakan $human-video-edit untuk menyusun potongan video yang mengalir dan menguji sambungan gerak serta suara."

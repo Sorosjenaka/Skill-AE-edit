@@ -98,14 +98,14 @@
         return adj;
     };
 
-    // 5. Bart_VFX (PbBBClzQDUE): 5-Column Documentary Vertical Masked Slice Panels + 8f@60fps Domino Cascade
+    // 5. Bart_VFX (PbBBClzQDUE): 5-Column Documentary Vertical Masked Slice Panels + 4f@30fps Domino Cascade
     S.Spatial3D.createDocumentarySlicePanels = function (comp, sourceItemOrLayer, sliceCount, opts) {
         var o = opts || {};
         var count = sliceCount || 5;
         var tIn = (o.inPoint !== undefined) ? o.inPoint : 0;
         var tOut = (o.outPoint !== undefined) ? o.outPoint : comp.duration;
         var fps = comp.frameRate;
-        var staggerSec = (o.staggerFrames || 8) / fps; // 2f@15fps = 8f@60fps!
+        var staggerSec = (o.staggerFrames || 4) / fps; // 2f@15fps = 4f@30fps!
         var totalW = o.totalWidth || (comp.width * 0.68);
         var totalH = o.totalHeight || (comp.height * 0.68);
         var gap = o.gapPx || 12;
@@ -146,7 +146,7 @@
             S.applyStudioEase(p, "bart_left_peak");
             slices.push(sl);
         }
-        S.log("[Dept05] Built " + count + " Bart_VFX Documentary Slice Panels (stagger=" + (o.staggerFrames || 8) + "f@60fps).");
+        S.log("[Dept05] Built " + count + " Bart_VFX Documentary Slice Panels (stagger=" + (o.staggerFrames || 4) + "f@30fps).");
         return slices;
     };
 
@@ -203,7 +203,7 @@
         var geom = ring.property("ADBE Extrsn Options Group");
         if (geom) S.safeSet(geom, "ADBE Extrsn Depth", o.extrusionDepth || 50, "depth50");
 
-        // Verified STUDIO.X snapIn reveal (90f @ 60fps: 0->100% scale & 0->184/182 deg spin)
+        // Verified STUDIO.X snapIn reveal (45f @ 30fps: 0->100% scale & 0->184/182 deg spin)
         var dur = o.revealSec || 1.50;
         ring.transform.scale.setValueAtTime(tIn, [0, 0, 100]);
         ring.transform.scale.setValueAtTime(tIn + dur, [100, 100, 100]);

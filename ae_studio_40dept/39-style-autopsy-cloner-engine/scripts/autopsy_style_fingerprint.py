@@ -169,7 +169,7 @@ def main():
             "height": h,
             "aspect": "9:16" if h > w else ("1:1" if w == h else "16:9"),
             "source_fps": fps,
-            "recommended_ae_fps": 60,
+            "recommended_ae_fps": 30,
             "duration_sec": dur
         },
         "visual_dna": stats,

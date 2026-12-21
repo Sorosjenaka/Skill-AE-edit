@@ -1,10 +1,8 @@
-# AE Studio 85-Department 2-Stage Hierarchical Router (`MASTER_ROUTER.md`)
+# AE Studio · Pilih modul setelah menyusun potongan kasar
 
-**Engine Version:** `5.0.0-85dept` (`45` SDK `.jsx` modules `00–39` + `80–84`, `40` Markdown SOP/QA/VFX guides `40–79`)  
-**Trained DNA:** `jayd3nfx`, `Bart_VFX`, `SonduckFilm`, `Bricks (@bricksdept)`, `STUDIO.X`, **Amin Ameri (`@aminamery`)**, **Prince Tutorials (`FSSn4qT_Rog`)** — **103 verified tutorials**  
-**Host Target:** Adobe After Effects 2026 (`16-bit`, **`30 fps` master**, `8–12 fps` `Posterize Time` preserved when `MODE_ANALOG_GRUNGE_FILM` / `MODE_TACTILE_VECTOR_CRAFT` active!)
+Untuk brief video, mulai dari human-video-edit jika tersedia. Tulis satu perubahan yang dinanti penonton dan rakit dulu dengan potongan sederhana. Cek akhir gambar A, awal B dan bunyi di antaranya. Baru pilih modul sesuai masalah di bawah. Jeda, gambar diam dan tempo teratur boleh dipakai bila membantu cerita.
 
----
+Gunakan master 30 fps. Tabel mode hanya untuk proyek yang memakai SDK. Periksa salinan terpisah sebelum menerapkan finishing yang mengubah proyek. Panduan Markdown 40–79 tidak dimuat sebagai JSX.
 
 ## 0. Tiga Mode Estetika Resmi (`AEStudio.setAestheticMode(...)`)
 

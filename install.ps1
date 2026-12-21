@@ -1,52 +1,52 @@
+[CmdletBinding(SupportsShouldProcess)]
 param(
-    [string]$WorkspaceDir = "$env:USERPROFILE\Downloads\Video Motion",
-    [switch]$SkipClaude
+    [ValidateSet("Editor", "Studio", "Full")][string]$Profile = "Editor",
+    [string]$WorkspaceDir = (Join-Path $env:USERPROFILE "Downloads\Video Motion"),
+    [string]$UserRoot = $env:USERPROFILE,
+    [switch]$SkipClaude,
+    [switch]$SkipCodex,
+    [switch]$SkipGemini,
+    [switch]$IncludeRules,
+    [switch]$IncludeAssets
 )
-
 $ErrorActionPreference = "Stop"
-$RepoRoot = Split-Path -Parent $MyInvocation.MyCommand.Path
-
-$GeminiSkills = "$env:USERPROFILE\.gemini\config\skills"
-$GeminiRules  = "$env:USERPROFILE\.gemini\config\rules"
-$ClaudeSkills = "$env:USERPROFILE\.claude\skills"
-$AeStudioDest = Join-Path $WorkspaceDir "ae_studio_40dept"
-$AssetsDest   = Join-Path $WorkspaceDir "optimum_assets"
-
-Write-Host "=== Syncing Skill-AE-edit to this device ===" -ForegroundColor Cyan
-
-New-Item -ItemType Directory -Force -Path $GeminiSkills, $GeminiRules, $AeStudioDest, $AssetsDest | Out-Null
-
-Write-Host "[1/4] Syncing skills -> $GeminiSkills"
-robocopy "$RepoRoot\skills" $GeminiSkills /E /XD __pycache__ node_modules .venv .git /NFL /NDL /NJH /NJS /nc /ns /np | Out-Null
-
-if (-not $SkipClaude) {
-    New-Item -ItemType Directory -Force -Path $ClaudeSkills | Out-Null
-    Write-Host "[2/4] Syncing skills -> $ClaudeSkills"
-    robocopy "$RepoRoot\skills" $ClaudeSkills /E /XD __pycache__ node_modules .venv .git /NFL /NDL /NJH /NJS /nc /ns /np | Out-Null
-} else {
-    Write-Host "[2/4] Skipped Claude skills sync (-SkipClaude)"
+$targets = @()
+if (-not $SkipCodex) { $targets += Join-Path $UserRoot ".agents\skills" }
+if (-not $SkipClaude) { $targets += Join-Path $UserRoot ".claude\skills" }
+# Antigravity also discovers .agents\skills. Refresh existing Gemini-specific
+# copies so an old skill in the higher-priority directory cannot mask an update.
+$gemini = Join-Path $UserRoot ".gemini\config\skills"
+if (-not $SkipGemini -and ($SkipCodex -or (Test-Path -LiteralPath $gemini))) {
+    $targets += $gemini
 }
 
-Write-Host "[3/4] Syncing rules  -> $GeminiRules"
-robocopy "$RepoRoot\rules" $GeminiRules /E /XD __pycache__ .git /NFL /NDL /NJH /NJS /nc /ns /np | Out-Null
-
-Write-Host "[4/5] Syncing AE Studio 40-Dept SDK -> $AeStudioDest"
-robocopy "$RepoRoot\ae_studio_40dept" $AeStudioDest /E /XD __pycache__ node_modules .venv .git /NFL /NDL /NJH /NJS /nc /ns /np | Out-Null
-
-if (Test-Path "$RepoRoot\assets") {
-    Write-Host "[5/5] Syncing Optimum character & brand assets -> $AssetsDest"
-    robocopy "$RepoRoot\assets" $AssetsDest /E /XD __pycache__ /XF *.pyc /NFL /NDL /NJH /NJS /nc /ns /np | Out-Null
-} else {
-    Write-Host "[5/5] Skipped assets (folder assets/ not found)"
+function Copy-StudioPackage([string]$Source, [string]$Destination) {
+    if (-not (Test-Path -LiteralPath $Source -PathType Container)) { throw "Missing $Source" }
+    if ($PSCmdlet.ShouldProcess($Destination, "Copy $Source and update matching files")) {
+        $PSNativeCommandUseErrorActionPreference = $false
+        robocopy.exe $Source $Destination /E /R:2 /W:1 /XJ /XD __pycache__ node_modules .venv .git _training_cache /XF *.pyc /NFL /NDL /NJH /NJS /NP | Out-Null
+        if ($LASTEXITCODE -ge 8) { throw "Copy failed ($LASTEXITCODE): $Destination" }
+    }
 }
 
-Write-Host ""
-Write-Host "DONE! Semua skill AE, rules, dan AE Studio 40-Dept SDK sudah terpasang di device ini." -ForegroundColor Green
-Write-Host "  - Skills Gemini : $((Get-ChildItem $GeminiSkills -Directory).Count) folder"
-if (-not $SkipClaude) {
-    Write-Host "  - Skills Claude : $((Get-ChildItem $ClaudeSkills -Directory).Count) folder"
+$selected = @(Get-ChildItem -LiteralPath (Join-Path $PSScriptRoot "skills") -Directory | Where-Object {
+    $_.Name -eq "human-video-edit" -or $Profile -eq "Full" -or
+    ($Profile -eq "Studio" -and $_.Name -match '^\d{2}-')
+})
+if (-not $selected.Count) { throw "No skills found." }
+foreach ($target in $targets) {
+    Write-Host "$Profile ($($selected.Count) skills) -> $target"
+    foreach ($skill in $selected) {
+        Copy-StudioPackage $skill.FullName (Join-Path $target $skill.Name)
+    }
 }
-Write-Host "  - Rules         : $((Get-ChildItem $GeminiRules -File).Count) file"
-Write-Host "  - AE Studio SDK : $AeStudioDest"
-Write-Host "  - Optimum Assets: $AssetsDest ($((Get-ChildItem $AssetsDest -Recurse -File -ErrorAction SilentlyContinue).Count) file)"
-exit 0
+if ($Profile -ne "Editor") {
+    Copy-StudioPackage (Join-Path $PSScriptRoot "ae_studio_40dept") (Join-Path $WorkspaceDir "ae_studio_40dept")
+}
+if ($IncludeAssets) {
+    Copy-StudioPackage (Join-Path $PSScriptRoot "assets") (Join-Path $WorkspaceDir "optimum_assets")
+}
+if ($IncludeRules -and -not $SkipGemini) {
+    Copy-StudioPackage (Join-Path $PSScriptRoot "rules") (Join-Path $UserRoot ".gemini\config\rules")
+}
+Write-Host "Finished. No destination files were deleted."

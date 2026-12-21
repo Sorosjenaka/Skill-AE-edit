@@ -3,6 +3,8 @@ name: interactive-ui-atelier-motion-fx
 description: Full HD 1920x1080 @ 60fps (19.00s, 10-shot, 114.8 BPM) Interactive UI Product Showcase Motion-Graphics System reverse-engineered via rea-video from OlafMotion's kinetic Figma reel, featuring theme-swappable architecture (such as Warm Swiss Architectural Atelier x Liquid Mercury x Signal Vermilion), multi-tool wordmark assembly, bokeh real-asset burst/implosion, radial architecture wheel morphing into a 3D-tilted frosted magnifying pill carousel, full-bleed modular editorial plate wipes with real charts/diagrams, 2.5D tilted macro dock click zoom, live glowing multiplayer cursor monoline cursive handwriting, undulating 3D liquid gradient ribbon CTA, obsidian brand/mascot lockup, and 48 kHz Warm Analog Rhodes + Tactile Mechanical UI SFX — 100% CPU-Safe headless on Windows.
 ---
 
+> **AE Studio · 30 fps** — Perlakukan timing asli di bawah sebagai referensi. Konversi waktu ke frame master dengan pembulatan dari detik × 30. Untuk skrip lama, periksa FPS, jumlah frame, cue audio dan durasi ekspor pada salinan sebelum render.
+
 # Interactive UI Atelier Motion FX (`1080p60`, `19.00s`, 10-Shot System)
 
 Reusable high-craft 16:9 UI & product-marketing motion graphics editing system distilled via `rea-video` (`apply-review` confidence `0.898`, 10/10 shots verified) from `olafmotion_video_no_watermark.mp4` (`19.00s`, `114.8 BPM F major`) and upgraded into a **theme-swappable, real-asset-driven** 60fps production pipeline.

@@ -2,7 +2,7 @@
 // AE_STUDIO_10DEPT — 01 Director, Pacing & Story (director_pacing.jsx)
 // DNA: jayd3nfx (XLOwAihsftE) | Bart_VFX (PbBBClzQDUE) |
 //      SonduckFilm (Br_BS5I4E9Y) | Bricks (hr5DR3LClrM)
-// Enforces Asymmetric Pacing (Law #9), 1 Focal Point (Law #6), and <3s Static Hold.
+// Validate time boundaries separately from editorial suggestions.
 // ============================================================================
 
 (function (S) {
@@ -16,6 +16,7 @@
             return { ok: false, issues: issues, warnings: warnings };
         }
 
+        if (plan.fps !== undefined && plan.fps !== 30) issues.push("Use a 30 fps master.");
         var maxWords = S.tokens.safeLayout.maxHeadlineWords; // 6
         var maxStatic = S.tokens.safeLayout.maxStaticHoldSec; // 3.0
         var prevDur = -1;
@@ -23,6 +24,14 @@
 
         for (var i = 0; i < plan.beats.length; i++) {
             var b = plan.beats[i];
+            if (!b || typeof b.startSec !== "number" || typeof b.endSec !== "number" ||
+                    !isFinite(b.startSec) || !isFinite(b.endSec) || b.startSec < 0) {
+                issues.push("Invalid time at beat index " + i);
+                continue;
+            }
+            if (i && plan.beats[i - 1] && b.startSec < plan.beats[i - 1].endSec - 0.000001) {
+                issues.push("Picture beats overlap at " + b.id + ". Put audio overlaps in sfxCues.");
+            }
             var dur = b.endSec - b.startSec;
             if (dur <= 0) {
                 issues.push("Beat " + b.id + " has non-positive duration (" + dur + "s).");
@@ -34,19 +43,19 @@
             if (b.role === "ui_data" && dur < 2.0) {
                 warnings.push("UI/Data beat " + b.id + " (" + dur.toFixed(2) + "s) too rushed to read metrics (target 3.0s-4.0s).");
             }
-            if (dur > maxStatic && b.cameraEnergy === "drift" && b.role !== "ui_data") {
+            if (!b.holdReason && dur > maxStatic && b.cameraEnergy === "drift" && b.role !== "ui_data") {
                 warnings.push("Beat " + b.id + " lasts " + dur.toFixed(2) + "s > " + maxStatic + "s with low cameraEnergy.");
             }
             if (b.headline) {
                 var words = String(b.headline).replace(/^\s+|\s+$/g, "").split(/\s+/);
                 if (words.length > maxWords) {
-                    issues.push("Beat " + b.id + " headline exceeds " + maxWords + " words (" + words.length + "): '" + b.headline + "'");
+                    warnings.push("Beat " + b.id + " headline exceeds " + maxWords + " words (" + words.length + "): '" + b.headline + "'");
                 }
             }
             if (prevDur > 0 && Math.abs(dur - prevDur) < 0.08) {
                 sameDurStreak++;
-                if (sameDurStreak >= 2) {
-                    issues.push("Law #9 violation: Metronomic uniform pacing detected around beat " + b.id + " (" + dur.toFixed(2) + "s repeated).");
+                if (sameDurStreak >= 2 && !b.rhythmReason) {
+                    warnings.push("Check rhythm around beat " + b.id + " (" + dur.toFixed(2) + "s repeated).");
                 }
             } else {
                 sameDurStreak = 0;
@@ -63,6 +72,9 @@
         if (!check.ok) {
             throw new Error("[Dept01-Director] Plan failed validation: " + check.issues.join(" | "));
         }
+        if (plan.beats[plan.beats.length - 1].endSec > comp.duration + 0.000001) {
+            throw new Error("Beat exceeds composition duration");
+        }
         var mp = comp.markerProperty;
         for (var i = 0; i < plan.beats.length; i++) {
             var b = plan.beats[i];
@@ -71,7 +83,7 @@
             mv.chapter = b.role;
             mp.setValueAtTime(b.startSec, mv);
         }
-        S.log("[Dept01] Applied " + plan.beats.length + " asymmetric beat markers.");
+        S.log("[Dept01] Applied " + plan.beats.length + " beat markers.");
         return check;
     };
 
@@ -156,7 +168,7 @@
                 if (lyr.name.indexOf("DOC_SLICE") === 0) lyr.motionBlur = false;
             }
         }
-        S.log("[Dept01] Applied Documentary Posterize (" + fps + "fps stylized exception under 60fps master).");
+        S.log("[Dept01] Applied Documentary Posterize (" + fps + "fps stylized exception under 30fps master).");
         return adj;
     };
 

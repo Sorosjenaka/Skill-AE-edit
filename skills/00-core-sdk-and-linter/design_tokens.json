@@ -93,7 +93,7 @@
     "driftPushPercent": 3.0,
     "driftWiggleFreq": 0.45,
     "driftWiggleAmp": 2.8,
-    "sfxRiserLeadFrames": 14,
+    "sfxRiserLeadFrames": 7,
     "verifiedEasePresets": {
       "studio": { "inInf": 85, "outInf": 85 },
       "whip": { "inInf": 92, "outInf": 92 },

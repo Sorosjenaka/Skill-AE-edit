@@ -3,6 +3,8 @@ name: watchparty-podcast-mascot-companion-fx
 description: High-retention 16:9 (1920x1080 or 1280x720 @ 60fps, 60-120s) Watch-Party Podcast, Keynote Clip & Mascot Reaction Companion System distilled from Optimum-Decentralization-120s-1080p60.mp4, Optimum-Clip-02-Anime-1080p60.mp4, and GenLayer-Soros-Mochi-720p60.mp4. Frames real founder interviews, keynote talks, or podcasts inside a sleek dark slate studio HUD with animated chibi mascot co-hosts reacting in bottom corners, Excalidraw-style white-card or glowing node-graph visual cutaways, right-hand chapter progress rail, and clean speaker lower-thirds.
 ---
 
+> **AE Studio · 30 fps** — Perlakukan timing asli di bawah sebagai referensi. Konversi waktu ke frame master dengan pembulatan dari detik × 30. Untuk skrip lama, periksa FPS, jumlah frame, cue audio dan durasi ekspor pada salinan sebelum render.
+
 # Watch-Party Podcast & Mascot Companion Explainer (`16:9 @ 60fps`)
 
 ## Visual & Motion DNA

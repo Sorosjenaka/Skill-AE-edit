@@ -3,6 +3,8 @@ name: reference-techwear-parkour-kinetic-showcase
 description: Reusable Video Style Skill derived from forensic analysis of OnQweyXZvEPZs-L8.mp4 (1180x660 @ 60fps, 14.17s). Use when creating high-energy 16:9 anime/character techwear parkour motion graphics showcases featuring Swiss-grid barcode poster layouts, extreme eye/goggle impact close-ups, giant background typography ("AO", "JUMP", "FLIP", "FAST"), 3-panel silhouette triptych flips, rotating circular text rings ("NO BRAKES NO LIMITS"), 3D perspective wireframe grid freefalls, shattered glass monochrome splits, 4-column accordion cards ("01 02 03 04"), and 2D FX shockwave superhero landings.
 ---
 
+> **AE Studio · 30 fps** — Perlakukan timing asli di bawah sebagai referensi. Konversi waktu ke frame master dengan pembulatan dari detik × 30. Untuk skrip lama, periksa FPS, jumlah frame, cue audio dan durasi ekspor pada salinan sebelum render.
+
 # VIDEO STYLE SKILL: `reference-techwear-parkour-kinetic-showcase`
 
 ## 1. STYLE DNA

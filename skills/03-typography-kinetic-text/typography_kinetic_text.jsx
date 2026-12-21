@@ -146,8 +146,8 @@
         var rawText = S.sanitizeStudioText(o.text || "NEXT GEN MOTION");
         var tIn = (o.inPoint !== undefined) ? o.inPoint : 0;
         var tOut = (o.outPoint !== undefined) ? o.outPoint : comp.duration;
-        var opDur = o.opacitySec || 0.67; // 40f @ 60fps
-        var geoDur = o.settleSec || 1.00; // 60f @ 60fps
+        var opDur = o.opacitySec || 0.67; // 20f @ 30fps
+        var geoDur = o.settleSec || 1.00; // 30f @ 30fps
 
         var layer = comp.layers.addText(rawText);
         layer.name = o.name || ("TXT_BRICKS_S4_" + rawText.substring(0, 12).replace(/\s+/g, "_"));
@@ -248,7 +248,7 @@
         var rawText = S.sanitizeStudioText(o.text || "BUILT FOR SPEED");
         var tIn = (o.inPoint !== undefined) ? o.inPoint : 0;
         var tOut = (o.outPoint !== undefined) ? o.outPoint : comp.duration;
-        var dur = o.revealSec || 1.00; // 60f @ 60fps
+        var dur = o.revealSec || 1.00; // 30f @ 30fps
         var riseY = (o.compactUI ? 40 : (o.riseY !== undefined ? o.riseY : 140));
 
         var layer = comp.layers.addText(rawText);

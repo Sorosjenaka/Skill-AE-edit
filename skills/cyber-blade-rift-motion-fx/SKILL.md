@@ -3,6 +3,8 @@ name: cyber-blade-rift-motion-fx
 description: High-impact 16:9 6-Act Sword-Unsheathe, Dimensional Rift Eye & Halftone-Wipe Motion-Graphics Editing System reverse-engineered via rea-video from a 14.60s 129 BPM anime/code-rendered weapon showcase (Scarlet Sheath / Ember Rift). Use this skill whenever the user wants to turn any 3D chibi/anime character wielding a custom redesigned weapon (such as a futuristic cyber-plasma blade) and brand logo into a sleek paper-vs-void action showcase featuring polarity flips, swirling plasma vortices, diagonal hard-light unsheathe slashes, almond-shaped dimensional rifts with a branded cyber eye & spinning turbine vortex, manga halftone dot wipes, physically coaxial mid-air blade-to-sheath click-locks, macro sheath pans, and a final logo seal stamp.
 ---
 
+> **AE Studio · 30 fps** — Perlakukan timing asli di bawah sebagai referensi. Konversi waktu ke frame master dengan pembulatan dari detik × 30. Untuk skrip lama, periksa FPS, jumlah frame, cue audio dan durasi ekspor pada salinan sebelum render.
+
 # Cyber Blade Rift Motion FX — 6-Act 16:9 Weapon & Character Showcase System
 
 > **Reverse-Engineered & Forensically Audited via `rea-video` (`14.60s @ 60fps / 30fps, 129.2 BPM, 6 Narrative Acts`)**

@@ -15,7 +15,7 @@ description: >-
 - **WAJIB** untuk klip aksi, *sakuga*, *Veo 3.1*, atau *B-roll* yang harus diikat tepat pada ketukan musik (*beat-locked velocity edit*): lambat penuh antisipasi -> melesat cepat di frame beat -> mendarat mulus dengan `FrameBlendingType.PIXEL_MOTION`.
 - Pakai `AEStudio.VelocityRamp.applyReverseBounceLoop()` untuk efek *rewind snap* singkat di puncak irama musik (*TikTok/AMV velocity bounce*).
 - Pakai `AEStudio.VelocityRamp.applyEchoMotionTrail()` untuk jejak gerak berlapis (`ADBE Echo`, *Composite in Back*) pada subjek bergerak cepat.
-- Pakai `AEStudio.VelocityRamp.applyStylizedPosterizeAccent(layer, 12)` untuk sentuhan *12fps anime/editorial stop-motion* yang disengaja di atas komposisi `60fps`/`24fps`.
+- Pakai `AEStudio.VelocityRamp.applyStylizedPosterizeAccent(layer, 12)` untuk sentuhan *12fps anime/editorial stop-motion* yang disengaja di atas komposisi `30fps`.
 
 ### KAPAN DILARANG
 - **DILARANG KERAS** menghapus semua keyframe `ADBE Time Remapping` (`while (numKeys > 0) removeKey(1)`) — di AE 2026 itu langsung mematikan Time Remapping! Selalu pakai helper `_safeSetTimeRemapKeys()` di modul ini (tambahkan key baru dulu, baru pangkas trailing key default).
@@ -52,6 +52,6 @@ AEStudio.VelocityRamp.applyStylizedPosterizeAccent(chainOverlayLayer, 12);
 
 | Channel | Video & URL | Timestamp | Teknik Kunci | Bukti Frame (`references/`) |
 | :--- | :--- | :--- | :--- | :--- |
-| **STUDIO.X** | *This Speed Ramp Effect Makes Your Videos Look INSANE* (`https://www.youtube.com/watch?v=26_0KahdQ2k`) | `00:03`, `00:11` | Time Remapping Speed Graph spike + Pixel Motion optical flow + radial blur burst | [26_0KahdQ2k_ref1_3s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/14-velocity-speedramp-timeremap/references/26_0KahdQ2k_ref1_3s.png), [26_0KahdQ2k_ref2_11s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/14-velocity-speedramp-timeremap/references/26_0KahdQ2k_ref2_11s.png) |
-| **jayd3nfx** | *TikTok Style Velocity Edit Tutorial* (`https://www.youtube.com/watch?v=QgO0KZxEW5o`) | `00:03`, `00:11` | Beat-locked velocity curve (slow anticipation -> snap -> smooth settle) + echo trails | [QgO0KZxEW5o_ref1_3s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/14-velocity-speedramp-timeremap/references/QgO0KZxEW5o_ref1_3s.png), [QgO0KZxEW5o_ref2_11s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/14-velocity-speedramp-timeremap/references/QgO0KZxEW5o_ref2_11s.png) |
+| **STUDIO.X** | *This Speed Ramp Effect Makes Your Videos Look INSANE* (`https://www.youtube.com/watch?v=26_0KahdQ2k`) | `00:03`, `00:11` | Time Remapping Speed Graph spike + Pixel Motion optical flow + radial blur burst | [26_0KahdQ2k_ref1_3s.png](references/26_0KahdQ2k_ref1_3s.png), [26_0KahdQ2k_ref2_11s.png](references/26_0KahdQ2k_ref2_11s.png) |
+| **jayd3nfx** | *TikTok Style Velocity Edit Tutorial* (`https://www.youtube.com/watch?v=QgO0KZxEW5o`) | `00:03`, `00:11` | Beat-locked velocity curve (slow anticipation -> snap -> smooth settle) + echo trails | [QgO0KZxEW5o_ref1_3s.png](references/QgO0KZxEW5o_ref1_3s.png), [QgO0KZxEW5o_ref2_11s.png](references/QgO0KZxEW5o_ref2_11s.png) |
 | **jayd3nfx** | *Time Remap w/ Reverse Edit Tutorial* (`https://www.youtube.com/watch?v=RTNz9jjf17Y`) | `00:00–00:25` | Forward-to-reverse Time Remapping keyframe bounce loop | *Dossier studied (`_training_dossiers/RTNz9jjf17Y.json`)* |

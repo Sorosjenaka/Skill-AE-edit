@@ -7,6 +7,8 @@ description: >-
   Yellow DANGER-Tape Barrel Gunshot Finale & CRT Horizontal Slit Loop system for Adobe After Effects 2026 + AE Studio 40-Dept SDK v4.0.
 ---
 
+> **AE Studio · 30 fps** — Perlakukan timing asli di bawah sebagai referensi. Konversi waktu ke frame master dengan pembulatan dari detik × 30. Untuk skrip lama, periksa FPS, jumlah frame, cue audio dan durasi ekspor pada salinan sebelum render.
+
 # Soul Eater Crimson Sakuga Portal AMV System (`souleater-crimson-sakuga-portal-amv-fx`)
 
 Reverse-engineered via `rea-video` + `39-style-autopsy-cloner-engine` (`style_fingerprint.json`) and **production-verified through full Optimum V3 Clean ACC** (`Optimum_SoulEater_Banger_AE2026_1080p_30fps.mp4`, `1920×1080 @ 30fps`, `16-bit`, `11.533s`, `105 AE layers`, `BLACKDETECT=0`, `FREEZEDETECT=0`, `I=-14.6 LUFS`, `TP=-2.9 dBFS`).

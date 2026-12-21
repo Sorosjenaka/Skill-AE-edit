@@ -4,6 +4,8 @@ description: >-
   Crisp 3:4 (960x1280 @ 60fps, 20.70s, ~142 BPM Future Bass) Clean Social-UI 3D Kinetic Typography Mograph featuring live FFT dot-line Audio Spectrum, calligraphic brush intro, Instagram profile turbulent RGB burst into 3D floating UI explosion, angled macro dark-mode Spotify tracklist with custom RGB subpixel LCD moire shader & DOF, 3D floating IG post card on graph paper, and white 3D void with blurred diagonal metallic ticker ribbons + 90-degree orthogonal corner typography + glossy 3D page-curl album cover. Reverse-engineered via rea-video from 18.mp4.
 ---
 
+> **AE Studio · 30 fps** — Perlakukan timing asli di bawah sebagai referensi. Konversi waktu ke frame master dengan pembulatan dari detik × 30. Untuk skrip lama, periksa FPS, jumlah frame, cue audio dan durasi ekspor pada salinan sebelum render.
+
 # Clean Social-UI 3D Corner & Macro LCD Mograph (`social-ui-3dcorner-lcd-mograph-fx`)
 
 Reverse-engineered via `rea-video` + direct multimodal inspection from `18.mp4` (`960×1280` 3:4, `60fps`, `20.70s`, `~142 BPM` Future Bass).

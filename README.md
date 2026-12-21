@@ -1,44 +1,89 @@
-# Skill-AE-edit
+# AE Studio · Human Video Edit
 
-Backup & sinkronisasi lintas device untuk seluruh **After Effects 2026 skills**, **AE Studio 40-Department SDK (`v4.0`)**, **video/motion/3D/audio skills**, dan **global rules** agar bisa langsung dipakai di device baru tanpa salin data manual.
+**After Effects · 30 fps · Codex, Antigravity, Claude Code**
 
-## Mulai di sini
+Mulai dari apa yang harus dirasakan penonton. Susun potongan kasar, dengarkan sambungannya, lalu pilih modul After Effects yang membantu adegan itu.
 
-- **[Tutorial dan urutan latihan AE](docs/ae-studio/tutorial-index.md)**: dari penataan frame dan easing sampai komposit, warna, dan sambungan suara. Status pemutaran dan uji dipisahkan.
-- **[40 skill tambahan AE Studio 40–79](docs/ae-studio/README.md)**: pilih langkah kerja dan latihan berdasarkan masalah shot, dari tipografi dan aset sampai QC ekspor.
-- **[Cinematic dan short film 70–79](docs/ae-studio/tutorial-index.md#jalur-film-pendek)**: sambungan antargambar, cahaya praktis, refleksi, lensa, kontinuitas warna, dan audio.
-- **[Master horizontal 16:9](docs/ae-studio/horizontal-16-9-guide.md)**: susun 1080p atau UHD dan adaptasi sumber vertikal tanpa merusak master.
-- **[Latihan Graph Editor](docs/ae-studio/graph-editor-title-easing.md)**: buat judul masuk cepat dan berhenti rapi tanpa menggeser keyframe.
+[![Kereta Terakhir — pratinjau tanpa suara. Klik untuk membuka MP4 bersuara.](examples/last-train/preview.gif)](https://raw.githubusercontent.com/Sorosjenaka/Skill-AE-edit/main/examples/last-train/last-train.mp4)
 
-## Isi Repository
-- `skills/` — **279 skill** dengan `SKILL.md`, termasuk **45 modul SDK `.jsx`** (`00–39` + **`80–84`**) dan **40 tambahan SOP/QA/VFX Markdown** (`40–79`, manifest batas tugas terpadu: [audit-40-79.md](docs/ae-studio/audit-40-79.md)).
-- **`GEMINI.md`** — Aturan **2-Stage Hierarchical Routing (8 Cluster → 85 folder `00–84`)** & **3 Mode Estetika Resmi** (`MODE_SLEEK_SAAS_GLASS`, `MODE_TACTILE_VECTOR_CRAFT`, `MODE_ANALOG_GRUNGE_FILM`).
-- `rules/` — **10** global rules (Anti-AI-Slop, `30fps` lock, post-ACC cleanup, karakter/pose variety, B4++ clone law, DKV V4 standard, Google Flow 2K, dll.)
-- `ae_studio_40dept/` — Full **AE Studio 85-Department SDK (`v5.0.0-85dept`)**, `ae_studio_sdk.jsx`, **`MASTER_ROUTER.md`** (8-Cluster 2-Stage Router), `MASTER_ROUTER_40.md` (arsip kompatibilitas), `design_tokens.json`, `auto_polish_qa.jsx`, modul baru **`80–84`** (Amin Ameri & Grungy Title), dan training dossiers.
-- `assets/` — Paket utama **aset karakter & brand Optimum** (`49` file, `~67.65 MB`):
-  - `assets/p5_cards_2k_final/` — 12 kartu karakter canonical 2K (Optimum, Flash, Sunday, Jultoshi, Soros, Muriel, Kent, dll.)
-  - `assets/souleater_v3/` — 8 cutout zero-hole + 16 plate raw + 3 logo resmi Optimum (`cutouts/`, `raw/`, `brand/`)
-  - `assets/flow_7_karakter_refs/` — 7 referensi karakter siap upload ke Google Flow
-  - `assets/optimum_brand/` — logo resmi & `optimum_logo_geometry.json`
-- `install.ps1` — Installer 1-perintah untuk Windows (sinkron otomatis ke `.gemini\config\skills`, `.claude\skills`, `.gemini\config\rules`, workspace `ae_studio_40dept`, dan `optimum_assets`).
+**[▶ Buka video dengan suara · MP4, 12 detik](https://raw.githubusercontent.com/Sorosjenaka/Skill-AE-edit/main/examples/last-train/last-train.mp4)** · [Buka latihan di AE](examples/last-train/) · [Lihat 22 referensi](skills/human-video-edit/references/keputusan.md)
 
-## Cara Pakai di Device Baru (Windows)
+## Dengarkan detik 2,6
+
+Bel kereta berbunyi saat jam masih terlihat. Dua belas frame kemudian, jam berganti menjadi bulan di posisi yang sama. Telinga sudah menunggu kereta sebelum mata melihatnya. Coba putar sekali lagi tanpa suara.
+
+| 01 · Tunggu | 02 · Sambungkan | 03 · Beri ruang |
+| --- | --- | --- |
+| ![Jam dan arah peron](examples/last-train/frame-37.jpg) | ![Bulan di posisi jam](examples/last-train/frame-124.jpg) | ![Kota kembali tenang setelah kereta lewat](examples/last-train/frame-325.jpg) |
+| Pertahankan ritme detik jam. | Sambungkan bentuk dan bunyi. | Tahan judul sampai terbaca. |
+
+[![Poster Kereta Terakhir](examples/last-train/frame-225.jpg)](examples/last-train/README.md)
+
+Sampel ini menggunakan ilustrasi dan audio orisinal. MP4 dibuat dengan Python dan FFmpeg. [Skrip JSX](examples/last-train/build.jsx) menyusun kembali layer dari aset dan waktu yang sama. Impor diuji dengan simulasi API. Pengujian langsung di After Effects masih diperlukan.
+
+## Mulai dalam satu percakapan
+
+Buka repo ini sebagai proyek agen atau pasang skill di bawah. Berikan ide, klip atau versi edit yang ingin diperbaiki. Sebutkan durasi, penonton, format dan hal yang tidak boleh berubah.
+
+> Gunakan human-video-edit. Rancang video vertikal 15 detik, 30 fps, tentang orang yang ketinggalan kereta. Tanpa narasi. Buka dengan suara yang membuat kita penasaran. Tulis gambar, bunyi, dan alasan tiap potongan. Berikan dua versi akhir yang hanya berbeda panjang jedanya.
+
+| Aplikasi | Cara memulai |
+| --- | --- |
+| Codex | `$human-video-edit` lalu tulis brief |
+| Antigravity | `Gunakan skill human-video-edit untuk ...` |
+| Claude Code | `/human-video-edit` lalu tulis brief |
+| Claude dengan dukungan unggah skill | Unggah [ZIP skill](downloads/human-video-edit.zip?raw=true) |
+| Agen berbasis teks | Lampirkan [panduan satu file](downloads/human-video-edit.md) dan brief |
+
+Untuk merender video, agen memerlukan alat render dan akses ke materi. Untuk belajar dari contoh, lampirkan referensi dan minta catatan tentang keputusan yang layak dipakai lagi. Simpan pilihanmu di [profil selera](skills/human-video-edit/references/belajar.md) dan bawa ke proyek baru.
+
+## Pilih yang dibutuhkan
+
+| Kalau masalahnya… | Mulai dari | Coba dulu |
+| --- | --- | --- |
+| Potongannya terasa mekanis | [01 · Tempo cerita](skills/01-director-pacing-story/SKILL.md) | Kembalikan satu tarikan napas. |
+| Perpindahan adegan terasa kasar | [41 · Arah mata](skills/41-reference-eyeline-relay/SKILL.md) dan [79 · J/L-cut](skills/79-dialogue-bridge-j-l-cut/SKILL.md) | Biarkan suara A melewati gambar B. |
+| Teks bergerak sebelum terbaca | [44 · Aksen kata](skills/44-word-beat-title-performance/SKILL.md) dan [46 · Layar kecil](skills/46-small-screen-title-optical-qa/SKILL.md) | Uji dengan judul diam. |
+| Efek suara terlalu ramai | [09 · Sinkronisasi](skills/09-audio-sync-sfx-design/SKILL.md) | Dengarkan efek sendiri lalu lepaskan satu aksen. |
+| File siap dikirim | [53 · Warna](skills/53-sdr-output-color-and-levels-proof/SKILL.md), [69 · Audio](skills/69-audio-stem-delivery-qa/SKILL.md), [54 · Paket proyek](skills/54-collect-files-portable-handoff/SKILL.md) | Putar ekspor dan buka kembali salinan proyek. |
+
+**[Peta kerja AE](skills/human-video-edit/references/after-effects.md)** · [Katalog semua skill](docs/catalog.md) · [Tutorial bertahap](docs/ae-studio/tutorial-index.md) · [Graph Editor](docs/ae-studio/graph-editor-title-easing.md) · [Master 16:9](docs/ae-studio/horizontal-16-9-guide.md)
+
+## Instalasi
+
+Di Windows, jalankan PowerShell dari folder tempat repo akan disimpan.
+
 ```powershell
 git clone https://github.com/Sorosjenaka/Skill-AE-edit.git
-cd Skill-AE-edit
-powershell -ExecutionPolicy Bypass -File .\install.ps1
+Set-Location Skill-AE-edit
+.\install.ps1 -WhatIf
+.\install.ps1
 ```
 
-Jika folder workspace `Video Motion` kamu di lokasi lain:
+| Profil | Isi |
+| --- | --- |
+| `Editor` · bawaan | Satu skill [human-video-edit](skills/human-video-edit/SKILL.md), alur AE, latihan dan referensi. |
+| `Studio` | Editor dan 85 modul, beserta SDK di workspace. |
+| `Full` | Studio dan 195 skill tambahan, termasuk arsip gaya serta alat di luar AE. |
+
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\install.ps1 -WorkspaceDir "D:\Video Motion"
+# Contoh jika perlu modul teknis dan SDK
+.\install.ps1 -Profile Studio -WorkspaceDir "D:\Video Motion"
+
+# Untuk memperbarui, tarik revisi lalu ulangi profil yang dipilih
+git pull --ff-only
+.\install.ps1 -Profile Studio -WorkspaceDir "D:\Video Motion"
 ```
 
-## Update di Device Baru
-```powershell
-cd Skill-AE-edit
-git pull
-powershell -ExecutionPolicy Bypass -File .\install.ps1
-```
+Installer memperbarui file bernama sama dan membiarkan file lain di tujuan. Cadangkan modifikasi lokal. Default baru hanya memasang Editor. Instalasi lama yang berisi banyak skill tetap ada. Untuk ikut menyalin aset atau aturan global lama, tinjau dulu [assets](assets/) dan [rules](rules/) lalu pilih `-IncludeAssets` atau `-IncludeRules`. Keduanya opsional.
 
-> Catatan keamanan: File kredensial/API key (`.env`, `*.lokal`, `*.key`, `*.pem`, `token.json`) dikecualikan lewat `.gitignore`.
+Untuk pemasangan manual, salin folder `skills/human-video-edit/` beserta isinya ke `~/.agents/skills/` untuk [Codex](https://developers.openai.com/codex/skills/) dan [Antigravity](https://antigravity.google/docs/skills/), atau ke `~/.claude/skills/` untuk [Claude Code](https://code.claude.com/docs/en/skills). Buka sesi baru. Jika ada salinan khusus Antigravity di `~/.gemini/config/skills/`, pastikan versinya sama.
+
+## Standar proyek dan perawatan
+
+- Master, pratinjau MP4 dan ekspor memakai **30 fps**. Konversi waktu sumber lewat detik. Beberapa resep dan renderer arsip masih memiliki timing asli. Periksa durasi dan jumlah frame saat mengadaptasinya.
+- [SDK](skills/00-core-sdk-and-linter/MASTER_ROUTER.md) memuat modul 00–39 dan 80–84. Nomor 40–79 adalah [panduan kerja](docs/ae-studio/README.md). Untuk mempertahankan kecepatan konstan, perbaikan linear otomatis kini opsional melalui `fixLinearKeys`. Gunakan `requireDrift` hanya bila proyek memerlukan kamera yang terus bergerak. Pada modul 39, aktifkan rig dengan `{cameraRig: true}`.
+- Edit sumber di `skills/`. Jalankan `python tools/catalog.py --write` untuk memperbarui katalog, paket portabel dan salinan teks SDK di `ae_studio_40dept/`. Periksa perubahan sebelum commit. Nama folder lama dipertahankan untuk kompatibilitas.
+- Pemeriksaan lokal membutuhkan Python 3 dengan PyYAML dan Node.js. Jalankan `python tools/catalog.py` dan `node tests/editor.cjs`. Tes ini mencakup metadata, jalur modul, timing, marker dan simulasi impor. Periksa hasil render di host untuk proyek produksi.
+
+Metode belajar diadaptasi dari [utas @beegnyc](https://x.com/beegnyc/status/2134363157141582132). [Catatan sumber](skills/human-video-edit/references/keputusan.md) membedakan pengamatan langsung, saran penulis dan penerapannya.

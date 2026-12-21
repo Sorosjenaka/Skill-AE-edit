@@ -5,7 +5,7 @@
 //      Bricks (PdHYC0gqIPA) | STUDIO.X (fzyCIXpdScU)
 // 3-Tier 3D Camera Null Rig + Overlapping Momentum Null Chains +
 // Matched-Momentum J-to-L Spin Cuts + Tunnel Roll Dive + Hyperslide +
-// Exact Bart_VFX 2026 60fps-Scaled Micro-Transitions!
+// Exact Bart_VFX 2026 30fps Micro-Transitions!
 // ============================================================================
 
 (function (S) {
@@ -206,7 +206,7 @@
     S.Camera.flyThrough3DWordCascade = function (rig, wordLayers, opts) {
         var o = opts || {};
         if (!wordLayers || !wordLayers.length) return rig;
-        var stepSec = o.stepSec || 0.75; // 45f @ 60fps
+        var stepSec = o.stepSec || 0.75; // about 23f @ 30fps
         var t0 = o.startSec || 0;
         var zPos = rig.zoomOrbit.transform.position;
         var panPos = rig.pan.transform.position;
@@ -375,7 +375,7 @@
         return bridge;
     };
 
-    // Bart_VFX (hHrHLDZt5aE): All 3 Verified 2026 Micro-Transitions (scaled cleanly to 60fps!)
+    // Bart_VFX (hHrHLDZt5aE): All 3 Verified 2026 Micro-Transitions (30fps)
     // preset: "split_invert_zoom" (6f) | "grid_scanline_dirblur_invert" (14f) | "blinds_turbulent_addcurves" (10f)
     S.Camera.addBart2026Transition = function (comp, preset, tCut, opts) {
         var o = opts || {};
@@ -400,28 +400,28 @@
         }
 
         if (preset === "split_invert_zoom") {
-            // T1 (6f @ 60fps): [-2..0] Transform 115% + Wave Warp 0deg; [0..+2] Left Invert+Tint; [+2..+4] Right Invert+Tint
-            var pre = makeAdj("TR_BART_T1_ZOOMWARP", -2, 0);
+            // T1 (3f @ 30fps): [-1..0] Transform 115% + Wave Warp 0deg; [0..+1] Left Invert+Tint; [+1..+2] Right Invert+Tint
+            var pre = makeAdj("TR_BART_T1_ZOOMWARP", -1, 0);
             var geo = S.addEffect(pre, "ADBE Geometry2", "T1_Zoom");
             S.setProp(geo, "ADBE Geometry2-0003", 115, "scaleH");
             var ww = S.addEffect(pre, "ADBE Wave Warp", "T1_WaveWarp");
             S.setProp(ww, "ADBE Wave Warp-0004", 0, "dir0");
 
-            var invL = makeAdj("TR_BART_T1_INVERT_L", 0, 2);
+            var invL = makeAdj("TR_BART_T1_INVERT_L", 0, 1);
             S.addEffect(invL, "ADBE Invert", "T1_InvL");
             S.addEffect(invL, "ADBE Tint", "T1_TintL");
             addRectMask(invL, 0, 0, comp.width / 2, comp.height);
 
-            var invR = makeAdj("TR_BART_T1_INVERT_R", 2, 4);
+            var invR = makeAdj("TR_BART_T1_INVERT_R", 1, 2);
             S.addEffect(invR, "ADBE Invert", "T1_InvR");
             S.addEffect(invR, "ADBE Tint", "T1_TintR");
             addRectMask(invR, comp.width / 2, 0, comp.width, comp.height);
         } else if (preset === "grid_scanline_dirblur_invert") {
-            // T2 (14f @ 60fps): Grid flicker -> Noise 75% -> TV Scanlines -> DirBlur 155 + Zoom 117% -> Top/Bot Split Invert
+            // T2 (7f @ 30fps): Grid flicker -> Noise 75% -> TV Scanlines -> DirBlur 155 + Zoom 117% -> Top/Bot Split Invert
             var grd = comp.layers.addSolid(S.safeColor("obsidianDeep"), "TR_BART_T2_GRID", comp.width, comp.height, 1.0, comp.duration);
             grd.blendingMode = BlendingMode.OVERLAY;
-            grd.inPoint = Math.max(0, tCut - 10 * f);
-            grd.outPoint = Math.min(comp.duration, tCut - 8 * f);
+            grd.inPoint = Math.max(0, tCut - 5 * f);
+            grd.outPoint = Math.min(comp.duration, tCut - 4 * f);
             var ge = S.addEffect(grd, "ADBE Grid", "T2_Grid");
             S.setProp(ge, "ADBE Grid-0002", 2, "widthSlider");
             S.setProp(ge, "ADBE Grid-0004", 16, "width");
@@ -429,12 +429,12 @@
             S.setProp(ge, "ADBE Grid-0011", 1, "invertOn");
             created.push(grd);
 
-            var n1 = makeAdj("TR_BART_T2_NOISE", -8, -4);
+            var n1 = makeAdj("TR_BART_T2_NOISE", -4, -2);
             var ns1 = S.addEffect(n1, "ADBE Noise2", "T2_Noise75");
             S.setProp(ns1, "ADBE Noise2-0001", 75, "amt");
             S.setProp(ns1, "ADBE Noise2-0002", 0, "mono");
 
-            var scan = makeAdj("TR_BART_T2_SCANLINE", -4, 0);
+            var scan = makeAdj("TR_BART_T2_SCANLINE", -2, 0);
             var gr2 = S.addEffect(scan, "ADBE Grid", "T2_ScanGrid");
             S.setProp(gr2, "ADBE Grid-0002", 3, "whSliders");
             S.setProp(gr2, "ADBE Grid-0004", comp.width * 2, "wideX");
@@ -442,7 +442,7 @@
             S.setProp(gr2, "ADBE Grid-0006", 7, "border");
             S.setProp(gr2, "ADBE Grid-0011", 1, "invertOn");
 
-            var dirSh = makeAdj("TR_BART_T2_DIRBLUR", -2, 2);
+            var dirSh = makeAdj("TR_BART_T2_DIRBLUR", -1, 1);
             var geo2 = S.addEffect(dirSh, "ADBE Geometry2", "T2_Zoom117");
             S.setProp(geo2, "ADBE Geometry2-0003", 117, "scaleH");
             var db2 = S.addEffect(dirSh, "ADBE Motion Blur", "T2_DirBlur155");
@@ -452,18 +452,18 @@
             dirProp.setValueAtTime(dirSh.outPoint, 0);
             S.applyStudioEase(dirProp, "whip");
 
-            var invT = makeAdj("TR_BART_T2_INVERT_T", 0, 2);
+            var invT = makeAdj("TR_BART_T2_INVERT_T", 0, 1);
             S.addEffect(invT, "ADBE Invert", "T2_InvT");
             S.addEffect(invT, "ADBE Tint", "T2_TintT");
             addRectMask(invT, 0, 0, comp.width, comp.height / 2);
 
-            var invB = makeAdj("TR_BART_T2_INVERT_B", 2, 4);
+            var invB = makeAdj("TR_BART_T2_INVERT_B", 1, 2);
             S.addEffect(invB, "ADBE Invert", "T2_InvB");
             S.addEffect(invB, "ADBE Tint", "T2_TintB");
             addRectMask(invB, 0, comp.height / 2, comp.width, comp.height);
         } else {
-            // T3 (10f @ 60fps): Noise WaveWarp -> Venetian Blinds 25% -> Horizontal Turbulent Displace 0->75 -> ADD Exposure/Levels Flash
-            var wPre = makeAdj("TR_BART_T3_WAVE", -6, -4);
+            // T3 (5f @ 30fps): Noise WaveWarp -> Venetian Blinds 25% -> Horizontal Turbulent Displace 0->75 -> ADD Exposure/Levels Flash
+            var wPre = makeAdj("TR_BART_T3_WAVE", -3, -2);
             var g3 = S.addEffect(wPre, "ADBE Geometry2", "T3_Zoom110");
             S.setProp(g3, "ADBE Geometry2-0003", 110, "scaleH");
             var ww3 = S.addEffect(wPre, "ADBE Wave Warp", "T3_NoiseWave");
@@ -471,7 +471,7 @@
             S.setProp(ww3, "ADBE Wave Warp-0002", 30, "height");
             S.setProp(ww3, "ADBE Wave Warp-0004", 0, "dir0");
 
-            var vb = makeAdj("TR_BART_T3_BLINDS", -4, 0);
+            var vb = makeAdj("TR_BART_T3_BLINDS", -2, 0);
             vb.transform.opacity.setValue(25);
             var bl = S.addEffect(vb, "ADBE Venetian Blinds", "T3_Blinds");
             S.setProp(bl, "ADBE Venetian Blinds-0002", 90, "dir90");
@@ -482,7 +482,7 @@
             bComp.setValueAtTime(vb.outPoint, 65);
             S.applyStudioEase(bComp, "whip");
 
-            var td = makeAdj("TR_BART_T3_TURB_HORIZ", -4, 2);
+            var td = makeAdj("TR_BART_T3_TURB_HORIZ", -2, 1);
             var tFx = S.addEffect(td, "ADBE Turbulent Displace", "T3_HorizTurb");
             S.setProp(tFx, "ADBE Turbulent Displace-0001", 8, "horizontalDisplacement");
             S.setProp(tFx, "ADBE Turbulent Displace-0006", 10, "complexity");
@@ -491,7 +491,7 @@
             tAmt.setValueAtTime(td.outPoint, 75);
             S.applyStudioEase(tAmt, "whip");
 
-            var flash = makeAdj("TR_BART_T3_ADD_FLASH", 0, 4);
+            var flash = makeAdj("TR_BART_T3_ADD_FLASH", 0, 2);
             flash.blendingMode = BlendingMode.ADD;
             var exp = S.addEffect(flash, "ADBE Exposure2", "T3_AddFlash");
             var eVal = exp.property("ADBE Exposure2-0003");

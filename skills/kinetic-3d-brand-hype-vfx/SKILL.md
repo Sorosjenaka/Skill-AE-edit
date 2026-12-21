@@ -3,6 +3,8 @@ name: kinetic-3d-brand-hype-vfx
 description: High-octane Full HD 1920x1080 @ 60fps (11.11s, 20 beats @ 108 BPM, 667 frames) Code-Rendered 3D Extruded Kinetic Typography, Dual Counter-Rotating Circular Text Rings, 3 Solid Futuristic 3D Architectural Environments (Dark Cyber-Arena, Neo-Cyber Metropolis Night Skyline & 3D Metallic Octagonal Light-Gate Tunnel), Clean Uncluttered 60fps Non-Rigid Living 3D Characters, Studio 48kHz Cinematic Luxury Dark-Bass Audio, and Animated Neon Cursive Write-On Signature System reverse-engineered via rea-video. Use this skill whenever the user wants to turn any brand logo, custom hype slogans/lyrics, and optional 3D mascot/character into a flagship HDR 3D kinetic typography brand commercial — 100% CPU-Safe headless on Windows.
 ---
 
+> **AE Studio · 30 fps** — Perlakukan timing asli di bawah sebagai referensi. Konversi waktu ke frame master dengan pembulatan dari detik × 30. Untuk skrip lama, periksa FPS, jumlah frame, cue audio dan durasi ekspor pada salinan sebelum render.
+
 # Kinetic 3D Brand Hype VFX (V3 Architectural Stage & Clean Living Hero Standard)
 
 > **Reverse-Engineered via `rea-video` (`11.11s @ 60fps, 108.0 BPM = 20 Beats, 9 Scenes`)**

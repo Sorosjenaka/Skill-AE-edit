@@ -3,7 +3,7 @@
 // DNA: Bart_VFX (blCH-34Y6yo, 3E9IqnLcy9Q, WD1fG3W21Ps)
 //
 // IRONCLAD 9:16 SOCIAL UI SAFE-ZONE LAW:
-//   - Width: 1080px, Height: 1920px (16-bit, 60fps default)
+//   - Width: 1080px, Height: 1920px (16-bit, 30fps default)
 //   - FORBIDDEN BOTTOM 22% (Y > 1497px): Covered by TikTok/Reels/Shorts captions & nav!
 //   - FORBIDDEN RIGHT 14% (X > 928px): Covered by Like/Comment/Share/Audio icons!
 //   - FORBIDDEN TOP 11% (Y < 211px): Covered by Following/ForYou/Search HUD!
@@ -51,13 +51,12 @@
     // 1. Initialize 1080x1920 16-bit Vertical Comp + Non-Rendering Safe-Zone Guide Overlay
     S.Vertical9x16.initVertical9x16Comp = function (name, durationSec, opts) {
         var o = opts || {};
-        var comp = S.initProComp(name || "REEL_9x16_MASTER", 1080, 1920, durationSec || 30, o.frameRate || 60);
+        var comp = S.initProComp(name || "REEL_9x16_MASTER", 1080, 1920, durationSec || 30, o.frameRate || 30);
         if (o.addSafeZoneGuide !== false) {
             var safe = S.Vertical9x16.getVerticalSafeBounds(comp);
             var guide = comp.layers.addShape();
             guide.name = "GUIDE_9x16_SAFE_ZONE_NONRENDER";
             guide.guideLayer = true; // NEVER renders in final MP4!
-            guide.locked = true;
             guide.transform.position.setValue([safe.centerX, (safe.top + safe.bottom) * 0.5]);
             var g = guide.property("ADBE Root Vectors Group").addProperty("ADBE Vector Group");
             var v = g.property("ADBE Vectors Group");
@@ -67,6 +66,7 @@
             S.safeSet(st, "ADBE Vector Stroke Color", S.safeColor("emerald"), "guideCol");
             S.safeSet(st, "ADBE Vector Stroke Width", 2.0, "guideW");
             S.safeSet(st, "ADBE Vector Stroke Opacity", 45, "guideOp");
+            guide.locked = true;
         }
         S.log("[Dept30-Vertical9x16] Initialized 1080x1920 comp '" + comp.name + "' (Bottom 22% & Right 14% protected)");
         return comp;

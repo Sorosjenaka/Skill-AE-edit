@@ -3,9 +3,9 @@
 // DNA: jayd3nfx (Z9OMtdIO3PY, XLOwAihsftE) | Bart_VFX (hHrHLDZt5aE, PbBBClzQDUE) |
 //      Bricks (PdHYC0gqIPA, XJIr419bY9E, hr5DR3LClrM)
 // Deterministic Studio SFX Cue Timing:
-//   - Riser starts 12-15 frames (default 14f @ 60fps) BEFORE the cut!
+//   - Riser starts 7 frames by default at 30fps BEFORE the cut!
 //   - Whoosh peak aligns precisely onto the peak camera velocity / cut frame!
-//   - Soft Mechanical Click / UI Pop locks dead-on 0f (+2f for bounce peak thump)!
+//   - Soft Mechanical Click / UI Pop locks dead-on 0f (+1f for bounce peak thump)!
 // ============================================================================
 
 (function (S) {
@@ -118,12 +118,12 @@
     };
 
     // jayd3nfx (Z9OMtdIO3PY) + Bart_VFX (hHrHLDZt5aE): Complete 3-Layer Transition SFX Bundle
-    // Drops Riser (-14f), Velocity-Peak Whoosh (0f), and Landing Sub-Hit/Click (+0..6f)
+    // Drops Riser (-7f), Velocity-Peak Whoosh (0f), and Landing Sub-Hit/Click (+0..3f)
     S.AudioSFX.syncTransitionBundle = function (comp, tCut, bundleOpts) {
         var o = bundleOpts || {};
         var fps = comp.frameRate;
         var cues = [];
-        if (o.riserPath) cues.push({ type: "riser", timeSec: tCut, leadFrames: o.leadFrames || 14, filePath: o.riserPath, gainDb: o.riserDb !== undefined ? o.riserDb : -10 });
+        if (o.riserPath) cues.push({ type: "riser", timeSec: tCut, leadFrames: o.leadFrames !== undefined ? o.leadFrames : S.tokens.motionLaws.sfxRiserLeadFrames, filePath: o.riserPath, gainDb: o.riserDb !== undefined ? o.riserDb : -10 });
         if (o.whooshPath) cues.push({ type: "whoosh", timeSec: tCut, filePath: o.whooshPath, gainDb: o.whooshDb !== undefined ? o.whooshDb : -6 });
         if (o.hitPath) cues.push({ type: "sub_hit", timeSec: tCut + ((o.hitDelayFrames || 0) / fps), filePath: o.hitPath, gainDb: o.hitDb !== undefined ? o.hitDb : -8 });
         comp.markerProperty.setValueAtTime(tCut, new MarkerValue("SFX_TRANSITION_PEAK"));
@@ -141,11 +141,11 @@
         for (var i = 0; i < events.length; i++) {
             var ev = events[i];
             if (ev.type === "cut_whip") {
-                if (paths.riser) cues.push({ type: "riser", timeSec: ev.timeSec, leadFrames: 14, filePath: paths.riser, gainDb: -11 });
+                if (paths.riser) cues.push({ type: "riser", timeSec: ev.timeSec, leadFrames: S.tokens.motionLaws.sfxRiserLeadFrames, filePath: paths.riser, gainDb: -11 });
                 if (paths.whoosh) cues.push({ type: "whoosh", timeSec: ev.timeSec, filePath: paths.whoosh, gainDb: -6 });
                 comp.markerProperty.setValueAtTime(ev.timeSec, new MarkerValue("SFX_CUT_WHIP"));
             } else if (ev.type === "bounce_peak") {
-                var bt = ev.timeSec + 2 * f; // +2f @ 60fps peak overshoot thump!
+                var bt = ev.timeSec + f; // +1f @ 30fps peak overshoot thump!
                 if (paths.sub_hit) cues.push({ type: "sub_hit", timeSec: bt, filePath: paths.sub_hit, gainDb: -12 });
                 comp.markerProperty.setValueAtTime(bt, new MarkerValue("SFX_BOUNCE_THUMP"));
             } else if (ev.type === "ui_pop" || ev.type === "cursor_click") {

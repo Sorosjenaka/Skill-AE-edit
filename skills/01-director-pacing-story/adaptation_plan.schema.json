@@ -1,12 +1,12 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "AE Studio 10-Department Adaptation Plan",
+  "title": "AE Studio Editorial Plan",
   "type": "object",
   "required": ["projectTitle", "fps", "bitsPerChannel", "accentColor", "beats"],
   "properties": {
     "projectTitle": { "type": "string" },
     "sourceReference": { "type": "string" },
-    "fps": { "type": "integer", "enum": [60, 30, 24] },
+    "fps": { "type": "integer", "const": 30 },
     "bitsPerChannel": { "type": "integer", "enum": [16, 32] },
     "accentColor": {
       "type": "string",
@@ -25,7 +25,9 @@
           "endSec": { "type": "number", "exclusiveMinimum": 0 },
           "focalPoint": { "type": "string" },
           "headline": { "type": "string" },
-          "cameraEnergy": { "type": "string", "enum": ["drift", "whip_pan", "zoom_through", "match_cut", "orbit_settle"] },
+          "cameraEnergy": { "type": "string", "enum": ["hold", "drift", "whip_pan", "zoom_through", "match_cut", "orbit_settle"] },
+          "holdReason": { "type": "string" },
+          "rhythmReason": { "type": "string" },
           "sfxCues": { "type": "array", "items": { "type": "string" } },
           "departments": { "type": "array", "items": { "type": "string" } }
         }

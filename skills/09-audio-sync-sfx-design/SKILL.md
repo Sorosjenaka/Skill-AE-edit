@@ -1,49 +1,35 @@
 ---
 name: 09-audio-sync-sfx-design
-description: >-
-  Department 09 of the AE Studio 10-Department Architecture (DNA: jayd3nfx, Bart_VFX, Bricks).
-  Provides pure-NumPy beat/transient detection & clean SFX synthesis (`detect_beats_and_synth_sfx.py`),
-  AE native `Convert Audio to Keyframes` peak extraction, and deterministic frame-exact SFX placement:
-  Riser 12-15 frames (default 14f@60fps) BEFORE cuts, Whoosh peak locked onto peak camera velocity / cut,
-  Soft Mechanical Click / UI Pop dead-on 0f, and Bounce peak thump at +2f@60fps.
+description: Place audio cues at 30 fps, choose when to keep ambience, and sync UI actions or motion accents in After Effects.
 ---
 
-# Department 09 — Audio Sync & SFX Design (`audio_sync_sfx.jsx`)
+# 09 · Suara dan sinkronisasi
 
-## Trigger Rules
+Dengarkan dialog, bunyi aksi dan ruang sebelum memasang efek. Cari perubahan emosi saat musik disurutkan. Bandingkan dengan dan tanpa efek. Jangan menutup suku kata, napas penting atau sengaja mengisi setiap cut.
 
-### KAPAN DIPAKAI
-- **WAJIB** pada setiap proyek produksi video penuh untuk mensinkronkan transisi kamera, kemunculan kartu UI, klik kursor, dan ketukan musik/VO.
-- Jalankan `detect_beats_and_synth_sfx.py` terlebih dahulu (100% pure-NumPy, CPU-safe, tanpa `scipy`) untuk mengekstrak `beats.json` dari musik/VO dan mensintesis stem bersih (`riser.wav`, `whoosh.wav`, `click.wav`, `sub_hit.wav`) bila belum ada aset audio.
-- Pakai `syncTransitionBundle(comp, tCut, bundleOpts)` pada setiap **cut transisi besar** (`Hyperslide`, `Bart 2026 Transition`, `J-to-L Spin Cut`) agar Riser mulai otomatis `14f` sebelum cut, puncak Whoosh terkunci tepat di `tCut`, dan Sub-Hit mendarat presisi.
-- Pakai `buildUISfxCueMap(comp, events, sfxPaths)` untuk **scene UI / Bento / Shape Morphing** (`ui_pop @ 0f`, `cursor_click @ 0f`, `bounce_peak @ +2f@60fps`, `cut_whip @ riser -14f + whoosh 0f`).
+Untuk J-cut atau L-cut buka 79. Untuk efek berlapis buka 29. Untuk penyerahan stem buka 69. Jika diminta tanpa musik, tokoh dan lingkungan dapat membawa seluruh ritme.
 
-### KAPAN DILARANG
-- **DILARANG** menaruh puncak Whoosh sebelum atau sesudah puncak kecepatan kamera (harus sejajar tepat di puncak Speed Graph!).
-- **DILARANG** memakai suara ruangan/obrolan yang bocor dari rekaman HP referensi (Rule #16 — selalu pakai audio bersih atau hasil sintesis/stems murni).
-- **DILARANG** membiarkan audio master mengalami clipping (`True Peak > -1.0 dBFS` — jaga level SFX antara `-12 dB` s/d `-6 dB` di bawah VO/musik utama).
-
----
+Gunakan detect_beats_and_synth_sfx.py hanya jika analisis ketukan atau sintesis dibutuhkan. Cocokkan marker dengan aksi yang terlihat dan dengarkan lagi pada kecepatan normal. Nilai di bawah memakai master 30 fps. Lead 7 frame sekitar 233 ms. Geser sesuai bentuk gelombang. Periksa clipping setelah ekspor.
 
 ## Parameter & Fungsi `.jsx` (`audio_sync_sfx.jsx`)
 
-| Fungsi | Parameter Kunci | Aturan Sinkronisasi (`60fps`) | DNA Sumber |
+| Fungsi | Parameter Kunci | Aturan Sinkronisasi (`30fps`) | DNA Sumber |
 | :--- | :--- | :--- | :--- |
 | `AEStudio.AudioSFX.applyBeatsFromJSON(comp, jsonPath)` | Path JSON dari `detect_beats_and_synth_sfx.py` | Menanam marker `BEAT_N` langsung ke timeline comp | Pure-NumPy Pipeline |
 | `AEStudio.AudioSFX.detectPeaksNativeAE(comp, audioLyr, thresh, gap)` | `threshold: 18.0, minGapSec: 0.25` | Menjalankan `Convert Audio to Keyframes` native AE | Native AE Workflow |
-| `AEStudio.AudioSFX.placeSyncedSFXCues(comp, cues)` | `[{ type: "riser"\|"whoosh"\|"click"\|"sub_hit"\|"bed", timeSec, filePath, gainDb }]` | `riser`: `-14f`; `whoosh`: peak @ `timeSec`; `click`/`sub_hit`: `0f` | Core Audio Law |
-| `AEStudio.AudioSFX.syncTransitionBundle(comp, tCut, bundleOpts)` | `{ riserPath, whooshPath, hitPath, leadFrames: 14, hitDelayFrames: 0..6 }` | 3-layer bundle (`Riser -14f` + `Whoosh 0f` + `Hit +0..6f`) | `jayd3nfx` (`Z9OMtdIO3PY`) + `Bart_VFX` (`hHrHLDZt5aE`) |
-| `AEStudio.AudioSFX.buildUISfxCueMap(comp, events, sfxPaths)` | `events: [{ type: "ui_pop"\|"bounce_peak"\|"cut_whip"\|"cursor_click", timeSec }]` | `ui_pop`/`click`: `0f`; `bounce_peak`: `+2f`; `cut_whip`: `-14f/0f` | `Bricks` (`hr5DR3LClrM`, `XJIr419bY9E`) |
+| `AEStudio.AudioSFX.placeSyncedSFXCues(comp, cues)` | `[{ type: "riser"\|"whoosh"\|"click"\|"sub_hit"\|"bed", timeSec, filePath, gainDb }]` | `riser`: `-7f`; `whoosh`: peak @ `timeSec`; `click`/`sub_hit`: `0f` | Core Audio Law |
+| `AEStudio.AudioSFX.syncTransitionBundle(comp, tCut, bundleOpts)` | `{ riserPath, whooshPath, hitPath, leadFrames: 7, hitDelayFrames: 0..3 }` | 3-layer bundle (`Riser -7f` + `Whoosh 0f` + `Hit +0..3f`) | `jayd3nfx` (`Z9OMtdIO3PY`) + `Bart_VFX` (`hHrHLDZt5aE`) |
+| `AEStudio.AudioSFX.buildUISfxCueMap(comp, events, sfxPaths)` | `events: [{ type: "ui_pop"\|"bounce_peak"\|"cut_whip"\|"cursor_click", timeSec }]` | `ui_pop`/`click`: `0f`; `bounce_peak`: `+1f`; `cut_whip`: `-7f/0f` | `Bricks` (`hr5DR3LClrM`, `XJIr419bY9E`) |
 
 ```javascript
 AEStudio.loadDept("09");
 
-// 1. Pasang 3-layer transition bundle tepat pada cut t = 2.20s (Riser -14f, Whoosh 0f, Hit +4f)
+// 1. Pasang 3-layer transition bundle tepat pada cut t = 2.20s (Riser -7f, Whoosh 0f, Hit +2f)
 AEStudio.AudioSFX.syncTransitionBundle(comp, 2.20, {
     riserPath: "c:/sfx/riser.wav",
     whooshPath: "c:/sfx/whoosh.wav",
     hitPath: "c:/sfx/sub_hit.wav",
-    leadFrames: 14, hitDelayFrames: 4
+    leadFrames: 7, hitDelayFrames: 2
 });
 
 // 2. Atau mapping otomatis event UI/Bento/Bounce Bricks:
@@ -59,8 +45,10 @@ AEStudio.AudioSFX.buildUISfxCueMap(comp, [
 
 ## Referensi Bukti Studi (Waveform & Beat-Cut Proofs — `rea-video`)
 
+Timing berikut milik sumber. Konversi ke detik sebelum menempatkan marker pada 30 fps.
+
 | Channel | Video & URL | BPM / Cadence Terukur | Teknik Kunci Audio-Visual | Bukti Waveform (`references/`) |
 | :--- | :--- | :--- | :--- | :--- |
-| **jayd3nfx** | *Flow HYPERSLIDE Transition* (`https://www.youtube.com/watch?v=Z9OMtdIO3PY`) | `60fps`, `48 cpm`, `1.18s` avg shot | Riser `-14f` -> low-shutter Whoosh puncak di tengah `12f` Minimax bridge -> landing click `+6f` | [jayd3nfx_Z9OMtdIO3PY_audio_beatmap.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_10dept/09-audio-sync-sfx-design/references/jayd3nfx_Z9OMtdIO3PY_audio_beatmap.png) |
-| **Bart_VFX** | *How to Create Expensive Looking Transitions* (`https://www.youtube.com/watch?v=hHrHLDZt5aE`) | `105.5 BPM`, `39 cpm`, `31%` on-beat | Static/glitch buildup `-10f..-6f @ 60fps` -> Whoosh + Sub-Hit tepat pada cut `0f` | [bartvfx_hHrHLDZt5aE_audio_beatmap.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_10dept/09-audio-sync-sfx-design/references/bartvfx_hHrHLDZt5aE_audio_beatmap.png) |
-| **Bricks** | *Edit Like Iman Gadzhi in After Effects 2025* (`https://www.youtube.com/watch?v=hr5DR3LClrM`) | `114.8 BPM`, `20 cpm`, `2.57s` avg shot | Tactile UI click (`0f`), bounce overshoot thump (`+2f`), whoosh di puncak S-curve zoom | [bricks_hr5DR3LClrM_audio_beatmap.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_10dept/09-audio-sync-sfx-design/references/bricks_hr5DR3LClrM_audio_beatmap.png) |
+| **jayd3nfx** | *Flow HYPERSLIDE Transition* (`https://www.youtube.com/watch?v=Z9OMtdIO3PY`) | `60fps`, `48 cpm`, `1.18s` avg shot | Riser `-14f` -> low-shutter Whoosh puncak di tengah `12f` Minimax bridge -> landing click `+6f` | [jayd3nfx_Z9OMtdIO3PY_audio_beatmap.png](references/jayd3nfx_Z9OMtdIO3PY_audio_beatmap.png) |
+| **Bart_VFX** | *How to Create Expensive Looking Transitions* (`https://www.youtube.com/watch?v=hHrHLDZt5aE`) | `105.5 BPM`, `39 cpm`, `31%` on-beat | Static/glitch buildup `-10f..-6f @ 60fps` -> Whoosh + Sub-Hit tepat pada cut `0f` | [bartvfx_hHrHLDZt5aE_audio_beatmap.png](references/bartvfx_hHrHLDZt5aE_audio_beatmap.png) |
+| **Bricks** | *Edit Like Iman Gadzhi in After Effects 2025* (`https://www.youtube.com/watch?v=hr5DR3LClrM`) | `114.8 BPM`, `20 cpm`, `2.57s` avg shot | Tactile UI click (`0f`), bounce overshoot thump (`+2f`), whoosh di puncak S-curve zoom | [bricks_hr5DR3LClrM_audio_beatmap.png](references/bricks_hr5DR3LClrM_audio_beatmap.png) |

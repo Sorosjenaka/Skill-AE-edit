@@ -1,0 +1,13 @@
+{
+  "projectTitle": "Kereta Terakhir",
+  "fps": 30,
+  "bitsPerChannel": 16,
+  "accentColor": "amber",
+  "beats": [
+    {"id":"A","role":"hook","startSec":0,"endSec":3,"focalPoint":"Jarum detik","cameraEnergy":"hold","holdReason":"Biarkan tiga detik membentuk harapan keberangkatan.","sfxCues":["f78 bel sebelum cut"],"departments":["01","09","79"]},
+    {"id":"B","role":"transition","startSec":3,"endSec":4.5,"focalPoint":"Bulan di pusat jam sebelumnya","cameraEnergy":"match_cut","departments":["41"]},
+    {"id":"C","role":"climax","startSec":4.5,"endSec":7,"focalPoint":"Kereta melintas ke kanan","sfxCues":["Roda bergerak dari kiri ke kanan"],"departments":["09","29"]},
+    {"id":"D","role":"kinetic_title","startSec":7,"endSec":10.4,"headline":"Kereta Terakhir","focalPoint":"Judul setelah mendarat","departments":["03","46"]},
+    {"id":"E","role":"outro","startSec":10.4,"endSec":12,"cameraEnergy":"hold","focalPoint":"Judul dan bulan","holdReason":"Akhiri perjalanan dengan peron yang kembali tenang.","departments":["01"]}
+  ]
+}

@@ -3,8 +3,8 @@
 // MUST be executed via AE MCP after building/editing ANY composition!
 //
 // Enforces:
-//   1. bitsPerChannel = 16, frameRate = 60, comp.motionBlur = true
-//   2. Converts ANY LINEAR keyframe across ALL layers/properties -> Bezier(0, 85)
+//   1. bitsPerChannel = 16, frameRate = 30, comp.motionBlur = true
+//   2. Optional legacy easing pass (fixLinearKeys: true)
 //   3. Measures sourceRectAtTime() on every Text Layer:
 //      - Auto-strips banned emojis (Law #2)
 //      - Audits max 2 font families (Law #10)
@@ -276,8 +276,10 @@
                 }
             }
 
-            // Fix ANY linear keyframe -> Bezier(0, 85) (Law #5)
-            _fixLinearKeysRecursive(lyr, lyr.name, report.linearKeyframesFixed);
+            // Constant velocity can be intentional, e.g. trains, counters and tracked motion.
+            if (o.fixLinearKeys === true) {
+                _fixLinearKeysRecursive(lyr, lyr.name, report.linearKeyframesFixed);
+            }
 
             // Check Law #1 Banned Solid Colors on visible non-adjustment solids
             if (lyr instanceof AVLayer && !lyr.adjustmentLayer && !lyr.nullLayer && lyr.enabled && lyr.source && (lyr.source instanceof FootageItem) && (lyr.source.mainSource instanceof SolidSource)) {
@@ -325,7 +327,7 @@
         }
 
         // Law #3 check: warn if Null_Continuous_Drift missing
-        if (!report.hasContinuousDriftNull) {
+        if (o.requireDrift === true && !report.hasContinuousDriftNull) {
             report.warnings.push("Law #3 warning: Null_Continuous_Drift not found or inactive — risk of dead frames.");
         }
 

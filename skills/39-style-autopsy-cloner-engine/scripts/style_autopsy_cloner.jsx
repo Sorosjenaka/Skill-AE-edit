@@ -7,7 +7,7 @@
 // Genre Classification, and Recommended Departments `00`..`38`) and:
 //   1. Dynamically loads every routed department module via `AEStudio.loadDept()`
 //   2. Initializes the exact matching 16-bit Comp (16:9 or 9:16 via Dept 30)
-//   3. Installs the 3-Tier Camera Rig calibrated to the reference aggressiveness
+//   3. Optionally installs the 3-Tier Camera Rig calibrated to the reference aggressiveness
 //   4. Locks the curated scene accent color & creates beat markers at cut timestamps!
 // ============================================================================
 
@@ -24,7 +24,7 @@
     };
 
     // Build an AE 2026 Comp scaffold pre-wired to match a reference video's DNA!
-    S.AutopsyCloner.scaffoldCompFromFingerprint = function (fingerprintOrPath, compName) {
+    S.AutopsyCloner.scaffoldCompFromFingerprint = function (fingerprintOrPath, compName, opts) {
         var fp = (typeof fingerprintOrPath === "string")
             ? S.AutopsyCloner.loadStyleFingerprint(fingerprintOrPath)
             : fingerprintOrPath;
@@ -36,22 +36,24 @@
             try { S.loadDept(dk); } catch (e) { S.log("[Dept39-Warn] Skip dept " + dk + ": " + e.toString()); }
         }
 
-        var fmt = fp.format || { width: 1920, height: 1080, duration_sec: 15, recommended_ae_fps: 60 };
+        var fmt = fp.format || { width: 1920, height: 1080, duration_sec: 15, recommended_ae_fps: 30 };
+        // Old fingerprints describe source cadence. Master timing stays at 30 fps.
         var isVert = (fmt.height > fmt.width);
         var comp;
+        if (isVert && !S.Vertical9x16) S.loadDept("30");
         if (isVert && S.Vertical9x16) {
             comp = S.Vertical9x16.initVertical9x16Comp(
                 compName || ("CLONE_9x16_" + fp.genre_classification),
                 fmt.duration_sec,
-                { frameRate: fmt.recommended_ae_fps || 60 }
+                { frameRate: 30 }
             );
         } else {
             comp = S.initProComp(
                 compName || ("CLONE_16x9_" + fp.genre_classification),
-                fmt.width >= 1080 ? fmt.width : 1920,
-                fmt.height >= 1080 ? fmt.height : 1080,
+                fmt.width || 1920,
+                fmt.height || 1080,
                 fmt.duration_sec,
-                fmt.recommended_ae_fps || 60
+                30
             );
         }
 
@@ -71,13 +73,13 @@
         var mProp = markerNull.property("ADBE Marker");
         for (var c = 0; c < cuts.length; c++) {
             var mv = new MarkerValue("REF_CUT_" + (c + 1));
-            mProp.setValueAtTime(cuts[c], mv);
+            mProp.setValueAtTime(Math.round(cuts[c] * comp.frameRate) / comp.frameRate, mv);
         }
 
-        // Auto-install 3-Tier Camera Rig calibrated to reference camera aggressiveness
-        var aggr = dna.camera_aggressiveness || 40;
+        // Optional 3-Tier Camera Rig calibrated to reference camera aggressiveness
+        var aggr = dna.camera_aggressiveness !== undefined ? dna.camera_aggressiveness : 40;
         var rig = null;
-        if (S.Camera && S.Camera.create3TierRig) {
+        if (opts && opts.cameraRig === true && S.Camera && S.Camera.create3TierRig) {
             rig = S.Camera.create3TierRig(comp, {
                 dof: true,
                 aperture: aggr > 60 ? 64 : 38,

@@ -267,4 +267,35 @@
         return sw;
     };
 
+    // 9. Resource Boy Curated Paper / Grain Texture Overlay (100% GPU-CUDA Safe — ZERO ADBE Fractal Noise!)
+    S.Backdrop.addResourceBoyTexture = function (comp, filePath, opts) {
+        var o = opts || {};
+        var f = new File(filePath);
+        if (!f.exists) {
+            S.log("[Dept07-WARN] Resource Boy texture not found: " + filePath);
+            return null;
+        }
+        var ftg = app.project.importFile(new ImportOptions(f));
+        var lyr = comp.layers.add(ftg);
+        lyr.name = o.name || ("TEX_RB_" + f.name.replace(/\.[^.]+$/, ""));
+        lyr.inPoint = (o.inPoint !== undefined) ? o.inPoint : 0;
+        lyr.outPoint = (o.outPoint !== undefined) ? o.outPoint : comp.duration;
+        lyr.blendingMode = o.blendingMode || BlendingMode.SOFT_LIGHT;
+        lyr.transform.opacity.setValue(o.opacity !== undefined ? o.opacity : 14);
+        var sx = (comp.width / ftg.width) * 108;
+        var sy = (comp.height / ftg.height) * 108;
+        var sc = Math.max(sx, sy);
+        lyr.transform.scale.setValue([sc, sc]);
+        lyr.transform.position.setValue([comp.width * 0.5, comp.height * 0.5]);
+        if (o.paperBoilFps) {
+            var fps = Number(o.paperBoilFps) || 8;
+            lyr.transform.position.expression =
+                "posterizeTime(" + fps + ");\r" +
+                "seedRandom(Math.floor(time * " + fps + "), true);\r" +
+                "value + [random(-24, 24), random(-16, 16)];";
+        }
+        S.log("[Dept07] Mounted Resource Boy texture overlay '" + lyr.name + "' (op=" + (o.opacity !== undefined ? o.opacity : 14) + "%)");
+        return lyr;
+    };
+
 })(AEStudio);

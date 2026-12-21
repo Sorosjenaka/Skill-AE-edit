@@ -3,6 +3,8 @@ name: ice-lightning-dragon-blade-vfx
 description: Flagship Full HD 1920x1080 @ 60fps (14.667s, 880 frames) Dark Obsidian Linear-HDR Ice & Lightning Dragon Cyber-Blade Portal VFX, Surgical Zero-Halo Matting, and 48kHz Dark Cyber-Trap Sound-Design System (V5 Zero-Defect Standard). Use this skill whenever the user wants to turn any 3D character, custom redesigned cyber/fantasy weapon, and brand logo into a cinema-grade dark-theme action showcase featuring glossy obsidian mirror floors, live crackling blade electricity, turbulent FBM plasma storm vortices, spacetime glass fractures, an 8K living dragon eye awakening inside a frozen glacial-ice dimensional portal (volumetric 2D cryo-mist + 48 3D faceted ice crystal clusters + continuous eyelid opening & reptilian blink + Ice & High-Voltage Lightning overcharge), explosive shard cleave, dark halftone wipe, coaxial 60fps spinning electric blade-to-sheath click-lock, and a pure 3D metallic brand logo finale (zero text, zero simple circles, volumetric god-rays, ice shards & hugging lightning) — all 100% CPU-Safe headless on Windows.
 ---
 
+> **AE Studio · 30 fps** — Perlakukan timing asli di bawah sebagai referensi. Konversi waktu ke frame master dengan pembulatan dari detik × 30. Untuk skrip lama, periksa FPS, jumlah frame, cue audio dan durasi ekspor pada salinan sebelum render.
+
 # Ice & Lightning Dragon Blade VFX — V5 Full HD 60fps Linear-HDR System
 
 > **Battle-Tested V5 Zero-Defect Production Pipeline (`1920×1080 @ 60.0 fps`, `880 frames`, `14.667s`, `129.2 BPM`, `48 kHz Stereo`)**

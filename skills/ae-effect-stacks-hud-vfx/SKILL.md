@@ -4,6 +4,8 @@ description: >-
   After Effects "My Effect Stacks" (5 Signature Visual Compositing Stacks + 3D Glossy Inflated Balloon Wave Intro Typography + Rotating Crosshair Reticles + Staggered Color-Coded White Editorial HUD) reverse-engineered via rea-video from 17.mp4 (768x576 @ 30fps, 23.93s, 18 shots, 103.4 BPM C major, 42.6 cuts/min, by yuhhta) and battle-tested through full 1920x1080 @ 60fps 4-Squad Optimum production (9.0–9.5/10 visual QC verified). USE WHENEVER creating multi-layer tech/protocol architecture breakdowns, VFX shader showcases, or anime/3D-character hype reels that transform each character/scene through 5 distinct AE looks: Stack 01 Fiery Datamosh + Color Emboss, Stack 02 Stepped 10fps Posterize + Omino Squares Halftone Matrix, Stack 03 Cool Blue-Moonlight BCC Day-for-Night + Shallow DoF + Deep Glow 2, Stack 04 Smooth Satin Chrome + Floating 3D Glossy CC Mr. Mercury Droplets + Chromatic Split, and Stack 05 Golden HydroChrome + Tapered Branching Plasma Lightning Climax. DO NOT use for pure black-void lyric typography without character/footage plates (use ae-volumetric-3d-kinetic-text-fx).
 ---
 
+> **AE Studio · 30 fps** — Perlakukan timing asli di bawah sebagai referensi. Konversi waktu ke frame master dengan pembulatan dari detik × 30. Untuk skrip lama, periksa FPS, jumlah frame, cue audio dan durasi ekspor pada salinan sebelum render.
+
 # AE Effect Stacks & 3D Balloon Editorial HUD (`ae-effect-stacks-hud-vfx`)
 
 Production-verified After Effects compositing showcase & editorial UI system reverse-engineered from `17.mp4` (`23.93s`, `18` shots, `103.4 BPM` C major, `42.6 cuts/min`, by `yuhhta`) and built in **60fps Full HD `1920×1080` Remotion + SVG shaders** (`AeEffectStacksModules.tsx`).

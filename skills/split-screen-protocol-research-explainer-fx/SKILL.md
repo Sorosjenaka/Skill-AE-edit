@@ -3,6 +3,8 @@ name: split-screen-protocol-research-explainer-fx
 description: Crisp 16:9 (1920x1080 @ 60fps, 60.0s) Two-Column Editorial Research & Mascot Sidecar Explainer System distilled from the 4-part Optimum 60s explainer series (01-speed-pays-60s.mp4, 02-mev-window-60s.mp4, 03-head-votes-60s.mp4, 04-reading-the-results-60s.mp4). Features a clean warm-ivory (#F6F6F2) left research/diagram stage (giant Swiss metrics like '100 ms', Consensus vs Execution layer flowcharts, academic citations) paired with a dark obsidian right-side companion window where two animated chibi mascots react with crisp comic speech bubbles and synchronized lower-third captions.
 ---
 
+> **AE Studio · 30 fps** — Perlakukan timing asli di bawah sebagai referensi. Konversi waktu ke frame master dengan pembulatan dari detik × 30. Untuk skrip lama, periksa FPS, jumlah frame, cue audio dan durasi ekspor pada salinan sebelum render.
+
 # Split-Screen Protocol Research & Mascot Sidecar Explainer (`16:9 @ 60fps`)
 
 ## Visual & Motion DNA

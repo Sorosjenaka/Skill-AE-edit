@@ -30,7 +30,7 @@ description: >-
 
 | Fungsi | Parameter Kunci | Safe Box (`1080×1920`) | DNA Sumber |
 | :--- | :--- | :--- | :--- |
-| `AEStudio.Vertical9x16.initVertical9x16Comp(name, dur, opts)` | `{ frameRate: 60, addSafeZoneGuide: true }` | `X:[68..928]`, `Y:[211..1497]` | `Bart_VFX` (`blCH-34Y6yo`) |
+| `AEStudio.Vertical9x16.initVertical9x16Comp(name, dur, opts)` | `{ frameRate: 30, addSafeZoneGuide: true }` | `X:[68..928]`, `Y:[211..1497]` | `Bart_VFX` (`blCH-34Y6yo`) |
 | `AEStudio.Vertical9x16.getVerticalSafeBounds(comp)` | Returns `{ left, right, top, bottom, maxWidth, maxHeight, centerX, opticalCenterY, captionY }` | `captionY = 1286px` (`67%`) | `Bart_VFX` (`3E9IqnLcy9Q`) |
 | `AEStudio.Vertical9x16.clampLayerToVerticalSafeZone(comp, lyr, t)` | Auto-scale & nudge into safe box | Zero UI HUD overlap | `Bart_VFX` (`WD1fG3W21Ps`) |
 | `AEStudio.Vertical9x16.convertComp16x9To9x16(srcComp, opts)` | `{ mode: "editorial_frame" \| "fill_crop" }` | Rounded 16:9 window + blurred ambient backdrop | `Bart_VFX` (`blCH-34Y6yo`) |
@@ -38,7 +38,7 @@ description: >-
 ```javascript
 AEStudio.loadDept("30");
 
-var vComp = AEStudio.Vertical9x16.initVertical9x16Comp("OPTIMUM_REEL_V1", 24, { frameRate: 60 });
+var vComp = AEStudio.Vertical9x16.initVertical9x16Comp("OPTIMUM_REEL_V1", 24, { frameRate: 30 });
 var safe = AEStudio.Vertical9x16.getVerticalSafeBounds(vComp);
 AEStudio.Vertical9x16.clampLayerToVerticalSafeZone(vComp, heroTitleLayer, 0.5);
 ```
@@ -49,6 +49,6 @@ AEStudio.Vertical9x16.clampLayerToVerticalSafeZone(vComp, heroTitleLayer, 0.5);
 
 | Channel | Video & URL | Timestamp | Teknik Kunci | Bukti Frame (`references/`) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Bart_VFX** | *How to Actually Create Viral Instagram Edits* (`https://www.youtube.com/watch?v=blCH-34Y6yo`) | `00:03`, `01:24` | Arsitektur 9:16 Reels framing, grid backdrop, light sweep, dan penempatan UI aman | [blCH-34Y6yo_ref1_3s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/30-vertical-shorts-reels-9x16/references/blCH-34Y6yo_ref1_3s.png), [blCH-34Y6yo_ref2_11s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/30-vertical-shorts-reels-9x16/references/blCH-34Y6yo_ref2_11s.png) |
-| **Bart_VFX** | *This Editing Method Makes Any Reel Look Premium* (`https://www.youtube.com/watch?v=3E9IqnLcy9Q`) | `00:03`, `00:11` | Pacing 9:16 cepat, komposisi vertikal terpusat, & perpaduan light leak | [3E9IqnLcy9Q_ref1_3s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/30-vertical-shorts-reels-9x16/references/3E9IqnLcy9Q_ref1_3s.png), [3E9IqnLcy9Q_ref2_11s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/30-vertical-shorts-reels-9x16/references/3E9IqnLcy9Q_ref2_11s.png) |
-| **Bart_VFX** | *These Minimalistic Animations Take Over Instagram!* (`https://www.youtube.com/watch?v=WD1fG3W21Ps`) | `00:03`, `00:48` | Clean vertical negative space, stroke accents, dan Trim Paths mikro | [WD1fG3W21Ps_ref1_3s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/30-vertical-shorts-reels-9x16/references/WD1fG3W21Ps_ref1_3s.png), [WD1fG3W21Ps_ref2_11s.png](file:///c:/Users/Refalia/Downloads/Video%20Motion/ae_studio_40dept/30-vertical-shorts-reels-9x16/references/WD1fG3W21Ps_ref2_11s.png) |
+| **Bart_VFX** | *How to Actually Create Viral Instagram Edits* (`https://www.youtube.com/watch?v=blCH-34Y6yo`) | `00:03`, `01:24` | Arsitektur 9:16 Reels framing, grid backdrop, light sweep, dan penempatan UI aman | [blCH-34Y6yo_ref1_3s.png](references/blCH-34Y6yo_ref1_3s.png), [blCH-34Y6yo_ref2_11s.png](references/blCH-34Y6yo_ref2_11s.png) |
+| **Bart_VFX** | *This Editing Method Makes Any Reel Look Premium* (`https://www.youtube.com/watch?v=3E9IqnLcy9Q`) | `00:03`, `00:11` | Pacing 9:16 cepat, komposisi vertikal terpusat, & perpaduan light leak | [3E9IqnLcy9Q_ref1_3s.png](references/3E9IqnLcy9Q_ref1_3s.png), [3E9IqnLcy9Q_ref2_11s.png](references/3E9IqnLcy9Q_ref2_11s.png) |
+| **Bart_VFX** | *These Minimalistic Animations Take Over Instagram!* (`https://www.youtube.com/watch?v=WD1fG3W21Ps`) | `00:03`, `00:48` | Clean vertical negative space, stroke accents, dan Trim Paths mikro | [WD1fG3W21Ps_ref1_3s.png](references/WD1fG3W21Ps_ref1_3s.png), [WD1fG3W21Ps_ref2_11s.png](references/WD1fG3W21Ps_ref2_11s.png) |

@@ -3,6 +3,8 @@ name: luminous-atelier-editorial-reels-ae2026-fx
 description: High-craft V4 Production-Locked 9:16 (1080x1920 @ 30fps, 30-55s, Voice-Led Myth-vs-Fact / Editorial) Luminous Atelier -> Rich Obsidian Dual-Polarity Reels & Educational Motion Graphics system built with HyperFrames Canvas2D (synchronous DOM preload-bank + 3D Kinetic Swap Stage) + Uniform Google Flow 2K 3D Matte Clay / Poly Haven Assets + Real Adobe After Effects 2026 (16-bit MCP) + Gemini TTS 48kHz + earshot diegetic foley SFX. Zero AI slop, zero dashed Figma boxes, zero 0-1s frame glitches, zero closing promo clutter, prominent clean logo finale, and CUDA-safe AE 2026 finishing.
 ---
 
+> **AE Studio · 30 fps** — Perlakukan timing asli di bawah sebagai referensi. Konversi waktu ke frame master dengan pembulatan dari detik × 30. Untuk skrip lama, periksa FPS, jumlah frame, cue audio dan durasi ekspor pada salinan sebelum render.
+
 # Luminous Atelier -> Obsidian Dual-Polarity 9:16 Editorial Reels (V4 Standard — AE 2026 16-bit)
 
 Production-proven **V4 Standard** for **9:16 (`1080×1920 @ 30 fps`, `16-bit`)** educational, myth-vs-fact, brand, fintech, and DKV explainer reels built with:
